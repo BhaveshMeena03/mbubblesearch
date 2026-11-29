@@ -5930,5 +5930,35 @@
   "copies": 1,
   "heard_from": "audio",
   "placed": "2026-11-28"
+ },
+ "2126647544193139063": {
+  "account": "MCGlive",
+  "archive": "mcg",
+  "episode_id": "xbQIfWj3OQs",
+  "start": 4639,
+  "end": 4801,
+  "before": "this. I mean, I will be a daily user of this even, I would have to say. And this still utilizes fully just a liquidity pool's liquidity. So what I was saying earlier, combining spot and lending in the GMM was the foundation of building the spot margin engine. And it is really a complete and quite complex program that we want to compete with, you know, top leverage protocols.",
+  "after": "and I did an interview with JTX, Gito, and I asked him, what's the underlying liquidity layer here? Because if you, again, it's one thing to build a front-end trading terminal. It's another thing to own the liquidity underneath it as well, because that's a very strong business, right? And so that's where all the fees, that's where trader losses go to LPs, that's where you track TVL, and you can kind of grow that right beyond just front-end volumes. And even JTX, they're routing it to, I think, Phoenix or something. There was some sort of routing there, and they weren't actually the liquidity pool underneath it, where this is. Like this is all parts of that trading stack. And, you know, if you can do this securely, if you can scale liquidity and maybe this is like the next question that Dom's trying to get at is like, how do you go to market here with this? Like, how do you scale? Because you got to scale liquidity and traders at the same time. How do you do that? I think that was actually my question. Like, are you guys speaking with liquid funds or market makers to kind of see some of this initial liquidity so we can actually get some of this leverage up and moving? I would say things like we're speaking with a few",
+  "after_at": 4801,
+  "duration": 162.9,
+  "matches": 412,
+  "copies": 1,
+  "heard_from": "audio",
+  "placed": "2026-11-28"
+ },
+ "2126717230503301433": {
+  "account": "MCGlive",
+  "archive": "mcg",
+  "episode_id": "xbQIfWj3OQs",
+  "start": 1138,
+  "end": 1242,
+  "before": "something that's very beneficial for the financial markets. And so anything that's aiding and abetting in that, Pith, for example, Backpack, for example, are all interesting to look at So I kind of leave it there for macro Of course Can you go back to Bitcoin real quick Just go back to Bitcoin real quick Yeah Here's Bitcoin. What time frame? Daily. Zoom it way out. Yeah. Okay. I'm just,",
+  "after": "don't. Yeah, as Moussa's DRV, yeah, DRV as well. Probably, I mean, it is the only exposure you can really get to the leading options platform, right? So DRV looks great. They also just enabled RWA trading, which is really, really cool. So I think that should be a big unlock for them. did they because they only had quoted like a very small set of assets before yes josh you're right and hype and drv i think were their two most traded pairs now they're enabling rwas i mean i could even find that i guess i could um find that tweet real quick because it is it is a big one and i think it got swept under the rug because of everything going on but let's see um 15 hours ago where is it jensen wong of him talking is funny the tweet image of what it's there's two down there's a jensen wong and he's just like walking or something through their image it's just random yeah um yeah oak we can see one of the screens the other two say they're not connected uh we're about to pull up up oak here in a second here's the drv announcement to celebrate the launch of rwa options on drive we're running a trading competition with two nvidia rtx 5090 graphics cards um okay that's actually kind",
+  "after_at": 1242,
+  "duration": 71.5,
+  "matches": 155,
+  "copies": 1,
+  "heard_from": "audio",
+  "placed": "2026-11-29"
  }
 }
