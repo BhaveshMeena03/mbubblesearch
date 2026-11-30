@@ -4,7 +4,7 @@
    "symbol": "SOL",
    "name": "Solana",
    "asset_class": "crypto",
-   "mentions": 2793,
+   "mentions": 2795,
    "analysis": 850,
    "moments": [
     {
@@ -24011,6 +24011,24 @@
      "note": "Described as dead; Ston and Anom are noted as the only things getting attention and capital formation on the blockchain."
     },
     {
+     "episode_id": "xILsT9Nwrag",
+     "episode_title": "What These 4 Teams Are Building Next | MCG Exclusive Weekly Recap | $LIQUIDV, $RINGS, $OAK, $OMFG",
+     "start_seconds": 253.0,
+     "timestamp": "4:13",
+     "deep_link": "https://www.youtube.com/watch?v=xILsT9Nwrag&t=253s",
+     "kind": "mention",
+     "note": "Mentioned as a potential pairing token for quote assets on the LiquidV platform."
+    },
+    {
+     "episode_id": "xILsT9Nwrag",
+     "episode_title": "What These 4 Teams Are Building Next | MCG Exclusive Weekly Recap | $LIQUIDV, $RINGS, $OAK, $OMFG",
+     "start_seconds": 916.0,
+     "timestamp": "15:16",
+     "deep_link": "https://www.youtube.com/watch?v=xILsT9Nwrag&t=916s",
+     "kind": "mention",
+     "note": "Speaker mentions that Solana users love to trade and engage with long-tail tokens on the platform."
+    },
+    {
      "episode_id": "xKGG5ki1esU",
      "episode_title": "Josh Ranks the Top Ownership Tokens on Solana",
      "start_seconds": 206.0,
@@ -25145,7 +25163,7 @@
      "note": "Speaker discusses Solana price levels, noting a 20x move from 500K to current 8 million levels and speculating on future levels in another month."
     }
    ],
-   "episode_count": 566,
+   "episode_count": 567,
    "single_reference": false
   },
   {
@@ -39068,7 +39086,7 @@
    "symbol": "ETH",
    "name": "Ethereum",
    "asset_class": "crypto",
-   "mentions": 1060,
+   "mentions": 1061,
    "analysis": 380,
    "moments": [
     {
@@ -48297,6 +48315,15 @@
      "note": "Speaker mentions Meteora Wales using Delta to get exposure to Ethereum volumes."
     },
     {
+     "episode_id": "xILsT9Nwrag",
+     "episode_title": "What These 4 Teams Are Building Next | MCG Exclusive Weekly Recap | $LIQUIDV, $RINGS, $OAK, $OMFG",
+     "start_seconds": 253.0,
+     "timestamp": "4:13",
+     "deep_link": "https://www.youtube.com/watch?v=xILsT9Nwrag&t=253s",
+     "kind": "mention",
+     "note": "Mentioned as a potential pairing token for quote assets on the LiquidV platform."
+    },
+    {
      "episode_id": "xKGG5ki1esU",
      "episode_title": "Josh Ranks the Top Ownership Tokens on Solana",
      "start_seconds": 196.0,
@@ -48612,7 +48639,7 @@
      "note": "Speaker mentions Solana DATs and companies using treasuries to buy ETH."
     }
    ],
-   "episode_count": 383,
+   "episode_count": 384,
    "single_reference": false
   },
   {
@@ -59254,8 +59281,8 @@
    "symbol": "USDC",
    "name": "USD Coin",
    "asset_class": "crypto",
-   "mentions": 522,
-   "analysis": 151,
+   "mentions": 524,
+   "analysis": 152,
    "moments": [
     {
      "episode_id": "-8z0M77EVZg",
@@ -63821,6 +63848,24 @@
      "note": "Referenced as the denomination used on Sore platform to make it feel retail-friendly."
     },
     {
+     "episode_id": "xILsT9Nwrag",
+     "episode_title": "What These 4 Teams Are Building Next | MCG Exclusive Weekly Recap | $LIQUIDV, $RINGS, $OAK, $OMFG",
+     "start_seconds": 463.0,
+     "timestamp": "7:43",
+     "deep_link": "https://www.youtube.com/watch?v=xILsT9Nwrag&t=463s",
+     "kind": "analysis",
+     "note": "Speaker mentions pairing Anthropic and USDC into a pool, with 600 of each contributing to a pool that harvested over 25 per day in rewards."
+    },
+    {
+     "episode_id": "xILsT9Nwrag",
+     "episode_title": "What These 4 Teams Are Building Next | MCG Exclusive Weekly Recap | $LIQUIDV, $RINGS, $OAK, $OMFG",
+     "start_seconds": 1059.0,
+     "timestamp": "17:39",
+     "deep_link": "https://www.youtube.com/watch?v=xILsT9Nwrag&t=1059s",
+     "kind": "mention",
+     "note": "USDC is used as an example in a hypothetical META-USDC pool for one-sided deposits."
+    },
+    {
      "episode_id": "xKGG5ki1esU",
      "episode_title": "Josh Ranks the Top Ownership Tokens on Solana",
      "start_seconds": 206.0,
@@ -63956,7 +64001,7 @@
      "note": "Mentioned as an asset users needed to send to Arbitrum to access perp platforms."
     }
    ],
-   "episode_count": 301,
+   "episode_count": 302,
    "single_reference": false
   },
   {
@@ -125095,7 +125140,7 @@
    "symbol": "WIF",
    "name": "dogwifhat",
    "asset_class": "crypto",
-   "mentions": 33,
+   "mentions": 34,
    "analysis": 19,
    "moments": [
     {
@@ -125387,6 +125432,15 @@
      "note": "Speaker mentions WIF as obvious, analyzes the chart suggesting it might tap at $23 level before reversing, and identifies a buy zone entry point."
     },
     {
+     "episode_id": "xILsT9Nwrag",
+     "episode_title": "What These 4 Teams Are Building Next | MCG Exclusive Weekly Recap | $LIQUIDV, $RINGS, $OAK, $OMFG",
+     "start_seconds": 689.0,
+     "timestamp": "11:29",
+     "deep_link": "https://www.youtube.com/watch?v=xILsT9Nwrag&t=689s",
+     "kind": "mention",
+     "note": "Speaker uses WIF as an example of a token that can be sent privately without showing the size, mentioning sending $10 worth of WIF."
+    },
+    {
      "episode_id": "yENUHq-o9zQ",
      "episode_title": "\ud83d\udd34 LIVE: Jensen Huang RETURNS! | NVIDIA +35%, Crypto Rallies | Are We Back?",
      "start_seconds": 2183.0,
@@ -125396,7 +125450,7 @@
      "note": "Speaker mentions sending 10 dollars worth of WIF as an example of a transaction without revealing the size."
     }
    ],
-   "episode_count": 28,
+   "episode_count": 29,
    "single_reference": false
   },
   {
@@ -127642,7 +127696,7 @@
    "symbol": "OMFG",
    "name": "OMFG",
    "asset_class": "crypto",
-   "mentions": 29,
+   "mentions": 30,
    "analysis": 18,
    "moments": [
     {
@@ -127853,6 +127907,15 @@
      "note": "Discussed as a project within the Metaverse ecosystem; speakers plan to write a thesis on it and note it's performing well as a trade within the Metadow sector."
     },
     {
+     "episode_id": "xILsT9Nwrag",
+     "episode_title": "What These 4 Teams Are Building Next | MCG Exclusive Weekly Recap | $LIQUIDV, $RINGS, $OAK, $OMFG",
+     "start_seconds": 1168.0,
+     "timestamp": "19:28",
+     "deep_link": "https://www.youtube.com/watch?v=xILsT9Nwrag&t=1168s",
+     "kind": "mention",
+     "note": "Initial liquidity was deposited for OMFG in connection with a USDV market."
+    },
+    {
      "episode_id": "xbQIfWj3OQs",
      "episode_title": "\ud83d\udd34 LIVE: Markets Melting as Tariffs Return | AI Bubble Popped? | 2027 Outlook",
      "start_seconds": 649.0,
@@ -127907,7 +127970,7 @@
      "note": "Speaker mentions OMFG is down 16% in 24 hours as part of reviewing Metadow ecosystem token performance."
     }
    ],
-   "episode_count": 22,
+   "episode_count": 23,
    "single_reference": false
   },
   {
@@ -219917,10 +219980,10 @@
    "single_reference": true
   }
  ],
- "total_hits": 21459,
+ "total_hits": 21466,
  "dropped_low_confidence": 2547,
  "dropped_not_an_asset": 2384,
- "episodes_processed": 717,
+ "episodes_processed": 718,
  "episode_ids": [
   "-6Sccmoz7RQ",
   "-8z0M77EVZg",
@@ -220608,6 +220671,7 @@
   "wsTdtrlI2I8",
   "x5BxStreTsU",
   "x7qRX-hWxg8",
+  "xILsT9Nwrag",
   "xKGG5ki1esU",
   "xRvK0RaX2kk",
   "xbQIfWj3OQs",
