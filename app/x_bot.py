@@ -3640,6 +3640,7 @@ _TOO_ORDINARY = {
     'pons',
     'rain',
     'recap',
+    'rings',
     'said',
     'seed',
     'send',
