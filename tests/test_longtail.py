@@ -1,0 +1,128 @@
+"""Who was early: lining tokens up across the shows."""
+
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from app import longtail  # noqa: E402
+
+DATES = {
+    "ep1": {"date": "2026-02-16", "format": "stream"},
+    "ep2": {"date": "2026-03-02", "format": "stream"},
+    "ep3": {"date": "2026-02-16", "format": "interview"},
+}
+
+
+def moment(ep: str, seconds: float, note: str = "") -> dict:
+    return {
+        "episode_id": ep,
+        "episode_title": f"title {ep}",
+        "start_seconds": seconds,
+        "deep_link": f"https://www.youtube.com/watch?v={ep}&t={int(seconds)}s",
+        "kind": "mention",
+        "note": note,
+    }
+
+
+def asset(symbol: str, moments: list[dict], cls: str = "crypto", name: str = "") -> dict:
+    return {"symbol": symbol, "name": name or symbol.title(), "asset_class": cls, "moments": moments}
+
+
+def test_clean_symbol():
+    assert longtail.clean_symbol("$wif ") == "WIF"
+    assert longtail.clean_symbol("VVV") == "VVV"
+    # one letter, spaces and punctuation are not tickers
+    assert longtail.clean_symbol("X") == ""
+    assert longtail.clean_symbol("pump fun") == ""
+    assert longtail.clean_symbol("PUMP.FUN") == ""
+    assert longtail.clean_symbol(None) == ""
+
+
+def test_episode_dates_reads_both_shapes():
+    rows = [
+        {"id": "a", "published_at": "2026-11-30", "format": "interview"},
+        {"episode_id": "b", "published_at": "2026-11-10T00:00:00Z"},
+        {"id": "c", "published_at": ""},
+        {"published_at": "2026-11-10"},
+    ]
+    assert longtail.episode_dates(rows) == {
+        "a": {"date": "2026-11-30", "format": "interview"},
+        "b": {"date": "2026-11-10", "format": ""},
+    }
+
+
+def test_first_mention_is_earliest_date_then_second():
+    assets = [asset("VVV", [moment("ep2", 30), moment("ep1", 900), moment("ep1", 200)])]
+    row = longtail.first_mentions(assets, DATES)["VVV"]
+    assert row["mentions"] == 3
+    assert row["episodes"] == 2
+    assert row["first"]["episode_id"] == "ep1"
+    assert row["first"]["start_seconds"] == 200
+    assert row["first"]["date"] == "2026-02-16"
+    assert row["first"]["format"] == "stream"
+
+
+def test_undated_episodes_and_non_tokens_are_left_out():
+    assets = [
+        asset("NVDA", [moment("ep1", 10)], cls="stock"),
+        asset("GHOST", [moment("nowhere", 10)]),
+        asset("pump fun", [moment("ep1", 10)]),
+        asset("WIF", [moment("nowhere", 5), moment("ep2", 50)]),
+    ]
+    rows = longtail.first_mentions(assets, DATES)
+    assert list(rows) == ["WIF"]
+    assert rows["WIF"]["mentions"] == 1
+
+
+def test_same_symbol_twice_on_one_show_is_one_row():
+    # the extractor sometimes files one token under two names
+    assets = [
+        asset("PUMP", [moment("ep2", 10)], name="Pump"),
+        asset("$pump", [moment("ep1", 700)], name="Pump.fun"),
+    ]
+    row = longtail.first_mentions(assets, DATES)["PUMP"]
+    assert row["names"] == ["Pump", "Pump.fun"]
+    assert row["mentions"] == 2
+    assert row["first"]["episode_id"] == "ep1"
+
+
+def test_note_is_cut_short():
+    assets = [asset("VVV", [moment("ep1", 1, note="x" * 1000)])]
+    assert len(longtail.first_mentions(assets, DATES)["VVV"]["first"]["note"]) == longtail.NOTE_CHARS
+
+
+def test_line_up_orders_shows_by_who_was_first():
+    mcg = longtail.first_mentions([asset("VVV", [moment("ep1", 12000)])], DATES)
+    threadguy = longtail.first_mentions(
+        [asset("VVV", [moment("ep2", 400), moment("ep2", 900)]), asset("WIF", [moment("ep2", 5)])], DATES
+    )
+    tokens = longtail.line_up({"threadguy": threadguy, "mcg": mcg})
+    assert [t["symbol"] for t in tokens] == ["VVV", "WIF"]
+    vvv = tokens[0]
+    assert vvv["order"] == ["mcg", "threadguy"]
+    assert vvv["first_show"] == "mcg"
+    assert vvv["first_date"] == "2026-02-16"
+    assert vvv["mentions"] == 3
+    assert vvv["shows"]["threadguy"]["mentions"] == 2
+
+
+def test_same_day_on_two_shows_is_a_tie_not_a_winner():
+    # 100s into one stream is not earlier than 500s into another
+    a = longtail.first_mentions([asset("VVV", [moment("ep1", 500)])], DATES)
+    b = longtail.first_mentions([asset("VVV", [moment("ep3", 100)])], DATES)
+    token = longtail.line_up({"mcg": a, "threadguy": b})[0]
+    assert token["first_show"] == ""
+    assert token["tied_first"] == ["mcg", "threadguy"]
+    assert token["first_date"] == "2026-02-16"
+
+
+def test_no_tie_when_one_show_is_a_day_ahead():
+    a = longtail.first_mentions([asset("VVV", [moment("ep1", 500)])], DATES)
+    b = longtail.first_mentions([asset("VVV", [moment("ep2", 100)])], DATES)
+    token = longtail.line_up({"mcg": b, "threadguy": a})[0]
+    assert token["first_show"] == "threadguy"
+    assert token["tied_first"] == []
