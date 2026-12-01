@@ -184,3 +184,178 @@ def test_rasmr_mentions_get_their_own_file_and_namespace():
     assert spec["shelf"].name == "rasmr_index.json"
     others = {v["assets"] for k, v in extractor.ARCHIVES.items() if k != "rasmr"}
     assert spec["assets"] not in others
+
+
+# --- which coin a ticker means ---------------------------------------------
+
+import httpx  # noqa: E402
+import pytest  # noqa: E402
+
+from app import coingecko, longtail_identity  # noqa: E402
+
+
+def coin(cid: str, symbol: str, name: str, **platforms) -> dict:
+    return {"id": cid, "symbol": symbol, "name": name, "platforms": platforms}
+
+
+def test_norm_name_drops_words_that_say_nothing():
+    assert longtail_identity.norm_name("Venice Token") == "venice"
+    assert longtail_identity.norm_name("The Graph") == "graph"
+    assert longtail_identity.norm_name("Pump.fun") == "pumpfun"
+    # a name made only of filler keeps its words
+    assert longtail_identity.norm_name("Token") == "token"
+    assert longtail_identity.norm_name(None) == ""
+
+
+def test_a_ticker_repeated_is_not_a_name():
+    assert longtail_identity.said_names(["VVV", "Venice", "venice token"], "VVV") == ["venice"]
+
+
+def test_one_listing_whose_name_matches():
+    listings = [coin("venice-token", "vvv", "Venice Token", base="0xabc")]
+    got, why, basis = longtail_identity.pick_listing("VVV", ["Venice"], listings, {})
+    assert got["id"] == "venice-token"
+    assert (why, basis) == ("name said on air matches", "name")
+
+
+def test_the_only_listing_is_refused_when_the_name_disagrees():
+    # MCG's CPT was not CoinPilot. One listing with the ticker proves nothing.
+    listings = [coin("coinpilot", "cpt", "CoinPilot")]
+    got, why, basis = longtail_identity.pick_listing("CPT", ["Captain"], listings, {"coinpilot": 900})
+    assert got is None
+    assert (why, basis) == ("name said on air matches no listing", "")
+
+
+def test_copies_with_the_same_name_go_to_the_ranked_one():
+    listings = [
+        coin("bitcoin", "btc", "Bitcoin"),
+        coin("bitcoin-avalanche-bridged-btc-b", "btc", "Bitcoin Avalanche Bridged (BTC.b)"),
+        coin("batcat", "btc", "batcat"),
+    ]
+    got, why, basis = longtail_identity.pick_listing("BTC", ["Bitcoin"], listings, {"bitcoin": 1})
+    assert got["id"] == "bitcoin"
+    assert (why, basis) == ("name said on air matches", "name")
+
+
+def test_two_listings_with_the_said_name_need_a_rank_to_choose():
+    listings = [coin("orgo-1", "orgo", "Orgo AI"), coin("orgo-2", "orgo", "Orgo AI")]
+    got, why, basis = longtail_identity.pick_listing("ORGO", ["Orgo AI"], listings, {})
+    assert got is None
+    assert why == "2 listings match the name"
+    got, why, basis = longtail_identity.pick_listing("ORGO", ["Orgo AI"], listings, {"orgo-2": 640})
+    assert got["id"] == "orgo-2"
+    assert basis == "name"
+
+
+def test_the_ticker_alone_is_enough_only_for_a_big_coin_that_owns_it():
+    listings = [coin("bonk", "bonk", "Bonk"), coin("bonk-2", "bonk", "Bonk 2.0"), coin("b3", "bonk", "BONK")]
+    got, why, basis = longtail_identity.pick_listing("BONK", ["Bonk"], listings, {"bonk": 155})
+    assert got["id"] == "bonk"
+    assert (why, basis) == ("the one top 300 coin with this ticker", "rank")
+    # ranked, but too small for the ticker to decide it
+    assert longtail_identity.pick_listing("BONK", ["Bonk"], listings, {"bonk": 640})[0] is None
+    # two ranked coins share it
+    assert longtail_identity.pick_listing("BONK", [], listings, {"bonk": 155, "bonk-2": 200})[0] is None
+
+
+def test_the_only_listing_with_nothing_else_to_go_on_is_only_likely():
+    listings = [coin("kledai", "kled", "KLEDAI")]
+    got, why, basis = longtail_identity.pick_listing("KLED", ["Kled"], listings, {})
+    assert got["id"] == "kledai"
+    assert (why, basis) == ("only listing for the ticker", "weak")
+    tokens = [{"symbol": "KLED", "names": ["Kled"]}]
+    assert longtail_identity.identify(tokens, listings, {})[0]["status"] == "likely"
+
+
+def test_a_listing_named_after_its_own_ticker_is_not_a_name_match():
+    # "Cash Cat" was filed under CASH on air. The coin called CASH is another coin.
+    listings = [coin("cash", "cash", "CASH", solana="CASHx")]
+    got, why, basis = longtail_identity.pick_listing("CASH", ["Cash", "Cash Cat"], listings, {"cash": 195})
+    assert got is None
+    assert why == "name said on air matches no listing"
+
+
+def test_a_top_coin_keeps_its_ticker_when_the_host_used_an_old_name():
+    listings = [coin("binancecoin", "bnb", "BNB"), coin("fake", "bnb", "BNB Classic")]
+    got, why, basis = longtail_identity.pick_listing("BNB", ["Binance Coin"], listings, {"binancecoin": 4})
+    assert got["id"] == "binancecoin"
+    assert basis == "rank"
+    # outside the top 100 the old name is not enough
+    assert longtail_identity.pick_listing("BNB", ["Binance Coin"], listings, {"binancecoin": 874})[0] is None
+
+
+def test_a_sector_is_not_a_coin():
+    listings = [coin("memecoin", "meme", "Memecoin")]
+    got, why, basis = longtail_identity.pick_listing(
+        "MEME", ["Meme coins (general category)", "Meme"], listings, {"memecoin": 772})
+    assert got is None
+    assert why == "said as a sector, not a coin"
+
+
+def test_a_short_name_is_never_matched_as_a_part():
+    # "sol" sits inside "solidus", which is not Solana
+    listings = [coin("solidus", "sol", "Solidus"), coin("solar", "sol", "Solar")]
+    assert longtail_identity.pick_listing("SOL", ["Sol"], listings, {})[0] is None
+
+
+def test_no_listing():
+    assert longtail_identity.pick_listing("ZERA", ["Zera"], [], {}) == (None, "no coingecko listing", "")
+
+
+def test_identify_keeps_the_solana_address():
+    tokens = [{"symbol": "PENGU", "names": ["Pudgy Penguins"]}, {"symbol": "ZERA", "names": ["Zera"]}]
+    coins = [coin("pudgy-penguins", "pengu", "Pudgy Penguins", solana="2zMM", ethereum="")]
+    rows = longtail_identity.identify(tokens, coins, {"pudgy-penguins": 80})
+    assert rows[0] == {
+        "symbol": "PENGU", "status": "listed", "why": "name said on air matches",
+        "coingecko_id": "pudgy-penguins", "name": "Pudgy Penguins", "rank": 80,
+        "solana": "2zMM", "platforms": {"solana": "2zMM"},
+    }
+    assert rows[1] == {"symbol": "ZERA", "status": "unresolved", "why": "no coingecko listing"}
+
+
+def fake_client(handler) -> httpx.Client:
+    return httpx.Client(transport=httpx.MockTransport(handler))
+
+
+def test_the_key_goes_in_the_header_and_picks_the_pro_address():
+    seen = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        seen.append(request)
+        return httpx.Response(200, json=[])
+
+    coingecko.Coingecko("k123", client=fake_client(handler)).coins_list()
+    assert str(seen[0].url).startswith("https://pro-api.coingecko.com/api/v3/coins/list")
+    assert seen[0].headers["x-cg-pro-api-key"] == "k123"
+    assert "k123" not in str(seen[0].url)
+
+    coingecko.Coingecko(client=fake_client(handler)).coins_list()
+    assert str(seen[1].url).startswith("https://api.coingecko.com/api/v3/coins/list")
+    assert "x-cg-pro-api-key" not in seen[1].headers
+
+
+def test_onchain_without_a_key_stops_before_any_request():
+    def handler(request):
+        raise AssertionError("made a request")
+
+    with pytest.raises(coingecko.NeedsKeyError):
+        coingecko.Coingecko(client=fake_client(handler)).get("/onchain/networks")
+
+
+def test_an_error_never_shows_the_key():
+    api = coingecko.Coingecko("k123", client=fake_client(lambda r: httpx.Response(401, json={})))
+    with pytest.raises(RuntimeError) as err:
+        api.coins_list()
+    assert "k123" not in str(err.value)
+    assert "401" in str(err.value)
+
+
+def test_a_rate_limit_is_waited_out(monkeypatch):
+    waits = []
+    monkeypatch.setattr(coingecko.time, "sleep", waits.append)
+    replies = [httpx.Response(429, headers={"retry-after": "2"}), httpx.Response(200, json=[{"id": "a"}])]
+    api = coingecko.Coingecko(client=fake_client(lambda r: replies.pop(0)))
+    assert api.markets_page(1) == [{"id": "a"}]
+    assert waits == [2.0]
+    assert api.calls == 1

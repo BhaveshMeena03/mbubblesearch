@@ -49,7 +49,7 @@ from anthropic import AsyncAnthropic
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from app import local_cache  # noqa: E402
+from app import egress, local_cache  # noqa: E402
 from app.assets import aggregate  # noqa: E402
 from app.assets_store import AssetStore  # noqa: E402
 from app.config import anthropic_client_kwargs, get_settings  # noqa: E402
@@ -149,7 +149,9 @@ async def main() -> int:
         todo = shelf if args.all else shelf[:args.episodes]
 
     from pinecone import Pinecone
-    index = Pinecone(api_key=settings.pinecone_api_key).Index(index_name)
+    index = egress.metered(
+        Pinecone(api_key=settings.pinecone_api_key).Index(index_name),
+        "extract")
 
     client = AsyncAnthropic(**anthropic_client_kwargs(settings))
     model = os.environ.get("EXTRACT_MODEL", "claude-haiku-4-5")
@@ -229,6 +231,8 @@ async def main() -> int:
         logger.info("  per episode: %.0f calls, %.0f input tokens",
                     USAGE["calls"] / max(1, len(todo)),
                     USAGE["input_tokens"] / max(1, len(todo)))
+    logger.info("  pinecone read: %s MB",
+                egress.snapshot()["since_start_mb"])
     if not_here:
         logger.info("  %d skipped, lines not on this Mac", len(not_here))
     if failed:
