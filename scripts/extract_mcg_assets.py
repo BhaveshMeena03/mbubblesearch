@@ -84,7 +84,33 @@ ARCHIVES = {
         "passages": lambda s: s.threadguy_namespace,
         "assets": "threadguy_assets",
     },
+    "rasmr": {
+        "shelf": ROOT / "data" / "rasmr_index.json",
+        "out": ROOT / "data" / "rasmr_assets.json",
+        "index": lambda s: s.pinecone_index,
+        "passages": lambda s: "rasmr",
+        "assets": "rasmr_assets",
+    },
 }
+
+
+def timed_lines(archive: str, index, namespace: str, dimension: int,
+                video_id: str, cached_only: bool) -> list[dict] | None:
+    """An episode's lines with their seconds. The copy on this Mac first.
+
+    Reads the index only when this Mac has no copy, and keeps what it read
+    so the same episode is never read twice. None means not on this Mac and
+    cached_only said not to go and get it.
+    """
+    lines = local_cache.load_lines(archive, video_id)
+    if lines:
+        return lines
+    if cached_only:
+        return None
+    lines = rebuild(index, namespace, dimension, video_id)
+    if lines:
+        local_cache.put_lines(archive, video_id, lines)
+    return lines
 
 async def main() -> int:
     ap = argparse.ArgumentParser()
@@ -99,9 +125,14 @@ async def main() -> int:
                     help="episodes extracted at once")
     ap.add_argument("--min-confidence", default="medium",
                     choices=["low", "medium", "high"])
+    ap.add_argument("--cached-only", action="store_true",
+                    help="skip episodes whose lines are not on this Mac, "
+                         "so nothing is read from Pinecone")
+    ap.add_argument("--only", nargs="+", default=[],
+                    help="just these episode ids")
     args = ap.parse_args()
-    if not args.all and not args.episodes:
-        ap.error("pass --episodes N for a pilot, or --all")
+    if not args.all and not args.episodes and not args.only:
+        ap.error("pass --episodes N for a pilot, --only ids, or --all")
 
     settings = get_settings()
     spec = ARCHIVES[args.archive]
@@ -111,7 +142,11 @@ async def main() -> int:
     # Newest first, whatever order the shelf happens to be in, so a pilot
     # of N is the N an audience is most likely to ask about.
     shelf.sort(key=lambda r: r.get("published_at") or "", reverse=True)
-    todo = shelf if args.all else shelf[:args.episodes]
+    if args.only:
+        wanted = set(args.only)
+        todo = [r for r in shelf if r["id"] in wanted]
+    else:
+        todo = shelf if args.all else shelf[:args.episodes]
 
     from pinecone import Pinecone
     index = Pinecone(api_key=settings.pinecone_api_key).Index(index_name)
@@ -125,6 +160,7 @@ async def main() -> int:
                 args.workers)
     every: list[dict] = []
     failed: list[str] = []
+    not_here: list[str] = []
     gate = asyncio.Semaphore(max(1, args.workers))
 
     # Episodes side by side, each with its own windows in flight. One
@@ -135,8 +171,11 @@ async def main() -> int:
     async def one(n: int, row: dict) -> None:
         async with gate:
             segments = await asyncio.to_thread(
-                rebuild, index, passages, settings.embedding_dimension,
-                row["id"])
+                timed_lines, args.archive, index, passages,
+                settings.embedding_dimension, row["id"], args.cached_only)
+            if segments is None:
+                not_here.append(row["id"])
+                return
             if not segments:
                 logger.warning("  %s: no passages in the index, skipped",
                                row["id"])
@@ -190,6 +229,8 @@ async def main() -> int:
         logger.info("  per episode: %.0f calls, %.0f input tokens",
                     USAGE["calls"] / max(1, len(todo)),
                     USAGE["input_tokens"] / max(1, len(todo)))
+    if not_here:
+        logger.info("  %d skipped, lines not on this Mac", len(not_here))
     if failed:
         logger.warning("\n  %d failed, rerun to retry them: %s",
                        len(failed), " ".join(failed))

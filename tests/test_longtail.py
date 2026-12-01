@@ -126,3 +126,61 @@ def test_no_tie_when_one_show_is_a_day_ahead():
     token = longtail.line_up({"mcg": b, "threadguy": a})[0]
     assert token["first_show"] == "threadguy"
     assert token["tied_first"] == []
+
+
+# --- rasmr's mentions: read from the lines on this Mac, not the index ------
+
+from app import local_cache  # noqa: E402
+from scripts import extract_mcg_assets as extractor  # noqa: E402
+
+
+def test_timed_lines_uses_the_copy_on_this_mac(tmp_path, monkeypatch):
+    monkeypatch.setattr(local_cache, "LINES", tmp_path)
+    local_cache.put_lines("rasmr", "abc", [{"t": 1.0, "text": "hi"}])
+
+    def boom(*args):
+        raise AssertionError("read the index")
+
+    monkeypatch.setattr(extractor, "rebuild", boom)
+    assert extractor.timed_lines("rasmr", None, "rasmr", 8, "abc", False) == [{"t": 1.0, "text": "hi"}]
+
+
+def test_cached_only_never_reads_the_index(tmp_path, monkeypatch):
+    monkeypatch.setattr(local_cache, "LINES", tmp_path)
+
+    def boom(*args):
+        raise AssertionError("read the index")
+
+    monkeypatch.setattr(extractor, "rebuild", boom)
+    assert extractor.timed_lines("rasmr", None, "rasmr", 8, "abc", True) is None
+
+
+def test_a_read_from_the_index_is_kept_so_it_happens_once(tmp_path, monkeypatch):
+    monkeypatch.setattr(local_cache, "LINES", tmp_path)
+    reads = []
+
+    def rebuild(index, namespace, dimension, video_id):
+        reads.append((namespace, video_id))
+        return [{"t": 5.0, "text": "from the index"}]
+
+    monkeypatch.setattr(extractor, "rebuild", rebuild)
+    first = extractor.timed_lines("rasmr", None, "rasmr", 8, "abc", False)
+    second = extractor.timed_lines("rasmr", None, "rasmr", 8, "abc", False)
+    assert first == second == [{"t": 5.0, "text": "from the index"}]
+    assert reads == [("rasmr", "abc")]
+
+
+def test_an_empty_read_is_not_kept(tmp_path, monkeypatch):
+    # an episode the index does not have yet must be asked for again later
+    monkeypatch.setattr(local_cache, "LINES", tmp_path)
+    monkeypatch.setattr(extractor, "rebuild", lambda *args: [])
+    assert extractor.timed_lines("rasmr", None, "rasmr", 8, "abc", False) == []
+    assert local_cache.load_lines("rasmr", "abc") is None
+
+
+def test_rasmr_mentions_get_their_own_file_and_namespace():
+    spec = extractor.ARCHIVES["rasmr"]
+    assert spec["out"].name == "rasmr_assets.json"
+    assert spec["shelf"].name == "rasmr_index.json"
+    others = {v["assets"] for k, v in extractor.ARCHIVES.items() if k != "rasmr"}
+    assert spec["assets"] not in others
