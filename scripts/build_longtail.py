@@ -23,16 +23,32 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from app import coingecko, longtail, longtail_identity, longtail_onchain  # noqa: E402
+from app import (  # noqa: E402
+    coingecko,
+    longtail,
+    longtail_identity,
+    longtail_onchain,
+    longtail_prices,
+)
 
 DATA = ROOT / "data"
 OUT = DATA / "longtail_candidates.json"
 TOKENS = DATA / "longtail_tokens.json"
+BOARD = DATA / "early.json"
 CACHE = DATA / ".longtail_cache"
 
 RANK_PAGES = 4  # 250 a page, so the top 1,000
 REFINE = 6       # candidates per ticker whose own pool list is read
 PACE = 0.15      # seconds between calls, well under the plan's limit
+DAY_PAGES = 8    # each page of day candles reaches back about six months
+STALE = 6 * 3600  # a minute price older than this is not "when it was said"
+
+# show -> the file pairing its YouTube ids with X broadcasts
+LINKS = {
+    "mcg": "mcg_broadcast_links.json",
+    "threadguy": "threadguy_broadcast_links.json",
+    "rasmr": "rasmr_broadcast_links.json",
+}
 
 
 def load(name: str):
@@ -161,6 +177,117 @@ def onchain(tokens: list[dict], rows: list[dict], refresh: bool, min_shows: int)
     print(f"coingecko onchain: {api.calls} calls this run")
 
 
+def moments_by_show() -> dict[str, dict]:
+    """show -> {dates, links, moments by ticker}, every mention kept."""
+    out = {}
+    for show, (mentions_file, dates_file) in longtail.SHOWS.items():
+        by_symbol: dict[str, list[dict]] = {}
+        for asset in load(mentions_file)["assets"]:
+            if asset.get("asset_class") not in longtail.TOKEN_CLASSES:
+                continue
+            symbol = longtail.clean_symbol(asset.get("symbol"))
+            if symbol:
+                by_symbol.setdefault(symbol, []).extend(asset.get("moments") or [])
+        links = load(LINKS[show]) if show in LINKS else {}
+        out[show] = {"dates": longtail.episode_dates(load(dates_file)), "links": links, "moments": by_symbol}
+    return out
+
+
+def price(rows: list[dict], refresh: bool) -> list[dict]:
+    """The board: each Solana token, who named it first and what it did after."""
+    api = coingecko.Coingecko(coingecko.api_key())
+    shows = moments_by_show()
+    base = f"/onchain/networks/{longtail_onchain.NETWORK}/tokens"
+
+    def ask(name: str, path: str, **params):
+        def fetch():
+            time.sleep(PACE)
+            return api.get(path, **params)
+        return cached(name, fetch, refresh)
+
+    def candles(got: dict) -> list[list]:
+        return ((got.get("data") or {}).get("attributes") or {}).get("ohlcv_list") or []
+
+    def days_of(mint: str, back_to: int) -> list[list]:
+        """Day candles from today back to the day it was first named."""
+        out: list[list] = []
+        before = None
+        for page in range(DAY_PAGES):
+            got = candles(ask(f"onchain/days_{mint}_{page}.json", f"{base}/{mint}/ohlcv/day",
+                              limit=1000, before_timestamp=before, include_inactive_source="true"))
+            if not got:
+                break
+            out.extend(got)
+            oldest = min(c[0] for c in got)
+            if oldest <= back_to:
+                break
+            before = oldest - 1
+        return sorted({c[0]: c for c in out}.values())
+
+    board = []
+    for row in rows:
+        mint, born = row.get("solana"), row.get("first_pool")
+        if row["status"] != "listed" or not mint or not born:
+            continue
+        named = {}
+        for show, data in shows.items():
+            first = longtail_prices.first_after(data["moments"].get(row["symbol"], []), data["dates"], born)
+            if first:
+                named[show] = first
+        if not named:
+            continue
+        earliest = min(longtail_prices.day_start(m["date"]) for m in named.values())
+        days = days_of(mint, earliest)
+        last = days[-1] if days else None
+        now = float(last[4]) if last and time.time() - last[0] < 3 * longtail_prices.DAY else None
+
+        for show, m in named.items():
+            when = longtail_prices.said_at(m["episode_id"], m["start_seconds"], shows[show]["links"])
+            cost = None
+            if when is not None:
+                got = candles(ask(f"onchain/min_{mint}_{int(when)}.json", f"{base}/{mint}/ohlcv/minute",
+                                  aggregate=1, limit=1, before_timestamp=int(when),
+                                  include_inactive_source="true"))
+                if got and when - got[0][0] <= STALE:
+                    cost = float(got[0][4])
+            if cost is not None:
+                m["precision"] = "minute"
+                m["when"] = datetime.fromtimestamp(when, UTC).isoformat(timespec="seconds")
+            else:
+                m["precision"] = "day"
+                when = longtail_prices.day_start(m["date"])
+                cost = longtail_prices.close_on(days, m["date"])
+            m["sort"] = when
+            m.update(longtail_prices.outcome(cost, when, days, now))
+
+        order = sorted(named, key=lambda s: (named[s]["sort"], s))
+        first_day = named[order[0]]["date"]
+        same_day = [s for s in order if named[s]["date"] == first_day]
+        # same day only counts as a win when both were timed to the minute
+        tie = len(same_day) > 1 and any(named[s]["precision"] != "minute" for s in same_day)
+        for m in named.values():
+            del m["sort"]
+        board.append({
+            "symbol": row["symbol"],
+            "name": row.get("name") or "",
+            "mint": mint,
+            "coingecko_id": row.get("coingecko_id") or "",
+            "first_pool": born,
+            "verified": bool(row.get("verified")),
+            "holders": row.get("holders"),
+            "twitter": row.get("twitter") or "",
+            "liquidity_usd": row.get("liquidity_usd"),
+            "price_now": now,
+            "shows": named,
+            "order": order,
+            "first_show": "" if tie else order[0],
+            "tied_first": same_day if tie else [],
+        })
+    print(f"coingecko prices: {api.calls} calls this run, {len(board)} tokens on the board")
+    board.sort(key=lambda t: (-len(t["shows"]), t["symbol"]))
+    return board
+
+
 def report(tokens: list[dict], rows: list[dict]) -> None:
     shows = {t["symbol"]: len(t["shows"]) for t in tokens}
     for label, keep in (("all tokens", lambda n: True), ("on 2+ shows", lambda n: n >= 2)):
@@ -180,6 +307,8 @@ def main() -> None:
     parser.add_argument("--refresh", action="store_true", help="ask Coingecko again")
     parser.add_argument("--onchain", action="store_true",
                         help="with --identify: check each match on Solana (needs COINGECKO_API_KEY)")
+    parser.add_argument("--price", action="store_true",
+                        help="price every matched Solana token from when it was named (needs the key)")
     parser.add_argument("--min-shows", type=int, default=2,
                         help="onchain pass only for tokens named on this many shows")
     args = parser.parse_args()
@@ -209,6 +338,17 @@ def main() -> None:
         }
         TOKENS.write_text(json.dumps(doc, indent=1) + "\n")
         print(f"wrote {TOKENS.relative_to(ROOT)}")
+
+    if args.price:
+        rows = json.loads(TOKENS.read_text())["tokens"]
+        board = price(rows, args.refresh)
+        doc = {
+            "built_at": now,
+            "source": "Coingecko API: /onchain/networks/solana/tokens/{address}/ohlcv/day and /ohlcv/minute",
+            "tokens": board,
+        }
+        BOARD.write_text(json.dumps(doc, indent=1) + "\n")
+        print(f"wrote {BOARD.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

@@ -56,7 +56,14 @@ class Coingecko:
             headers[KEY_HEADER] = self.api_key
         params = {k: v for k, v in params.items() if v is not None}
         for attempt in range(TRIES):
-            resp = self._client.get(self.base + path, params=params, headers=headers)
+            try:
+                resp = self._client.get(self.base + path, params=params, headers=headers)
+            except httpx.TransportError:
+                # a timeout or a dropped connection, not an answer
+                if attempt + 1 == TRIES:
+                    raise RuntimeError(f"coingecko did not answer on {path}") from None
+                time.sleep(5.0 * (attempt + 1))
+                continue
             if resp.status_code == 429 and attempt + 1 < TRIES:
                 wait = float(resp.headers.get("retry-after") or 0) or 15.0 * (attempt + 1)
                 time.sleep(min(wait, 90.0))

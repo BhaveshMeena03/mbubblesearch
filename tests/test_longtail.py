@@ -522,3 +522,133 @@ def test_facts_reads_what_the_page_needs():
         "holders": 50254, "twitter": "iAmNihaoCat", "graduated_at": "2026-10-25T16:43:14Z",
     }
     assert longtail_onchain.facts({})["verified"] is False
+
+
+def test_a_timeout_is_tried_again(monkeypatch):
+    waits = []
+    monkeypatch.setattr(coingecko.time, "sleep", waits.append)
+    calls = []
+
+    def handler(request):
+        calls.append(request)
+        if len(calls) < 3:
+            raise httpx.ReadTimeout("slow", request=request)
+        return httpx.Response(200, json=[{"id": "a"}])
+
+    api = coingecko.Coingecko("k123", client=fake_client(handler))
+    assert api.markets_page(1) == [{"id": "a"}]
+    assert waits == [5.0, 10.0]
+
+
+def test_a_dead_line_gives_up_without_showing_the_key(monkeypatch):
+    monkeypatch.setattr(coingecko.time, "sleep", lambda s: None)
+
+    def handler(request):
+        raise httpx.ConnectError("down", request=request)
+
+    api = coingecko.Coingecko("k123", client=fake_client(handler))
+    with pytest.raises(RuntimeError) as err:
+        api.coins_list()
+    assert "did not answer" in str(err.value)
+    assert "k123" not in str(err.value)
+
+
+# --- when it was said, and the price then and after -------------------------
+
+from app import longtail_prices  # noqa: E402
+
+D = longtail_prices.DAY
+JUL1 = longtail_prices.day_start("2026-07-01")
+
+
+def test_post_time_matches_two_broadcasts_checked_by_hand():
+    # X reported 1794589744 and 1792513767 as these broadcasts' start times
+    assert int(longtail_prices.post_time("2121289256505135264")) == 1794589745
+    assert int(longtail_prices.post_time(2112581977006317587)) == 1792513767
+
+
+def test_said_at_for_a_show_recorded_off_x():
+    start = longtail_prices.post_time("2088002434253922358")
+    assert longtail_prices.said_at("x-2088002434253922358", 5600.9, {}) == start + 5600.9
+
+
+def test_said_at_for_a_youtube_stream_paired_with_its_broadcast():
+    links = {"0YjNERA7ayY": {"broadcast": "b", "offset": -2, "post": "2121289256505135264"}}
+    start = longtail_prices.post_time("2121289256505135264")
+    assert longtail_prices.said_at("0YjNERA7ayY", 100, links) == start + 98
+
+
+def test_said_at_is_unknown_without_a_broadcast_or_inside_an_unmeasured_gap():
+    assert longtail_prices.said_at("abc", 100, {}) is None
+    assert longtail_prices.said_at("abc", 100, {"abc": {"broadcast": "b", "offset": 0}}) is None
+    sections = {"abc": {"post": "2107450624644423804", "sections": [
+        {"from": 0, "offset": 0, "to": 3090}, {"from": 3155, "offset": -5, "to": None}]}}
+    start = longtail_prices.post_time("2107450624644423804")
+    assert longtail_prices.said_at("abc", 3000, sections) == start + 3000
+    assert longtail_prices.said_at("abc", 3100, sections) is None
+    assert longtail_prices.said_at("abc", 4000, sections) == start + 3995
+
+
+def test_first_after_skips_what_was_said_before_the_token_traded():
+    # "ansem" in 2024 was not the token that launched in June 2026
+    dates = {"old": {"date": "2024-07-29", "format": "stream"},
+             "new": {"date": "2026-06-20", "format": "stream"},
+             "day": {"date": "2026-06-16", "format": "interview"}}
+    moments = [moment("new", 50), moment("old", 10), moment("day", 900), moment("day", 30), moment("nowhere", 1)]
+    got = longtail_prices.first_after(moments, dates, "2026-06-16T08:00:00Z")
+    assert (got["episode_id"], got["start_seconds"], got["date"]) == ("day", 30.0, "2026-06-16")
+    assert longtail_prices.first_after([moment("old", 10)], dates, "2026-06-16T08:00:00Z") is None
+
+
+def candle(day_offset: int, close: float, high: float | None = None) -> list:
+    return [JUL1 + day_offset * D, close, high or close, close, close, 1000.0]
+
+
+DAYS = [candle(0, 1.0), candle(1, 2.0, high=5.0), candle(7, 3.0), candle(30, 0.5), candle(40, 0.4)]
+
+
+def test_close_on_a_day_and_none_when_it_did_not_trade():
+    assert longtail_prices.close_on(DAYS, "2026-07-02") == 2.0
+    assert longtail_prices.close_on(DAYS, "2026-07-04") is None
+
+
+def test_candle_at_is_the_last_one_open_by_then():
+    assert longtail_prices.candle_at(DAYS, JUL1 + 3 * D)[0] == JUL1 + D
+    assert longtail_prices.candle_at(DAYS, JUL1 - 1) is None
+
+
+def test_after_seven_and_thirty_days():
+    said = JUL1 + 3600
+    assert longtail_prices.after(DAYS, said, 7) == 3.0
+    assert longtail_prices.after(DAYS, said, 30) == 0.5
+    # day 60 has not happened in this series
+    assert longtail_prices.after(DAYS, said, 60) is None
+
+
+def test_after_is_none_when_the_token_stopped_trading():
+    dead = [candle(0, 1.0), candle(1, 0.2), candle(40, 0.1)]
+    # nothing in the week up to day 30: no price to report
+    assert longtail_prices.after(dead, JUL1, 30) is None
+
+
+def test_peak_counts_from_the_day_it_was_named():
+    assert longtail_prices.peak_since(DAYS, JUL1 + D + 60) == {"price": 5.0, "date": "2026-07-02"}
+    assert longtail_prices.peak_since(DAYS, JUL1 + 2 * D) == {"price": 3.0, "date": "2026-07-08"}
+    assert longtail_prices.peak_since(DAYS, JUL1 + 90 * D) is None
+
+
+def test_change_is_a_percent_and_none_without_both_prices():
+    assert longtail_prices.change(2.0, 3.0) == 50.0
+    assert longtail_prices.change(0.0235, 0.0052) == -77.9
+    assert longtail_prices.change(None, 3.0) is None
+    assert longtail_prices.change(2.0, None) is None
+    assert longtail_prices.change(0, 3.0) is None
+
+
+def test_outcome_puts_it_together():
+    got = longtail_prices.outcome(1.0, JUL1 + 3600, DAYS, 0.4)
+    assert got == {"price": 1.0, "d7": 200.0, "d30": -50.0, "now": -60.0, "peak": 400.0, "peak_date": "2026-07-02"}
+
+
+def test_day_end_is_the_last_second_of_the_day():
+    assert longtail_prices.day_end("2026-07-01") == JUL1 + D - 1
