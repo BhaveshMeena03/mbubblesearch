@@ -32,6 +32,13 @@ def asset(symbol: str, moments: list[dict], cls: str = "crypto", name: str = "")
     return {"symbol": symbol, "name": name or symbol.title(), "asset_class": cls, "moments": moments}
 
 
+def test_all_four_shows_are_lined_up():
+    assert set(longtail.SHOWS) == {"podcast", "mcg", "threadguy", "rasmr"}
+    for mentions, dates in longtail.SHOWS.values():
+        assert (ROOT / "data" / mentions).is_file()
+        assert (ROOT / "data" / dates).is_file()
+
+
 def test_clean_symbol():
     assert longtail.clean_symbol("$wif ") == "WIF"
     assert longtail.clean_symbol("VVV") == "VVV"

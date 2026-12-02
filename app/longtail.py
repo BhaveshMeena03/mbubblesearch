@@ -13,6 +13,7 @@ SHOWS = {
     "podcast": ("assets.json", "episodes.json"),
     "mcg": ("mcg_assets.json", "mcg_index.json"),
     "threadguy": ("threadguy_assets.json", "threadguy_index.json"),
+    "rasmr": ("rasmr_assets.json", "rasmr_index.json"),
 }
 
 # Only these classes can be a token with a price on chain.
