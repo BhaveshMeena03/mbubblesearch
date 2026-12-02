@@ -359,3 +359,139 @@ def test_a_rate_limit_is_waited_out(monkeypatch):
     assert api.markets_page(1) == [{"id": "a"}]
     assert waits == [2.0]
     assert api.calls == 1
+
+
+# --- the same question asked on Solana --------------------------------------
+
+from app import longtail_onchain  # noqa: E402
+
+
+def pool(token_id: str, created: str, reserve: str = "1000") -> dict:
+    return {
+        "attributes": {"pool_created_at": created, "reserve_in_usd": reserve},
+        "relationships": {"base_token": {"data": {"id": token_id, "type": "token"}}},
+    }
+
+
+def included(token_id: str, address: str, symbol: str, name: str, cg: str | None = None) -> dict:
+    return {"id": token_id, "type": "token",
+            "attributes": {"address": address, "symbol": symbol, "name": name, "coingecko_coin_id": cg}}
+
+
+SEARCH = {
+    "data": [
+        pool("solana_REAL", "2025-07-21T10:00:00Z", "21500.5"),
+        pool("solana_REAL", "2025-07-20T09:00:00Z", "500"),
+        pool("solana_COPY", "2025-11-02T00:00:00Z", "0"),
+        pool("solana_OTHER", "2025-01-01T00:00:00Z", "999999"),
+        pool("solana_GONE", "2025-01-01T00:00:00Z"),
+    ],
+    "included": [
+        included("solana_REAL", "REAL", "ORGO", "Orgo", "orgo"),
+        included("solana_COPY", "COPY", "$orgo", "Orgo"),
+        included("solana_OTHER", "OTHER", "ORGOX", "Orgo X"),
+    ],
+}
+
+
+def test_candidates_are_one_row_per_token_with_the_exact_ticker():
+    rows = longtail_onchain.candidates(SEARCH, "ORGO")
+    assert [r["address"] for r in rows] == ["REAL", "COPY"]
+    real = rows[0]
+    assert real["first_pool"] == "2025-07-20T09:00:00Z"
+    assert real["liquidity_usd"] == 22000.5
+    assert real["pools"] == 2
+    assert real["coingecko_id"] == "orgo"
+    assert rows[1]["coingecko_id"] == ""
+
+
+def test_was_trading_allows_one_day_for_the_time_zone():
+    assert longtail_onchain.was_trading("2025-10-22T23:00:00Z", "2025-10-22")
+    assert longtail_onchain.was_trading("2025-10-23T01:00:00Z", "2025-10-22")
+    assert not longtail_onchain.was_trading("2025-10-24T00:00:00Z", "2025-10-22")
+    assert not longtail_onchain.was_trading("", "2025-10-22")
+
+
+def test_a_copy_minted_after_the_show_cannot_be_the_token():
+    cands = longtail_onchain.candidates(SEARCH, "ORGO")
+    got, why = longtail_onchain.pick_onchain("ORGO", ["Orgo"], "2025-10-22", cands)
+    assert got["address"] == "REAL"
+    assert why == "the one coingecko listed solana token with this ticker trading when named"
+
+
+def test_nothing_is_picked_when_no_token_was_trading_yet():
+    cands = longtail_onchain.candidates(SEARCH, "ORGO")
+    got, why = longtail_onchain.pick_onchain("ORGO", ["Orgo"], "2025-06-01", cands)
+    assert got is None
+    assert why == "no solana token with this ticker was trading when it was named"
+
+
+def cand(address: str, name: str, first: str, cg: str = "") -> dict:
+    return {"address": address, "name": name, "coingecko_id": cg, "first_pool": first, "liquidity_usd": 1.0, "pools": 1}
+
+
+def test_the_name_said_on_air_picks_among_tokens_sharing_a_ticker():
+    cands = [cand("A", "Cash Cat", "2026-06-10T00:00:00Z"), cand("B", "Cash Money", "2026-01-01T00:00:00Z", "cash-money")]
+    got, why = longtail_onchain.pick_onchain("CASH", ["Cash", "Cash Cat"], "2026-07-01", cands)
+    assert got["address"] == "A"
+    assert why == "name said on air matches, and it was trading when named"
+
+
+def test_a_name_said_on_air_is_not_overruled_by_the_ticker():
+    # "Cash Cat" was filed under CASH. The listed Solana coin called CASH is another coin.
+    cands = [cand("A", "CASH", "2025-10-05T00:00:00Z", "cash")]
+    assert longtail_onchain.pick_onchain("CASH", ["Cash", "Cash Cat"], "2026-07-01", cands) == (
+        None, "name said on air matches no solana token")
+
+
+def test_the_ticker_alone_needs_a_token_named_after_it():
+    # on air "Circle" was the company. The only CIRCLE token on Solana is called You Looked.
+    cands = [cand("A", "You Looked", "2024-01-05T00:00:00Z", "you-looked")]
+    assert longtail_onchain.pick_onchain("CIRCLE", ["Circle"], "2025-07-07", cands) == (
+        None, "one listed solana token, but it is not named after the ticker")
+    cands = [cand("A", "Goatseus Maximus", "2024-10-10T00:00:00Z", "goatseus-maximus")]
+    assert longtail_onchain.pick_onchain("GOAT", ["Goat"], "2024-11-14", cands)[0]["address"] == "A"
+
+
+def test_named_after():
+    assert longtail_identity.named_after("KLED", "Kled AI")
+    assert longtail_identity.named_after("IO", "io.net")
+    assert not longtail_identity.named_after("MASK", "catwifmask")
+    assert not longtail_identity.named_after("CIRCLE", None)
+
+
+def test_two_unlisted_tokens_with_the_ticker_are_a_guess():
+    cands = [cand("A", "Togi", "2026-01-01T00:00:00Z"), cand("B", "Togi", "2026-02-01T00:00:00Z")]
+    assert longtail_onchain.pick_onchain("TOGI", ["Togi"], "2026-07-01", cands) == (
+        None, "2 unlisted solana tokens share the ticker")
+
+
+def test_one_unlisted_token_is_not_enough_on_its_own():
+    cands = [cand("A", "Togi", "2026-01-01T00:00:00Z")]
+    assert longtail_onchain.pick_onchain("TOGI", ["Togi"], "2026-07-01", cands) == (
+        None, "one unlisted solana token, nothing to confirm it")
+
+
+def test_two_listed_tokens_with_the_ticker_are_a_guess():
+    cands = [cand("A", "Star", "2026-01-01T00:00:00Z", "star-1"), cand("B", "Star", "2026-02-01T00:00:00Z", "star-2")]
+    assert longtail_onchain.pick_onchain("STAR", [], "2026-07-01", cands)[0] is None
+
+
+def test_first_pool_and_liquidity_of_a_pool_list():
+    pools = {"data": [pool("t", "2026-10-26T00:00:00Z", "10.5"), pool("t", "2026-10-25T16:43:15Z", "20")]}
+    assert longtail_onchain.first_pool(pools) == "2026-10-25T16:43:15Z"
+    assert longtail_onchain.liquidity(pools) == 30.5
+    assert longtail_onchain.first_pool({"data": []}) == ""
+
+
+def test_facts_reads_what_the_page_needs():
+    info = {"data": {"attributes": {
+        "name": "ni hao cat", "coingecko_coin_id": "ni-hao-cat-2", "gt_verified": True,
+        "holders": {"count": 50254}, "twitter_handle": "iAmNihaoCat",
+        "launchpad_details": {"completed_at": "2026-10-25T16:43:14Z"},
+    }}}
+    assert longtail_onchain.facts(info) == {
+        "name": "ni hao cat", "coingecko_id": "ni-hao-cat-2", "verified": True,
+        "holders": 50254, "twitter": "iAmNihaoCat", "graduated_at": "2026-10-25T16:43:14Z",
+    }
+    assert longtail_onchain.facts({})["verified"] is False

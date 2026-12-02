@@ -43,11 +43,17 @@ def said_names(names: list[str], symbol: str) -> list[str]:
     return out
 
 
-def _exact(said: list[str], listed: str) -> bool:
+def named_after(symbol: str, name: str | None) -> bool:
+    """Is the coin plainly named after its ticker? KLED and 'Kled AI', yes.
+    CIRCLE and 'You Looked', no."""
+    return norm_name(name).startswith(symbol.lower())
+
+
+def same_name(said: list[str], listed: str) -> bool:
     return listed in said
 
 
-def _inside(said: list[str], listed: str) -> bool:
+def part_of_name(said: list[str], listed: str) -> bool:
     for s in said:
         short, long = sorted((s, listed), key=len)
         if len(short) >= MIN_PART and short in long:
@@ -87,8 +93,8 @@ def pick_listing(symbol: str, names: list[str], listings: list[dict],
     # A listing whose own name is just the ticker says nothing either way.
     named = [(c, norm_name(c["name"])) for c in listings]
     named = [(c, n) for c, n in named if n and n != symbol.lower()]
-    for label, test in (("name said on air matches", _exact),
-                        ("name said on air is part of the listing", _inside)):
+    for label, test in (("name said on air matches", same_name),
+                        ("name said on air is part of the listing", part_of_name)):
         agree = [c for c, n in named if test(said, n)]
         if len(agree) == 1:
             return agree[0], label, "name"
