@@ -4,8 +4,8 @@
    "symbol": "BTC",
    "name": "Bitcoin",
    "asset_class": "crypto",
-   "mentions": 2515,
-   "analysis": 1419,
+   "mentions": 2520,
+   "analysis": 1422,
    "moments": [
     {
      "episode_id": "-A0rmPYG0s0",
@@ -8304,6 +8304,51 @@
      "deep_link": "https://www.youtube.com/watch?v=KAsfkNrSFgM&t=563s",
      "kind": "mention",
      "note": "Mentioned as an analogy: you don't have to mine Bitcoin to get value from Bitcoin."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 137.0,
+     "timestamp": "2:17",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=137s",
+     "kind": "analysis",
+     "note": "Bitcoin mentioned in context of rumors about RSA cryptography being cracked and potential impact on Bitcoin's security; speaker argues results do not have practical real-world consequences for Bitcoin's security systems."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 836.0,
+     "timestamp": "13:56",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=836s",
+     "kind": "mention",
+     "note": "Mentioned as potentially the opposite of Dario (Anthropic CEO) ideology in the context of long coins."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 1521.0,
+     "timestamp": "25:21",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=1521s",
+     "kind": "analysis",
+     "note": "Bitcoin trading at $60,200; described as experiencing sustained selling despite being viewed as a good position to hold."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 1975.0,
+     "timestamp": "32:55",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=1975s",
+     "kind": "analysis",
+     "note": "Discussion of a trader's 9 million dollar Bitcoin position held from entry at 59,000 and shorting BTC at 69,000."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 2349.0,
+     "timestamp": "39:09",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=2349s",
+     "kind": "mention",
+     "note": "Speaker states 'If they do intervene, we're buying BTC' in reference to potential Trump administration intervention in AI financing."
     },
     {
      "episode_id": "KHzjOlNzXqo",
@@ -22643,15 +22688,15 @@
      "note": "Speaker describes Bitcoin as being in free fall and characterizes the price action over 295 days as extremely painful."
     }
    ],
-   "episode_count": 470,
+   "episode_count": 471,
    "single_reference": false
   },
   {
    "symbol": "SOL",
    "name": "Solana",
    "asset_class": "crypto",
-   "mentions": 1109,
-   "analysis": 522,
+   "mentions": 1110,
+   "analysis": 523,
    "moments": [
     {
      "episode_id": "-A0rmPYG0s0",
@@ -26369,6 +26414,15 @@
      "deep_link": "https://www.youtube.com/watch?v=K8ZtE8QOf48&t=10586s",
      "kind": "mention",
      "note": "Speaker states they trade meme coins on Solana."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 1539.0,
+     "timestamp": "25:39",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=1539s",
+     "kind": "analysis",
+     "note": "Described as 'disgusting' in price action."
     },
     {
      "episode_id": "KHzjOlNzXqo",
@@ -32635,7 +32689,7 @@
      "note": "Solana price quoted at 71 (implied dollars)."
     }
    ],
-   "episode_count": 382,
+   "episode_count": 383,
    "single_reference": false
   },
   {
@@ -38467,8 +38521,8 @@
    "symbol": "ZEC",
    "name": "Zcash",
    "asset_class": "crypto",
-   "mentions": 746,
-   "analysis": 426,
+   "mentions": 750,
+   "analysis": 428,
    "moments": [
     {
      "episode_id": "-UvxA7RkP3w",
@@ -40917,6 +40971,42 @@
      "deep_link": "https://www.youtube.com/watch?v=K8ZtE8QOf48&t=9664s",
      "kind": "analysis",
      "note": "Speaker took a small personal Zcash position as interesting beta to Bitcoin; another speaker bought some ZEC as a hedge, noting the chart against Bitcoin looks nice but would not replace Bitcoin spot holdings."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 177.0,
+     "timestamp": "2:57",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=177s",
+     "kind": "mention",
+     "note": "Zcash mentioned as a coin that experienced selling pressure due to rumors about RSA cryptography being cracked."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 824.0,
+     "timestamp": "13:44",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=824s",
+     "kind": "analysis",
+     "note": "Speaker discusses being long Zcash, mentions Leo was bullish on it at around 750, notes it had good PVP action with Leo up over 300K and Direct PVP down 800K+ on the trade."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 1562.0,
+     "timestamp": "26:02",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=1562s",
+     "kind": "analysis",
+     "note": "Zcash at $8.44, described as looking the best of coins reviewed."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 1982.0,
+     "timestamp": "33:02",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=1982s",
+     "kind": "mention",
+     "note": "Mentioned as a position a trader named Leo is holding."
     },
     {
      "episode_id": "KTpTJh9_Xx4",
@@ -45185,15 +45275,15 @@
      "note": "Speaker mentioned ZEC at 1000 in passing, alongside Bitcoin at 74."
     }
    ],
-   "episode_count": 245,
+   "episode_count": 246,
    "single_reference": false
   },
   {
    "symbol": "ETH",
    "name": "Ethereum",
    "asset_class": "crypto",
-   "mentions": 929,
-   "analysis": 421,
+   "mentions": 932,
+   "analysis": 423,
    "moments": [
     {
      "episode_id": "-A0rmPYG0s0",
@@ -48074,6 +48164,33 @@
      "deep_link": "https://www.youtube.com/watch?v=KAsfkNrSFgM&t=1390s",
      "kind": "mention",
      "note": "Floor price of Ethos NFTs is mentioned as four ETH."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 256.0,
+     "timestamp": "4:16",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=256s",
+     "kind": "analysis",
+     "note": "Ethereum mentioned as a major cryptocurrency that speaker believes will not be affected by the cryptographic research results as deployed today."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 1521.0,
+     "timestamp": "25:21",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=1521s",
+     "kind": "analysis",
+     "note": "Ethereum trading at $1,687."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 1994.0,
+     "timestamp": "33:14",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=1994s",
+     "kind": "mention",
+     "note": "Referenced in discussion of trading positions and perps activity."
     },
     {
      "episode_id": "KHzjOlNzXqo",
@@ -53557,7 +53674,7 @@
      "note": "Ethereum price quoted at 1750 (implied dollars)."
     }
    ],
-   "episode_count": 355,
+   "episode_count": 356,
    "single_reference": false
   },
   {
@@ -57868,8 +57985,8 @@
    "symbol": "NVDA",
    "name": "NVIDIA",
    "asset_class": "stock",
-   "mentions": 555,
-   "analysis": 252,
+   "mentions": 560,
+   "analysis": 254,
    "moments": [
     {
      "episode_id": "-QwoqW8T3js",
@@ -59589,6 +59706,51 @@
      "deep_link": "https://www.youtube.com/watch?v=K8ZtE8QOf48&t=6572s",
      "kind": "mention",
      "note": "Mentioned as a holding by Frank."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 49.0,
+     "timestamp": "0:49",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=49s",
+     "kind": "mention",
+     "note": "NVIDIA mentioned as getting good news; board has been fired out and Jensen is testifying at a hearing."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 921.0,
+     "timestamp": "15:21",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=921s",
+     "kind": "mention",
+     "note": "Jensen Huang identified as CEO of NVIDIA during his testimony before Congress."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 952.0,
+     "timestamp": "15:52",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=952s",
+     "kind": "mention",
+     "note": "Co-founder describes founding NVIDIA 33 years ago and discusses the company's history, technology, and leadership in AI infrastructure."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 1456.0,
+     "timestamp": "24:16",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=1456s",
+     "kind": "analysis",
+     "note": "Stock price discussed at market open at $155.60; Jensen Huang testifying in D.C."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 2009.0,
+     "timestamp": "33:29",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=2009s",
+     "kind": "analysis",
+     "note": "Mentioned as a stock position held from an entry price of 149."
     },
     {
      "episode_id": "KkEohub0bw8",
@@ -62867,7 +63029,7 @@
      "note": "Speaker discusses NVIDIA as an important chart and references where people step in, indicating price action analysis."
     }
    ],
-   "episode_count": 224,
+   "episode_count": 225,
    "single_reference": false
   },
   {
@@ -65738,8 +65900,8 @@
    "symbol": "CL",
    "name": "Crude Oil / WTI",
    "asset_class": "commodity",
-   "mentions": 188,
-   "analysis": 141,
+   "mentions": 189,
+   "analysis": 142,
    "moments": [
     {
      "episode_id": "-N2lQXilxUI",
@@ -66505,6 +66667,15 @@
      "deep_link": "https://www.youtube.com/watch?v=K8ZtE8QOf48&t=8632s",
      "kind": "mention",
      "note": "Speakers mentioned that oil is probably going up."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 1569.0,
+     "timestamp": "26:09",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=1569s",
+     "kind": "analysis",
+     "note": "Crude oil up 4%; speaker expressed dislike for covering oil."
     },
     {
      "episode_id": "KkEohub0bw8",
@@ -67434,7 +67605,7 @@
      "note": "Last 45-60 days of discussion focused on geopolitical conflicts, Middle East, and the oil trade; speaker notes oil prices are getting expensive."
     }
    ],
-   "episode_count": 104,
+   "episode_count": 105,
    "single_reference": false
   },
   {
@@ -78217,8 +78388,8 @@
    "symbol": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "asset_class": "index",
-   "mentions": 215,
-   "analysis": 71,
+   "mentions": 216,
+   "analysis": 72,
    "moments": [
     {
      "episode_id": "-UvxA7RkP3w",
@@ -78840,6 +79011,15 @@
      "deep_link": "https://www.youtube.com/watch?v=K8ZtE8QOf48&t=7522s",
      "kind": "mention",
      "note": "Mentioned as up 0.4 in quick market check."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 1483.0,
+     "timestamp": "24:43",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=1483s",
+     "kind": "analysis",
+     "note": "SPY index opened up 0.5% at $735.90."
     },
     {
      "episode_id": "LDykU1HsoZI",
@@ -80156,7 +80336,7 @@
      "note": "SPY mentioned as down 4 percent during market opening."
     }
    ],
-   "episode_count": 132,
+   "episode_count": 133,
    "single_reference": false
   },
   {
@@ -95231,8 +95411,8 @@
    "symbol": "GLD",
    "name": "Gold",
    "asset_class": "commodity",
-   "mentions": 116,
-   "analysis": 60,
+   "mentions": 117,
+   "analysis": 61,
    "moments": [
     {
      "episode_id": "-UvxA7RkP3w",
@@ -95602,6 +95782,15 @@
      "deep_link": "https://www.youtube.com/watch?v=K8ZtE8QOf48&t=3855s",
      "kind": "mention",
      "note": "Gold is down 2.13% on the daily."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 1562.0,
+     "timestamp": "26:02",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=1562s",
+     "kind": "analysis",
+     "note": "Gold flat on the day."
     },
     {
      "episode_id": "KxF-yzzzLtQ",
@@ -96279,7 +96468,7 @@
      "note": "Gold up 1.3%."
     }
    ],
-   "episode_count": 87,
+   "episode_count": 88,
    "single_reference": false
   },
   {
@@ -123999,8 +124188,8 @@
    "symbol": "BE",
    "name": "Bloom Energy Corporation",
    "asset_class": "stock",
-   "mentions": 39,
-   "analysis": 22,
+   "mentions": 40,
+   "analysis": 23,
    "moments": [
     {
      "episode_id": "-goMJvTOlqE",
@@ -124109,6 +124298,15 @@
      "deep_link": "https://www.youtube.com/watch?v=JYJaILBFtF4&t=2668s",
      "kind": "analysis",
      "note": "Discussed buying Bloom Energy despite geopolitical tensions; position reached all-time highs."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 1613.0,
+     "timestamp": "26:53",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=1613s",
+     "kind": "analysis",
+     "note": "Bloom Energy announced partnership providing 4.3 gigawatts with SpaceX; stock mooning."
     },
     {
      "episode_id": "NfVBxX1uULM",
@@ -124354,7 +124552,7 @@
      "note": "Up 14% after hours, described as a significant move that the speaker wished another position would replicate."
     }
    ],
-   "episode_count": 31,
+   "episode_count": 32,
    "single_reference": false
   },
   {
@@ -141859,6 +142057,197 @@
    "single_reference": false
   },
   {
+   "symbol": "BZ",
+   "name": "Brent Crude Oil",
+   "asset_class": "commodity",
+   "mentions": 20,
+   "analysis": 9,
+   "moments": [
+    {
+     "episode_id": "0cocnhGklPs",
+     "episode_title": "Robinhood's New Chain, Fumbling $100k, and the Market Got Bored of War",
+     "start_seconds": 2347.0,
+     "timestamp": "39:07",
+     "deep_link": "https://www.youtube.com/watch?v=0cocnhGklPs&t=2347s",
+     "kind": "mention",
+     "note": "Brent crude mentioned at 79, described as ripping."
+    },
+    {
+     "episode_id": "1yrQSSU4nV0",
+     "episode_title": "Anti-AI Backlash Goes Mainstream and AMC Fumbling the Trade of the Year [Stream Recap]",
+     "start_seconds": 2159.0,
+     "timestamp": "35:59",
+     "deep_link": "https://www.youtube.com/watch?v=1yrQSSU4nV0&t=2159s",
+     "kind": "mention",
+     "note": "Brent oil at $76.875 per barrel, down the same amount as WTI."
+    },
+    {
+     "episode_id": "3VUoLudQz5M",
+     "episode_title": "MARKET OPEN: BITCOIN Back Above $80K, NVDA CRUSHES Earnings, The AI TRADE is BACK",
+     "start_seconds": 3422.0,
+     "timestamp": "57:02",
+     "deep_link": "https://www.youtube.com/watch?v=3VUoLudQz5M&t=3422s",
+     "kind": "analysis",
+     "note": "Brent oil is up 1.2%."
+    },
+    {
+     "episode_id": "4Msu_Vl-ZbM",
+     "episode_title": "MARKET OPEN: BITCOIN Above $64K, NVDA Financing Deal FALLING APART, Everyone\u2019s in the SAME TRADE",
+     "start_seconds": 10308.0,
+     "timestamp": "2:51:48",
+     "deep_link": "https://www.youtube.com/watch?v=4Msu_Vl-ZbM&t=10308s",
+     "kind": "mention",
+     "note": "Brent oil mentioned as green for the day."
+    },
+    {
+     "episode_id": "5InXzZkSEgE",
+     "episode_title": "LIVE: Stocks Are CRASHING!!!!!! AMC Rugged.. GG. TRUMP PUMPS QUANTUM! IBM! USA vs CUBA!?!?!?! WTFFF",
+     "start_seconds": 6113.0,
+     "timestamp": "1:41:53",
+     "deep_link": "https://www.youtube.com/watch?v=5InXzZkSEgE&t=6113s",
+     "kind": "analysis",
+     "note": "Brent oil at $76.875 per barrel, down the same amount as crude oil."
+    },
+    {
+     "episode_id": "6kKMIaRonD0",
+     "episode_title": "LIVE: USA vs IRAN is NOT Ending.. - OIL is being manipulated? - When will Bitcoin breakout!?",
+     "start_seconds": 3040.0,
+     "timestamp": "50:40",
+     "deep_link": "https://www.youtube.com/watch?v=6kKMIaRonD0&t=3040s",
+     "kind": "analysis",
+     "note": "Brent crude oil price mentioned at $87 on Hyperliquid, with reference to hitting $120 earlier during geopolitical tensions."
+    },
+    {
+     "episode_id": "6kKMIaRonD0",
+     "episode_title": "LIVE: USA vs IRAN is NOT Ending.. - OIL is being manipulated? - When will Bitcoin breakout!?",
+     "start_seconds": 3957.0,
+     "timestamp": "1:05:57",
+     "deep_link": "https://www.youtube.com/watch?v=6kKMIaRonD0&t=3957s",
+     "kind": "analysis",
+     "note": "Speaker discussed Brent Oil reaching $88-$89 after Iranian drone attacks on cargo vessels, analyzed whether the spike indicated exhaustion of Iranian military capability or signal of worse squeeze ahead."
+    },
+    {
+     "episode_id": "ENYJVZngi5I",
+     "episode_title": "MARKET OPEN: AI HACKING is OUT OF CONTROL, The AI Trade is in TROUBLE, What's NEXT for Crypto?",
+     "start_seconds": 3700.0,
+     "timestamp": "1:01:40",
+     "deep_link": "https://www.youtube.com/watch?v=ENYJVZngi5I&t=3700s",
+     "kind": "mention",
+     "note": "Speaker mentions Brent is at 6."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 1569.0,
+     "timestamp": "26:09",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=1569s",
+     "kind": "analysis",
+     "note": "Brent crude oil up 4%."
+    },
+    {
+     "episode_id": "LYHkHj7VPjg",
+     "episode_title": "The GTA 6 Leaker Won and Everything Depends On NVDA",
+     "start_seconds": 1310.0,
+     "timestamp": "21:50",
+     "deep_link": "https://www.youtube.com/watch?v=LYHkHj7VPjg&t=1310s",
+     "kind": "mention",
+     "note": "Brent is flat."
+    },
+    {
+     "episode_id": "MZ5rsc1dpZ4",
+     "episode_title": "Rory Johnston on the Iran War, Strait of Hormuz & Oil Crisis",
+     "start_seconds": 2482.0,
+     "timestamp": "41:22",
+     "deep_link": "https://www.youtube.com/watch?v=MZ5rsc1dpZ4&t=2482s",
+     "kind": "analysis",
+     "note": "Discussed price action on February 28th strikes and subsequent trading activity on decentralized platforms, with prices moving above and then below $100."
+    },
+    {
+     "episode_id": "QH2d-awq0No",
+     "episode_title": "The Sweetgreen \"Chud Wrap\" Thesis... [Stream Recap]",
+     "start_seconds": 638.0,
+     "timestamp": "10:38",
+     "deep_link": "https://www.youtube.com/watch?v=QH2d-awq0No&t=638s",
+     "kind": "mention",
+     "note": "Brent oil at 99, basically flat."
+    },
+    {
+     "episode_id": "YREDXBJEZ6k",
+     "episode_title": "Is China Distilling Claude, ChatGPT Breaks Containment, and Retail Markets",
+     "start_seconds": 197.0,
+     "timestamp": "3:17",
+     "deep_link": "https://www.youtube.com/watch?v=YREDXBJEZ6k&t=197s",
+     "kind": "mention",
+     "note": "Brent crude surged over $95 following Iran's reported attack on a U.S. military base."
+    },
+    {
+     "episode_id": "b8JjbHilM1E",
+     "episode_title": "The Stock Market Just Did Something Insane... [Stream Recap]",
+     "start_seconds": 827.0,
+     "timestamp": "13:47",
+     "deep_link": "https://www.youtube.com/watch?v=b8JjbHilM1E&t=827s",
+     "kind": "mention",
+     "note": "Brent crude down 2%."
+    },
+    {
+     "episode_id": "gT2a1f9B9DY",
+     "episode_title": "The Stock Market Doesn't Care About WW3... [Stream Recap]",
+     "start_seconds": 1295.0,
+     "timestamp": "21:35",
+     "deep_link": "https://www.youtube.com/watch?v=gT2a1f9B9DY&t=1295s",
+     "kind": "analysis",
+     "note": "Brent oil ticked its highest price since March 9th, 2026."
+    },
+    {
+     "episode_id": "itz_adKceIw",
+     "episode_title": "LIVE: OIL CRISIS GETS WORSE! US vs IRAN continues & Bitcoin is MOVING...",
+     "start_seconds": 8614.0,
+     "timestamp": "2:23:34",
+     "deep_link": "https://www.youtube.com/watch?v=itz_adKceIw&t=8614s",
+     "kind": "analysis",
+     "note": "Brent crude reached $120 over the weekend, which prompted Trump to announce the war was almost over."
+    },
+    {
+     "episode_id": "jZvTL-5L_24",
+     "episode_title": "The BIGGEST Earning Calls of 2026.. [Stream Recap]",
+     "start_seconds": 63.0,
+     "timestamp": "1:03",
+     "deep_link": "https://www.youtube.com/watch?v=jZvTL-5L_24&t=63s",
+     "kind": "mention",
+     "note": "Brent oil was quoted at $111.51 per barrel."
+    },
+    {
+     "episode_id": "mhlj7R97I8w",
+     "episode_title": "MARKET OPEN: AI BROKE THE INTERNET, Interviewing a Cybersecurity EXPERT, TAP IN",
+     "start_seconds": 3342.0,
+     "timestamp": "55:42",
+     "deep_link": "https://www.youtube.com/watch?v=mhlj7R97I8w&t=3342s",
+     "kind": "mention",
+     "note": "Brent crude trading at $114."
+    },
+    {
+     "episode_id": "uIgmsHwjJrE",
+     "episode_title": "The INSANE Stock Market Earnings Week.. [Stream Recap]",
+     "start_seconds": 974.0,
+     "timestamp": "16:14",
+     "deep_link": "https://www.youtube.com/watch?v=uIgmsHwjJrE&t=974s",
+     "kind": "mention",
+     "note": "Brent oil is at 111; oil is ready to make a local high."
+    },
+    {
+     "episode_id": "wAnAq1M0mDM",
+     "episode_title": "Gen-Z Entrepreneurship, The Reality of China's AI, and Why Crypto Looks Good Again",
+     "start_seconds": 646.0,
+     "timestamp": "10:46",
+     "deep_link": "https://www.youtube.com/watch?v=wAnAq1M0mDM&t=646s",
+     "kind": "analysis",
+     "note": "Speaker discussed Brent oil price action during a five-month war, noting it has never gotten above 120 despite allegedly being in one of the worst oil shortages."
+    }
+   ],
+   "episode_count": 19,
+   "single_reference": false
+  },
+  {
    "symbol": "XAG",
    "name": "Silver",
    "asset_class": "commodity",
@@ -144137,188 +144526,6 @@
    "single_reference": false
   },
   {
-   "symbol": "BZ",
-   "name": "Brent Crude Oil",
-   "asset_class": "commodity",
-   "mentions": 19,
-   "analysis": 8,
-   "moments": [
-    {
-     "episode_id": "0cocnhGklPs",
-     "episode_title": "Robinhood's New Chain, Fumbling $100k, and the Market Got Bored of War",
-     "start_seconds": 2347.0,
-     "timestamp": "39:07",
-     "deep_link": "https://www.youtube.com/watch?v=0cocnhGklPs&t=2347s",
-     "kind": "mention",
-     "note": "Brent crude mentioned at 79, described as ripping."
-    },
-    {
-     "episode_id": "1yrQSSU4nV0",
-     "episode_title": "Anti-AI Backlash Goes Mainstream and AMC Fumbling the Trade of the Year [Stream Recap]",
-     "start_seconds": 2159.0,
-     "timestamp": "35:59",
-     "deep_link": "https://www.youtube.com/watch?v=1yrQSSU4nV0&t=2159s",
-     "kind": "mention",
-     "note": "Brent oil at $76.875 per barrel, down the same amount as WTI."
-    },
-    {
-     "episode_id": "3VUoLudQz5M",
-     "episode_title": "MARKET OPEN: BITCOIN Back Above $80K, NVDA CRUSHES Earnings, The AI TRADE is BACK",
-     "start_seconds": 3422.0,
-     "timestamp": "57:02",
-     "deep_link": "https://www.youtube.com/watch?v=3VUoLudQz5M&t=3422s",
-     "kind": "analysis",
-     "note": "Brent oil is up 1.2%."
-    },
-    {
-     "episode_id": "4Msu_Vl-ZbM",
-     "episode_title": "MARKET OPEN: BITCOIN Above $64K, NVDA Financing Deal FALLING APART, Everyone\u2019s in the SAME TRADE",
-     "start_seconds": 10308.0,
-     "timestamp": "2:51:48",
-     "deep_link": "https://www.youtube.com/watch?v=4Msu_Vl-ZbM&t=10308s",
-     "kind": "mention",
-     "note": "Brent oil mentioned as green for the day."
-    },
-    {
-     "episode_id": "5InXzZkSEgE",
-     "episode_title": "LIVE: Stocks Are CRASHING!!!!!! AMC Rugged.. GG. TRUMP PUMPS QUANTUM! IBM! USA vs CUBA!?!?!?! WTFFF",
-     "start_seconds": 6113.0,
-     "timestamp": "1:41:53",
-     "deep_link": "https://www.youtube.com/watch?v=5InXzZkSEgE&t=6113s",
-     "kind": "analysis",
-     "note": "Brent oil at $76.875 per barrel, down the same amount as crude oil."
-    },
-    {
-     "episode_id": "6kKMIaRonD0",
-     "episode_title": "LIVE: USA vs IRAN is NOT Ending.. - OIL is being manipulated? - When will Bitcoin breakout!?",
-     "start_seconds": 3040.0,
-     "timestamp": "50:40",
-     "deep_link": "https://www.youtube.com/watch?v=6kKMIaRonD0&t=3040s",
-     "kind": "analysis",
-     "note": "Brent crude oil price mentioned at $87 on Hyperliquid, with reference to hitting $120 earlier during geopolitical tensions."
-    },
-    {
-     "episode_id": "6kKMIaRonD0",
-     "episode_title": "LIVE: USA vs IRAN is NOT Ending.. - OIL is being manipulated? - When will Bitcoin breakout!?",
-     "start_seconds": 3957.0,
-     "timestamp": "1:05:57",
-     "deep_link": "https://www.youtube.com/watch?v=6kKMIaRonD0&t=3957s",
-     "kind": "analysis",
-     "note": "Speaker discussed Brent Oil reaching $88-$89 after Iranian drone attacks on cargo vessels, analyzed whether the spike indicated exhaustion of Iranian military capability or signal of worse squeeze ahead."
-    },
-    {
-     "episode_id": "ENYJVZngi5I",
-     "episode_title": "MARKET OPEN: AI HACKING is OUT OF CONTROL, The AI Trade is in TROUBLE, What's NEXT for Crypto?",
-     "start_seconds": 3700.0,
-     "timestamp": "1:01:40",
-     "deep_link": "https://www.youtube.com/watch?v=ENYJVZngi5I&t=3700s",
-     "kind": "mention",
-     "note": "Speaker mentions Brent is at 6."
-    },
-    {
-     "episode_id": "LYHkHj7VPjg",
-     "episode_title": "The GTA 6 Leaker Won and Everything Depends On NVDA",
-     "start_seconds": 1310.0,
-     "timestamp": "21:50",
-     "deep_link": "https://www.youtube.com/watch?v=LYHkHj7VPjg&t=1310s",
-     "kind": "mention",
-     "note": "Brent is flat."
-    },
-    {
-     "episode_id": "MZ5rsc1dpZ4",
-     "episode_title": "Rory Johnston on the Iran War, Strait of Hormuz & Oil Crisis",
-     "start_seconds": 2482.0,
-     "timestamp": "41:22",
-     "deep_link": "https://www.youtube.com/watch?v=MZ5rsc1dpZ4&t=2482s",
-     "kind": "analysis",
-     "note": "Discussed price action on February 28th strikes and subsequent trading activity on decentralized platforms, with prices moving above and then below $100."
-    },
-    {
-     "episode_id": "QH2d-awq0No",
-     "episode_title": "The Sweetgreen \"Chud Wrap\" Thesis... [Stream Recap]",
-     "start_seconds": 638.0,
-     "timestamp": "10:38",
-     "deep_link": "https://www.youtube.com/watch?v=QH2d-awq0No&t=638s",
-     "kind": "mention",
-     "note": "Brent oil at 99, basically flat."
-    },
-    {
-     "episode_id": "YREDXBJEZ6k",
-     "episode_title": "Is China Distilling Claude, ChatGPT Breaks Containment, and Retail Markets",
-     "start_seconds": 197.0,
-     "timestamp": "3:17",
-     "deep_link": "https://www.youtube.com/watch?v=YREDXBJEZ6k&t=197s",
-     "kind": "mention",
-     "note": "Brent crude surged over $95 following Iran's reported attack on a U.S. military base."
-    },
-    {
-     "episode_id": "b8JjbHilM1E",
-     "episode_title": "The Stock Market Just Did Something Insane... [Stream Recap]",
-     "start_seconds": 827.0,
-     "timestamp": "13:47",
-     "deep_link": "https://www.youtube.com/watch?v=b8JjbHilM1E&t=827s",
-     "kind": "mention",
-     "note": "Brent crude down 2%."
-    },
-    {
-     "episode_id": "gT2a1f9B9DY",
-     "episode_title": "The Stock Market Doesn't Care About WW3... [Stream Recap]",
-     "start_seconds": 1295.0,
-     "timestamp": "21:35",
-     "deep_link": "https://www.youtube.com/watch?v=gT2a1f9B9DY&t=1295s",
-     "kind": "analysis",
-     "note": "Brent oil ticked its highest price since March 9th, 2026."
-    },
-    {
-     "episode_id": "itz_adKceIw",
-     "episode_title": "LIVE: OIL CRISIS GETS WORSE! US vs IRAN continues & Bitcoin is MOVING...",
-     "start_seconds": 8614.0,
-     "timestamp": "2:23:34",
-     "deep_link": "https://www.youtube.com/watch?v=itz_adKceIw&t=8614s",
-     "kind": "analysis",
-     "note": "Brent crude reached $120 over the weekend, which prompted Trump to announce the war was almost over."
-    },
-    {
-     "episode_id": "jZvTL-5L_24",
-     "episode_title": "The BIGGEST Earning Calls of 2026.. [Stream Recap]",
-     "start_seconds": 63.0,
-     "timestamp": "1:03",
-     "deep_link": "https://www.youtube.com/watch?v=jZvTL-5L_24&t=63s",
-     "kind": "mention",
-     "note": "Brent oil was quoted at $111.51 per barrel."
-    },
-    {
-     "episode_id": "mhlj7R97I8w",
-     "episode_title": "MARKET OPEN: AI BROKE THE INTERNET, Interviewing a Cybersecurity EXPERT, TAP IN",
-     "start_seconds": 3342.0,
-     "timestamp": "55:42",
-     "deep_link": "https://www.youtube.com/watch?v=mhlj7R97I8w&t=3342s",
-     "kind": "mention",
-     "note": "Brent crude trading at $114."
-    },
-    {
-     "episode_id": "uIgmsHwjJrE",
-     "episode_title": "The INSANE Stock Market Earnings Week.. [Stream Recap]",
-     "start_seconds": 974.0,
-     "timestamp": "16:14",
-     "deep_link": "https://www.youtube.com/watch?v=uIgmsHwjJrE&t=974s",
-     "kind": "mention",
-     "note": "Brent oil is at 111; oil is ready to make a local high."
-    },
-    {
-     "episode_id": "wAnAq1M0mDM",
-     "episode_title": "Gen-Z Entrepreneurship, The Reality of China's AI, and Why Crypto Looks Good Again",
-     "start_seconds": 646.0,
-     "timestamp": "10:46",
-     "deep_link": "https://www.youtube.com/watch?v=wAnAq1M0mDM&t=646s",
-     "kind": "analysis",
-     "note": "Speaker discussed Brent oil price action during a five-month war, noting it has never gotten above 120 despite allegedly being in one of the worst oil shortages."
-    }
-   ],
-   "episode_count": 18,
-   "single_reference": false
-  },
-  {
    "symbol": "ATHENA",
    "name": "Athena",
    "asset_class": "crypto",
@@ -145037,6 +145244,125 @@
     }
    ],
    "episode_count": 11,
+   "single_reference": false
+  },
+  {
+   "symbol": "CU",
+   "name": "Copper",
+   "asset_class": "commodity",
+   "mentions": 12,
+   "analysis": 8,
+   "moments": [
+    {
+     "episode_id": "-gN0jjE2AMk",
+     "episode_title": "The EVIL TRUTH Behind The Bitcoin Crash..",
+     "start_seconds": 694.0,
+     "timestamp": "11:34",
+     "deep_link": "https://www.youtube.com/watch?v=-gN0jjE2AMk&t=694s",
+     "kind": "analysis",
+     "note": "Described as not performing great; linked to energy demand created by AI applications."
+    },
+    {
+     "episode_id": "3TtLaaHnfTY",
+     "episode_title": "How Hyperliquid Has Transcended Crypto... [Stream Recap]",
+     "start_seconds": 850.0,
+     "timestamp": "14:10",
+     "deep_link": "https://www.youtube.com/watch?v=3TtLaaHnfTY&t=850s",
+     "kind": "analysis",
+     "note": "Speaker thinks copper looks the most interesting among metals; until the Mandelbrot break occurs it is not too inspiring, but noted many copper enthusiasts in chat."
+    },
+    {
+     "episode_id": "686f1IKnWgE",
+     "episode_title": "Jensen Loves Open Source, Bubble Boi Shares Alpha, and I Have Fun Onchain",
+     "start_seconds": 321.0,
+     "timestamp": "5:21",
+     "deep_link": "https://www.youtube.com/watch?v=686f1IKnWgE&t=321s",
+     "kind": "mention",
+     "note": "Copper can never get to the level."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 1562.0,
+     "timestamp": "26:02",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=1562s",
+     "kind": "analysis",
+     "note": "Copper up 1%."
+    },
+    {
+     "episode_id": "KkEohub0bw8",
+     "episode_title": "Amit Kukreja - How to BEAT the Stock Market..",
+     "start_seconds": 1170.0,
+     "timestamp": "19:30",
+     "deep_link": "https://www.youtube.com/watch?v=KkEohub0bw8&t=1170s",
+     "kind": "analysis",
+     "note": "Speaker made approximately 10% on a copper trade but noted the copper chart was following silver's pattern, suggesting the fundamental thesis around data centers was being plagued by algo trading."
+    },
+    {
+     "episode_id": "XLZO42nzxzI",
+     "episode_title": "Bitcoin is 63K!? Crypto is FINISHED? - Market Updates & News (LIVE)",
+     "start_seconds": 525.0,
+     "timestamp": "8:45",
+     "deep_link": "https://www.youtube.com/watch?v=XLZO42nzxzI&t=525s",
+     "kind": "mention",
+     "note": "Copper down 3% today."
+    },
+    {
+     "episode_id": "eA97GIIM_vo",
+     "episode_title": "LIVE: FOMC RIGHT NOW!!! SpaceX Is DUMPING..? Hyperliquid Is COOKING! WAR IS OVER!!!!!!!!!!! #LIT",
+     "start_seconds": 7139.0,
+     "timestamp": "1:58:59",
+     "deep_link": "https://www.youtube.com/watch?v=eA97GIIM_vo&t=7139s",
+     "kind": "analysis",
+     "note": "Speaker expresses positive sentiment toward copper, stating 'i like a lot i really like a lot', notes it is at 1.7 percent up on the day, and expresses interest if it moves above $6,667."
+    },
+    {
+     "episode_id": "gRFE903_eGQ",
+     "episode_title": "LEOPOLD LIQUIDATED LIVE: Ken Griffin is The Grim Reaper, Uniswap V4 Hooks, and a Postmortem",
+     "start_seconds": 698.0,
+     "timestamp": "11:38",
+     "deep_link": "https://www.youtube.com/watch?v=gRFE903_eGQ&t=698s",
+     "kind": "mention",
+     "note": "Copper at 649."
+    },
+    {
+     "episode_id": "lhKlkqakG8g",
+     "episode_title": "Stocks Are Doing Something INSANE Right Now... [Stream Recap]",
+     "start_seconds": 950.0,
+     "timestamp": "15:50",
+     "deep_link": "https://www.youtube.com/watch?v=lhKlkqakG8g&t=950s",
+     "kind": "analysis",
+     "note": "Copper weekly chart described as 'gross' and identified as the best-looking metal; speaker notes seeing a QWERTY tweet about it but limited discussion on crypto timeline."
+    },
+    {
+     "episode_id": "oSFVhGBs7qw",
+     "episode_title": "Crypto is in TROUBLE.. and only ONE THING can save it. (LIVE) - Interview w/ Thiccy at 4:45PM EST",
+     "start_seconds": 1678.0,
+     "timestamp": "27:58",
+     "deep_link": "https://www.youtube.com/watch?v=oSFVhGBs7qw&t=1678s",
+     "kind": "mention",
+     "note": "Listed among commodities with poor performance alongside silver and gold."
+    },
+    {
+     "episode_id": "ph3m6AIVyRc",
+     "episode_title": "How Twitter Traders BEAT Wall Street.. (Fejau)",
+     "start_seconds": 236.0,
+     "timestamp": "3:56",
+     "deep_link": "https://www.youtube.com/watch?v=ph3m6AIVyRc&t=236s",
+     "kind": "analysis",
+     "note": "The speaker was long copper in January, expecting industrial commodities to continue rising as manufacturing sector improved."
+    },
+    {
+     "episode_id": "yYtz_AR0x1k",
+     "episode_title": "This Might Be The END Of Bitcoin... [Stream Recap]",
+     "start_seconds": 909.0,
+     "timestamp": "15:09",
+     "deep_link": "https://www.youtube.com/watch?v=yYtz_AR0x1k&t=909s",
+     "kind": "analysis",
+     "note": "Speaker stated copper is the commodity they like most, noting it got rejected at ATH again, has thesis and chart but is hard to trade."
+    }
+   ],
+   "episode_count": 12,
    "single_reference": false
   },
   {
@@ -147584,116 +147910,6 @@
      "deep_link": "https://www.youtube.com/watch?v=xyvr_WlgnSw&t=8371s",
      "kind": "mention",
      "note": "Monad mentioned as leading among altcoins today."
-    }
-   ],
-   "episode_count": 11,
-   "single_reference": false
-  },
-  {
-   "symbol": "CU",
-   "name": "Copper",
-   "asset_class": "commodity",
-   "mentions": 11,
-   "analysis": 7,
-   "moments": [
-    {
-     "episode_id": "-gN0jjE2AMk",
-     "episode_title": "The EVIL TRUTH Behind The Bitcoin Crash..",
-     "start_seconds": 694.0,
-     "timestamp": "11:34",
-     "deep_link": "https://www.youtube.com/watch?v=-gN0jjE2AMk&t=694s",
-     "kind": "analysis",
-     "note": "Described as not performing great; linked to energy demand created by AI applications."
-    },
-    {
-     "episode_id": "3TtLaaHnfTY",
-     "episode_title": "How Hyperliquid Has Transcended Crypto... [Stream Recap]",
-     "start_seconds": 850.0,
-     "timestamp": "14:10",
-     "deep_link": "https://www.youtube.com/watch?v=3TtLaaHnfTY&t=850s",
-     "kind": "analysis",
-     "note": "Speaker thinks copper looks the most interesting among metals; until the Mandelbrot break occurs it is not too inspiring, but noted many copper enthusiasts in chat."
-    },
-    {
-     "episode_id": "686f1IKnWgE",
-     "episode_title": "Jensen Loves Open Source, Bubble Boi Shares Alpha, and I Have Fun Onchain",
-     "start_seconds": 321.0,
-     "timestamp": "5:21",
-     "deep_link": "https://www.youtube.com/watch?v=686f1IKnWgE&t=321s",
-     "kind": "mention",
-     "note": "Copper can never get to the level."
-    },
-    {
-     "episode_id": "KkEohub0bw8",
-     "episode_title": "Amit Kukreja - How to BEAT the Stock Market..",
-     "start_seconds": 1170.0,
-     "timestamp": "19:30",
-     "deep_link": "https://www.youtube.com/watch?v=KkEohub0bw8&t=1170s",
-     "kind": "analysis",
-     "note": "Speaker made approximately 10% on a copper trade but noted the copper chart was following silver's pattern, suggesting the fundamental thesis around data centers was being plagued by algo trading."
-    },
-    {
-     "episode_id": "XLZO42nzxzI",
-     "episode_title": "Bitcoin is 63K!? Crypto is FINISHED? - Market Updates & News (LIVE)",
-     "start_seconds": 525.0,
-     "timestamp": "8:45",
-     "deep_link": "https://www.youtube.com/watch?v=XLZO42nzxzI&t=525s",
-     "kind": "mention",
-     "note": "Copper down 3% today."
-    },
-    {
-     "episode_id": "eA97GIIM_vo",
-     "episode_title": "LIVE: FOMC RIGHT NOW!!! SpaceX Is DUMPING..? Hyperliquid Is COOKING! WAR IS OVER!!!!!!!!!!! #LIT",
-     "start_seconds": 7139.0,
-     "timestamp": "1:58:59",
-     "deep_link": "https://www.youtube.com/watch?v=eA97GIIM_vo&t=7139s",
-     "kind": "analysis",
-     "note": "Speaker expresses positive sentiment toward copper, stating 'i like a lot i really like a lot', notes it is at 1.7 percent up on the day, and expresses interest if it moves above $6,667."
-    },
-    {
-     "episode_id": "gRFE903_eGQ",
-     "episode_title": "LEOPOLD LIQUIDATED LIVE: Ken Griffin is The Grim Reaper, Uniswap V4 Hooks, and a Postmortem",
-     "start_seconds": 698.0,
-     "timestamp": "11:38",
-     "deep_link": "https://www.youtube.com/watch?v=gRFE903_eGQ&t=698s",
-     "kind": "mention",
-     "note": "Copper at 649."
-    },
-    {
-     "episode_id": "lhKlkqakG8g",
-     "episode_title": "Stocks Are Doing Something INSANE Right Now... [Stream Recap]",
-     "start_seconds": 950.0,
-     "timestamp": "15:50",
-     "deep_link": "https://www.youtube.com/watch?v=lhKlkqakG8g&t=950s",
-     "kind": "analysis",
-     "note": "Copper weekly chart described as 'gross' and identified as the best-looking metal; speaker notes seeing a QWERTY tweet about it but limited discussion on crypto timeline."
-    },
-    {
-     "episode_id": "oSFVhGBs7qw",
-     "episode_title": "Crypto is in TROUBLE.. and only ONE THING can save it. (LIVE) - Interview w/ Thiccy at 4:45PM EST",
-     "start_seconds": 1678.0,
-     "timestamp": "27:58",
-     "deep_link": "https://www.youtube.com/watch?v=oSFVhGBs7qw&t=1678s",
-     "kind": "mention",
-     "note": "Listed among commodities with poor performance alongside silver and gold."
-    },
-    {
-     "episode_id": "ph3m6AIVyRc",
-     "episode_title": "How Twitter Traders BEAT Wall Street.. (Fejau)",
-     "start_seconds": 236.0,
-     "timestamp": "3:56",
-     "deep_link": "https://www.youtube.com/watch?v=ph3m6AIVyRc&t=236s",
-     "kind": "analysis",
-     "note": "The speaker was long copper in January, expecting industrial commodities to continue rising as manufacturing sector improved."
-    },
-    {
-     "episode_id": "yYtz_AR0x1k",
-     "episode_title": "This Might Be The END Of Bitcoin... [Stream Recap]",
-     "start_seconds": 909.0,
-     "timestamp": "15:09",
-     "deep_link": "https://www.youtube.com/watch?v=yYtz_AR0x1k&t=909s",
-     "kind": "analysis",
-     "note": "Speaker stated copper is the commodity they like most, noting it got rejected at ATH again, has thesis and chart but is hard to trade."
     }
    ],
    "episode_count": 11,
@@ -178145,6 +178361,46 @@
    "single_reference": true
   },
   {
+   "symbol": "LTO",
+   "name": "Litecoin",
+   "asset_class": "crypto",
+   "mentions": 1,
+   "analysis": 1,
+   "moments": [
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 1533.0,
+     "timestamp": "25:33",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=1533s",
+     "kind": "analysis",
+     "note": "Litecoin up three on the day following announcement."
+    }
+   ],
+   "episode_count": 1,
+   "single_reference": true
+  },
+  {
+   "symbol": "PLC",
+   "name": "Palantir",
+   "asset_class": "stock",
+   "mentions": 1,
+   "analysis": 1,
+   "moments": [
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 1575.0,
+     "timestamp": "26:15",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=1575s",
+     "kind": "analysis",
+     "note": "Palantir up 3.5% on the open, mooning."
+    }
+   ],
+   "episode_count": 1,
+   "single_reference": true
+  },
+  {
    "symbol": "SALAH",
    "name": "Salah",
    "asset_class": "crypto",
@@ -184718,6 +184974,62 @@
    "single_reference": false
   },
   {
+   "symbol": "MONERO",
+   "name": "Monero",
+   "asset_class": "crypto",
+   "mentions": 5,
+   "analysis": 0,
+   "moments": [
+    {
+     "episode_id": "28UU8BO_ta4",
+     "episode_title": "I Love Rare Books, The SEC Legalizes Crypto, and Why Price Targets Are Too Low",
+     "start_seconds": 2300.0,
+     "timestamp": "38:20",
+     "deep_link": "https://www.youtube.com/watch?v=28UU8BO_ta4&t=2300s",
+     "kind": "mention",
+     "note": "Speaker lists 'monero down three' in market movements."
+    },
+    {
+     "episode_id": "3In1m6tg9Fk",
+     "episode_title": "MARKET OPEN: Crypto Onchain BULL MARKET, AI PSYCHOSIS, Is the US Going BACK TO WAR?",
+     "start_seconds": 9294.0,
+     "timestamp": "2:34:54",
+     "deep_link": "https://www.youtube.com/watch?v=3In1m6tg9Fk&t=9294s",
+     "kind": "mention",
+     "note": "Mentioned in context of coins expected to appreciate due to surveillance concerns and privacy-focused buyer interest."
+    },
+    {
+     "episode_id": "JQWpvmU9SFQ",
+     "episode_title": "MARKET OPEN: Democrats SWEEP the Midterms, Crypto is FINISHED, A NEW WAR BEGINS",
+     "start_seconds": 4224.0,
+     "timestamp": "1:10:24",
+     "deep_link": "https://www.youtube.com/watch?v=JQWpvmU9SFQ&t=4224s",
+     "kind": "mention",
+     "note": "Monero is up 2%."
+    },
+    {
+     "episode_id": "KHGI22WngRk",
+     "episode_title": "Anthropic's 96 Hours of Silence, Jensen's First Statement, and The Crypto Comeback [Stream Recap]",
+     "start_seconds": 1948.0,
+     "timestamp": "32:28",
+     "deep_link": "https://www.youtube.com/watch?v=KHGI22WngRk&t=1948s",
+     "kind": "mention",
+     "note": "Noted as down 3% in altcoin price movement data."
+    },
+    {
+     "episode_id": "e-78NJfON10",
+     "episode_title": "STOCK MARKET OPEN: The JENSEN FILES Continue, Crypto Might NOT SURVIVE, WTF DO WE DO NOW?",
+     "start_seconds": 3754.0,
+     "timestamp": "1:02:34",
+     "deep_link": "https://www.youtube.com/watch?v=e-78NJfON10&t=3754s",
+     "kind": "mention",
+     "note": "Monero noted as down three percent."
+    }
+   ],
+   "episode_count": 5,
+   "single_reference": false
+  },
+  {
    "symbol": "MCD",
    "name": "McDonald's",
    "asset_class": "stock",
@@ -184909,53 +185221,6 @@
      "deep_link": "https://www.youtube.com/watch?v=mQVrGThKfnU&t=949s",
      "kind": "mention",
      "note": "Named as a component of a triple leverage defense ETF that Pete Hegseth attempted to trade."
-    }
-   ],
-   "episode_count": 4,
-   "single_reference": false
-  },
-  {
-   "symbol": "MONERO",
-   "name": "Monero",
-   "asset_class": "crypto",
-   "mentions": 4,
-   "analysis": 0,
-   "moments": [
-    {
-     "episode_id": "28UU8BO_ta4",
-     "episode_title": "I Love Rare Books, The SEC Legalizes Crypto, and Why Price Targets Are Too Low",
-     "start_seconds": 2300.0,
-     "timestamp": "38:20",
-     "deep_link": "https://www.youtube.com/watch?v=28UU8BO_ta4&t=2300s",
-     "kind": "mention",
-     "note": "Speaker lists 'monero down three' in market movements."
-    },
-    {
-     "episode_id": "3In1m6tg9Fk",
-     "episode_title": "MARKET OPEN: Crypto Onchain BULL MARKET, AI PSYCHOSIS, Is the US Going BACK TO WAR?",
-     "start_seconds": 9294.0,
-     "timestamp": "2:34:54",
-     "deep_link": "https://www.youtube.com/watch?v=3In1m6tg9Fk&t=9294s",
-     "kind": "mention",
-     "note": "Mentioned in context of coins expected to appreciate due to surveillance concerns and privacy-focused buyer interest."
-    },
-    {
-     "episode_id": "JQWpvmU9SFQ",
-     "episode_title": "MARKET OPEN: Democrats SWEEP the Midterms, Crypto is FINISHED, A NEW WAR BEGINS",
-     "start_seconds": 4224.0,
-     "timestamp": "1:10:24",
-     "deep_link": "https://www.youtube.com/watch?v=JQWpvmU9SFQ&t=4224s",
-     "kind": "mention",
-     "note": "Monero is up 2%."
-    },
-    {
-     "episode_id": "e-78NJfON10",
-     "episode_title": "STOCK MARKET OPEN: The JENSEN FILES Continue, Crypto Might NOT SURVIVE, WTF DO WE DO NOW?",
-     "start_seconds": 3754.0,
-     "timestamp": "1:02:34",
-     "deep_link": "https://www.youtube.com/watch?v=e-78NJfON10&t=3754s",
-     "kind": "mention",
-     "note": "Monero noted as down three percent."
     }
    ],
    "episode_count": 4,
@@ -196909,10 +197174,10 @@
    "single_reference": true
   }
  ],
- "total_hits": 19807,
- "dropped_low_confidence": 1584,
- "dropped_not_an_asset": 1242,
- "episodes_processed": 586,
+ "total_hits": 19834,
+ "dropped_low_confidence": 1589,
+ "dropped_not_an_asset": 1245,
+ "episodes_processed": 587,
  "episode_ids": [
   "-A0rmPYG0s0",
   "-CYcuGbAnpI",
@@ -197124,6 +197389,7 @@
   "Jou6Hq1duyg",
   "K8ZtE8QOf48",
   "KAsfkNrSFgM",
+  "KHGI22WngRk",
   "KHzjOlNzXqo",
   "KKseyVGTswU",
   "KTpTJh9_Xx4",
