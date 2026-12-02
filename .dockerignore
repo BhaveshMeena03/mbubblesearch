@@ -61,6 +61,8 @@ data/
 # The calls board, served by /v1/calls.
 !data/calls.json
 !data/threadguy_calls.json
+!data/early.json
+!data/early_charts.json
 # Coverage of the posts index, read by /v1/posts/archive.
 !data/posts_index.json
 # The guest pages, built by scripts/build_guests.py.

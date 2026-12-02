@@ -115,6 +115,9 @@ COPY data/elon_speaker_map.json ./data/elon_speaker_map.json
 COPY data/calls.json ./data/calls.json
 # ThreadGuy calls board (/v1/threadguy/calls returns 503 without it)
 COPY data/threadguy_calls.json ./data/threadguy_calls.json
+# The who-was-early board and its charts (scripts/build_longtail.py).
+COPY data/early.json ./data/early.json
+COPY data/early_charts.json ./data/early_charts.json
 # How many of Ansem's posts are searchable and between which days. The
 # posts themselves are in the index; without this file the posts page
 # is not started at all and /v1/posts/search answers 503.

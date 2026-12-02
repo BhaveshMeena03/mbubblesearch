@@ -35,6 +35,7 @@ DATA = ROOT / "data"
 OUT = DATA / "longtail_candidates.json"
 TOKENS = DATA / "longtail_tokens.json"
 BOARD = DATA / "early.json"
+CHARTS = DATA / "early_charts.json"
 CACHE = DATA / ".longtail_cache"
 
 RANK_PAGES = 4  # 250 a page, so the top 1,000
@@ -193,8 +194,9 @@ def moments_by_show() -> dict[str, dict]:
     return out
 
 
-def price(rows: list[dict], refresh: bool) -> list[dict]:
-    """The board: each Solana token, who named it first and what it did after."""
+def price(rows: list[dict], refresh: bool) -> tuple[list[dict], dict]:
+    """The board: each Solana token, who named it first and what it did after.
+    Also each token's day closes for its chart."""
     api = coingecko.Coingecko(coingecko.api_key())
     shows = moments_by_show()
     base = f"/onchain/networks/{longtail_onchain.NETWORK}/tokens"
@@ -208,13 +210,17 @@ def price(rows: list[dict], refresh: bool) -> list[dict]:
     def candles(got: dict) -> list[list]:
         return ((got.get("data") or {}).get("attributes") or {}).get("ohlcv_list") or []
 
-    def days_of(mint: str, back_to: int) -> list[list]:
-        """Day candles from today back to the day it was first named."""
+    pools_at = f"/onchain/networks/{longtail_onchain.NETWORK}/pools"
+
+    def older_pool(mint: str, day: str) -> str:
+        pools = ask(f"onchain/pools_{mint}.json", f"{base}/{mint}/pools")
+        return longtail_onchain.pool_before(pools, day)
+
+    def page_back(name: str, path: str, back_to: int, before: int | None, **params) -> list[list]:
         out: list[list] = []
-        before = None
         for page in range(DAY_PAGES):
-            got = candles(ask(f"onchain/days_{mint}_{page}.json", f"{base}/{mint}/ohlcv/day",
-                              limit=1000, before_timestamp=before, include_inactive_source="true"))
+            got = candles(ask(f"onchain/{name}_{page}.json", path, limit=1000,
+                              before_timestamp=before, **params))
             if not got:
                 break
             out.extend(got)
@@ -222,12 +228,56 @@ def price(rows: list[dict], refresh: bool) -> list[dict]:
             if oldest <= back_to:
                 break
             before = oldest - 1
+        return out
+
+    def days_of(mint: str, back_to: int) -> list[list]:
+        """Day candles from today back to the day it was first named."""
+        out = page_back(f"days_{mint}", f"{base}/{mint}/ohlcv/day", back_to, None,
+                        include_inactive_source="true")
+        oldest = min((c[0] for c in out), default=None)
+        if oldest is None or oldest > back_to:
+            # the token's own history follows a pool younger than the mention
+            day = datetime.fromtimestamp(back_to, UTC).date().isoformat()
+            pool = older_pool(mint, day)
+            if pool:
+                out.extend(page_back(f"pooldays_{pool}", f"{pools_at}/{pool}/ohlcv/day", back_to,
+                                     oldest - 1 if oldest else None, token=mint))
         return sorted({c[0]: c for c in out}.values())
 
+    def minute_of(mint: str, when: float, day: str) -> float | None:
+        """The price in the minute it was said, from the token or an older pool."""
+        got = candles(ask(f"onchain/min_{mint}_{int(when)}.json", f"{base}/{mint}/ohlcv/minute",
+                          aggregate=1, limit=1, before_timestamp=int(when),
+                          include_inactive_source="true"))
+        if not (got and when - got[0][0] <= STALE):
+            pool = older_pool(mint, day)
+            got = candles(ask(f"onchain/poolmin_{pool}_{int(when)}.json", f"{pools_at}/{pool}/ohlcv/minute",
+                              aggregate=1, limit=1, before_timestamp=int(when), token=mint)) if pool else []
+        if got and when - got[0][0] <= STALE:
+            return float(got[0][4])
+        return None
+
+    def native_chain(coin_id: str) -> str:
+        """The chain Coingecko says a coin lives on, '' when it does not say."""
+        try:
+            coin = ask(f"coin_{coin_id}.json", f"/coins/{coin_id}", localization="false", tickers="false",
+                       market_data="false", community_data="false", developer_data="false")
+        except RuntimeError:
+            return ""
+        return coin.get("asset_platform_id") or ""
+
     board = []
+    charts = {}
+    bridged = []
     for row in rows:
         mint, born = row.get("solana"), row.get("first_pool")
         if row["status"] != "listed" or not mint or not born:
+            continue
+        native = native_chain(row["coingecko_id"]) if row.get("coingecko_id") else ""
+        if native and native != longtail_onchain.NETWORK:
+            # Aave or Chainlink bridged over: its first Solana pool is not
+            # when the coin began, so "who was early" would mean nothing
+            bridged.append(row["symbol"])
             continue
         named = {}
         for show, data in shows.items():
@@ -243,13 +293,7 @@ def price(rows: list[dict], refresh: bool) -> list[dict]:
 
         for show, m in named.items():
             when = longtail_prices.said_at(m["episode_id"], m["start_seconds"], shows[show]["links"])
-            cost = None
-            if when is not None:
-                got = candles(ask(f"onchain/min_{mint}_{int(when)}.json", f"{base}/{mint}/ohlcv/minute",
-                                  aggregate=1, limit=1, before_timestamp=int(when),
-                                  include_inactive_source="true"))
-                if got and when - got[0][0] <= STALE:
-                    cost = float(got[0][4])
+            cost = minute_of(mint, when, m["date"]) if when is not None else None
             if cost is not None:
                 m["precision"] = "minute"
                 m["when"] = datetime.fromtimestamp(when, UTC).isoformat(timespec="seconds")
@@ -258,6 +302,8 @@ def price(rows: list[dict], refresh: bool) -> list[dict]:
                 when = longtail_prices.day_start(m["date"])
                 cost = longtail_prices.close_on(days, m["date"])
             m["sort"] = when
+            m["watch"] = longtail_prices.watch_link(
+                m["link"], m["episode_id"], m["start_seconds"], shows[show]["links"])
             m.update(longtail_prices.outcome(cost, when, days, now))
 
         order = sorted(named, key=lambda s: (named[s]["sort"], s))
@@ -267,6 +313,7 @@ def price(rows: list[dict], refresh: bool) -> list[dict]:
         tie = len(same_day) > 1 and any(named[s]["precision"] != "minute" for s in same_day)
         for m in named.values():
             del m["sort"]
+        charts[row["symbol"]] = longtail_prices.chart(days, earliest)
         board.append({
             "symbol": row["symbol"],
             "name": row.get("name") or "",
@@ -283,9 +330,10 @@ def price(rows: list[dict], refresh: bool) -> list[dict]:
             "first_show": "" if tie else order[0],
             "tied_first": same_day if tie else [],
         })
-    print(f"coingecko prices: {api.calls} calls this run, {len(board)} tokens on the board")
+    print(f"coingecko prices: {api.calls} calls this run, {len(board)} tokens on the board, "
+          f"{len(bridged)} left out as bridged from another chain")
     board.sort(key=lambda t: (-len(t["shows"]), t["symbol"]))
-    return board
+    return board, charts
 
 
 def report(tokens: list[dict], rows: list[dict]) -> None:
@@ -341,14 +389,15 @@ def main() -> None:
 
     if args.price:
         rows = json.loads(TOKENS.read_text())["tokens"]
-        board = price(rows, args.refresh)
+        board, charts = price(rows, args.refresh)
         doc = {
             "built_at": now,
             "source": "Coingecko API: /onchain/networks/solana/tokens/{address}/ohlcv/day and /ohlcv/minute",
             "tokens": board,
         }
         BOARD.write_text(json.dumps(doc, indent=1) + "\n")
-        print(f"wrote {BOARD.relative_to(ROOT)}")
+        CHARTS.write_text(json.dumps({"built_at": now, "charts": charts}, separators=(",", ":")) + "\n")
+        print(f"wrote {BOARD.relative_to(ROOT)} and {CHARTS.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

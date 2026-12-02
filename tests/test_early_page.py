@@ -1,0 +1,137 @@
+"""The who-was-early page and the two routes it reads."""
+
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+PAGE = (ROOT / "demo" / "early.html").read_text()
+
+BOARD = {
+    "built_at": "2026-12-02T00:00:00+00:00",
+    "tokens": [
+        {"symbol": "KLED", "name": "Kled AI", "mint": "1zJX", "order": ["threadguy", "mcg"],
+         "first_show": "threadguy", "tied_first": [],
+         "shows": {"threadguy": {"date": "2025-06-04", "now": -48.0, "peak": 185.8, "d7": -3.3, "d30": -39.7},
+                   "mcg": {"date": "2025-08-16", "now": -15.1, "peak": 366.3, "d7": 34.8, "d30": 7.4}}},
+    ],
+}
+CHARTS = {"built_at": "2026-12-02T00:00:00+00:00", "charts": {"KLED": [[1748995200, 0.0204], [1749081600, 0.021]]}}
+
+
+def shipped(tmp_path, monkeypatch):
+    import app.main as main
+
+    board, charts = tmp_path / "early.json", tmp_path / "early_charts.json"
+    board.write_text(json.dumps(BOARD))
+    charts.write_text(json.dumps(CHARTS))
+    monkeypatch.setattr(main, "_EARLY_BOARD", board)
+    monkeypatch.setattr(main, "_EARLY_CHARTS", charts)
+    return main
+
+
+def test_the_board_route_adds_the_headline_numbers(tmp_path, monkeypatch):
+    from fastapi.testclient import TestClient
+
+    main = shipped(tmp_path, monkeypatch)
+    with TestClient(main.app) as client:
+        reply = client.get("/v1/early")
+        assert reply.status_code == 200
+        body = reply.json()
+        assert [t["symbol"] for t in body["tokens"]] == ["KLED"]
+        assert body["summary"]["tokens"] == 1 and body["summary"]["below"] == 1
+        assert [r["show"] for r in body["shows"]] == ["podcast", "mcg", "threadguy", "rasmr"]
+        assert {r["show"]: r["first"] for r in body["shows"]}["threadguy"] == 1
+
+
+def test_a_board_that_is_not_there_is_a_503(tmp_path, monkeypatch):
+    from fastapi.testclient import TestClient
+
+    import app.main as main
+
+    monkeypatch.setattr(main, "_EARLY_BOARD", tmp_path / "nothing.json")
+    with TestClient(main.app) as client:
+        assert client.get("/v1/early").status_code == 503
+
+
+def test_the_chart_route_knows_only_tickers_on_the_board(tmp_path, monkeypatch):
+    from fastapi.testclient import TestClient
+
+    main = shipped(tmp_path, monkeypatch)
+    with TestClient(main.app) as client:
+        assert client.get("/v1/early/KLED/chart").json() == {"symbol": "KLED", "chart": CHARTS["charts"]["KLED"]}
+        # however it is typed
+        assert client.get("/v1/early/kled/chart").json()["symbol"] == "KLED"
+        assert client.get("/v1/early/NOPE/chart").status_code == 404
+        assert client.get("/v1/early/a%20b/chart").status_code == 404
+        assert client.get("/v1/early/..%2F..%2Fenv/chart").status_code == 404
+
+
+def test_the_page_is_reachable_at_its_short_address():
+    from fastapi.testclient import TestClient
+
+    import app.main as main
+
+    with TestClient(main.app) as client:
+        moved = client.get("/early", follow_redirects=False)
+        assert moved.status_code == 301 and moved.headers["location"] == "/demo/early.html"
+        assert client.get("/demo/early.html").status_code == 200
+
+
+def test_the_page_waits_for_his_ok_and_reads_only_its_own_board():
+    assert '<meta name="robots" content="noindex">' in PAGE
+    assert 'fetch(API + "/v1/early")' in PAGE
+    assert "/v1/calls" not in PAGE and "/v1/threadguy" not in PAGE
+    for page in ("home.html", "podcast.html", "mcg.html", "threadguy.html", "rasmr.html", "nav.js"):
+        assert "/early" not in (ROOT / "demo" / page).read_text(), page
+
+
+def test_data_is_escaped_and_links_are_checked():
+    assert "function esc(" in PAGE and "function safeUrl(" in PAGE
+    for value in ("m.note", "t.name", "t.symbol", "t.mint"):
+        assert f"esc({value})" in PAGE, value
+    assert "safeUrl(m.watch || m.link)" in PAGE
+    # nothing from the board goes into the page without esc()
+    assert not re.search(r"\+ ?(?:m|t|f|r)\.(?:note|name|title|symbol|twitter) ?\+", PAGE)
+
+
+def test_coingecko_is_credited_the_way_its_guide_asks():
+    text = " ".join(PAGE.split())
+    assert "powered by Coingecko API" in text
+    assert "Onchain data provided by" in text and "GeckoTerminal</a>" in text
+    assert 'href="https://www.coingecko.com/en/api?utm_source=marketbubblesearch&utm_medium=referral"' in text
+    assert "/onchain/networks/solana/tokens/{address}/ohlcv" in text
+    lowered = text.lower()
+    for claim in ("partner", "collaboration", "endorsed", "official data"):
+        assert claim not in lowered, claim
+
+
+def test_the_page_says_it_is_not_advice_and_how_a_row_got_there():
+    text = " ".join(PAGE.split())
+    assert "Not advice" in text
+    assert "A ticker alone decides nothing" in text
+    assert "that day's close" in text and "to the minute" in text
+
+
+def test_no_dashes_in_what_a_visitor_reads():
+    visible = re.sub(r"<!--.*?-->|/\*.*?\*/|//[^\n]*", "", PAGE, flags=re.S)
+    assert "—" not in visible and "–" not in visible
+
+
+def test_the_shipped_board_matches_what_the_page_reads():
+    board = json.loads((ROOT / "data" / "early.json").read_text())
+    charts = json.loads((ROOT / "data" / "early_charts.json").read_text())["charts"]
+    assert board["tokens"]
+    for token in board["tokens"]:
+        assert token["order"] and set(token["order"]) == set(token["shows"])
+        assert token["symbol"] in charts
+        assert not (token["first_show"] and token["tied_first"])
+        for mention in token["shows"].values():
+            assert mention["precision"] in ("minute", "day")
+            assert mention["date"] >= token["first_pool"][:10]
+            assert mention["watch"].startswith("https://")

@@ -631,9 +631,11 @@ def test_after_is_none_when_the_token_stopped_trading():
     assert longtail_prices.after(dead, JUL1, 30) is None
 
 
-def test_peak_counts_from_the_day_it_was_named():
-    assert longtail_prices.peak_since(DAYS, JUL1 + D + 60) == {"price": 5.0, "date": "2026-07-02"}
-    assert longtail_prices.peak_since(DAYS, JUL1 + 2 * D) == {"price": 3.0, "date": "2026-07-08"}
+def test_peak_is_the_highest_close_from_the_day_it_was_named():
+    # day 1 wicked to 5.0 and closed at 2.0: the wick is not the peak
+    assert longtail_prices.peak_since(DAYS, JUL1 + D + 60) == {"price": 3.0, "date": "2026-07-08"}
+    assert longtail_prices.peak_since(DAYS, JUL1) == {"price": 3.0, "date": "2026-07-08"}
+    assert longtail_prices.peak_since(DAYS, JUL1 + 8 * D) == {"price": 0.5, "date": "2026-07-31"}
     assert longtail_prices.peak_since(DAYS, JUL1 + 90 * D) is None
 
 
@@ -647,8 +649,78 @@ def test_change_is_a_percent_and_none_without_both_prices():
 
 def test_outcome_puts_it_together():
     got = longtail_prices.outcome(1.0, JUL1 + 3600, DAYS, 0.4)
-    assert got == {"price": 1.0, "d7": 200.0, "d30": -50.0, "now": -60.0, "peak": 400.0, "peak_date": "2026-07-02"}
+    assert got == {"price": 1.0, "d7": 200.0, "d30": -50.0, "now": -60.0, "peak": 200.0, "peak_date": "2026-07-08"}
 
 
 def test_day_end_is_the_last_second_of_the_day():
     assert longtail_prices.day_end("2026-07-01") == JUL1 + D - 1
+
+
+def test_watch_link_opens_the_broadcast_at_the_same_moment():
+    links = {"abc": {"broadcast": "https://x.com/i/broadcasts/1B", "offset": -2, "post": "1"},
+             "cut": {"broadcast": "https://x.com/i/broadcasts/2B", "post": "1",
+                     "sections": [{"from": 0, "offset": 0, "to": 100}]}}
+    yt = "https://www.youtube.com/watch?v=abc&t=100s"
+    assert longtail_prices.watch_link(yt, "abc", 100, links) == "https://x.com/i/broadcasts/1B?t=98"
+    assert longtail_prices.watch_link(yt, "abc", 1, links) == "https://x.com/i/broadcasts/1B?t=0"
+    # not on X, or in a stretch nobody measured: keep the link it came with
+    assert longtail_prices.watch_link(yt, "other", 100, links) == yt
+    assert longtail_prices.watch_link(yt, "cut", 500, links) == yt
+
+
+def test_chart_starts_two_weeks_before_and_is_thinned():
+    days = [candle(i, float(i + 1)) for i in range(400)]
+    got = longtail_prices.chart(days, JUL1 + 100 * D)
+    assert got[0] == [JUL1 + 86 * D, 87.0]
+    assert got[-1] == [JUL1 + 399 * D, 400.0]
+    assert len(got) == 160
+    assert longtail_prices.chart(days[:5], JUL1) == [[JUL1 + i * D, float(i + 1)] for i in range(5)]
+
+
+def mention(now, peak=None, d7=None, d30=None) -> dict:
+    return {"now": now, "peak": peak, "d7": d7, "d30": d30}
+
+
+BOARD = [
+    {"symbol": "AAA", "order": ["mcg", "threadguy"], "first_show": "mcg",
+     "shows": {"mcg": mention(-90.0, 200.0, 10.0, -20.0), "threadguy": mention(-95.0, 50.0)}},
+    {"symbol": "BBB", "order": ["threadguy"], "first_show": "threadguy",
+     "shows": {"threadguy": mention(40.0, 300.0, -5.0, 60.0)}},
+    {"symbol": "CCC", "order": ["mcg", "rasmr"], "first_show": "", "tied_first": ["mcg", "rasmr"],
+     "shows": {"mcg": mention(None), "rasmr": mention(-10.0, 5.0)}},
+]
+
+
+def test_summary_counts_each_token_once_at_its_first_mention():
+    got = longtail_prices.summary(BOARD)
+    assert got["tokens"] == 3
+    assert got["mentions"] == 5
+    # CCC's first mention has no price today, so it is not in the share
+    assert (got["priced"], got["below"]) == (2, 1)
+    assert got["median_now"] == -25.0
+    assert got["median_peak"] == 250.0
+    assert got["median_d30"] == 20.0
+
+
+def test_by_show_is_each_shows_own_record():
+    rows = {r["show"]: r for r in longtail_prices.by_show(BOARD, ["mcg", "threadguy", "rasmr", "podcast"])}
+    assert rows["mcg"]["tokens"] == 2
+    # first only counts where another show also named it, and a tie is nobody's
+    assert rows["mcg"]["first"] == 1
+    assert rows["threadguy"]["first"] == 0
+    assert rows["threadguy"]["median_now"] == -27.5
+    assert (rows["threadguy"]["above"], rows["threadguy"]["priced"]) == (1, 2)
+    assert rows["podcast"]["tokens"] == 0
+    assert rows["podcast"]["median_now"] is None
+
+
+def test_pool_before_is_the_deepest_pool_that_existed_that_day():
+    pools = {"data": [
+        {"attributes": {"address": "NEW", "pool_created_at": "2026-05-01T00:00:00Z", "reserve_in_usd": "900000"}},
+        {"attributes": {"address": "OLD", "pool_created_at": "2023-01-05T08:16:55Z", "reserve_in_usd": "20094.8"}},
+        {"attributes": {"address": "TINY", "pool_created_at": "2023-02-01T00:00:00Z", "reserve_in_usd": "12"}},
+    ]}
+    assert longtail_onchain.pool_before(pools, "2024-08-29") == "OLD"
+    assert longtail_onchain.pool_before(pools, "2026-06-01") == "NEW"
+    assert longtail_onchain.pool_before(pools, "2022-12-31") == ""
+    assert longtail_onchain.pool_before({}, "2024-08-29") == ""

@@ -127,3 +127,18 @@ def facts(info: dict) -> dict:
         "twitter": a.get("twitter_handle") or "",
         "graduated_at": launch.get("completed_at") or "",
     }
+
+
+def pool_before(pools: dict, day: str) -> str:
+    """The deepest of a token's pools that already existed on this day.
+
+    A token's own price history follows its busiest pool today, and that
+    pool is often younger than the day a show named the token. '' if none.
+    """
+    old = []
+    for p in pools.get("data") or []:
+        a = p.get("attributes") or {}
+        made = (a.get("pool_created_at") or "")[:10]
+        if made and made <= day and a.get("address"):
+            old.append((float(a.get("reserve_in_usd") or 0), a["address"]))
+    return max(old)[1] if old else ""

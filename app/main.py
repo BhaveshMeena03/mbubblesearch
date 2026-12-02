@@ -47,6 +47,8 @@ from . import (
     call_prices,
     egress,
     episode_pages,
+    longtail,
+    longtail_prices,
     market,
     mcg_transcript,
     og_card,
@@ -977,6 +979,41 @@ async def threadguy_calls_board() -> JSONResponse:
                         headers={"Cache-Control": "no-store"})
 
 
+# --- who was early -------------------------------------------------------------
+#
+# Solana tokens named on the four shows, priced with the Coingecko API from
+# when each was first said. Built by scripts/build_longtail.py and shipped as
+# two files, the board and each token's day closes for its chart.
+_EARLY_BOARD = _ROOT / "data" / "early.json"
+_EARLY_CHARTS = _ROOT / "data" / "early_charts.json"
+
+
+@app.get("/v1/early", dependencies=[Depends(public_rate_limit)])
+async def early_board() -> JSONResponse:
+    """Who named each token first, and what it did after."""
+    shipped = _pm_file(_EARLY_BOARD)
+    tokens = shipped.get("tokens") or []
+    if not tokens:
+        raise HTTPException(status_code=503, detail="unavailable")
+    return JSONResponse({
+        "built_at": shipped.get("built_at"),
+        "summary": longtail_prices.summary(tokens),
+        "shows": longtail_prices.by_show(tokens, list(longtail.SHOWS)),
+        "tokens": tokens,
+    }, headers={"Cache-Control": "public, max-age=300"})
+
+
+@app.get("/v1/early/{symbol}/chart", dependencies=[Depends(public_rate_limit)])
+async def early_chart(symbol: str) -> JSONResponse:
+    """One token's day closes, from two weeks before it was first named."""
+    ticker = longtail.clean_symbol(symbol)
+    points = (_pm_file(_EARLY_CHARTS).get("charts") or {}).get(ticker) if ticker else None
+    if not points:
+        raise HTTPException(status_code=404, detail="no chart for that ticker")
+    return JSONResponse({"symbol": ticker, "chart": points},
+                        headers={"Cache-Control": "public, max-age=300"})
+
+
 # --- the polymarket board -----------------------------------------------------
 #
 # The Polymarket markets Market Bubble ran along the bottom of its broadcast,
@@ -1657,6 +1694,7 @@ for _path, _target in (("/home", "/demo/home.html"),
                        ("/record", "/demo/finance.html"),
                        ("/mcg/tokens", "/demo/mcg-assets.html"),
                        ("/calls", "/demo/calls.html"),
+                       ("/early", "/demo/early.html"),
                        ("/polymarket", "/demo/polymarket.html"),
                        ("/sponsors", "/demo/sponsors.html"),
                        ("/metrics", "/demo/metrics.html"),

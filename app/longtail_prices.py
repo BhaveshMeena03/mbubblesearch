@@ -117,13 +117,17 @@ def after(days: list[list], when: float, n: int) -> float | None:
 
 
 def peak_since(days: list[list], when: float) -> dict | None:
-    """The highest price on any day from the mention on."""
+    """The highest daily close from the mention on.
+
+    Closes, not highs: on a thin pool one stray trade prints a high a
+    thousand times the real price.
+    """
     start = day_start(datetime.fromtimestamp(when, UTC).date().isoformat())
     later = [c for c in days if c[0] >= start]
     if not later:
         return None
-    top = max(later, key=lambda c: float(c[2]))
-    return {"price": float(top[2]), "date": datetime.fromtimestamp(top[0], UTC).date().isoformat()}
+    top = max(later, key=lambda c: float(c[4]))
+    return {"price": float(top[4]), "date": datetime.fromtimestamp(top[0], UTC).date().isoformat()}
 
 
 def change(then: float | None, later: float | None) -> float | None:
@@ -150,3 +154,68 @@ def outcome(price: float | None, when: float, days: list[list], now: float | Non
 def day_end(day: str) -> int:
     """The last second of a day, for asking for the candle that covers it."""
     return day_start((date.fromisoformat(day) + timedelta(days=1)).isoformat()) - 1
+
+
+def watch_link(link: str, episode_id: str, seconds: float, links: dict[str, dict]) -> str:
+    """The same moment on the X broadcast when the show went out on X."""
+    pair = links.get(episode_id)
+    if not pair or not pair.get("broadcast"):
+        return link
+    offset = offset_at(pair, seconds)
+    if offset is None:
+        return link
+    return f"{pair['broadcast']}?t={max(0, int(round(seconds + offset)))}"
+
+
+def chart(days: list[list], since: float, points: int = 160) -> list[list]:
+    """Day closes from two weeks before it was first named to today,
+    thinned to what a small chart can show."""
+    kept = [[int(c[0]), float(c[4])] for c in days if c[0] >= since - 14 * DAY]
+    if len(kept) <= points:
+        return kept
+    step = (len(kept) - 1) / (points - 1)
+    return [kept[round(i * step)] for i in range(points)]
+
+
+def _median(values: list[float]) -> float | None:
+    values = sorted(v for v in values if v is not None)
+    if not values:
+        return None
+    mid = len(values) // 2
+    return values[mid] if len(values) % 2 else round((values[mid - 1] + values[mid]) / 2, 1)
+
+
+def summary(tokens: list[dict]) -> dict:
+    """The headline numbers, taken from each token's first mention."""
+    firsts = [t["shows"][t["order"][0]] for t in tokens if t["order"]]
+    priced = [m for m in firsts if m.get("now") is not None]
+    return {
+        "tokens": len(tokens),
+        "mentions": sum(len(t["shows"]) for t in tokens),
+        "priced": len(priced),
+        "below": sum(1 for m in priced if m["now"] < 0),
+        "median_now": _median([m["now"] for m in priced]),
+        "median_peak": _median([m.get("peak") for m in firsts]),
+        "median_d7": _median([m.get("d7") for m in firsts]),
+        "median_d30": _median([m.get("d30") for m in firsts]),
+    }
+
+
+def by_show(tokens: list[dict], shows: list[str]) -> list[dict]:
+    """Each show's own record: what its tokens did after it named them."""
+    out = []
+    for show in shows:
+        mine = [t["shows"][show] for t in tokens if show in t["shows"]]
+        priced = [m for m in mine if m.get("now") is not None]
+        out.append({
+            "show": show,
+            "tokens": len(mine),
+            "first": sum(1 for t in tokens if t.get("first_show") == show and len(t["shows"]) > 1),
+            "median_d7": _median([m.get("d7") for m in mine]),
+            "median_d30": _median([m.get("d30") for m in mine]),
+            "median_peak": _median([m.get("peak") for m in mine]),
+            "median_now": _median([m["now"] for m in priced]),
+            "above": sum(1 for m in priced if m["now"] > 0),
+            "priced": len(priced),
+        })
+    return out
