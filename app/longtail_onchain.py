@@ -140,11 +140,13 @@ def image_url(raw: str | None) -> str:
     return ""
 
 
-def pool_before(pools: dict, day: str) -> str:
-    """The deepest of a token's pools that already existed on this day.
+def pools_before(pools: dict, day: str) -> list[str]:
+    """A token's pools that already existed on this day, deepest first.
 
     A token's own price history follows its busiest pool today, and that
-    pool is often younger than the day a show named the token. '' if none.
+    pool is often younger than the day a show named the token. The deepest
+    old pool is tried first, but its history can have holes, so the caller
+    gets all of them to work through.
     """
     old = []
     for p in pools.get("data") or []:
@@ -152,7 +154,7 @@ def pool_before(pools: dict, day: str) -> str:
         made = (a.get("pool_created_at") or "")[:10]
         if made and made <= day and a.get("address"):
             old.append((float(a.get("reserve_in_usd") or 0), a["address"]))
-    return max(old)[1] if old else ""
+    return [address for _, address in sorted(old, reverse=True)]
 
 
 def is_copy(name: str | None) -> bool:

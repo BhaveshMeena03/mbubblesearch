@@ -725,16 +725,16 @@ def test_by_show_is_each_shows_own_record():
     assert rows["podcast"]["median_now"] is None
 
 
-def test_pool_before_is_the_deepest_pool_that_existed_that_day():
+def test_pools_before_lists_the_pools_that_existed_that_day_deepest_first():
     pools = {"data": [
         {"attributes": {"address": "NEW", "pool_created_at": "2026-05-01T00:00:00Z", "reserve_in_usd": "900000"}},
         {"attributes": {"address": "OLD", "pool_created_at": "2023-01-05T08:16:55Z", "reserve_in_usd": "20094.8"}},
         {"attributes": {"address": "TINY", "pool_created_at": "2023-02-01T00:00:00Z", "reserve_in_usd": "12"}},
     ]}
-    assert longtail_onchain.pool_before(pools, "2024-08-29") == "OLD"
-    assert longtail_onchain.pool_before(pools, "2026-06-01") == "NEW"
-    assert longtail_onchain.pool_before(pools, "2022-12-31") == ""
-    assert longtail_onchain.pool_before({}, "2024-08-29") == ""
+    assert longtail_onchain.pools_before(pools, "2024-08-29") == ["OLD", "TINY"]
+    assert longtail_onchain.pools_before(pools, "2026-06-01") == ["NEW", "OLD", "TINY"]
+    assert longtail_onchain.pools_before(pools, "2022-12-31") == []
+    assert longtail_onchain.pools_before({}, "2024-08-29") == []
 
 
 def test_mentions_after_gives_the_next_ones_too():

@@ -124,7 +124,11 @@
     rasmr: {room: "rasmr", accent: "#d6ae63", velvet: true, path: "/rasmr",
       head: "rasmr, <em>in his own words</em>.",
       sub: "His daily streams on X and YouTube and his interviews, transcribed. Ask what was said, and get the second it was said.",
-      q: "why did rasmr sell all his hype"}
+      q: "why did rasmr sell all his hype"},
+    early: {room: "who was early", accent: "#c6f432", path: "/early",
+      head: "Who said it first, <em>and what it did after</em>.",
+      sub: "Every Solana token named on four crypto shows: the show that said it first, the price at that moment, and what it did after. Linked to the second it was said.",
+      q: "the token, the show, the price then and now", go: "WATCH"}
   };
   var key = new URLSearchParams(location.search).get("p") || "home";
   var p = PAGES[key] || PAGES.home;

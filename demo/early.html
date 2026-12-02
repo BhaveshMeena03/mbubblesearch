@@ -14,7 +14,11 @@
 <meta property="og:description" content="Every Solana token named on four crypto shows, priced from when it was first said. Linked to the second it was said.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://search.lexthedev.com/early">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://search.lexthedev.com/demo/og-early.png?v=1">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Who said it first, and what it did after">
+<meta name="twitter:description" content="Every Solana token named on four crypto shows, priced from when it was first said. Linked to the second it was said.">
+<meta name="twitter:image" content="https://search.lexthedev.com/demo/og-early.png?v=1">
 <link rel="stylesheet" href="/demo/ui.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <style>
@@ -117,6 +121,13 @@
   .chip:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
   .count{color:var(--muted);font:500 11px/1 var(--mono);letter-spacing:.08em;
     text-transform:uppercase;margin:0 0 10px}
+  .tools.second{margin-top:-4px}
+  .more{display:block;width:100%;margin-top:10px;background:var(--panel);border:1px solid var(--line);
+    border-radius:12px;color:var(--text);font:500 12px/1 var(--mono);letter-spacing:.1em;
+    text-transform:uppercase;padding:16px;cursor:pointer}
+  .more:hover{border-color:var(--lime);color:var(--lime)}
+  .more:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+  .more[hidden]{display:none}
 
   .list{border:1px solid var(--line);border-radius:14px;background:var(--panel);overflow:hidden}
   .tok + .tok{border-top:1px solid var(--line)}
@@ -200,7 +211,8 @@
   .lede{color:var(--muted);max-width:700px;margin-bottom:16px}
   .lede b{color:var(--text);font-weight:500}
   .board{border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:6px 18px 8px}
-  .how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+  .how{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .how span{color:var(--text)}
   .how div{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:16px 16px 15px}
   .how b{display:block;font:600 10.5px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;
     color:var(--lime);margin-bottom:8px}
@@ -268,8 +280,19 @@
       <button class="chip" data-sort="new" aria-pressed="false">newest</button>
     </div>
   </div>
+  <div class="tools second">
+    <div class="chips" role="group" aria-label="Show only">
+      <button class="chip pick" data-pick="" aria-pressed="true">all tokens</button>
+      <button class="chip pick" data-pick="many" aria-pressed="false">named on 2+ shows</button>
+      <button class="chip pick" data-pick="podcast" aria-pressed="false">Market Bubble</button>
+      <button class="chip pick" data-pick="mcg" aria-pressed="false">MCG</button>
+      <button class="chip pick" data-pick="threadguy" aria-pressed="false">ThreadGuy</button>
+      <button class="chip pick" data-pick="rasmr" aria-pressed="false">rasmr</button>
+    </div>
+  </div>
   <p class="count" id="count"></p>
   <div class="list" id="list"><p class="empty">Loading the board.</p></div>
+  <button class="more" id="more" hidden>Show more</button>
 
   <h2>Show by show</h2>
   <p class="lede">What each show's tokens did after that show first named them. An older archive
@@ -287,8 +310,13 @@
         was said. Nothing here is typed in by hand.</p></div>
     <div><b>2. Tied to one token</b>
       <p>A ticker alone decides nothing, because copies share it. The name the host said has to match,
-        and the token must already have had a Solana pool that day. No match, no row.</p></div>
-    <div><b>3. Priced from that moment</b>
+        and the token must already have had a Solana pool that day. No match, no row.
+        <span id="leftoff"></span></p></div>
+    <div><b>3. Read against the transcript</b>
+      <p>Every first mention was read with the minute around it. A line about a person, a company,
+        an app or another coin with the same name is thrown out, and the next mention takes its place.
+        <span id="readcount"></span></p></div>
+    <div><b>4. Priced from that moment</b>
       <p>Shows that also aired on X are priced to the minute. The rest are priced at that day's close
         and marked. Source: <code>/onchain/networks/solana/tokens/{address}/ohlcv</code></p></div>
   </div>
@@ -304,7 +332,7 @@
 
 <script>
 var API = "";
-var DATA = null, SORT = "shows", QUERY = "", OPEN = "", CHARTS = {};
+var DATA = null, SORT = "shows", QUERY = "", PICK = "", OPEN = "", CHARTS = {}, PAGE = 30, SHOWN = 30;
 var SHOWS = {podcast: ["MB", "Market Bubble"], mcg: ["MCG", "MCG"],
              threadguy: ["TG", "ThreadGuy"], rasmr: ["R", "rasmr"]};
 var COLOR = {podcast: "#2fd08c", mcg: "#9be7c6", threadguy: "#6aa9ff", rasmr: "#e3b867"};
@@ -321,7 +349,7 @@ function safeUrl(u){
   }catch(e){ return ""; }
 }
 function price(v){
-  if (typeof v !== "number" || !(v > 0)) return "n/a";
+  if (typeof v !== "number" || !(v > 0)) return "no trades";
   if (v >= 1000) return "$" + Math.round(v).toLocaleString("en-US");
   if (v >= 1) return "$" + v.toFixed(2);
   var digits = Math.min(10, Math.max(2, 3 - Math.floor(Math.log10(v))));
@@ -434,9 +462,21 @@ function finds(){
   document.getElementById("finds").innerHTML = cards.join("");
 }
 
+function checked(){
+  var c = DATA.checked || {}, off = c.tokens_left_off || {}, n = 0;
+  Object.keys(off).forEach(function(k){ n += off[k]; });
+  if (typeof c.mentions_read === "number")
+    document.getElementById("readcount").textContent = c.mentions_read.toLocaleString("en-US") +
+      " mentions read, " + (c.mentions_rejected || 0).toLocaleString("en-US") + " thrown out.";
+  if (n) document.getElementById("leftoff").textContent = n + " matched tokens were left off: stablecoins, " +
+      "wrapped copies, coins from other chains and tokens with no price for that day.";
+}
+
 function sorted(){
   var q = QUERY.trim().toLowerCase();
   var rows = (DATA.tokens || []).filter(function(t){
+    if (PICK === "many" && t.order.length < 2) return false;
+    if (PICK && PICK !== "many" && !t.shows[PICK]) return false;
     return !q || t.symbol.toLowerCase().indexOf(q) === 0 ||
            String(t.name || "").toLowerCase().indexOf(q) !== -1;
   });
@@ -484,7 +524,7 @@ function tokenBody(t){
   var cg = t.coingecko_id ? "https://www.coingecko.com/en/coins/" + encodeURIComponent(t.coingecko_id) +
            "?utm_source=marketbubblesearch&utm_medium=referral" : "";
   var facts = "<span>Solana mint <b title='" + esc(t.mint) + "'>" + esc(shortMint(t.mint)) + "</b></span>" +
-    "<span>first pool <b>" + esc(day(t.first_pool)) + "</b></span>" +
+    "<span>first pool on record <b>" + esc(day(t.first_pool)) + "</b></span>" +
     (typeof t.price_now === "number" ? "<span>now <b>" + esc(price(t.price_now)) + "</b></span>" : "<span>no trades in the last 3 days</span>") +
     (typeof t.liquidity_usd === "number" ? "<span>liquidity <b>" + esc(big(t.liquidity_usd)) + "</b></span>" : "") +
     (typeof t.holders === "number" ? "<span>holders <b>" + esc(t.holders.toLocaleString("en-US")) + "</b></span>" : "") +
@@ -503,7 +543,10 @@ function tokenBody(t){
 
 function render(){
   var rows = sorted(), html = "";
-  for (var i = 0; i < rows.length; i++){
+  /* the open token is always drawn, even when it sits below the fold of the list */
+  var at = OPEN ? rows.map(function(t){ return t.symbol; }).indexOf(OPEN) : -1;
+  var upto = Math.min(rows.length, Math.max(SHOWN, at + 1));
+  for (var i = 0; i < upto; i++){
     var t = rows[i], f = firstOf(t), open = t.symbol === OPEN;
     var who = t.first_show ? badge(t.first_show) + "<b>" + esc(SHOWS[t.first_show][1]) + "</b>"
                            : "<b>same day:</b> " + (t.tied_first || []).map(badge).join("");
@@ -521,6 +564,9 @@ function render(){
   }
   document.getElementById("list").innerHTML = html || "<p class='empty'>No token on the board matches that.</p>";
   document.getElementById("count").textContent = rows.length + " of " + (DATA.tokens || []).length + " tokens";
+  var more = document.getElementById("more");
+  more.hidden = upto >= rows.length;
+  more.textContent = "Show " + Math.min(PAGE, rows.length - upto) + " more of " + (rows.length - upto);
   if (OPEN) drawChart(OPEN);
 }
 
@@ -629,9 +675,13 @@ document.getElementById("list").addEventListener("click", function(ev){
   var head = ev.target.closest ? ev.target.closest(".head") : null;
   if (head) toggle(head.getAttribute("data-symbol"));
 });
-document.getElementById("find").addEventListener("input", function(ev){ QUERY = ev.target.value; render(); });
+document.getElementById("find").addEventListener("input", function(ev){ QUERY = ev.target.value; SHOWN = PAGE; render(); });
+document.getElementById("more").addEventListener("click", function(){ SHOWN += PAGE; render(); });
 function openToken(symbol){
   QUERY = ""; document.getElementById("find").value = "";
+  PICK = "";
+  Array.prototype.forEach.call(document.querySelectorAll(".chip.pick"), function(c){
+    c.setAttribute("aria-pressed", c.getAttribute("data-pick") === "" ? "true" : "false"); });
   OPEN = "";
   toggle(symbol);
   var el = document.getElementById("t-" + symbol);
@@ -654,14 +704,19 @@ document.addEventListener("error", function(ev){
   s.textContent = img.getAttribute("data-fallback") || "";
   img.replaceWith(s);
 }, true);
-Array.prototype.forEach.call(document.querySelectorAll(".chip"), function(chip){
-  chip.addEventListener("click", function(){
-    SORT = chip.getAttribute("data-sort");
-    Array.prototype.forEach.call(document.querySelectorAll(".chip"), function(c){
-      c.setAttribute("aria-pressed", c === chip ? "true" : "false"); });
-    render();
+function chips(selector, pressed){
+  Array.prototype.forEach.call(document.querySelectorAll(selector), function(chip){
+    chip.addEventListener("click", function(){
+      pressed(chip);
+      Array.prototype.forEach.call(document.querySelectorAll(selector), function(c){
+        c.setAttribute("aria-pressed", c === chip ? "true" : "false"); });
+      SHOWN = PAGE;
+      render();
+    });
   });
-});
+}
+chips(".chip[data-sort]", function(chip){ SORT = chip.getAttribute("data-sort"); });
+chips(".chip.pick", function(chip){ PICK = chip.getAttribute("data-pick"); });
 
 var redraw = null;
 window.addEventListener("resize", function(){
@@ -676,7 +731,7 @@ fetch(API + "/v1/early").then(function(r){
   DATA = d;
   var want = decodeURIComponent(location.hash.replace(/^#/, "")).toUpperCase();
   if (want && (d.tokens || []).some(function(t){ return t.symbol === want; })) OPEN = want;
-  tally(); tape(); finds(); showsTable(); render();
+  tally(); tape(); finds(); checked(); showsTable(); render();
   if (OPEN){ var el = document.getElementById("t-" + OPEN); if (el) el.scrollIntoView({block: "start"}); }
 }).catch(function(){
   document.getElementById("list").innerHTML = "<p class='empty'>The board could not be loaded. Try again in a minute.</p>";

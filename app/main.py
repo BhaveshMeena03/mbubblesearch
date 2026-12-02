@@ -997,6 +997,7 @@ async def early_board() -> JSONResponse:
         raise HTTPException(status_code=503, detail="unavailable")
     return JSONResponse({
         "built_at": shipped.get("built_at"),
+        "checked": shipped.get("checked") or {},
         "summary": longtail_prices.summary(tokens),
         "shows": longtail_prices.by_show(tokens, list(longtail.SHOWS)),
         "tokens": tokens,

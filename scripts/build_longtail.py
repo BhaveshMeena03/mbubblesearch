@@ -46,6 +46,7 @@ REFINE = 6       # candidates per ticker whose own pool list is read
 PACE = 0.15      # seconds between calls, well under the plan's limit
 DAY_PAGES = 8    # each page of day candles reaches back about six months
 STALE = 6 * 3600  # a minute price older than this is not "when it was said"
+OLD_POOLS = 4     # older pools tried when the token's own history is too young
 
 # show -> the file pairing its YouTube ids with X broadcasts
 LINKS = {
@@ -206,6 +207,31 @@ def moments_by_show() -> dict[str, dict]:
     return out
 
 
+def off_board(row: dict, ask) -> str:
+    """Why a matched token does not belong on a board of Solana tokens, '' if it does."""
+    if longtail_onchain.is_copy(row.get("name")):
+        return "a wrapped copy"
+    if not row.get("coingecko_id"):
+        return ""
+    try:
+        coin = ask(f"coin_{row['coingecko_id']}.json", f"/coins/{row['coingecko_id']}",
+                   localization="false", tickers="false", market_data="false",
+                   community_data="false", developer_data="false")
+    except RuntimeError:
+        return ""
+    return longtail_onchain.not_a_solana_token(coin)
+
+
+def asker(api, refresh: bool):
+    """Ask Coingecko once per question and keep the answer."""
+    def ask(name: str, path: str, **params):
+        def fetch():
+            time.sleep(PACE)
+            return api.get(path, **params)
+        return cached(name, fetch, refresh)
+    return ask
+
+
 def lines_for(show: str, episode_id: str, podcast: dict, reader) -> list[dict] | None:
     """One recording's lines with their seconds, None when not on this Mac."""
     if show == "podcast":
@@ -245,9 +271,12 @@ def review(rows: list[dict], read_index: bool) -> None:
     podcast = {e["episode_id"]: e.get("segments") or [] for e in load("episodes.json")}
     reader = index_reader() if read_index else None
     verdicts = json.loads(VERDICTS.read_text()) if VERDICTS.is_file() else {}
+    ask = asker(coingecko.Coingecko(coingecko.api_key()), False)
     items, blind = [], 0
     for row in rows:
         if row["status"] != "listed" or not row.get("solana") or not row.get("first_pool"):
+            continue
+        if off_board(row, ask):
             continue
         for show, data in shows.items():
             found = longtail_prices.mentions_after(data["moments"].get(row["symbol"], []), data["dates"],
@@ -272,9 +301,9 @@ def review(rows: list[dict], read_index: bool) -> None:
     print(f"wrote {REVIEW.relative_to(ROOT)}")
 
 
-def price(rows: list[dict], refresh: bool) -> tuple[list[dict], dict]:
+def price(rows: list[dict], refresh: bool) -> tuple[list[dict], dict, dict]:
     """The board: each Solana token, who named it first and what it did after.
-    Also each token's day closes for its chart."""
+    Also each token's day closes for its chart, and what was left off and why."""
     api = coingecko.Coingecko(coingecko.api_key())
     shows = moments_by_show()
     base = f"/onchain/networks/{longtail_onchain.NETWORK}/tokens"
@@ -290,14 +319,19 @@ def price(rows: list[dict], refresh: bool) -> tuple[list[dict], dict]:
 
     pools_at = f"/onchain/networks/{longtail_onchain.NETWORK}/pools"
 
-    def older_pool(mint: str, day: str) -> str:
+    today = datetime.now(UTC).strftime("%Y%m%d")
+
+    def older_pools(mint: str, day: str) -> list[str]:
         pools = ask(f"onchain/pools_{mint}.json", f"{base}/{mint}/pools")
-        return longtail_onchain.pool_before(pools, day)
+        return longtail_onchain.pools_before(pools, day)[:OLD_POOLS]
 
     def page_back(name: str, path: str, back_to: int, before: int | None, **params) -> list[list]:
+        """Day candles, newest page first, until they reach back_to.
+        Each page is kept under the moment it ends at, and the newest one
+        under today's date, so tomorrow's run asks for today's close."""
         out: list[list] = []
-        for page in range(DAY_PAGES):
-            got = candles(ask(f"onchain/{name}_{page}.json", path, limit=1000,
+        for _ in range(DAY_PAGES):
+            got = candles(ask(f"onchain/{name}_{before or 'now-' + today}.json", path, limit=1000,
                               before_timestamp=before, **params))
             if not got:
                 break
@@ -312,42 +346,29 @@ def price(rows: list[dict], refresh: bool) -> tuple[list[dict], dict]:
         """Day candles from today back to the day it was first named."""
         out = page_back(f"days_{mint}", f"{base}/{mint}/ohlcv/day", back_to, None,
                         include_inactive_source="true")
-        oldest = min((c[0] for c in out), default=None)
-        if oldest is None or oldest > back_to:
-            # the token's own history follows a pool younger than the mention
-            day = datetime.fromtimestamp(back_to, UTC).date().isoformat()
-            pool = older_pool(mint, day)
-            if pool:
-                out.extend(page_back(f"pooldays_{pool}", f"{pools_at}/{pool}/ohlcv/day", back_to,
-                                     oldest - 1 if oldest else None, token=mint))
+        day = datetime.fromtimestamp(back_to, UTC).date().isoformat()
+        # The token's own history follows a pool that can be younger than the
+        # mention. Older pools fill in the days before it, deepest first,
+        # until one of them reaches the day it was named.
+        for pool in older_pools(mint, day):
+            oldest = min((c[0] for c in out), default=None)
+            if oldest is not None and oldest <= back_to:
+                break
+            out.extend(page_back(f"pooldays_{pool}", f"{pools_at}/{pool}/ohlcv/day", back_to,
+                                 oldest - 1 if oldest else None, token=mint))
         return sorted({c[0]: c for c in out}.values())
 
     def minute_of(mint: str, when: float, day: str) -> float | None:
         """The price in the minute it was said, from the token or an older pool."""
-        got = candles(ask(f"onchain/min_{mint}_{int(when)}.json", f"{base}/{mint}/ohlcv/minute",
-                          aggregate=1, limit=1, before_timestamp=int(when),
-                          include_inactive_source="true"))
-        if not (got and when - got[0][0] <= STALE):
-            pool = older_pool(mint, day)
-            got = candles(ask(f"onchain/poolmin_{pool}_{int(when)}.json", f"{pools_at}/{pool}/ohlcv/minute",
-                              aggregate=1, limit=1, before_timestamp=int(when), token=mint)) if pool else []
-        if got and when - got[0][0] <= STALE:
-            return float(got[0][4])
+        tries = [(f"onchain/min_{mint}_{int(when)}.json", f"{base}/{mint}/ohlcv/minute",
+                  {"include_inactive_source": "true"})]
+        tries += [(f"onchain/poolmin_{pool}_{int(when)}.json", f"{pools_at}/{pool}/ohlcv/minute", {"token": mint})
+                  for pool in older_pools(mint, day)]
+        for name, path, extra in tries:
+            got = candles(ask(name, path, aggregate=1, limit=1, before_timestamp=int(when), **extra))
+            if got and when - got[0][0] <= STALE:
+                return float(got[0][4])
         return None
-
-    def off_board(row: dict) -> str:
-        """Why a matched token does not belong on a board of Solana tokens, '' if it does."""
-        if longtail_onchain.is_copy(row.get("name")):
-            return "a wrapped copy"
-        if not row.get("coingecko_id"):
-            return ""
-        try:
-            coin = ask(f"coin_{row['coingecko_id']}.json", f"/coins/{row['coingecko_id']}",
-                       localization="false", tickers="false", market_data="false",
-                       community_data="false", developer_data="false")
-        except RuntimeError:
-            return ""
-        return longtail_onchain.not_a_solana_token(coin)
 
     verdicts = json.loads(VERDICTS.read_text()) if VERDICTS.is_file() else {}
     board = []
@@ -358,7 +379,7 @@ def price(rows: list[dict], refresh: bool) -> tuple[list[dict], dict]:
         mint, born = row.get("solana"), row.get("first_pool")
         if row["status"] != "listed" or not mint or not born:
             continue
-        why_not = off_board(row)
+        why_not = off_board(row, ask)
         if why_not:
             # Aave or Chainlink bridged over: its first Solana pool is not
             # when the coin began, so "who was early" would mean nothing
@@ -401,6 +422,10 @@ def price(rows: list[dict], refresh: bool) -> tuple[list[dict], dict]:
                 m["link"], m["episode_id"], m["start_seconds"], shows[show]["links"])
             m.update(longtail_prices.outcome(cost, when, days, now))
 
+        if all(m["price"] is None for m in named.values()):
+            # named on air, but Coingecko has no trade for it on any of those days
+            left_out["no price history for the day it was named"] += 1
+            continue
         order = sorted(named, key=lambda s: (named[s]["sort"], s))
         first_day = named[order[0]]["date"]
         same_day = [s for s in order if named[s]["date"] == first_day]
@@ -433,7 +458,13 @@ def price(rows: list[dict], refresh: bool) -> tuple[list[dict], dict]:
     for why, n in dropped.most_common():
         print(f"  {n} show mentions left off: {why}")
     board.sort(key=lambda t: (-len(t["shows"]), t["symbol"]))
-    return board, charts
+    checked = {
+        "mentions_read": len(verdicts),
+        "mentions_kept": sum(1 for v in verdicts.values() if v.get("keep")),
+        "mentions_rejected": sum(1 for v in verdicts.values() if not v.get("keep")),
+        "tokens_left_off": dict(left_out.most_common()),
+    }
+    return board, charts, checked
 
 
 def report(tokens: list[dict], rows: list[dict]) -> None:
@@ -496,10 +527,11 @@ def main() -> None:
 
     if args.price:
         rows = json.loads(TOKENS.read_text())["tokens"]
-        board, charts = price(rows, args.refresh)
+        board, charts, checked = price(rows, args.refresh)
         doc = {
             "built_at": now,
             "source": "Coingecko API: /onchain/networks/solana/tokens/{address}/ohlcv/day and /ohlcv/minute",
+            "checked": checked,
             "tokens": board,
         }
         BOARD.write_text(json.dumps(doc, indent=1) + "\n")

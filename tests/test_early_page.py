@@ -157,3 +157,42 @@ def test_the_shipped_board_matches_what_the_page_reads():
             assert mention["precision"] in ("minute", "day")
             assert mention["date"] >= token["first_pool"][:10]
             assert mention["watch"].startswith("https://")
+
+
+# --- the page on its own, for someone with no API keys ----------------------
+
+def test_the_standalone_server_answers_the_same_routes_with_no_keys():
+    from scripts import serve_early
+
+    status, kind, body = serve_early.answer("/early")
+    assert status == 200 and kind.startswith("text/html") and b"Who said it first" in body
+
+    status, kind, body = serve_early.answer("/v1/early")
+    got = json.loads(body)
+    assert status == 200 and got["tokens"] and set(got) == {"built_at", "checked", "summary", "shows", "tokens"}
+
+    symbol = got["tokens"][0]["symbol"]
+    status, _, body = serve_early.answer(f"/v1/early/{symbol.lower()}/chart")
+    assert status == 200 and json.loads(body)["symbol"] == symbol
+    assert serve_early.answer("/v1/early/NOPE/chart")[0] == 404
+
+    status, kind, _ = serve_early.answer("/demo/ui.css")
+    assert status == 200 and kind == "text/css"
+
+
+def test_the_standalone_server_serves_nothing_outside_demo():
+    from scripts import serve_early
+
+    for path in ("/demo/../.env", "/demo/%2e%2e/.env", "/demo/../app/config.py", "/.env", "/data/early.json"):
+        assert serve_early.answer(path)[0] == 404, path
+
+
+def test_the_standalone_server_matches_the_real_route(tmp_path, monkeypatch):
+    from fastapi.testclient import TestClient
+
+    import app.main as main
+    from scripts import serve_early
+
+    with TestClient(main.app) as client:
+        real = client.get("/v1/early").json()
+    assert json.loads(serve_early.answer("/v1/early")[2]) == real

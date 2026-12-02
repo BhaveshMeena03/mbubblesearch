@@ -24,6 +24,114 @@ answers, with the sentence and a link that plays the recording at that
 second. The archives never mix: a claim about the broadcast can never be
 sourced from a Tesla interview.
 
+## Who was early
+
+**Live: https://search.lexthedev.com/early**
+
+Built for the Long Tail hackathon (Coingecko API and Superteam, 1 to 15
+December 2026), in the Analytics, Data and Media track.
+
+Every Solana token named on Market Bubble, MCG, ThreadGuy and rasmr: which
+show said it first, the price at that moment, and what it did 7 days
+later, 30 days later, at its peak and today. Every row is the exact words
+said, linked to the second they were said.
+
+![The board](docs/early/board.jpg)
+
+![One token, opened](docs/early/token.jpg)
+
+![Show by show, and how a row gets on the board](docs/early/shows.jpg)
+
+<img src="docs/early/phone.jpg" alt="On a phone" width="320">
+
+### What was built from 1 December
+
+The search engine, the transcripts and the lists of coins mentioned on
+MCG, ThreadGuy and Market Bubble existed before. Everything below was
+written from 1 December 2026 on, and the commit history shows it.
+
+| File | What it does |
+|---|---|
+| `app/longtail.py` | Lines up every token across the four shows by who said it first. |
+| `app/longtail_identity.py` | Decides which coin a ticker means, and refuses to guess. |
+| `app/longtail_onchain.py` | Finds the token on Solana and checks it was trading that day. |
+| `app/longtail_prices.py` | Works out when a line was said and the price then and after. |
+| `app/coingecko.py` | The Coingecko API client. |
+| `scripts/build_longtail.py` | Builds the board from start to finish. |
+| `scripts/serve_early.py` | Runs the page on its own, with no API keys. |
+| `demo/early.html` | The page. |
+| `data/early.json`, `data/early_charts.json` | The board and each token's price history. |
+| `data/early_verdicts.json` | Every first mention, kept or thrown out, with the reason. |
+| `data/rasmr_assets.json` | The coins named on rasmr's streams, which had never been pulled. |
+| `tests/test_longtail.py`, `tests/test_early_page.py` | The tests for all of it. |
+
+Two routes were added to the site: `/v1/early` and
+`/v1/early/{symbol}/chart`.
+
+### How Coingecko API is used
+
+The Coingecko API is the only source of prices and token data on the
+board. Nothing is priced from anywhere else.
+
+| Endpoint | Used for |
+|---|---|
+| `/coins/list` | Every coin with its ticker and contract addresses, to see which coins share a ticker. |
+| `/coins/markets` | The top 1,000 by market cap. A ticker alone only decides it for a big coin. |
+| `/coins/{id}` | The chain a coin is native to and its categories, to leave off stablecoins and coins from other chains. |
+| `/onchain/search/pools` | Every Solana token using a ticker, copies included. |
+| `/onchain/networks/solana/tokens/{address}/pools` | The token's first pool, to check it was trading the day it was named. |
+| `/onchain/networks/solana/tokens/{address}/info` | The verified mark, holders, logo and X handle. |
+| `/onchain/networks/solana/tokens/{address}/ohlcv/day` | The price that day, 7 and 30 days later, at the peak and now. |
+| `/onchain/networks/solana/tokens/{address}/ohlcv/minute` | The price in the minute it was said, for shows that also aired on X. |
+| `/onchain/networks/solana/pools/{address}/ohlcv/day` and `/minute` | An older pool's history, when the token's busiest pool is younger than the mention. |
+
+### How Solana is used
+
+Every token on the board is a Solana token, known by its mint address.
+The board is built on Solana onchain data: when each token's first pool
+was created (a copy minted after the show cannot be the token the host
+meant), its DEX pool prices by the day and by the minute, its liquidity
+today and its holders. Coins native to other chains, wrapped copies and
+stablecoins are left off.
+
+### How a row is checked
+
+1. The name the host said has to match the token. A ticker alone decides
+   nothing, because copies share it.
+2. The token must already have had a Solana pool that day.
+3. A token that is neither listed nor verified by Coingecko is not taken
+   on its name alone.
+4. Every first mention is read against the transcript, with the minute
+   around it. 757 were read and 264 thrown out: lines about a
+   person, a company, an app, or another coin with the same name.
+
+That leaves 140 tokens and 213 first mentions on the board.
+
+### Run it
+
+The page runs on the data in this repo with no keys and nothing to
+install. It needs Python 3.11 or newer:
+
+```bash
+python scripts/serve_early.py
+```
+
+Then open http://localhost:8151/early.
+
+To rebuild the board you need a Coingecko API key in `.env`
+(`COINGECKO_API_KEY=`, see `.env.example`):
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements-dev.txt
+python scripts/build_longtail.py --write --identify --onchain --min-shows 1
+python scripts/build_longtail.py --price
+```
+
+The first command lines up the tokens and matches each to a coin. The
+second prices every mention that was read and kept. Answers from the API
+are kept in `data/.longtail_cache/`, so a second run asks for very little.
+
 ## What else is on the site
 
 - **Calls board** ([/calls](https://search.lexthedev.com/calls)). Every time

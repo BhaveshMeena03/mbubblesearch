@@ -27,6 +27,7 @@ const PAGES = {
   posts: universal("posts", "og-posts.png"),
   guests: universal("guests", "og-guests.png"),
   rasmr: universal("rasmr", "og-rasmr.png"),
+  early: universal("early", "og-early.png"),
 };
 const CARDS = {
   default: { html: "og-card.html", png: "og-image.png" },

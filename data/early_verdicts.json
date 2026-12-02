@@ -1,4 +1,40 @@
 {
+ "1LY|mcg|DoIrsWxNQTk|5537": {
+  "keep": true,
+  "why": "Host walks through his trade in 1 ly, which launched the day before.",
+  "quote": "1 ly this is the token I traded.",
+  "at": "92:17"
+ },
+ "ACE|mcg|G3CGZ5z12ZY|5576": {
+  "keep": true,
+  "why": "Hosts confirm they mean Ace Data Cloud and pull up its chart.",
+  "quote": "are you talking about Ace Data Cloud or a different Ace?",
+  "at": "92:56"
+ },
+ "ACE|mcg|G3CGZ5z12ZY|5700": {
+  "keep": true,
+  "why": "Host reads a post about wallets buying Ace and recalls being bullish on it.",
+  "quote": "saw some pings on Ace, some good wallets buying.",
+  "at": "95:00"
+ },
+ "ACE|mcg|t6tFyYqc4hc|5485": {
+  "keep": true,
+  "why": "Host shows the ACE chart, up from 800K to almost 8 mil after his call.",
+  "quote": "Ace is uh Ace is going is going crazy",
+  "at": "91:25"
+ },
+ "AETHER|mcg|0YjNERA7ayY|4308": {
+  "keep": false,
+  "why": "Aether here is a project launched on Ascend in the Elysium and Hyperliquid ecosystem, a different coin.",
+  "quote": "",
+  "at": ""
+ },
+ "AETHER|mcg|51Gq2ynLdOg|1073": {
+  "keep": false,
+  "why": "Aether here is a project launched through Ascend on Elysium, not the 2024 Solana token.",
+  "quote": "",
+  "at": ""
+ },
  "AI16Z|mcg|L33A0DnDUbE|7535": {
   "keep": true,
   "why": "Names AI16Z next to Virtuals as two projects in the same field. Brief.",
@@ -53,6 +89,60 @@
   "quote": "exposed to ai16z now is the time yeah i have no exposure",
   "at": "0:38"
  },
+ "AICC|threadguy|64dorl6n2V4|2630": {
+  "keep": true,
+  "why": "Host asks an AICC question and the guest answers as a founder of AICC.",
+  "quote": "one AICC question, which is like a lot of 2024 AI stuff just like hasn't really panned out.",
+  "at": "43:52"
+ },
+ "AISLOP|mcg|JlFABCLweBc|7135": {
+  "keep": true,
+  "why": "Host pulls up the AI slop chart on Solana and explains why it is getting attention.",
+  "quote": "So, so let me show you guys this next chart. This AI slop chart.",
+  "at": "118:55"
+ },
+ "ALCH|mcg|ZE1Qpclnq6I|1256": {
+  "keep": true,
+  "why": "Host asks if the team is ALCH Alchemist and they confirm it was their previous project.",
+  "quote": "Is the team ALCH Alchemist?",
+  "at": "21:08"
+ },
+ "ALCH|mcg|vBZ8pcgAzJY|2905": {
+  "keep": true,
+  "why": "Host asks if the team is ALCH Alchemist and they confirm it was their previous project.",
+  "quote": "Is the team ALCH Alchemist",
+  "at": "48:39"
+ },
+ "ALG|mcg|3fiSHRlAjUI|6414": {
+  "keep": true,
+  "why": "Hosts discuss ALG as a past guest, its trading algorithm, treasury and repricing.",
+  "quote": "Yeah, we we've had ALG on the show.",
+  "at": "106:54"
+ },
+ "ALG|mcg|sx4XO5IjYQ0|6829": {
+  "keep": true,
+  "why": "ALG listed among yield projects the hosts want to benchmark live.",
+  "quote": "you have GLMM, you have ALG, whoever else.",
+  "at": "113:49"
+ },
+ "ALG|mcg|wKcbvnpFVrE|985": {
+  "keep": true,
+  "why": "Host asks the founder whether people should buy the ALG token.",
+  "quote": "want people to buy the ALG token and get part of that share",
+  "at": "16:25"
+ },
+ "ALON|mcg|LGLklvVmCTM|11922": {
+  "keep": false,
+  "why": "They mean a separate coin called Alon House and the doxing of Alon's home, not the ALON token.",
+  "quote": "",
+  "at": ""
+ },
+ "ALON|rasmr|6Ody6OtI-ck|1508": {
+  "keep": true,
+  "why": "Streamer walks through his trade in Alon, an old token that once hit about 110 million.",
+  "quote": "if you go all the way back, Aloncoin went all the way to",
+  "at": "25:15"
+ },
  "ALT|mcg|eppSJVpaZog|6139": {
   "keep": false,
   "why": "Altcoins is used as the ordinary word for alts in general, not the ALT token.",
@@ -64,6 +154,36 @@
   "why": "Alt season is the ordinary phrase, not the ALT token.",
   "quote": "",
   "at": ""
+ },
+ "ANI|rasmr|cZ5kEM_TBIs|274": {
+  "keep": true,
+  "why": "Host introduces Ani to the guests as a new coin.",
+  "quote": "Ani. Are you guys familiar with Ani?",
+  "at": "4:37"
+ },
+ "ANI|rasmr|cZ5kEM_TBIs|371": {
+  "keep": true,
+  "why": "Host says Ani has its own meme coin, then reads its 71 million market cap.",
+  "quote": "My point is, Ani actually has its own meme coin.",
+  "at": "6:11"
+ },
+ "ANI|threadguy|7adA9zrl-qc|1566": {
+  "keep": true,
+  "why": "Ani named as a meme coin the guest doubts will reach a billion.",
+  "quote": "I don think Ani like the big titty anime girl is going to a billion",
+  "at": "26:06"
+ },
+ "ANI|threadguy|7adA9zrl-qc|1713": {
+  "keep": true,
+  "why": "Ani discussed as a token to trade, with Gork as its comparable.",
+  "quote": "we have a pretty good comp for Ani, which is Gork, right?",
+  "at": "28:33"
+ },
+ "ANI|threadguy|KptQg3-QPng|336": {
+  "keep": true,
+  "why": "Guest lists new on-chain coins by market cap and says Ani is at 50 mil.",
+  "quote": "Ani is at 50 mil",
+  "at": "5:29"
  },
  "ANSEM|mcg|FNFzeKpPEx0|260": {
   "keep": true,
@@ -137,6 +257,18 @@
   "quote": "the Anthem coin is so fucking perfect",
   "at": "105:52"
  },
+ "APES|mcg|3pnWf5GuTag|2494": {
+  "keep": false,
+  "why": "Apes named with Milady as NFT art ecosystems, not this token.",
+  "quote": "",
+  "at": ""
+ },
+ "APEX|threadguy|f8en2CHQClo|2138": {
+  "keep": false,
+  "why": "Apex is named as a perp DEX next to Aster and Avantis. Different coin from Apex AI.",
+  "quote": "",
+  "at": ""
+ },
  "APE|mcg|GJ6FjrBDviM|506": {
   "keep": true,
   "why": "Tells of getting the Ape token airdrop as a Mutant Ape holder and selling at $24.",
@@ -191,6 +323,126 @@
   "quote": "with ETH or APE on OpenSea.",
   "at": "20:37"
  },
+ "API|rasmr|x-2109683904819150927|2358": {
+  "keep": true,
+  "why": "Chat asks him to check API and for his thoughts, three days after it first traded.",
+  "quote": "what are your thoughts on API",
+  "at": "39:18"
+ },
+ "ARIA|mcg|gQU9V7n-cRM|11110": {
+  "keep": false,
+  "why": "This Aria is a 2026 AI model platform. Cannot tie it to the January 2025 Aria show token.",
+  "quote": "",
+  "at": ""
+ },
+ "ARIES|mcg|56LF5PHOXms|8308": {
+  "keep": false,
+  "why": "Speaker places Aries on Tron, so it is a different coin.",
+  "quote": "",
+  "at": ""
+ },
+ "ARMY|mcg|F3chwn4aU3U|8477": {
+  "keep": false,
+  "why": "Army here is a coin on Ansem's launchpad the day it opened. Cannot tie it to a 2025 token.",
+  "quote": "",
+  "at": ""
+ },
+ "ARMY|mcg|F3chwn4aU3U|8892": {
+  "keep": false,
+  "why": "Same Army coin from Ansem's new launchpad. Cannot confirm it is the token first traded in 2025.",
+  "quote": "",
+  "at": ""
+ },
+ "ARROW|threadguy|QxxEyW06XRU|7619": {
+  "keep": false,
+  "why": "Caption sound-alike for Aerodrome, the Base exchange compared with Uniswap; not this Solana token.",
+  "quote": "",
+  "at": ""
+ },
+ "ASCEND|mcg|B2cg6LWD60g|5167": {
+  "keep": false,
+  "why": "Ascend here is a place to stake HYPE in the Hyperliquid ecosystem. Different project on another chain.",
+  "quote": "",
+  "at": ""
+ },
+ "ASCEND|mcg|XB71vFeU2zA|11821": {
+  "keep": false,
+  "why": "This is Ascend Launch, a builder platform with HyperCore listings, said to be not buyable. Not the Solana penguin coin.",
+  "quote": "",
+  "at": ""
+ },
+ "ASCEND|mcg|_mLaSJLAPJs|4257": {
+  "keep": false,
+  "why": "Ascend here is a launch event on Elysium that the guest says will have no token. Different project.",
+  "quote": "",
+  "at": ""
+ },
+ "ASCEND|rasmr|z59C69VytXs|254": {
+  "keep": false,
+  "why": "An ascend token said to have just launched and graduated in November 2026. This token first traded in June.",
+  "quote": "",
+  "at": ""
+ },
+ "ATLAS|mcg|-iilkByxBa8|344": {
+  "keep": true,
+  "why": "Guest says the big Star Atlas token launches brought them to Solana.",
+  "quote": "kind of discovered Radium and the big Star Atlas",
+  "at": "5:44"
+ },
+ "ATLAS|mcg|LtFa7DOoCzs|4415": {
+  "keep": false,
+  "why": "They mean Atlas Forge, a 2026 AI agent art project, not Star Atlas. Different coin.",
+  "quote": "",
+  "at": ""
+ },
+ "ATLAS|mcg|RxsRk5I8fIk|369": {
+  "keep": false,
+  "why": "Star Atlas is named only in a guest's background. An employer, not the token.",
+  "quote": "",
+  "at": ""
+ },
+ "AURA|rasmr|LxJYnfe139A|4117": {
+  "keep": false,
+  "why": "Here aura is slang for a great trade. The trade itself was kimchi.",
+  "quote": "",
+  "at": ""
+ },
+ "AURORA|mcg|vBZ8pcgAzJY|4129": {
+  "keep": false,
+  "why": "Aurora here is the Near ecosystem project doing intents, on another chain. Different coin.",
+  "quote": "",
+  "at": ""
+ },
+ "AUTISM|mcg|ZSBmoD9oLw8|9604": {
+  "keep": false,
+  "why": "A new coin paired with TSM stock in the long ecosystem. Not the 2024 Solana autism coin.",
+  "quote": "",
+  "at": ""
+ },
+ "AVO|mcg|Kn2OtJcP980|388": {
+  "keep": true,
+  "why": "Interview with the Avo founder about the platform. AO is how the captions heard Avo.",
+  "quote": "Uh, and now AO, you're working on",
+  "at": "6:28"
+ },
+ "AVO|mcg|Kn2OtJcP980|869": {
+  "keep": true,
+  "why": "Founder covers Avonomics and AVO staking paid from platform revenue.",
+  "quote": "in regards of the AVO staking",
+  "at": "14:59"
+ },
+ "AVO|mcg|ptIXzqyZ4ys|4596": {
+  "keep": true,
+  "why": "Promo video played on stream names the AVO token outright.",
+  "quote": "At the heart of it all, the AVO token.",
+  "at": "76:36"
+ },
+ "BELIEF|podcast|x-2080390322110992735|11547": {
+  "keep": false,
+  "why": "Different coin. Speaker means the Believe launchpad and its launch coin from 2025.",
+  "quote": "",
+  "at": ""
+ },
  "BILLY|mcg|miBVXTzh_Tk|1804": {
   "keep": true,
   "why": "Guest names Billy the memecoin and says he was a big holder.",
@@ -232,6 +484,24 @@
   "why": "billy is named with michi as a coin whose first day is on Pump.",
   "quote": "billy you can like it's there it's there forever",
   "at": "42:42"
+ },
+ "BLOB|mcg|B2cg6LWD60g|8003": {
+  "keep": false,
+  "why": "Speakers place this Blob on Agora and the Elysium chain, not Solana. Different coin.",
+  "quote": "",
+  "at": ""
+ },
+ "BLOB|mcg|B2cg6LWD60g|8124": {
+  "keep": false,
+  "why": "Speakers place this Blob on the Elysium chain as its mascot coin, not Solana. Different coin.",
+  "quote": "",
+  "at": ""
+ },
+ "BLOB|mcg|B2cg6LWD60g|8602": {
+  "keep": false,
+  "why": "Speakers place this Blob on the Elysium chain, not Solana. Different coin.",
+  "quote": "",
+  "at": ""
  },
  "BONK|mcg|PhcQTJyWlgs|726": {
   "keep": false,
@@ -304,6 +574,72 @@
   "why": "Ansem lists bonk and wif as coins he hit.",
   "quote": "hit bonk i hit whiff i hit some other shit",
   "at": "53:48"
+ },
+ "BOOMER|mcg|iE95_Wr3ThQ|10608": {
+  "keep": false,
+  "why": "Boomer is a chat request he fades with no detail. Cannot tell it is the 2024 Solana coin.",
+  "quote": "",
+  "at": ""
+ },
+ "BOOP|threadguy|KptQg3-QPng|1589": {
+  "keep": true,
+  "why": "Guest calls Boop the biggest InfoFi drop outside Kaito, meaning the token airdrop.",
+  "quote": "Boop,",
+  "at": "26:29"
+ },
+ "BOOP|threadguy|dwq1jKicxF4|274": {
+  "keep": true,
+  "why": "Host asks about the guest's boop trade, guest explains buying the coin on Orca.",
+  "quote": "the trades he listed was your boop trade",
+  "at": "4:34"
+ },
+ "BOOP|threadguy|huzBfbiU2Q4|1099": {
+  "keep": true,
+  "why": "Speaker cites the boop launch itself as the moment tokens got normalised. Project launch is the subject.",
+  "quote": "with the boop launch like",
+  "at": "18:19"
+ },
+ "BP|rasmr|OgzcbjPbdPI|6854": {
+  "keep": true,
+  "why": "Streamer pulls up the backpack usdt chart and checks a trader's BP position.",
+  "quote": "look at the chart backpack usdt oh my god backpack",
+  "at": "114:14"
+ },
+ "BRIM|mcg|ZSBmoD9oLw8|4899": {
+  "keep": false,
+  "why": "BRIM here is an unlaunched protocol from the RIPE ecosystem, still on whitelist. This token has traded since June.",
+  "quote": "",
+  "at": ""
+ },
+ "CALVIN|mcg|7B0ftlG8lzg|1913": {
+  "keep": true,
+  "why": "Calvin team is interviewed about the project, its old contract and the Calvin bot.",
+  "quote": "eventually became the Calvin bot which is the core product behind the ecosystem",
+  "at": "31:53"
+ },
+ "CALVIN|mcg|WVBUkLVN5Fc|7297": {
+  "keep": true,
+  "why": "Hosts open the Calvin chart after a viewer call out and look into the coin.",
+  "quote": "I don't know if you can throw Calvin open real quick. Yeah, I got Calvin up here.",
+  "at": "121:37"
+ },
+ "CALVIN|mcg|jtURAlI8-UE|76": {
+  "keep": true,
+  "why": "Calvin team is interviewed about the project, its old contract and the Calvin bot.",
+  "quote": "So that eventually became the Calvin bot which is the core product behind the ecosystem",
+  "at": "1:16"
+ },
+ "CAPRI|rasmr|x-2093124018115109174|10138": {
+  "keep": true,
+  "why": "Speakers discuss wallets holding Capri supply, right after pointing at Monkey.",
+  "quote": "he's holding 5% of Capri",
+  "at": "168:58"
+ },
+ "CAPY|rasmr|z59C69VytXs|304": {
+  "keep": true,
+  "why": "Host shows Capycoin trending, a Doge competitor that dropped that day.",
+  "quote": "Capycoin is almost like this competitor to Doge that dropped",
+  "at": "5:04"
  },
  "CARDS|mcg|tmItc3PRPR4|9126": {
   "keep": true,
@@ -395,6 +731,24 @@
   "quote": "",
   "at": ""
  },
+ "CATGPT|rasmr|fXJ5B1enkXI|4403": {
+  "keep": false,
+  "why": "A chat request read aloud with no answer. Nothing says which coin.",
+  "quote": "",
+  "at": ""
+ },
+ "CATS|rasmr|is8tcUcnNO0|7187": {
+  "keep": false,
+  "why": "Cats named as a coin he held, but this show earlier put its Cats on BNB. Cannot tie to Solana.",
+  "quote": "",
+  "at": ""
+ },
+ "CATS|rasmr|x-2092391504761311447|3641": {
+  "keep": false,
+  "why": "Speakers place this cats coin on BNB, heard as bmb. Different chain from the Solana token.",
+  "quote": "",
+  "at": ""
+ },
  "CCM|mcg|Y-N0ElH4EpY|2724": {
   "keep": false,
   "why": "CCM used for the creator capital markets category. The coin that pumped is named as bag work.",
@@ -412,6 +766,90 @@
   "why": "CCM means the September creator coin meta, with Bagwork as its example, not this token.",
   "quote": "",
   "at": ""
+ },
+ "CC|rasmr|EauO857WMjg|5060": {
+  "keep": true,
+  "why": "Streamer checks CC, creator capital, and talks about claiming CC coins and buying the coin.",
+  "quote": "if i claim my cc coins they're giving me a whole three dollars fifty cents",
+  "at": "84:27"
+ },
+ "CC|threadguy|3VUoLudQz5M|5747": {
+  "keep": true,
+  "why": "Same interview replayed. Guest says he sized into a coin called CC, creative capital.",
+  "quote": "i just tized into another coin uh cc i don't know if you heard of it like creative capital",
+  "at": "95:47"
+ },
+ "CC|threadguy|3VUoLudQz5M|7642": {
+  "keep": false,
+  "why": "Talk is about El Nino, cocoa and coffee prices. No CC or Creator Capital is named.",
+  "quote": "",
+  "at": ""
+ },
+ "CC|threadguy|Z_KUYU2haWM|744": {
+  "keep": true,
+  "why": "Guest says he just sized into a coin called CC, creative capital. Sound-alike for Creator Capital.",
+  "quote": "coin uh cc i don't know if you heard of it like creative capital",
+  "at": "12:24"
+ },
+ "CHIBI|mcg|iALVMVW4dok|5162": {
+  "keep": true,
+  "why": "Guest points at the token Chibi as the top fee earner on Meteora that day.",
+  "quote": "this token right here, Chibi, is generating the most fees.",
+  "at": "86:02"
+ },
+ "CHIBI|mcg|iALVMVW4dok|5512": {
+  "keep": true,
+  "why": "Host picks chibi, has charted it, and sets a liquidity position on its chart.",
+  "quote": "we identify chibi as a good one. I charted it up on the side a bit here.",
+  "at": "91:52"
+ },
+ "CHOO|mcg|3EoyxkUDpdY|9722": {
+  "keep": true,
+  "why": "Host looks up the dog and peptide coin, says it candled to 4 mil, ticker heard as chew.",
+  "quote": "uh chew right here this is what what it is",
+  "at": "162:08"
+ },
+ "CLUDE|mcg|7N5rXf50YYM|10827": {
+  "keep": true,
+  "why": "Hosts are asked for thoughts on Clude and describe the project and its backers.",
+  "quote": "any thoughts of uh on Clude Chill?",
+  "at": "180:27"
+ },
+ "CLUDE|mcg|avqW2h6oO7U|5549": {
+  "keep": true,
+  "why": "Host asks to look at Clude, spells it, and they open its chart.",
+  "quote": "Can we can we give uh Clude a look? C L",
+  "at": "92:29"
+ },
+ "CLUDE|mcg|avqW2h6oO7U|5647": {
+  "keep": true,
+  "why": "Host reads a post from the Clude founder about the Clude project and its benchmarks.",
+  "quote": "founder of uh clude hey Brian would love to work with you",
+  "at": "94:07"
+ },
+ "CMNS|mcg|oI9Hv_D6UFk|4444": {
+  "keep": true,
+  "why": "Host looks up CMNS, the Commons Virtuals launch on Solana, at 1.5 mil.",
+  "quote": "Virtuals launch, by the way. CMNS, let's just",
+  "at": "74:04"
+ },
+ "CODEC|mcg|LtFa7DOoCzs|9900": {
+  "keep": true,
+  "why": "Host pitches codec as an undervalued project and one of his long term bags.",
+  "quote": "codec uh one that I posted about",
+  "at": "165:00"
+ },
+ "CODEC|mcg|WVBUkLVN5Fc|8751": {
+  "keep": true,
+  "why": "Host names codec as a solid utility pick sitting at a deep value level.",
+  "quote": "on on Repo or on codec. Those are the two for me that like are are solid",
+  "at": "145:21"
+ },
+ "CODEC|mcg|erGo382yexI|1131": {
+  "keep": true,
+  "why": "Founder interview about Codec's robotics infrastructure, named on the marked line.",
+  "quote": "the infrastructure that we're trying to build with CODC",
+  "at": "18:51"
  },
  "COLLAT|mcg|BaruYl_Ksk0|1966": {
   "keep": true,
@@ -436,6 +874,36 @@
   "why": "Collat named as an RWA coin that was popping, and they held bags.",
   "quote": "Collat was popping off.",
   "at": "35:31"
+ },
+ "CONDOR|rasmr|PDpXCCVXgls|5426": {
+  "keep": false,
+  "why": "A tweet read aloud about team tokens. Nothing ties it to this coin but the name.",
+  "quote": "",
+  "at": ""
+ },
+ "COPPER|rasmr|unmREbbBYME|6400": {
+  "keep": true,
+  "why": "Host reads the coin's full name and says he is not in it.",
+  "quote": "Am I in Copper Inu? No",
+  "at": "106:52"
+ },
+ "CRAWL|mcg|__DYw4iUAQ0|10053": {
+  "keep": true,
+  "why": "Host says Crawl is breaking out, reads the chart and what the crawler project does.",
+  "quote": "crawl looking good um breaking out",
+  "at": "167:33"
+ },
+ "CRAWL|mcg|iE95_Wr3ThQ|9421": {
+  "keep": true,
+  "why": "Host looks up Crawl Net by name as a coin on the chart.",
+  "quote": "crawl net is this",
+  "at": "157:01"
+ },
+ "CRAWL|rasmr|5Gy6tfZTxjk|4771": {
+  "keep": true,
+  "why": "Streamer cites Crawl at 1.9 million and says he faded it at 300k.",
+  "quote": "crawl 1.9 million i faded crawl at like 300 kmc",
+  "at": "79:31"
  },
  "CRED|mcg|O4A8vFhlU2Q|7169": {
   "keep": true,
@@ -473,6 +941,102 @@
   "quote": "U.S. and China. He's talking about cred. He's talking about cred.",
   "at": "73:43"
  },
+ "DACITY|rasmr|prpEhMWtUn4|117": {
+  "keep": true,
+  "why": "Host says a sub got shilled Dacity, then looks at it and the position he sold.",
+  "quote": "My sub K-Y-S-T got shilled Dacity earlier.",
+  "at": "1:57"
+ },
+ "DACITY|rasmr|prpEhMWtUn4|1416": {
+  "keep": true,
+  "why": "Host reads a comment on Dacity's market cap and regrets selling his position.",
+  "quote": "I don't know why anyone thinks Dacity would be less than 50 mil MC.",
+  "at": "23:36"
+ },
+ "DACITY|rasmr|prpEhMWtUn4|1816": {
+  "keep": true,
+  "why": "Chat line about people passing on Dacity, read out as a coin to buy.",
+  "quote": "hurts to see people pass on dacity",
+  "at": "30:16"
+ },
+ "DACITY|threadguy|JSKPV5Qp4ZA|1551": {
+  "keep": true,
+  "why": "Speaker says Dacity is one of two coins he holds, the leading GTA 6 coin.",
+  "quote": "And then my other one is Dacity.",
+  "at": "25:51"
+ },
+ "DADDY|rasmr|LyFdbgAbccY|4162": {
+  "keep": true,
+  "why": "Guest is asked about the daddy coin and says he is buying it near the lows.",
+  "quote": "the one thing everyone wants to know is about daddy the daddy coin",
+  "at": "69:19"
+ },
+ "DADDY|rasmr|LyFdbgAbccY|962": {
+  "keep": true,
+  "why": "Chat asks about Daddy Tate the coin, host asks why it is going up and who runs it.",
+  "quote": "Thoughts on Daddy Tate",
+  "at": "16:02"
+ },
+ "DADDY|threadguy|db5A6C6CxZw|11056": {
+  "keep": true,
+  "why": "Tate names daddy coin and says it is not his coin, he jumped on it.",
+  "quote": "one of the guys i'm working with on daddy coin because daddy's not my coin",
+  "at": "184:16"
+ },
+ "DADDY|threadguy|db5A6C6CxZw|4353": {
+  "keep": true,
+  "why": "Tate says daddy is up 73 percent and talks about pumping his coins.",
+  "quote": "daddy's up 73 percent in the last three days",
+  "at": "72:33"
+ },
+ "DAEMON|mcg|6s2rJfz01jQ|12387": {
+  "keep": false,
+  "why": "Host pulled up a 34K coin, then was told it was the wrong one. Cannot tell which Daemon.",
+  "quote": "",
+  "at": ""
+ },
+ "DATA|mcg|bWdkiIDu_Jg|7618": {
+  "keep": false,
+  "why": "Data here is Story Protocol renamed, investing 3 million at a 300 million valuation. Not the small DATA HEDGE token.",
+  "quote": "",
+  "at": ""
+ },
+ "DERP|mcg|dIsFawgT6DQ|3957": {
+  "keep": false,
+  "why": "This Derp is a new mining and randomness project on Robinhood Chain. Different coin from the 2024 Solana DERP.",
+  "quote": "",
+  "at": ""
+ },
+ "DERP|mcg|dIsFawgT6DQ|4330": {
+  "keep": false,
+  "why": "This Derp is a browser mined token bought with ETH, not on Solana. Different coin with the same name.",
+  "quote": "",
+  "at": ""
+ },
+ "DERP|mcg|dIsFawgT6DQ|4668": {
+  "keep": false,
+  "why": "This Derp is backed by ETH in a merchant contract, not on Solana. Different coin with the same name.",
+  "quote": "",
+  "at": ""
+ },
+ "DEXTER|mcg|Lx_wuP1Zmzs|9004": {
+  "keep": true,
+  "why": "Hosts pull up the Dexter AI chart as an x402 token.",
+  "quote": "Okay, Dexter AI.",
+  "at": "150:11"
+ },
+ "DEXTER|mcg|Lx_wuP1Zmzs|9217": {
+  "keep": true,
+  "why": "Host recaps the token just covered as Dexter AI and wants the team on.",
+  "quote": "was Dex Dexter AI and Zoth is one who we're trying to",
+  "at": "153:37"
+ },
+ "DEXTER|mcg|TtKGrNY8Oa8|6909": {
+  "keep": true,
+  "why": "Host pulls up Dexter, says it pumped from 2 million to 3.6 million.",
+  "quote": "Let's do Dexter here.",
+  "at": "115:09"
+ },
  "DGEN|mcg|3fiSHRlAjUI|4573": {
   "keep": false,
   "why": "Dgens and DGEN capital mean degen traders, an ordinary word, not this coin.",
@@ -509,6 +1073,72 @@
   "quote": "",
   "at": ""
  },
+ "DKNG|mcg|1UFlORh3zt0|8321": {
+  "keep": false,
+  "why": "DraftKings is named as the stock a meme coin is paired with. The company, not this token.",
+  "quote": "",
+  "at": ""
+ },
+ "DKNG|mcg|RLS5bDw7pYg|10906": {
+  "keep": false,
+  "why": "DraftKings is named as the stock a meme coin is paired with. The company, not this token.",
+  "quote": "",
+  "at": ""
+ },
+ "DKNG|mcg|RLS5bDw7pYg|11402": {
+  "keep": false,
+  "why": "DraftKings is named as the stock a meme coin is paired with. The company, not this token.",
+  "quote": "",
+  "at": ""
+ },
+ "DNA|mcg|RufYrYmMVwU|4074": {
+  "keep": false,
+  "why": "Listed as a 2026 launch on a launchpad that earns ETH fees; not the 2024 Solana DNA.",
+  "quote": "",
+  "at": ""
+ },
+ "DOOM|mcg|WBB3vdHLF2Q|7481": {
+  "keep": false,
+  "why": "Same segment shows this Doom went zero to 8 mil in a day; not a token from May 2025.",
+  "quote": "",
+  "at": ""
+ },
+ "DOOM|mcg|WBB3vdHLF2Q|7894": {
+  "keep": false,
+  "why": "Doomcoin here launched within a day in August 2026; a new coin, not one first traded May 2025.",
+  "quote": "",
+  "at": ""
+ },
+ "DOOM|mcg|WBB3vdHLF2Q|8382": {
+  "keep": false,
+  "why": "A new play to earn coin for the Doom video game; does not fit a May 2025 token.",
+  "quote": "",
+  "at": ""
+ },
+ "DOOM|rasmr|x-2092391504761311447|3698": {
+  "keep": false,
+  "why": "Trade described as a fresh new pairs launch in 2026; cannot tie it to a May 2025 token.",
+  "quote": "",
+  "at": ""
+ },
+ "DREGG|mcg|Ck1DT4ivFl8|6792": {
+  "keep": true,
+  "why": "Host introduces Dragon's Egg and brings its founder on to discuss the project.",
+  "quote": "I can't remember. Dragon's Egg.",
+  "at": "113:12"
+ },
+ "DREGG|mcg|Ck1DT4ivFl8|7720": {
+  "keep": true,
+  "why": "Founder tells how the token for his project drag took off to 1.5 million.",
+  "quote": "you should see my other project I've been working on drag.",
+  "at": "128:40"
+ },
+ "DREGG|mcg|gQU9V7n-cRM|3614": {
+  "keep": true,
+  "why": "Host announces drag and its founder Ember coming on, mentions its tokenomics.",
+  "quote": "Um, but we got drag coming on, man.",
+  "at": "60:14"
+ },
  "DRIFT|mcg|S8ukE_mlxZY|7102": {
   "keep": true,
   "why": "Breaking news that Drift was exploited, then they look at the drift chart.",
@@ -540,10 +1170,10 @@
   "at": "72:14"
  },
  "DRIFT|threadguy|7QdHQcsgzCc|383": {
-  "keep": true,
-  "why": "Drift is named as a Solana perps project Phantom passed over.",
-  "quote": "rather than like a Solana provider like Jupyter or Drift",
-  "at": "6:23"
+  "keep": false,
+  "why": "Drift is named only as a provider Phantom could have picked. A venue, not the token.",
+  "quote": "",
+  "at": ""
  },
  "DRIFT|threadguy|i1EN4GMnRz8|1198": {
   "keep": true,
@@ -593,6 +1223,186 @@
   "quote": "the strategy of what dupe is has evolved since you guys launched a coin",
   "at": "3:27"
  },
+ "EITHER|mcg|0cdFekQht5w|9271": {
+  "keep": true,
+  "why": "Host discusses Either as an app building platform, its 12 million value and its chart.",
+  "quote": "either is a platform to build stuff on.",
+  "at": "154:38"
+ },
+ "EITHER|mcg|GbX3shqR_M4|11631": {
+  "keep": true,
+  "why": "Host says Either went from 7.5 million to 32 million and Eitherway is coming on.",
+  "quote": "either has been absolutely ripping.",
+  "at": "193:44"
+ },
+ "EITHER|mcg|QEVkXGpsdRo|12226": {
+  "keep": true,
+  "why": "Hosts show the Either chart and describe Eitherway AI and its hackathon.",
+  "quote": "this is the uh this is the either chart.",
+  "at": "203:46"
+ },
+ "FAFO|rasmr|PmlWlv0FRZA|7525": {
+  "keep": false,
+  "why": "A chat line about a wallet's entry, 19 months after first trade. Nothing ties it to this coin.",
+  "quote": "",
+  "at": ""
+ },
+ "FIONA|mcg|c-dQtmlJZxw|6102": {
+  "keep": true,
+  "why": "Host sees Fiona in a trader's holdings and says he thought it would run.",
+  "quote": "Fiona I saw this last night",
+  "at": "101:42"
+ },
+ "FIONA|rasmr|M2Rt0FXxNvc|2856": {
+  "keep": true,
+  "why": "Speakers discuss buying the fiona coin at 10k and holding to 3 mil.",
+  "quote": "like that fiona fiona coin for example",
+  "at": "47:36"
+ },
+ "FLOAT|rasmr|06FEUKagHtg|64": {
+  "keep": true,
+  "why": "Host asks if people are really buying float and reads it at 2 mil.",
+  "quote": "are people buying float actually or is this a psyop",
+  "at": "1:12"
+ },
+ "FLOAT|rasmr|cSMnU5jDFDA|3059": {
+  "keep": true,
+  "why": "Chat reports a trader took 35k of float, a coin said to win its PVP.",
+  "quote": "TJR about 35k of float",
+  "at": "50:59"
+ },
+ "FLOAT|rasmr|cSMnU5jDFDA|3134": {
+  "keep": true,
+  "why": "Host asks chat if they like float and calls it crazy while reading buys.",
+  "quote": "wow float is crazy bro",
+  "at": "52:11"
+ },
+ "FLORK|rasmr|J2AxwZvnRhg|8469": {
+  "keep": false,
+  "why": "Only a chat question read aloud, same week as the BSC Flork; cannot tell it is this token.",
+  "quote": "",
+  "at": ""
+ },
+ "FLORK|rasmr|eNYgyvAXIeE|2468": {
+  "keep": false,
+  "why": "The Flork that Binance kept tweeting; next day's stream ties it to BSC, not Solana.",
+  "quote": "",
+  "at": ""
+ },
+ "FLORK|rasmr|x-2095286853867852256|405": {
+  "keep": false,
+  "why": "Guest ties his Flork buy to Binance posts and a BSC runner thesis; a BNB chain coin.",
+  "quote": "",
+  "at": ""
+ },
+ "FLOWER|threadguy|4myAKRLTZXU|1844": {
+  "keep": true,
+  "why": "Host names Flower among new AI coins and both say they own some.",
+  "quote": "There's like Mimetic, Flower.",
+  "at": "30:44"
+ },
+ "FRAG|mcg|CLdi8F5YXUY|10165": {
+  "keep": true,
+  "why": "Hosts name Frag as an FPS game token that has been popping off, chart at highs.",
+  "quote": "Frag, another one we talked about.",
+  "at": "169:25"
+ },
+ "FRAG|mcg|oqhVVvYHbpM|10384": {
+  "keep": true,
+  "why": "Host names Frag among GameFi tokens covered the day before.",
+  "quote": "We covered Frag, Hermes World, Claude, uh, Claude World or",
+  "at": "173:04"
+ },
+ "FRAG|mcg|q1uWRv-0Bio|10484": {
+  "keep": true,
+  "why": "Hosts pull up Frag, a CSGO style game, and discuss its token.",
+  "quote": "Frag here. Let me let me pull up Frag for y'all.",
+  "at": "174:44"
+ },
+ "FWOG|rasmr|prpEhMWtUn4|6362": {
+  "keep": true,
+  "why": "FWOG read out in a list of 2024 meme coins and their peak values.",
+  "quote": "FWOG",
+  "at": "106:02"
+ },
+ "FWOG|threadguy|-A0rmPYG0s0|2761": {
+  "keep": true,
+  "why": "They pull up the FWOG chart on Dex Screener and read its market cap.",
+  "quote": "this is what the FWOG chart looks like.",
+  "at": "46:24"
+ },
+ "FWOG|threadguy|DItmwHSVUjQ|3002": {
+  "keep": true,
+  "why": "FWOG named as a frog meme coin next to Pepe in a list of coins.",
+  "quote": "There's FWOG.",
+  "at": "50:03"
+ },
+ "FWOG|threadguy|DItmwHSVUjQ|3600": {
+  "keep": true,
+  "why": "Guest lists FWOG among the meme coins his prop firm just listed for trading.",
+  "quote": "today and FWOG, we've got",
+  "at": "60:00"
+ },
+ "FXN|mcg|miXTiMNMDCc|8340": {
+  "keep": true,
+  "why": "Host names FXN as the last AI swarm project he saw, from the previous cycle. Brief mention.",
+  "quote": "I haven't seen AI swarm technology since maybe FXN from last",
+  "at": "139:00"
+ },
+ "GAK|rasmr|QvfhujsOFBw|1377": {
+  "keep": false,
+  "why": "GAK is a trader named in chat as top trader on another coin, not the Gakster coin.",
+  "quote": "",
+  "at": ""
+ },
+ "GAS|mcg|6bhAnPwrUEA|510": {
+  "keep": true,
+  "why": "Guest and host discuss the gas token on screen, its candle down and a rug.",
+  "quote": "the gas token example is great because",
+  "at": "8:30"
+ },
+ "GAS|mcg|FacuxgHTH1M|10122": {
+  "keep": true,
+  "why": "Host checks the Gas token chart and market cap from a Bags power ranking.",
+  "quote": "it's over for Gas token. It's at 758K market cap when he posted this",
+  "at": "169:07"
+ },
+ "GAS|mcg|cps1bWx9SrY|4263": {
+  "keep": true,
+  "why": "Host pulls up the gas chart as a Bags creator token where holders got crushed.",
+  "quote": "Here's gas, right?",
+  "at": "71:03"
+ },
+ "GBOY|mcg|LtFa7DOoCzs|2995": {
+  "keep": true,
+  "why": "Hosts discuss G Boy as the token the dev launched and its poor price action.",
+  "quote": "G Boy is also like price action is horrendous.",
+  "at": "50:13"
+ },
+ "GBOY|mcg|wIXObCJ-INA|1687": {
+  "keep": true,
+  "why": "Founder describes the airdrop of the G Boy token.",
+  "quote": "we had an airdrop of of the G Boy token.",
+  "at": "28:07"
+ },
+ "GERALD|mcg|iALVMVW4dok|2273": {
+  "keep": true,
+  "why": "Trader walks through his Meteora pool on the Gerald token and the fees it paid.",
+  "quote": "So, I would get fees in Gerald on this first move.",
+  "at": "37:53"
+ },
+ "GERALD|mcg|iALVMVW4dok|2449": {
+  "keep": true,
+  "why": "Host uses Gerald as the token he might hold to 1.4 million or new highs.",
+  "quote": "here is let's say I really like Gerald and I DCA down",
+  "at": "40:49"
+ },
+ "GERALD|mcg|iALVMVW4dok|3973": {
+  "keep": true,
+  "why": "Speaker reviews the Gerald chart, calls it a viral TikTok meme he will LP on stream.",
+  "quote": "uh this Gerald, like they're all I don't know if this is a Tik Tok meme, but",
+  "at": "66:13"
+ },
  "GIGA|mcg|Hv02cXwAgFU|610": {
   "keep": true,
   "why": "Giga named with Trump token and Pepe as tokens a game could reward.",
@@ -640,6 +1450,18 @@
   "why": "ThreadGuy says his friend bought Giga on Moonshot.",
   "quote": "dude, I just bought Giga.",
   "at": "73:26"
+ },
+ "GMT|mcg|sQxgTxk1fbg|13012": {
+  "keep": false,
+  "why": "Caption garble on a conference stage; no token is meant.",
+  "quote": "",
+  "at": ""
+ },
+ "GOATSE|mcg|3uGW4hozEqE|264": {
+  "keep": false,
+  "why": "The goatsy token tied to Truth Terminal is the original GOAT coin, not this separate GOATSE ticker.",
+  "quote": "",
+  "at": ""
  },
  "GOAT|mcg|O6XwfJE42O0|13307": {
   "keep": true,
@@ -707,6 +1529,36 @@
   "quote": "Goat launches.",
   "at": "2:33"
  },
+ "GOBLIN|mcg|IL0OeBGGeaY|11350": {
+  "keep": true,
+  "why": "Host says he likes Goblin as a bid, calls it a meme coin and gives the thesis.",
+  "quote": "I really like Goblin. Yes, it's a meme coin technically,",
+  "at": "189:17"
+ },
+ "GOBLIN|mcg|XB_GXhP6rcc|11133": {
+  "keep": true,
+  "why": "Host pulls up the Goblin chart and reads a thesis on it as an AI meme coin.",
+  "quote": "Oh, yeah. Goblin.",
+  "at": "185:33"
+ },
+ "GOBLIN|mcg|dfCW-ey0eAo|8371": {
+  "keep": true,
+  "why": "Host calls Goblin a memecoin tied to the OpenAI and Sam Altman story.",
+  "quote": "Uh, and then this one here, memecoin, but Goblin.",
+  "at": "139:31"
+ },
+ "GOBLIN|rasmr|9t6tWU6dIkc|4343": {
+  "keep": true,
+  "why": "Host lists goblin among coins he held and got rinsed on.",
+  "quote": "goblin got absolutely fucking destroyed on",
+  "at": "72:23"
+ },
+ "GOBLIN|rasmr|lD2HROmj_I4|3978": {
+  "keep": true,
+  "why": "Host says he is down bad on goblin and may buy more, a position in the coin.",
+  "quote": "fuck I'm down bad on goblin dude what the hell",
+  "at": "66:18"
+ },
  "GRASS|mcg|97ZNTDM8pRo|2046": {
   "keep": true,
   "why": "Host names grass with hype as coins he expects could run.",
@@ -760,6 +1612,54 @@
   "why": "Ansem says he likes Grass (captioned Grash) and explains what the project does.",
   "quote": "I like Grash a lot.",
   "at": "23:28"
+ },
+ "GST|mcg|-NFoneGDrT0|2665": {
+  "keep": false,
+  "why": "Captions heard GSD, the guest's coin on Bags, as GST. Not STEPN's GST.",
+  "quote": "",
+  "at": ""
+ },
+ "GST|mcg|O6XwfJE42O0|13839": {
+  "keep": false,
+  "why": "This is GSD on Bags at 9 million market cap, misheard as GST. Different coin.",
+  "quote": "",
+  "at": ""
+ },
+ "GST|mcg|QTHB0CXys_o|2423": {
+  "keep": false,
+  "why": "GSD again, the Claude coding loop coin, misheard as GST. Not STEPN's token.",
+  "quote": "",
+  "at": ""
+ },
+ "HANTA|rasmr|x-2092391504761311447|3139": {
+  "keep": true,
+  "why": "Guest calls Hanta his biggest fumble, sold before the Elon tweet.",
+  "quote": "What about Hanta?",
+  "at": "52:19"
+ },
+ "HIGGS|rasmr|is8tcUcnNO0|1042": {
+  "keep": true,
+  "why": "Chat asks about Higgs coin and the host says he holds it.",
+  "quote": "What do you think about Higgs coin?",
+  "at": "17:22"
+ },
+ "HIGGS|rasmr|is8tcUcnNO0|2666": {
+  "keep": true,
+  "why": "Asked about Higgs pad, host says he is in it and it needs a runner.",
+  "quote": "Razor what do you think about Higgs pad",
+  "at": "44:26"
+ },
+ "HIGGS|rasmr|is8tcUcnNO0|7062": {
+  "keep": true,
+  "why": "Host reacts to Higgs at 1.2 mil and says he sold.",
+  "quote": "What about Higgs?",
+  "at": "117:42"
+ },
+ "HIGH|mcg|fHrSMN0VKHw|4447": {
+  "keep": false,
+  "why": "Speaker places High on Elysium, another chain, and adds it to an Elysium watch list.",
+  "quote": "",
+  "at": ""
  },
  "HNT|mcg|58dRFj2SsUc|1735": {
   "keep": true,
@@ -815,6 +1715,84 @@
   "quote": "building Helium,",
   "at": "30:40"
  },
+ "HOLY|rasmr|x-2100021714549678531|2428": {
+  "keep": false,
+  "why": "Holy is an exclamation about another coin hitting 600k, not a token name.",
+  "quote": "",
+  "at": ""
+ },
+ "HOOKED|mcg|Y9xI81lOP7U|11920": {
+  "keep": true,
+  "why": "Host says he wants to cover Hooked and look into it, naming it as a project.",
+  "quote": "I do want to talk about hooked and I want to look into this.",
+  "at": "198:40"
+ },
+ "HOOKED|mcg|Y9xI81lOP7U|8521": {
+  "keep": true,
+  "why": "Host pulls up Hooked on Solana, reads a 7.5 million value and discusses the project.",
+  "quote": "Hooked on Solana. Yeah, I did say I would look at this, right? Hooked. Hooked.",
+  "at": "142:01"
+ },
+ "HOOKED|rasmr|PDpXCCVXgls|3161": {
+  "keep": true,
+  "why": "Streamer reads Hooked's value moving and explains why he holds no position in it.",
+  "quote": "Why are you guys spamming me about hooked, bro?",
+  "at": "52:41"
+ },
+ "HOOKED|rasmr|qTFAswkSwX0|2686": {
+  "keep": true,
+  "why": "Streamer opens Hooked while looking on chain and says someone wrote a thesis on it.",
+  "quote": "Hooked.",
+  "at": "44:46"
+ },
+ "HOOKED|rasmr|x-2109683904819150927|2363": {
+  "keep": true,
+  "why": "Chat line read out treats Hooked as a coin to hold, two weeks after its launch.",
+  "quote": "set and forget hooked",
+  "at": "39:23"
+ },
+ "HOTBOT|rasmr|1PNJje0vdc0|290": {
+  "keep": true,
+  "why": "Streamer shows his Hotbot position, says he is up a lot and sells some live.",
+  "quote": "And when it comes to Hotbot I up Look at this I up I up a lot",
+  "at": "4:50"
+ },
+ "HOTBOT|rasmr|KXm8Eg2n1tM|3293": {
+  "keep": true,
+  "why": "Streamer says he is in Hotbot and has written his reasons, calls it low market cap.",
+  "quote": "i have my comms about hotbot and pause in there",
+  "at": "55:11"
+ },
+ "HOTBOT|rasmr|KXm8Eg2n1tM|575": {
+  "keep": true,
+  "why": "Streamer says he is accumulating Hot Bot as a low cap coin.",
+  "quote": "why are you accumulating hot bot",
+  "at": "9:35"
+ },
+ "IKUN|threadguy|ZPV4fBwcO64|1178": {
+  "keep": true,
+  "why": "Guest names Ikun with Useless as a bonk coin trade he made money on.",
+  "quote": "has been Useless and Ikun.",
+  "at": "19:38"
+ },
+ "INFRA|mcg|56LF5PHOXms|10350": {
+  "keep": true,
+  "why": "Host brings up Infra as a pick to review, later citing its Foundry partnership.",
+  "quote": "I decided to throw infra on there because Oh, yeah. We didn't do infra.",
+  "at": "172:30"
+ },
+ "INFRA|mcg|ci0xzN_3tpQ|5523": {
+  "keep": true,
+  "why": "Host says Infraxa, heard as Infax, is live and its token is pumping, a day after launch.",
+  "quote": "Infax is live and their tokens pumping.",
+  "at": "92:03"
+ },
+ "INFRA|mcg|ci0xzN_3tpQ|5981": {
+  "keep": true,
+  "why": "Hosts say Foundry confirmed a partnership with Infra and that is why the token ripped.",
+  "quote": "confirmed that they are partnered with Infra and so that's why the token ripped",
+  "at": "100:17"
+ },
  "IO|mcg|WVuH7wyZwbY|174": {
   "keep": true,
   "why": "Guest says he bought a sizable position in IO days before the October 10 crash.",
@@ -845,6 +1823,24 @@
   "quote": "",
   "at": ""
  },
+ "ISO|mcg|L33A0DnDUbE|13267": {
+  "keep": true,
+  "why": "Host says ISO is grinding higher, a new DeFi primitive with mainnet just live.",
+  "quote": "ISO is actually uh doing really well, grinding higher.",
+  "at": "221:07"
+ },
+ "ISO|mcg|ZoSF_Z3Bai4|6868": {
+  "keep": true,
+  "why": "Host looks at the ISO chart and names entry levels around 100K to 200K.",
+  "quote": "Man, look at ISO, huh? ISO.",
+  "at": "114:28"
+ },
+ "ISO|mcg|dfCW-ey0eAo|8364": {
+  "keep": true,
+  "why": "Host names ISO as a token on his watch list to keep an eye on.",
+  "quote": "ISO, this one has been well reported on",
+  "at": "139:24"
+ },
  "JTO|mcg|6s2rJfz01jQ|8429": {
   "keep": true,
   "why": "Host asks about JTO and says it has pumped recently.",
@@ -870,10 +1866,10 @@
   "at": "18:18"
  },
  "JTO|podcast|TuJO-b4rD3s|8180": {
-  "keep": true,
-  "why": "Jito is named as a project, one of the breakout apps on Solana.",
-  "quote": "Um Jito, Jupiter. Um there's been a few breakout apps on on Solana",
-  "at": "136:19"
+  "keep": false,
+  "why": "Named in a list of breakout apps, the same line already rejected for Jupiter. The app, not the token.",
+  "quote": "",
+  "at": ""
  },
  "JTO|podcast|x-2067707414028382656|16968": {
   "keep": true,
@@ -971,6 +1967,12 @@
   "quote": "Crypto, Solana, Jupiter, Avalanche.",
   "at": "40:49"
  },
+ "KABOSU|threadguy|WtN45Of-cnw|2440": {
+  "keep": false,
+  "why": "A dog token called kabosu airdropped to another token's holders. No chain given, cannot tie it to this coin.",
+  "quote": "",
+  "at": ""
+ },
  "KABUTO|mcg|KAIfxFeg3FY|7625": {
   "keep": false,
   "why": "This token is unverified, has no liquidity, and its price history has a candle at a $6 trillion value.",
@@ -998,6 +2000,54 @@
  "KABUTO|threadguy|efq61vbmotM|3706": {
   "keep": false,
   "why": "This token is unverified, has no liquidity, and its price history has a candle at a $6 trillion value.",
+  "quote": "",
+  "at": ""
+ },
+ "KARMA|mcg|2klkQwYAg0g|1102": {
+  "keep": true,
+  "why": "Host cites Karma wallet repricing to four or five million after being discovered.",
+  "quote": "look at Karma, right? Karma wallet.",
+  "at": "18:22"
+ },
+ "KARMA|mcg|iPjJs8t8PIU|1876": {
+  "keep": true,
+  "why": "Interview with the Karma founder, hosts ask the vision for Karma and tokenomics.",
+  "quote": "What's the ultimate vision for Karma?",
+  "at": "31:16"
+ },
+ "KARMA|mcg|siZ8uErRtiQ|48": {
+  "keep": true,
+  "why": "Host shows the Karma wallet chart, up 54 percent on the day.",
+  "quote": "Karma wallet look at that. That's um a nice pump on the day up 54%.",
+  "at": "0:48"
+ },
+ "KIN|mcg|B9POoC1hWJo|1941": {
+  "keep": true,
+  "why": "Host names the KIN token made by Kik and describes its emissions overhang and chart.",
+  "quote": "there was a token called KIN. It was one of the first SPL tokens ever",
+  "at": "32:21"
+ },
+ "KIN|mcg|FVSdhpK8Lvs|2506": {
+  "keep": true,
+  "why": "Speaker recalls Kin as the first token on Solana, sued by the SEC, tied to Kik Messenger.",
+  "quote": "if anyone if anyone remembers Kin, they were like the first token on Salana.",
+  "at": "41:46"
+ },
+ "KIN|mcg|Z4pX0bACiNI|490": {
+  "keep": true,
+  "why": "Host says the token was Kin, from the Kik Messenger founder, first token to migrate to Solana.",
+  "quote": "and it was the token was kin",
+  "at": "8:10"
+ },
+ "KIN|threadguy|6WP7HN3NYIg|4217": {
+  "keep": false,
+  "why": "The word said is Kinetic, a different project. Kin itself is never named.",
+  "quote": "",
+  "at": ""
+ },
+ "KIN|threadguy|EOkDv8qm8ik|3365": {
+  "keep": false,
+  "why": "Kinetic plus 13 is a different coin on a price list. Kin is not named.",
   "quote": "",
   "at": ""
  },
@@ -1097,11 +2147,119 @@
   "quote": "And the knots thing has gone really crazy.",
   "at": "10:37"
  },
+ "LAYOFF|mcg|YQWB9LmC_Yc|10694": {
+  "keep": true,
+  "why": "Chat asks about layoff token and the host looks it up and calls it a memecoin.",
+  "quote": "What do you think of layoff token?",
+  "at": "178:06"
+ },
+ "LENS|mcg|TSJslPanmbk|1955": {
+  "keep": true,
+  "why": "Lens founder interviewed about Lens itself, the browser project behind the token.",
+  "quote": "I mean, Lens doesn't use it.",
+  "at": "32:35"
+ },
+ "LENS|mcg|TSJslPanmbk|2174": {
+  "keep": true,
+  "why": "Founder demos Lens and its watch list in an interview about the project and its token holders.",
+  "quote": "lens has a built-in watch list",
+  "at": "36:42"
+ },
+ "LENS|mcg|TSJslPanmbk|3717": {
+  "keep": true,
+  "why": "Host asks how much of the Lens token the founder owns. He says 17 percent.",
+  "quote": "So right now both lens and vision um lens they own 17%",
+  "at": "62:17"
+ },
+ "LEON|mcg|O6XwfJE42O0|12912": {
+  "keep": true,
+  "why": "Hosts open Leon, a low cap with a public developer, and read its value at 440K.",
+  "quote": "It's now sitting at 440K. Could Leon be an opportunity here?",
+  "at": "215:28"
+ },
+ "LOCKIN|mcg|f6bDXse0hsM|1301": {
+  "keep": true,
+  "why": "Host says he caught Lockin at about 4 mil before it went to 90.",
+  "quote": "I caught like when Lockin and and some of these others were at",
+  "at": "21:33"
+ },
+ "LOCKIN|mcg|g53-nw_F_68|8309": {
+  "keep": true,
+  "why": "Lock in named among the 2024 pump fun memecoins and called a huge win.",
+  "quote": "Sigma and uh Lock in. Shout out Lockin.",
+  "at": "138:29"
+ },
+ "LOGOS|mcg|LpwKHoAJu2Q|8449": {
+  "keep": false,
+  "why": "Named Logos layer and tied to Robinhood's Vlad Tenev. Cannot tell it is the Solana LOGOSAI.",
+  "quote": "",
+  "at": ""
+ },
+ "LOGOS|rasmr|x-2095286853867852256|4348": {
+  "keep": false,
+  "why": "Different coin. Speakers list logos among AI tokens on Robinhood chain.",
+  "quote": "",
+  "at": ""
+ },
+ "LOYAL|mcg|tmItc3PRPR4|2175": {
+  "keep": true,
+  "why": "Loyal listed with other MetaDAO privacy tokens that have been pumping.",
+  "quote": "Umbra's been pumping. Uh Loyal's been pumping.",
+  "at": "36:15"
+ },
+ "LOYAL|mcg|tmItc3PRPR4|2521": {
+  "keep": true,
+  "why": "Host pulls up Loyal, a MetaDAO privacy token at 6.3 million market cap.",
+  "quote": "this is loyal right now. It's a privacy token",
+  "at": "42:01"
+ },
+ "LOYAL|mcg|tmItc3PRPR4|9374": {
+  "keep": true,
+  "why": "Reads a thread on buying Loyal at 0.25, a MetaDAO privacy token near its raise price.",
+  "quote": "Added a bag of loyal at 0.25 thesis 3 million market cap token",
+  "at": "156:14"
+ },
+ "LULU|rasmr|x-2095286853867852256|2199": {
+  "keep": false,
+  "why": "Lulu here is Lululemon stock that another coin is paired to; not Lulu The Ostrich.",
+  "quote": "",
+  "at": ""
+ },
+ "LULU|rasmr|x-2095286853867852256|797": {
+  "keep": false,
+  "why": "Lululemon the company and its earnings, not Lulu The Ostrich.",
+  "quote": "",
+  "at": ""
+ },
+ "LULU|rasmr|x-2095649921646882875|1808": {
+  "keep": false,
+  "why": "Michael Burry and Lululemon stock news; Lulu The Ostrich is never named.",
+  "quote": "",
+  "at": ""
+ },
+ "MAD|mcg|vqOeJKpQ61E|1617": {
+  "keep": false,
+  "why": "Mad Lads the NFT collection on Solana, not the MAD token.",
+  "quote": "",
+  "at": ""
+ },
  "MAGA|mcg|ZoSF_Z3Bai4|6669": {
   "keep": true,
   "why": "Named in full as an alien token people are looking at, then its chart.",
   "quote": "Make aliens great again.",
   "at": "111:09"
+ },
+ "MAGNET|threadguy|3VUoLudQz5M|6481": {
+  "keep": true,
+  "why": "Guest names a coin called magnet as his first big win, 200k in a day.",
+  "quote": "but it's this coin called magnet",
+  "at": "108:01"
+ },
+ "MAGNET|threadguy|Z_KUYU2haWM|1477": {
+  "keep": true,
+  "why": "Guest names a coin called magnet as his first big win, 200k in a day.",
+  "quote": "this coin called magnet",
+  "at": "24:37"
  },
  "MANLET|mcg|2HsX_WCjApU|10794": {
   "keep": false,
@@ -1162,6 +2320,18 @@
   "why": "Names maps as an early Solana team coin that did not do well.",
   "quote": "oh it was maps like maps was one",
   "at": "36:17"
+ },
+ "MARIO|rasmr|8j-88Z189Rg|112": {
+  "keep": false,
+  "why": "Mario the plumber is a made up example of a derivative coin, not this token.",
+  "quote": "",
+  "at": ""
+ },
+ "MARIO|rasmr|lQTk7tzoz_k|1956": {
+  "keep": false,
+  "why": "A Mario coin new that morning tied to an Nvidia dataset. Does not fit a January 2025 Mario Nawfal token.",
+  "quote": "",
+  "at": ""
  },
  "MARS|mcg|EHhZRRHMZQM|11233": {
   "keep": false,
@@ -1235,6 +2405,78 @@
   "quote": "",
   "at": ""
  },
+ "MATRIX|mcg|2Jl0-QqtlMI|404": {
+  "keep": true,
+  "why": "Founder names his existing token as Matrix One and says he is relaunching it.",
+  "quote": "Can you name it? Yeah. M matrix one. Yeah, it's out.",
+  "at": "6:44"
+ },
+ "MATRIX|mcg|8XRDeXep6Lg|664": {
+  "keep": true,
+  "why": "Founder describes his Matrix 1 token launch last year, exchanges and airdrop.",
+  "quote": "last year which was called Matrix 1.",
+  "at": "11:04"
+ },
+ "MAYHEM|mcg|Y-N0ElH4EpY|2901": {
+  "keep": false,
+  "why": "Pump fun's Mayhem Mode feature and coins launched with it, not the single coin named Mayhem Mode.",
+  "quote": "",
+  "at": ""
+ },
+ "MCG|mcg|PJU1-k6F96w|6598": {
+  "keep": false,
+  "why": "Caught MCG early could mean the show or a coin. Cannot tell which, so rejected.",
+  "quote": "",
+  "at": ""
+ },
+ "MCG|mcg|mrhDl6I1lF8|8": {
+  "keep": false,
+  "why": "MCG here is the show, as in watching MCG yesterday.",
+  "quote": "",
+  "at": ""
+ },
+ "MCG|mcg|ynccc2cBmG8|1229": {
+  "keep": false,
+  "why": "MCG here is the show itself, praised as the place to find alpha.",
+  "quote": "",
+  "at": ""
+ },
+ "MEMEFI|rasmr|prpEhMWtUn4|4457": {
+  "keep": false,
+  "why": "MemeFi used as an idea for an Ansem launchpad, not a named coin.",
+  "quote": "",
+  "at": ""
+ },
+ "MET|mcg|-iilkByxBa8|3454": {
+  "keep": true,
+  "why": "Guest talks about the MET token launch on Thursday and LP plans for it.",
+  "quote": "Meteor has their huge MET LG TGE liquidity",
+  "at": "57:34"
+ },
+ "MET|mcg|-iilkByxBa8|4996": {
+  "keep": true,
+  "why": "Guest says he holds well over 200k of the Met token.",
+  "quote": "I'm well over a 200k Met po uh Met",
+  "at": "83:16"
+ },
+ "MET|mcg|AW4jHLT1xig|30": {
+  "keep": true,
+  "why": "Hosts open with the Met token launch day and then its valuation.",
+  "quote": "we got Met TGE today",
+  "at": "0:30"
+ },
+ "ME|podcast|TuJO-b4rD3s|8173": {
+  "keep": false,
+  "why": "Magic Eden is named in a list of startups that did well. The company, not the token.",
+  "quote": "",
+  "at": ""
+ },
+ "MIZUKI|threadguy|0KCvCdKkmWA|4": {
+  "keep": true,
+  "why": "Host frames a debate about the Mizuki project and says he holds none.",
+  "quote": "I hold zero Mizuki.",
+  "at": "0:24"
+ },
  "MOBY|mcg|Y-N0ElH4EpY|8477": {
   "keep": false,
   "why": "Moby DCAs is the app's feed, used to find another coin. Not the MOBY token.",
@@ -1256,6 +2498,84 @@
  "MOBY|threadguy|4FdSKm18Ui8|157": {
   "keep": false,
   "why": "Plays on moby could mean the app or the coin. Cannot tell.",
+  "quote": "",
+  "at": ""
+ },
+ "MOMUS|mcg|SqFGuGmod9E|12285": {
+  "keep": true,
+  "why": "Host looks up Momus, a 100K token, and reads what the project does.",
+  "quote": "Momus is an AI general prediction markets for",
+  "at": "205:02"
+ },
+ "MOMUS|mcg|dfCW-ey0eAo|7431": {
+  "keep": true,
+  "why": "Host opens Momus AI from a launchpad list and reads its description.",
+  "quote": "What's this momus one? I've seen this before. I don't know where. Momus AI.",
+  "at": "123:51"
+ },
+ "MONKEY|rasmr|x-2109683904819150927|3289": {
+  "keep": false,
+  "why": "Chat line about a new stealth launch, does not fit a token trading since March 2024.",
+  "quote": "",
+  "at": ""
+ },
+ "MOOSE|mcg|q7hcCdzTTiI|11390": {
+  "keep": false,
+  "why": "Moose here is one of three tokens in the long.xyz ecosystem. Not the 2024 Solana Moosecoin.",
+  "quote": "",
+  "at": ""
+ },
+ "MOTHER|threadguy|Ugo-fM3vP-s|2936": {
+  "keep": true,
+  "why": "Iggy says Mother is integrated for payments and you can pay in MotherCoin.",
+  "quote": "Right now actually they integrated Mother",
+  "at": "48:56"
+ },
+ "MOTHER|threadguy|Ugo-fM3vP-s|423": {
+  "keep": true,
+  "why": "Host names the Iggy Azalea mother coin and its reception while interviewing Iggy.",
+  "quote": "the reception around like iggy azalea mother coin",
+  "at": "7:03"
+ },
+ "MOTHER|threadguy|u6lowwye4mo|5962": {
+  "keep": true,
+  "why": "Speaker says mother went to 200 million and credits Iggy being transparent.",
+  "quote": "but mother went to like 200 million.",
+  "at": "99:22"
+ },
+ "MUFFIN|rasmr|gwNAfY6cETk|2886": {
+  "keep": false,
+  "why": "The coin discussed launched that day. This token had traded for months, so it may be another Muffin.",
+  "quote": "",
+  "at": ""
+ },
+ "MUMU|mcg|_8vSxBK6kO8|12866": {
+  "keep": false,
+  "why": "Speaker calls his Mumu the cash of Binance. Chain unclear, may be a BNB coin.",
+  "quote": "",
+  "at": ""
+ },
+ "MUMU|mcg|oj43b_GW-2g|776": {
+  "keep": true,
+  "why": "Guest names Mumu as a partner project that built a town with its own token.",
+  "quote": "Mumu. We've got some folks like obviously Meteora and Jupiter",
+  "at": "12:56"
+ },
+ "NAI|rasmr|v5aqwnxkXLI|703": {
+  "keep": true,
+  "why": "Guest lists NAI as a 17,000 dollar holding related to Griffin.",
+  "quote": "NAI, which is related to Griffin, is $17,000.",
+  "at": "11:43"
+ },
+ "NEON|mcg|zJvQqEpSVXQ|4786": {
+  "keep": false,
+  "why": "The coin is streamer N3on's presale token, ticker N30. Different coin from Neon EVM.",
+  "quote": "",
+  "at": ""
+ },
+ "NEON|rasmr|RHzfQnmGA6A|1841": {
+  "keep": false,
+  "why": "Neon's coin means streamer N3on's own coin in his interview, not Neon EVM.",
   "quote": "",
   "at": ""
  },
@@ -1289,6 +2609,30 @@
   "quote": "",
   "at": ""
  },
+ "NIGI|rasmr|x-2092391504761311447|2852": {
+  "keep": true,
+  "why": "Guest compares Lapis to Nigi, a coin that ran to one mil then two mil.",
+  "quote": "It reminds me of Nigi a lot",
+  "at": "47:32"
+ },
+ "NORMIE|podcast|x-2080390322110992735|12491": {
+  "keep": true,
+  "why": "Speaker says he was sent the normie coin and airdropped normie tokens to holders.",
+  "quote": "i got sent like 80 of this normie coin",
+  "at": "208:11"
+ },
+ "OOF|rasmr|J2AxwZvnRhg|3489": {
+  "keep": false,
+  "why": "A Roblox meme coin scanned yesterday at 600k in the stock pair meta. Does not fit a 2024 token.",
+  "quote": "",
+  "at": ""
+ },
+ "OOF|rasmr|J2AxwZvnRhg|6300": {
+  "keep": false,
+  "why": "Oof here is tied to Roblox stock in a new stock coin meta. Does not fit a 2024 token.",
+  "quote": "",
+  "at": ""
+ },
  "OPAL|mcg|KXE20DkATGI|7345": {
   "keep": true,
   "why": "Lists Opal as a pump hackathon winner, asks for its ticker and pulls up the chart.",
@@ -1312,6 +2656,48 @@
   "why": "Founder explains the token's use: users give up Opal tokens for session time.",
   "quote": "Yeah, so the utility for Opal",
   "at": "82:58"
+ },
+ "ORBIO|mcg|IiXJRXVECBo|2071": {
+  "keep": false,
+  "why": "Speaker calls Orbio an AI trade on Robinhood chain, a different chain from this Solana token.",
+  "quote": "",
+  "at": ""
+ },
+ "ORBIO|mcg|IiXJRXVECBo|2174": {
+  "keep": false,
+  "why": "Same conversation about the Robinhood chain AI trade; Orbio is placed on Robinhood chain, not Solana.",
+  "quote": "",
+  "at": ""
+ },
+ "ORBIO|mcg|ckSVVsCYrSI|10899": {
+  "keep": false,
+  "why": "Same show placed Orbio on Robinhood chain; an 18 to 20 mil chart does not fit this token.",
+  "quote": "",
+  "at": ""
+ },
+ "ORCA|mcg|8G6Dy2n0CiU|1514": {
+  "keep": true,
+  "why": "Orca named as a smaller competitor among Solana trading projects, discussed as a project.",
+  "quote": "you have Pump Swap, you have Radium, you have uh Orca,",
+  "at": "25:14"
+ },
+ "ORCA|mcg|G2WvWGMaOag|102": {
+  "keep": false,
+  "why": "Only Meteora is named near the line. Orca is never said.",
+  "quote": "",
+  "at": ""
+ },
+ "ORCA|mcg|OzTOMKRwf2Y|2501": {
+  "keep": true,
+  "why": "Orca named as a Solana DEX project and judged clunkier than Meteora. Project talk, not the token.",
+  "quote": "I mean Orca as well. Both",
+  "at": "41:41"
+ },
+ "ORCA|rasmr|nQFTilAyFog|641": {
+  "keep": false,
+  "why": "Orca protocol named only as an example app an agent could call, not discussed as a project or token.",
+  "quote": "",
+  "at": ""
  },
  "ORE|mcg|SzXvuupwhCs|10739": {
   "keep": true,
@@ -1349,6 +2735,36 @@
   "quote": "So every round, 1.2 ore is issued to the winning square.",
   "at": "10:39"
  },
+ "ORGO|mcg|ngfoJuVNZDU|1413": {
+  "keep": true,
+  "why": "Founder interview. Host asks about launching Orgo on Believe and ending up with a token.",
+  "quote": "So, on the topic of launching Orgo, you chose to go with Believe app.",
+  "at": "23:33"
+ },
+ "ORGO|mcg|ngfoJuVNZDU|2170": {
+  "keep": true,
+  "why": "Host asks the founder what the benefit is to holders of Orgo.",
+  "quote": "to holders and holding Orgo? Can you talk about that or touch on that?",
+  "at": "36:10"
+ },
+ "ORGO|mcg|ngfoJuVNZDU|3442": {
+  "keep": true,
+  "why": "Host addresses Orgo holders and the founder mentions buying the coin.",
+  "quote": "anyone who's an Orgo holder should be",
+  "at": "57:22"
+ },
+ "OXY|podcast|WlWIrbhF_HQ|835": {
+  "keep": true,
+  "why": "Same talk on YouTube. Oxy named among early Solana DeFi coins that did poorly.",
+  "quote": "Salana ecosystem plays, we [expletive] like Maps, Oxy, uh, damn, what's another one?",
+  "at": "13:54"
+ },
+ "OXY|podcast|x-2103221357530263924|941": {
+  "keep": true,
+  "why": "Ansem names oxy among early Solana ecosystem plays that did not do well.",
+  "quote": "if you remember the early solana ecosystem plays we fucking like maps oxy",
+  "at": "15:41"
+ },
  "PAID|mcg|ct401gJf-as|7468": {
   "keep": true,
   "why": "Host says he will get to paid, a project he has seen on the timeline.",
@@ -1378,6 +2794,72 @@
   "why": "Calls it the paid coin by name.",
   "quote": "i think um the paid coin is cool",
   "at": "28:00"
+ },
+ "PAIR|mcg|1UFlORh3zt0|7008": {
+  "keep": false,
+  "why": "This pair token went live September 2026 and splits stock dividends; not PairPunk from October 2025.",
+  "quote": "",
+  "at": ""
+ },
+ "PAIR|rasmr|x-2095286853867852256|5707": {
+  "keep": false,
+  "why": "Speakers say Pair is a launchpad on Robinhood chain; a different chain and coin.",
+  "quote": "",
+  "at": ""
+ },
+ "PAIR|rasmr|x-2095286853867852256|5771": {
+  "keep": false,
+  "why": "Same Robinhood chain launchpad coin as the lines just before; not Solana PairPunk.",
+  "quote": "",
+  "at": ""
+ },
+ "PANDA|threadguy|u6lowwye4mo|2843": {
+  "keep": false,
+  "why": "Panda comes up in talk of 2024 presale coins. This token dates from 2022 and nothing ties it.",
+  "quote": "",
+  "at": ""
+ },
+ "PANGEA|mcg|4PlcWhQM96A|10530": {
+  "keep": true,
+  "why": "Host spells Pangea and reads its cross-chain launcher pitch. One token on every chain, launched that week.",
+  "quote": "P-A-N-G-E-A.",
+  "at": "175:38"
+ },
+ "PANGEA|mcg|4PlcWhQM96A|10669": {
+  "keep": true,
+  "why": "Host names Pangea while weighing its cross-chain launcher and arbitrage bridge.",
+  "quote": "yeah oh pangea dude oh my gosh dude why did no one button it's pangea",
+  "at": "177:49"
+ },
+ "PANGEA|rasmr|g2gLF6EcSac|1135": {
+  "keep": true,
+  "why": "Chat and host judge Pangea by name a week after launch. Thin, but it is the subject.",
+  "quote": "Pangea is good thank you CVU",
+  "at": "19:07"
+ },
+ "PAWS|rasmr|is8tcUcnNO0|8019": {
+  "keep": false,
+  "why": "A sub $1M coin called paws he keeps buying. Cannot tell it is the 2025 PAWS token.",
+  "quote": "",
+  "at": ""
+ },
+ "PAWS|rasmr|qTFAswkSwX0|1290": {
+  "keep": false,
+  "why": "Several paws coins in play, one he is top holder of. Cannot tie either to this token.",
+  "quote": "",
+  "at": ""
+ },
+ "PAWS|threadguy|K8ZtE8QOf48|3647": {
+  "keep": false,
+  "why": "They mean pawns, a coin at 302 on dexscreener and listed on HL. Far too big, different coin.",
+  "quote": "",
+  "at": ""
+ },
+ "PAWS|threadguy|NdEtY83dC7k|1944": {
+  "keep": false,
+  "why": "Pawns, the coin Vlad followed that got a spot listing. A different, much bigger coin.",
+  "quote": "",
+  "at": ""
  },
  "PENGU|mcg|AJVFQB6YJPE|239": {
   "keep": false,
@@ -1451,6 +2933,66 @@
   "quote": "do you think uh a launch like pengu with how mainstream and viral pudgy penguins are is going",
   "at": "5:20"
  },
+ "PICKLE|mcg|v7fTaFrC_mA|2449": {
+  "keep": true,
+  "why": "Guest's niche pick in the card meta is pickle, whose dev buys pickle cards with pump fees.",
+  "quote": "there's a kind of a niche pick which is pickle",
+  "at": "40:49"
+ },
+ "PICKLE|mcg|v7fTaFrC_mA|4171": {
+  "keep": true,
+  "why": "Guest names Pickle again as a position he already showed his entry on.",
+  "quote": "which which was the other one? Pickle.",
+  "at": "69:31"
+ },
+ "PIPPIN|threadguy|pOk3kwNqEV4|309": {
+  "keep": true,
+  "why": "Creator interview about the Pippin project, and the host names it directly.",
+  "quote": "So, okay, we'll come back to Pippin",
+  "at": "5:09"
+ },
+ "PIPPIN|threadguy|pOk3kwNqEV4|81": {
+  "keep": true,
+  "why": "Creator interview: he tells how Pippin got its name and became the meme coin he holds.",
+  "quote": "And it said Pippin.",
+  "at": "1:29"
+ },
+ "PIPPIN|threadguy|pl2Xmr3il5Y|1710": {
+  "keep": true,
+  "why": "Pippin shown as a coin, with its chart and dev wallet buying discussed.",
+  "quote": "I want to show them one in Pippin.",
+  "at": "28:30"
+ },
+ "PITH|mcg|Ck1DT4ivFl8|12333": {
+  "keep": false,
+  "why": "Called a dino infrastructure token grouped with Wormhole and Nasdaq news. That fits Pyth Network, not PithLabs.",
+  "quote": "",
+  "at": ""
+ },
+ "PITH|mcg|MvjP9JvGxnM|2457": {
+  "keep": false,
+  "why": "Sounds like Pyth Network, a large token compared with XPL and MET on a weekly chart. Not shown as PithLabs.",
+  "quote": "",
+  "at": ""
+ },
+ "PITH|mcg|gTl0GwRHeAU|1197": {
+  "keep": false,
+  "why": "A data layer that partnered with Nasdaq fits Pyth Network, heard as pith. Not shown to be PithLabs.",
+  "quote": "",
+  "at": ""
+ },
+ "PLAY|mcg|RufYrYmMVwU|9512": {
+  "keep": false,
+  "why": "Play here is the claw machine NAV token from that 2026 raise, not Play Solana.",
+  "quote": "",
+  "at": ""
+ },
+ "PLAY|mcg|gTl0GwRHeAU|2457": {
+  "keep": false,
+  "why": "Token of a machine financing raise opening that day in 2026; cannot be a token trading since 2025.",
+  "quote": "",
+  "at": ""
+ },
  "PNUT|mcg|oqhVVvYHbpM|12599": {
   "keep": true,
   "why": "Says Peanut squirrel went to a billion, a market cap claim about the coin.",
@@ -1498,6 +3040,12 @@
   "why": "Says Binance listed peanut and the market went back to animal coins.",
   "quote": "And they listed peanut and they listed act.",
   "at": "10:31"
+ },
+ "PONKE|rasmr|pbDfmy2hciE|896": {
+  "keep": true,
+  "why": "Game founder describes integrations with Ponke and a vault where players earn Ponke.",
+  "quote": "we're going to have a Ponke vault where people can play to earn Ponke.",
+  "at": "15:05"
  },
  "POPCAT|mcg|f6bDXse0hsM|1287": {
   "keep": true,
@@ -1571,6 +3119,24 @@
   "quote": "the bigger ones like bach whiff like popcat the",
   "at": "27:48"
  },
+ "PRISM|mcg|97ZNTDM8pRo|10895": {
+  "keep": false,
+  "why": "Prism here is a 2026 Bags hackathon entrant, not the 2022 Prism aggregator token. Different coin.",
+  "quote": "",
+  "at": ""
+ },
+ "PRISM|mcg|L33A0DnDUbE|280": {
+  "keep": false,
+  "why": "Speakers say this Prism launched on ETH over the weekend. Different coin on another chain.",
+  "quote": "",
+  "at": ""
+ },
+ "PRISM|mcg|z3lX46TPYvI|8929": {
+  "keep": false,
+  "why": "This Prism is a 2026 compute pricing project, not the 2022 Prism aggregator token. Different coin.",
+  "quote": "",
+  "at": ""
+ },
  "PUMP|podcast|lTWv-SIEFpo|1435": {
   "keep": true,
   "why": "After naming the app, speaker puts a valuation on Pump, which reads as the token.",
@@ -1624,6 +3190,72 @@
   "why": "Asks what happens to pump, the trade, when the airdrop comes.",
   "quote": "what do you think happens to pump if or when they eventually do the airdrop",
   "at": "16:23"
+ },
+ "PVS|mcg|AW4jHLT1xig|8481": {
+  "keep": true,
+  "why": "Host lists PVS as a top holding and expects a pump on it.",
+  "quote": "top would be ICM. Uh PVS. Y'all y'all know me.",
+  "at": "141:21"
+ },
+ "PVS|mcg|KAIfxFeg3FY|4714": {
+  "keep": true,
+  "why": "Host pulls up the PVS chart and calls it a long term bag under 3 mil.",
+  "quote": "Let me look at uh let me look at PVS.",
+  "at": "78:34"
+ },
+ "PVS|mcg|KAIfxFeg3FY|5028": {
+  "keep": true,
+  "why": "Host says he is still bullish on PVS and its token and will keep accumulating.",
+  "quote": "And yeah, I would love if PVS actually launched on, you know, soar",
+  "at": "83:48"
+ },
+ "PYTHIA|threadguy|M1l0BX3Uysg|590": {
+  "keep": true,
+  "why": "Guest names Pythia, the rat brain AI project, and says they have a coin.",
+  "quote": "Pythia. They're, they're trying to put AI into a rat's brain.",
+  "at": "9:50"
+ },
+ "PYTHIA|threadguy|l5fN0S9CHYY|3871": {
+  "keep": true,
+  "why": "Guest names Pythia, the rat brain AI project, and says they have a coin.",
+  "quote": "You have Pythia. They're trying",
+  "at": "64:31"
+ },
+ "PYTH|mcg|_q0QOAezN5k|1450": {
+  "keep": false,
+  "why": "Pyth named only as the price feed powering a Remora pool. Infrastructure, not the subject.",
+  "quote": "",
+  "at": ""
+ },
+ "PYTH|mcg|dHFyU0S98K4|2578": {
+  "keep": true,
+  "why": "Hosts introduce the guest from Pyth and joke about the Pyth oracle being switched off.",
+  "quote": "we have Python on coming on from Pyth.",
+  "at": "42:58"
+ },
+ "PYTH|mcg|kWjRG370C7U|789": {
+  "keep": true,
+  "why": "Pyth interview. Host asks if publishers will stop going through Pyth.",
+  "quote": "on chain and stop going through someone like Pyth or piss.",
+  "at": "13:09"
+ },
+ "QTO|mcg|M6xIpdqlyAE|1546": {
+  "keep": true,
+  "why": "Quanto founder interview on token burns and market cap, QTO named on the marked line.",
+  "quote": "It's got nothing to do with QTO",
+  "at": "25:46"
+ },
+ "QTO|mcg|M6xIpdqlyAE|21": {
+  "keep": true,
+  "why": "Host opens the Quanto interview asking about QTO and its buybacks.",
+  "quote": "QTO on Twitter, it's always met with people like this this is so awesome.",
+  "at": "0:30"
+ },
+ "QTO|mcg|M6xIpdqlyAE|353": {
+  "keep": true,
+  "why": "Founder explains fees are paid in QTO tokens and burned.",
+  "quote": "like you pay the fees in QTO tokens",
+  "at": "5:53"
  },
  "RAY|mcg|56LF5PHOXms|6362": {
   "keep": true,
@@ -1679,6 +3311,60 @@
   "quote": "",
   "at": ""
  },
+ "RECAP|mcg|97ZNTDM8pRo|9877": {
+  "keep": true,
+  "why": "Hosts look at the recap chart at 711k, its volume, liquidity and the recap team.",
+  "quote": "Look at recap there. 711k.",
+  "at": "164:37"
+ },
+ "RECAP|mcg|WpNdxssvA-4|12191": {
+  "keep": true,
+  "why": "Hosts describe the Recap chart dropping from 900K to 270K on thin volume.",
+  "quote": "Recap was straight up despite having 5.1K in volume.",
+  "at": "203:24"
+ },
+ "RECAP|mcg|bZ6Iq-xrkQ0|105": {
+  "keep": true,
+  "why": "Interview with the Recap founder about the token chart and what recap is.",
+  "quote": "could you walk us through a little bit uh what is recap",
+  "at": "1:58"
+ },
+ "RIFT|mcg|3Us-_9yXCCc|1151": {
+  "keep": false,
+  "why": "Interview with the Rifts arbitrage protocol about its own token; cannot tie it to RIFT AI.",
+  "quote": "",
+  "at": ""
+ },
+ "RIFT|mcg|KAIfxFeg3FY|7492": {
+  "keep": false,
+  "why": "Rift Finance, an arbitrage yield protocol; name and timing do not fit RIFT AI from January 2025.",
+  "quote": "",
+  "at": ""
+ },
+ "RIFT|mcg|xsjRJt3znHM|3210": {
+  "keep": false,
+  "why": "Called rifts, a recent launch in December 2025; RIFT AI first traded January 2025. Cannot tie them.",
+  "quote": "",
+  "at": ""
+ },
+ "RINGS|mcg|fTT9R0_vqAY|4877": {
+  "keep": true,
+  "why": "Host reads about Rings Dex and its RINGS SOL pool and works out what the project does.",
+  "quote": "is live on rings decks privately to show it we made a ring sold",
+  "at": "80:42"
+ },
+ "RINGS|mcg|yENUHq-o9zQ|1740": {
+  "keep": true,
+  "why": "The Rings developer is interviewed about the project.",
+  "quote": "I'm Trent, the co-dev of Rings,",
+  "at": "29:04"
+ },
+ "RINGS|mcg|yENUHq-o9zQ|2550": {
+  "keep": true,
+  "why": "Rings dev explains fees going to the rings flywheel during the project interview.",
+  "quote": "all of it went to the rings flywheel",
+  "at": "42:30"
+ },
  "ROBIN|mcg|Ck1DT4ivFl8|10395": {
   "keep": false,
   "why": "Robin Hood here is the Robinhood chain launch and tokens on it, not the ROBIN coin.",
@@ -1733,6 +3419,162 @@
   "quote": "",
   "at": ""
  },
+ "SAID|mcg|9lEczLHExQ4|11113": {
+  "keep": true,
+  "why": "Hosts discuss Sayed as the leader in verifiable agents and how to value it.",
+  "quote": "Do you believe in Sayed?",
+  "at": "185:13"
+ },
+ "SAMO|podcast|x-2082927683709628775|7758": {
+  "keep": true,
+  "why": "Guest says Samoyed was the first Solana meme coin he bought and explains why.",
+  "quote": "Oh, somebody said it. It's Samoyed. Somebody said it. What is it? Samoyed.",
+  "at": "129:18"
+ },
+ "SANA|mcg|7acI4jr9ZOI|1699": {
+  "keep": true,
+  "why": "Sanafi founder says card spending rewards are paid in Sana, host calls it the token.",
+  "quote": "every time you spend on Sana app you get a reward in term in",
+  "at": "28:19"
+ },
+ "SANA|mcg|Pzbesphbje4|7050": {
+  "keep": true,
+  "why": "Guest names Sanafi Onchain as a Believe token a friend launched.",
+  "quote": "if you know about the Sana Sana F onchain and",
+  "at": "117:30"
+ },
+ "SCAM|rasmr|ojUijniV8cs|2227": {
+  "keep": true,
+  "why": "Hosts discuss Scam Altman as a coin at about 10 million, two days after launch.",
+  "quote": "do you fuck with scam altman",
+  "at": "37:07"
+ },
+ "SCOUT|rasmr|ZynHTVCP8BA|1370": {
+  "keep": false,
+  "why": "Scout here is a dog meme coin, the other dog. Not Scoutly AI.",
+  "quote": "",
+  "at": ""
+ },
+ "SCOUT|rasmr|ZynHTVCP8BA|1728": {
+  "keep": false,
+  "why": "The scout coin named after someone's other dog. A different coin from Scoutly AI.",
+  "quote": "",
+  "at": ""
+ },
+ "SEND|mcg|9vNYS826vag|145": {
+  "keep": true,
+  "why": "Founder says they started Sendcoin, launched the token and fair launched at 500K FDV.",
+  "quote": "Sendcoin which was again like a spontaneous decision we didn't think much we just launched a token",
+  "at": "2:25"
+ },
+ "SEND|mcg|oj43b_GW-2g|782": {
+  "keep": true,
+  "why": "Send named as a partner project that built a town and brought its own token into the game.",
+  "quote": "Um and then we've got folks like um Send.",
+  "at": "13:02"
+ },
+ "SEND|mcg|siZ8uErRtiQ|2216": {
+  "keep": false,
+  "why": "Send fund and SendAI appear only as Yash's job titles. The token is not discussed.",
+  "quote": "",
+  "at": ""
+ },
+ "SEND|rasmr|fHuWGXsE_I4|1698": {
+  "keep": false,
+  "why": "Speaker places this Send on Ethereum, so it is a different coin with the same name.",
+  "quote": "",
+  "at": ""
+ },
+ "SHAFT|mcg|tmItc3PRPR4|10191": {
+  "keep": true,
+  "why": "Host flags Shaft as a micro cap, spells the ticker and says it is the incubator's token.",
+  "quote": "it's shaft S h aft t. It's called",
+  "at": "169:51"
+ },
+ "SHEEP|rasmr|LyFdbgAbccY|1464": {
+  "keep": false,
+  "why": "A bare chat line with no answer. Nothing says which coin.",
+  "quote": "",
+  "at": ""
+ },
+ "SIGMA|rasmr|CRyObEBe0J4|2420": {
+  "keep": true,
+  "why": "Sigma's exchange listing chances are discussed, with the Patrick Bateman image.",
+  "quote": "sigma is not gonna get listed because patrick bateman or whatever",
+  "at": "40:20"
+ },
+ "SIGMA|rasmr|CRyObEBe0J4|407": {
+  "keep": true,
+  "why": "Sigma named as the guest's top holding and most bullish Solana coin.",
+  "quote": "your number one holding is Sigma,",
+  "at": "6:47"
+ },
+ "SIMD|mcg|n8w_k4atbMM|3477": {
+  "keep": true,
+  "why": "Hosts bring on the SIMD founders to talk about the project.",
+  "quote": "nonetheless, we have a SIMD coming up.",
+  "at": "57:57"
+ },
+ "SIMD|mcg|vBZ8pcgAzJY|14511": {
+  "keep": false,
+  "why": "Different coin. Speaker is on Ethereum runners and next entry shows it is a token built on IMD.",
+  "quote": "",
+  "at": ""
+ },
+ "SIMD|mcg|vBZ8pcgAzJY|14695": {
+  "keep": false,
+  "why": "Different coin. This sim d is built on and paired with IMD, not the Solana compute project.",
+  "quote": "",
+  "at": ""
+ },
+ "SI|podcast|oqX0jt1C598|1467": {
+  "keep": true,
+  "why": "Host names the SI coin as Super Inu and describes his trade in it.",
+  "quote": "Did you see this SI coin on chain? Super Inu.",
+  "at": "24:27"
+ },
+ "SI|podcast|oqX0jt1C598|1513": {
+  "keep": true,
+  "why": "Same talk: the Super Inu trade and the SI token's top are named right after.",
+  "quote": "But this SI token topped out at",
+  "at": "25:34"
+ },
+ "SI|podcast|x-2108360500283335093|1571": {
+  "keep": true,
+  "why": "Host names the si coin, super innu, and describes buying and selling it.",
+  "quote": "did you see this si coin on chain",
+  "at": "26:11"
+ },
+ "SI|rasmr|OgzcbjPbdPI|5209": {
+  "keep": true,
+  "why": "Chat asks for a price target on SI by ticker on its launch day.",
+  "quote": "What do you think SI",
+  "at": "86:49"
+ },
+ "SI|rasmr|dLJc75yT88E|1624": {
+  "keep": true,
+  "why": "Host watches SI pump, calls it a stonk coin he owns a little of.",
+  "quote": "And now some vols coming into SI",
+  "at": "27:04"
+ },
+ "SI|rasmr|dLJc75yT88E|864": {
+  "keep": true,
+  "why": "Host says he fumbled SI, bought at 1.6 mil and sold at a loss.",
+  "quote": "and with si i fucking fumbled",
+  "at": "14:24"
+ },
+ "SMOG|rasmr|CRyObEBe0J4|1227": {
+  "keep": true,
+  "why": "Smog listed with retardio, sigma and moodeng as a coin to hold with conviction.",
+  "quote": "whether if it's smog it's mudang doesn't matter",
+  "at": "20:27"
+ },
+ "SONAR|threadguy|cIXsWlKEPT8|1489": {
+  "keep": false,
+  "why": "Sonar here is Echo's token sale platform from Cobie, not SonarWatch.",
+  "quote": "",
+  "at": ""
+ },
  "SONIC|mcg|p1DZ7LSLlNM|1258": {
   "keep": false,
   "why": "Sonic blockchain forks from the 2021 DeFi era. Not the Sonic SVM token.",
@@ -1781,6 +3623,36 @@
   "quote": "",
   "at": ""
  },
+ "STEP|mcg|DoIrsWxNQTk|9899": {
+  "keep": true,
+  "why": "Host says STEP is coming on and discusses the Step Finance exploit.",
+  "quote": "Wednesday the 4th, we have STEP and um and AC AC space.",
+  "at": "164:59"
+ },
+ "STEP|mcg|_q0QOAezN5k|1917": {
+  "keep": true,
+  "why": "Host asks about the step token, guest says Remora has no tie to step.",
+  "quote": "Is it the step token?",
+  "at": "31:51"
+ },
+ "STONKS|mcg|H4kImk1Y7KQ|5335": {
+  "keep": false,
+  "why": "Stonks used as an ecosystem to trade in, compared with Robinhood. Cannot tell it is this 2025 token.",
+  "quote": "",
+  "at": ""
+ },
+ "STONKS|mcg|vBZ8pcgAzJY|4211": {
+  "keep": false,
+  "why": "Stonks here is the launchpad where Nearcat was created. A venue, not this token.",
+  "quote": "",
+  "at": ""
+ },
+ "STONKS|mcg|wsTdtrlI2I8|3999": {
+  "keep": false,
+  "why": "This is Stonk Brokers, an NFT project and token on Robinhood Chain. Different from the Solana STONKS coin.",
+  "quote": "",
+  "at": ""
+ },
  "STREAM|mcg|iE95_Wr3ThQ|6038": {
   "keep": false,
   "why": "Caption reads sold stream, most likely solo stream. Streamflow is not named or described.",
@@ -1804,6 +3676,48 @@
   "why": "Stream here is the guest's own yield protocol, a market neutral fund. Not Streamflow.",
   "quote": "",
   "at": ""
+ },
+ "SWARM|mcg|N0q17BVEOtQ|10760": {
+  "keep": false,
+  "why": "Token discussed is called bun. Swarm appears only in dashboard stats like swarm agents.",
+  "quote": "",
+  "at": ""
+ },
+ "SWARM|rasmr|S12nd4GiZUg|1194": {
+  "keep": true,
+  "why": "Chat spams Swarm and he looks it up: a pump fun coin with a bees theme, on launch day.",
+  "quote": "People keep spamming Swarm.",
+  "at": "19:57"
+ },
+ "SWCH|mcg|iUVxxnoZH10|8154": {
+  "keep": true,
+  "why": "Host asks the Switchboard founder about revenue burning the SWCH token.",
+  "quote": "it was 60% of the revenue goes back to uh, burning the SWCH token.",
+  "at": "135:54"
+ },
+ "THREE|mcg|9lEczLHExQ4|11614": {
+  "keep": true,
+  "why": "Host pulls up three's chart, 1 to 16 million, and reads what the project does.",
+  "quote": "Oh my gosh, three. And I'm sorry guys, I was skeptical of three",
+  "at": "193:34"
+ },
+ "THREE|mcg|L33A0DnDUbE|12668": {
+  "keep": true,
+  "why": "Host pulls up three, its 1,200% chart and the 3.WS IBM partnership.",
+  "quote": "Um man, this one kind of hurts guys. three.",
+  "at": "210:29"
+ },
+ "THREE|mcg|Pzbesphbje4|3326": {
+  "keep": true,
+  "why": "Host reviews his entry call on three from the day before.",
+  "quote": "Another that we looked at yesterday was three.",
+  "at": "55:26"
+ },
+ "TOPG|threadguy|bX6sTpFxkJs|7242": {
+  "keep": true,
+  "why": "Guest says he ran the Top G community takeover in 2024, which fits this token.",
+  "quote": "that's where I CTO'd Top G",
+  "at": "120:42"
  },
  "TROLL|mcg|65x-FpMj5t4|1008": {
   "keep": true,
@@ -1931,6 +3845,78 @@
   "quote": "Buying Trump at $44 is like buying Bitcoin at $40.",
   "at": "32:46"
  },
+ "TULIP|threadguy|zJfP45Uag1E|455": {
+  "keep": false,
+  "why": "Tulip is someone he is addressing in chat, likely a mod. No token.",
+  "quote": "",
+  "at": ""
+ },
+ "UMBRA|mcg|1goUsPTXEtQ|11909": {
+  "keep": true,
+  "why": "Speakers discuss the 150 million raised by the Umbra project on MetaDAO.",
+  "quote": "150 mil on on uh on the Umbra uh on the Umbra project was",
+  "at": "198:29"
+ },
+ "UMBRA|mcg|IEthkGXrbtk|454": {
+  "keep": true,
+  "why": "Umbra named as the MetaDAO launch that raised 155 million, the day after first trading.",
+  "quote": "got Umbra to launch, which Umbra raised 155 million in fundraising.",
+  "at": "7:34"
+ },
+ "UMBRA|mcg|v-Uhsr8U1Z0|554": {
+  "keep": true,
+  "why": "Umbra from MetaDAO named as a privacy coin that is popping off.",
+  "quote": "we're seeing things like Umbra from Metadow pop off as well.",
+  "at": "9:14"
+ },
+ "UMBRA|rasmr|PmlWlv0FRZA|3337": {
+  "keep": false,
+  "why": "Chat calls Umbra a new coin in August 2026. That does not fit a token trading since October 2025.",
+  "quote": "",
+  "at": ""
+ },
+ "UMI|mcg|DCxwABH6umU|2609": {
+  "keep": false,
+  "why": "They say Umia, a fundraising platform compared with MetaDAO, not the umi token. Different project.",
+  "quote": "",
+  "at": ""
+ },
+ "UMI|rasmr|g7cwgcc3Rvk|5387": {
+  "keep": false,
+  "why": "Chat spam says a trader bought Umi. No detail to tie it to this token. Cannot tell.",
+  "quote": "",
+  "at": ""
+ },
+ "UNC|mcg|p1DZ7LSLlNM|10333": {
+  "keep": true,
+  "why": "Host says his UNC position is printing and reads its chart.",
+  "quote": "The UNC position is is printing.",
+  "at": "172:13"
+ },
+ "UNC|mcg|p1DZ7LSLlNM|10383": {
+  "keep": true,
+  "why": "Host talks about his UNC setup and the pool he is in.",
+  "quote": "loving this loving this UNC setup",
+  "at": "173:03"
+ },
+ "UNC|mcg|p1DZ7LSLlNM|326": {
+  "keep": true,
+  "why": "Host lists UNC as a pool he traded two days after it launched.",
+  "quote": "like UNC nailed that one",
+  "at": "5:26"
+ },
+ "UNC|rasmr|QvfhujsOFBw|1692": {
+  "keep": true,
+  "why": "Unc named as a cult coin and its airdrop discussed.",
+  "quote": "Yeah, so we didn't get the Unc airdrop.",
+  "at": "28:13"
+ },
+ "UNITED|mcg|RtFGR4MoJ7A|11956": {
+  "keep": false,
+  "why": "Nothing near the marked line names United. The name only comes about 90 seconds later, unclear.",
+  "quote": "",
+  "at": ""
+ },
  "URANUS|mcg|RxsRk5I8fIk|2930": {
   "keep": true,
   "why": "Guest says they target the Uranus community first, a token with high holder count and market cap.",
@@ -2026,6 +4012,174 @@
   "why": "UST named as the algorithmic stablecoin backed by Luna. Terra's UST in general.",
   "quote": "So everyone is using UST as collateral.",
   "at": "19:32"
+ },
+ "VALOR|mcg|5jCHeFohJNE|509": {
+  "keep": true,
+  "why": "America.fun founder says Valor, launched on his launchpad, hit $17 million.",
+  "quote": "Everything went to multi-millions. Valor",
+  "at": "8:22"
+ },
+ "VALOR|mcg|5jCHeFohJNE|864": {
+  "keep": true,
+  "why": "Founder lists Valor as a straight meme token launched on America.fun.",
+  "quote": "we had Valor which was just a meme, a straight meme.",
+  "at": "14:24"
+ },
+ "VIBE|mcg|miXTiMNMDCc|7895": {
+  "keep": false,
+  "why": "This Vibe token lived on Ethereum and later became IMD. Different coin on another chain.",
+  "quote": "",
+  "at": ""
+ },
+ "VIBE|mcg|t6tFyYqc4hc|6512": {
+  "keep": false,
+  "why": "Vibe here is a music project raising on a launch platform in 2025. Not the 2024 Vibe Cat coin.",
+  "quote": "",
+  "at": ""
+ },
+ "VIRUS|mcg|IEthkGXrbtk|7017": {
+  "keep": true,
+  "why": "Hosts shout out virus near 9 mil market cap and discuss its chart and revenue.",
+  "quote": "worth um you know shouting out virus again",
+  "at": "116:57"
+ },
+ "VIRUS|mcg|IEthkGXrbtk|7208": {
+  "keep": true,
+  "why": "Host reads the Virus team plan to become the biggest game studio, then rates the project.",
+  "quote": "Repeat this cycle until Virus becomes the biggest game studio in crypto.",
+  "at": "120:08"
+ },
+ "VIRUS|mcg|JVolyfFS-MI|1478": {
+  "keep": true,
+  "why": "Guest praises the virus team behind Addicted and mentions its market cap.",
+  "quote": "I want to touch on the virus team",
+  "at": "24:38"
+ },
+ "VIVA|mcg|JVO5uhSmiP4|421": {
+  "keep": true,
+  "why": "Founder says the Viva token will be accepted as payment for ad services.",
+  "quote": "we'll also be accepting Viva token as payment for ad services",
+  "at": "7:01"
+ },
+ "VIVA|mcg|JVO5uhSmiP4|804": {
+  "keep": true,
+  "why": "Founder talks about the Viva token's price moving and incentives to buy it.",
+  "quote": "Uh and yes, a Viva token",
+  "at": "13:24"
+ },
+ "VIVA|mcg|c8_sczVlVro|1990": {
+  "keep": true,
+  "why": "Viva named as a company using its token so people in its country can pay bills.",
+  "quote": "One was um was Viva. They're using their token",
+  "at": "33:10"
+ },
+ "VNX|mcg|LBjddLexj_g|3904": {
+  "keep": false,
+  "why": "VNX named as a gold product seeded in a pool; cannot tell it is this VNX token.",
+  "quote": "",
+  "at": ""
+ },
+ "WAND|mcg|f6bDXse0hsM|3188": {
+  "keep": false,
+  "why": "He says wandev, a solo dev building his own blockchain. Sounds like another coin, not Wand.",
+  "quote": "",
+  "at": ""
+ },
+ "WAP|mcg|WpNdxssvA-4|10808": {
+  "keep": false,
+  "why": "This is Whop, the company Tether invested in and Kled pays through. Not the WAP token.",
+  "quote": "",
+  "at": ""
+ },
+ "WAP|rasmr|x-2093124018115109174|1216": {
+  "keep": false,
+  "why": "He is setting up a Whop paid community with member roles. The app, not a coin.",
+  "quote": "",
+  "at": ""
+ },
+ "WAP|threadguy|3ufJB2PLmXM|753": {
+  "keep": false,
+  "why": "Whop the company and its deal with Believe. Not the WAP token.",
+  "quote": "",
+  "at": ""
+ },
+ "WAP|threadguy|GjZG3uniZBM|3578": {
+  "keep": false,
+  "why": "Guest says he spends time working on Whop, a company. An employer, not a coin.",
+  "quote": "",
+  "at": ""
+ },
+ "WAP|threadguy|VHY5MK0CXp4|1217": {
+  "keep": false,
+  "why": "Whop the marketplace, whose CEO is the guest. A company, not the WAP token.",
+  "quote": "",
+  "at": ""
+ },
+ "WAR|mcg|l6c1Ha15aV0|2456": {
+  "keep": false,
+  "why": "The war coin discussed launched late January 2026 on a USD1 pair. This token first traded a year earlier.",
+  "quote": "",
+  "at": ""
+ },
+ "WASTED|rasmr|06FEUKagHtg|1915": {
+  "keep": true,
+  "why": "Streamer complains a trader bought Wasted, a rival GTA 6 coin.",
+  "quote": "Now fucking Brez bought Wasted.",
+  "at": "31:55"
+ },
+ "WASTED|rasmr|06FEUKagHtg|2290": {
+  "keep": true,
+  "why": "Streamer argues against people shilling Wasted and asks why wasted is a better coin.",
+  "quote": "Everyone's shilling all these wasted and GTA 6 and all this shit.",
+  "at": "38:10"
+ },
+ "WASTED|rasmr|WlTEnXJWNC8|793": {
+  "keep": true,
+  "why": "Streamer says people are being told to buy Wasted instead of his GTA 6 coin.",
+  "quote": "And they're telling you, Jalev, they're telling you to buy Wasted.",
+  "at": "13:13"
+ },
+ "WAVE|rasmr|FFBZbsjdieE|0": {
+  "keep": true,
+  "why": "Host introduces Waveform, says he holds the coin, before interviewing its dev.",
+  "quote": "About to call a waveform death. It's a platform for ad trading agents.",
+  "at": "0:00"
+ },
+ "WAVE|rasmr|FFBZbsjdieE|1511": {
+  "keep": true,
+  "why": "Host and Waveform dev discuss utility for the Wave token.",
+  "quote": "with adding utility to the Wave token",
+  "at": "25:26"
+ },
+ "WEED|mcg|-iilkByxBa8|4814": {
+  "keep": true,
+  "why": "Hosts give a thesis for Weed, the game currency needed for season two.",
+  "quote": "So yeah, I'm a huge fan of weed by the",
+  "at": "80:14"
+ },
+ "WEED|mcg|56LF5PHOXms|8724": {
+  "keep": true,
+  "why": "Hosts ask about the weed token by name.",
+  "quote": "Do you think they would think uh weed is haram? The weed token.",
+  "at": "145:24"
+ },
+ "WEED|mcg|MCh_KURtjx8|9834": {
+  "keep": true,
+  "why": "Host names the weed token while previewing the Addicted.fun interview.",
+  "quote": "weed is the weed token is actually like on",
+  "at": "163:54"
+ },
+ "WEFT|mcg|qHavUGBG56A|8653": {
+  "keep": true,
+  "why": "Host reads what Weft does while checking its holders and whale activity on the coin.",
+  "quote": "Weft monitors your conditions around the clock",
+  "at": "144:13"
+ },
+ "WEFT|mcg|qHavUGBG56A|9331": {
+  "keep": true,
+  "why": "Host weighs Weft as a new Solana launch on Meteora and whether the team is qualified.",
+  "quote": "it seems like Weft could potentially be something like this, but it is a new launch.",
+  "at": "155:31"
  },
  "WETH|mcg|0bmVQog1A4U|459": {
   "keep": false,
@@ -2135,6 +4289,78 @@
   "quote": "And he also got in on on you know on whiff",
   "at": "33:36"
  },
+ "WINTER|threadguy|lEW0tqQZ8R0|1150": {
+  "keep": true,
+  "why": "Winter arc named with huzz as coins the guest pushed on TikTok and then sold.",
+  "quote": "you're saying huzz and winter arc",
+  "at": "19:10"
+ },
+ "WISH|rasmr|ZrmLgknqB7U|6518": {
+  "keep": false,
+  "why": "A coin called Wish caught yesterday as a new play. Cannot tie it to a December 2025 token.",
+  "quote": "",
+  "at": ""
+ },
+ "WIZARD|mcg|J5GensXkx68|8627": {
+  "keep": true,
+  "why": "Host shows his open position on Wizard, calls it a memecoin, walks through its chart.",
+  "quote": "I got this uh position open on Wizard.",
+  "at": "143:54"
+ },
+ "WIZARD|mcg|J5GensXkx68|9227": {
+  "keep": true,
+  "why": "Host describes his Meteora liquidity position holding Wizard against SOL.",
+  "quote": "Probably have like roughly one salana of wizard to soul if you swap the opposite way.",
+  "at": "153:47"
+ },
+ "WIZARD|mcg|ktrph5SXzWU|1335": {
+  "keep": true,
+  "why": "Host picks the coin wizard as a chart case study and says he loves the meme.",
+  "quote": "there was wizard um and I'm going to actually follow this as a sort of case study",
+  "at": "22:15"
+ },
+ "WONDER|mcg|7OANwHBQwdw|686": {
+  "keep": true,
+  "why": "Hosts pull up the Wonder chart and describe its Privy competitor and founder.",
+  "quote": "Oh, yeah. Pull up Wonder. Their charts been jumping.",
+  "at": "11:26"
+ },
+ "WONDER|mcg|PYGTJdBEqFA|259": {
+  "keep": true,
+  "why": "Founder explains in an interview what the Wonder token and company stand for.",
+  "quote": "so wonder essentially the token and the company is essentially a",
+  "at": "4:19"
+ },
+ "WONDER|mcg|t6tFyYqc4hc|6043": {
+  "keep": true,
+  "why": "Host asks to look at the Wonder chart and describes its Privy competitor.",
+  "quote": "have you seen Wonder? Look at the Wonder chart real quick.",
+  "at": "100:43"
+ },
+ "WOOF|mcg|PZ5E7taO1Yo|9253": {
+  "keep": false,
+  "why": "A new coin from a SHIB deployer linked wallet, an EVM lore token; not the 2023 Solana WOOF.",
+  "quote": "",
+  "at": ""
+ },
+ "WOOF|mcg|dIsFawgT6DQ|8191": {
+  "keep": false,
+  "why": "Woof here is a SHIB deployer coin grouped with EVM and Robinhood chain charts, not Solana.",
+  "quote": "",
+  "at": ""
+ },
+ "WOOF|mcg|qq_4gfyjN6s|10719": {
+  "keep": false,
+  "why": "Same lore token Woof from the SHIB deployer talk days earlier; not the 2023 Solana token.",
+  "quote": "",
+  "at": ""
+ },
+ "XERIS|mcg|_mLaSJLAPJs|5508": {
+  "keep": true,
+  "why": "Xeris team is interviewed about the project and its quantum resistant layer one.",
+  "quote": "So how does Xeris kind of play into all of this as a blockchain?",
+  "at": "91:48"
+ },
  "XMONEY|mcg|F3chwn4aU3U|9043": {
   "keep": false,
   "why": "They call it a new X money pair, so it cannot be tied to this 2024 coin.",
@@ -2159,6 +4385,72 @@
   "quote": "",
   "at": ""
  },
+ "XST|rasmr|z4HXgf4SIB8|5747": {
+  "keep": true,
+  "why": "Host is shilled XST by ticker, looks the project up and calls it a scam.",
+  "quote": "XST. I keep getting chilled. XST. What is that?",
+  "at": "95:47"
+ },
+ "XST|rasmr|z4HXgf4SIB8|6256": {
+  "keep": true,
+  "why": "Host asks why anyone would buy XST and calls the coin a scam.",
+  "quote": "why the fuck would you buy xst bro",
+  "at": "104:16"
+ },
+ "XST|rasmr|z4HXgf4SIB8|6416": {
+  "keep": true,
+  "why": "Promo video played on stream names XST and its market cap; host reacts to it.",
+  "quote": "as to why I'm buying more XST right now.",
+  "at": "106:56"
+ },
+ "YAPPER|rasmr|x-2109683904819150927|2899": {
+  "keep": false,
+  "why": "Coin shown is at 14K market cap, too small to be this verified token.",
+  "quote": "",
+  "at": ""
+ },
+ "YE|threadguy|q6UenOmQukA|1421": {
+  "keep": false,
+  "why": "Kanye coin at 7 billion means Kanye's own large coin, not this small 2024 token.",
+  "quote": "",
+  "at": ""
+ },
+ "YNE|threadguy|M1l0BX3Uysg|566": {
+  "keep": true,
+  "why": "Named by ticker and name: the research paper agent coin that got to about 90 mil.",
+  "quote": "There's one called YNE.",
+  "at": "9:26"
+ },
+ "YNE|threadguy|l5fN0S9CHYY|3848": {
+  "keep": true,
+  "why": "Named by ticker and name: the research paper agent coin that got to about 90 mil.",
+  "quote": "There's one called YNE. Yes, no error.",
+  "at": "64:08"
+ },
+ "YONA|mcg|GfmLVRxjpfg|13246": {
+  "keep": true,
+  "why": "Host covers the Yona launch through Surge and its market cap.",
+  "quote": "the through Surge Yona, which I am in contact with.",
+  "at": "220:46"
+ },
+ "Z500|rasmr|PuhcmPK882U|1368": {
+  "keep": true,
+  "why": "Chat line read out about selling Z500 at break even, a position in the coin.",
+  "quote": "honestly i might tell z500 once it breaks even",
+  "at": "22:48"
+ },
+ "Z500|rasmr|PuhcmPK882U|2910": {
+  "keep": false,
+  "why": "Z500 here is the launchpad's ranking index read from the docs, not the coin being traded.",
+  "quote": "",
+  "at": ""
+ },
+ "Z500|rasmr|PuhcmPK882U|3362": {
+  "keep": true,
+  "why": "Streamer weighs Z500 against another coin, notes it flipped it and got verified on Moonshot.",
+  "quote": "He's going to promote Z500?",
+  "at": "56:02"
+ },
  "ZACK|mcg|ZoSF_Z3Bai4|3356": {
   "keep": false,
   "why": "Zack charted among majors like hype and Pengu, likely ZEC. Nothing ties it to the Zack Morris coin.",
@@ -2170,5 +4462,83 @@
   "why": "Zack is a large trade someone was up 50 mil on, likely ZEC. Nothing ties it to Zack Morris.",
   "quote": "",
   "at": ""
+ },
+ "ZARA|mcg|9bZPeck9Jeg|2972": {
+  "keep": false,
+  "why": "Zera Labs token, heard as Zara. A different project from ZARA AI.",
+  "quote": "",
+  "at": ""
+ },
+ "ZARA|mcg|_dnsCATVqL0|3575": {
+  "keep": false,
+  "why": "This is Zera Labs, guest Dax's privacy project, misheard as Zara. Not ZARA AI.",
+  "quote": "",
+  "at": ""
+ },
+ "ZAUTH|mcg|Gis4-WUtq8M|2497": {
+  "keep": true,
+  "why": "Guest says he is a big holder of Z-Auth and of their token.",
+  "quote": "I am personally a big holder of Z-Auth.",
+  "at": "41:48"
+ },
+ "ZAUTH|mcg|Vo8tbeECyMY|2497": {
+  "keep": true,
+  "why": "Guest says he is a big holder of Z-Auth and of their token.",
+  "quote": "I am personally a big holder of Z-Auth.",
+  "at": "41:48"
+ },
+ "ZC|mcg|y-dVmUtS2hQ|0": {
+  "keep": true,
+  "why": "Interview opens on ZC with the Z Combinator founder as guest.",
+  "quote": "We're going to talk a bit about uh ZC",
+  "at": "0:00"
+ },
+ "ZC|mcg|y-dVmUtS2hQ|1658": {
+  "keep": true,
+  "why": "Guests discuss trading fees on ZC, the launchpad project being interviewed.",
+  "quote": "like if you have trading fees on ZC",
+  "at": "27:38"
+ },
+ "ZC|mcg|y-dVmUtS2hQ|964": {
+  "keep": true,
+  "why": "Host says ZC has a token and the guest plans to launch on ZC.",
+  "quote": "Obviously ZC has a token.",
+  "at": "16:04"
+ },
+ "ZERA|mcg|O5Zrak29x5w|2672": {
+  "keep": true,
+  "why": "Zera Labs guest says the launchpad demo connects back to the Zera token and its liquidity pool.",
+  "quote": "will connect back to the Zera token",
+  "at": "44:32"
+ },
+ "ZERA|mcg|rv2UJghiFmM|13748": {
+  "keep": true,
+  "why": "Host says he likes Zera as a privacy pick next to Umbra after interviewing the team.",
+  "quote": "I'm curious because I like Zera. Uh I I like Zera.",
+  "at": "228:47"
+ },
+ "ZERA|mcg|tmItc3PRPR4|386": {
+  "keep": true,
+  "why": "Founder interview on the token launch as M0N3Y and its rename to Zera, heard as zero.",
+  "quote": "decide obviously to change from M0 N3Y to zero now?",
+  "at": "6:34"
+ },
+ "ZINC|mcg|20OApcj88ZM|1077": {
+  "keep": true,
+  "why": "Host refers back to his liquidity trade on Zinc.",
+  "quote": "was a bit of a cook on on Zinc.",
+  "at": "17:57"
+ },
+ "ZINC|mcg|20OApcj88ZM|328": {
+  "keep": true,
+  "why": "Host describes finding Zinc, a MetaDAO launch, its treasury and price, and buying it.",
+  "quote": "What's this zinc thing?",
+  "at": "5:28"
+ },
+ "ZINC|mcg|20OApcj88ZM|579": {
+  "keep": true,
+  "why": "Host explains why he likes zinc, its catalysts, and says he is long.",
+  "quote": "why I like zinc so much. I think there's a few",
+  "at": "9:39"
  }
 }
