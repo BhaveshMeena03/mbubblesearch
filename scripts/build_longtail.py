@@ -176,7 +176,12 @@ def onchain(tokens: list[dict], rows: list[dict], refresh: bool, min_shows: int)
                     row["why"] = "its only listing had no solana pool when it was named"
                     continue
                 if not longtail_identity.named_after(token["symbol"], row.get("name")):
+                    # left for the transcript to settle, see worth_reading()
                     row["why"] = "only listing for the ticker, but it is not named after it"
+                    info = ask(f"onchain/info_{mint}.json",
+                               f"/onchain/networks/{longtail_onchain.NETWORK}/tokens/{mint}/info")
+                    row.update({k: v for k, v in longtail_onchain.facts(info).items()
+                                if k != "name" and v not in ("", None)})
                     continue
                 row["status"] = "listed"
                 row["why"] = "only listing for the ticker, named after it, trading when named"
@@ -205,6 +210,21 @@ def moments_by_show() -> dict[str, dict]:
         links = load(LINKS[show]) if show in LINKS else {}
         out[show] = {"dates": longtail.episode_dates(load(dates_file)), "links": links, "moments": by_symbol}
     return out
+
+
+def worth_reading(row: dict) -> bool:
+    """A match the transcript can settle: a Solana token Coingecko lists.
+
+    "likely" rows are the only Coingecko listing for their ticker, but under
+    another name ("Anonymous Cat" for ZCAT). Reading the line decides them.
+    A token that is neither listed nor verified stays out: any copy can carry
+    the name, and the transcript cannot tell copies apart.
+    """
+    if not row.get("solana") or not row.get("first_pool"):
+        return False
+    if row["status"] == "listed":
+        return True
+    return row["status"] == "likely" and bool(row.get("coingecko_id"))
 
 
 def off_board(row: dict, ask) -> str:
@@ -274,9 +294,7 @@ def review(rows: list[dict], read_index: bool) -> None:
     ask = asker(coingecko.Coingecko(coingecko.api_key()), False)
     items, blind = [], 0
     for row in rows:
-        if row["status"] != "listed" or not row.get("solana") or not row.get("first_pool"):
-            continue
-        if off_board(row, ask):
+        if not worth_reading(row) or off_board(row, ask):
             continue
         for show, data in shows.items():
             found = longtail_prices.mentions_after(data["moments"].get(row["symbol"], []), data["dates"],
@@ -377,7 +395,7 @@ def price(rows: list[dict], refresh: bool) -> tuple[list[dict], dict, dict]:
     dropped = Counter()
     for row in rows:
         mint, born = row.get("solana"), row.get("first_pool")
-        if row["status"] != "listed" or not mint or not born:
+        if not worth_reading(row):
             continue
         why_not = off_board(row, ask)
         if why_not:

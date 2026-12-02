@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-02T06:15:31+00:00",
+ "built_at": "2026-12-02T07:06:41+00:00",
  "source": "Coingecko API: /coins/list, /coins/markets, /onchain/search/pools, /onchain/networks/solana/tokens/{address}/pools and /info",
  "tokens": [
   {
@@ -848,7 +848,11 @@
     "solana": "7XJiwLDrjzxDYdZipnJXzpr1iDTmK55XixSFAa7JgNEL"
    },
    "first_pool": "2024-04-20T23:12:41Z",
-   "liquidity_usd": 1000480.54
+   "liquidity_usd": 1000480.54,
+   "verified": true,
+   "holders": 22738,
+   "twitter": "mlgsolana420",
+   "image": "https://coin-images.coingecko.com/coins/images/51079/large/MLGTICKERIMAGE2_%283%29.png?1732899940"
   },
   {
    "symbol": "JITO",
@@ -1522,7 +1526,10 @@
     "solana": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR"
    },
    "first_pool": "2026-08-30T23:29:55Z",
-   "liquidity_usd": 870294.58
+   "liquidity_usd": 870294.58,
+   "verified": true,
+   "holders": 28868,
+   "image": "https://coin-images.coingecko.com/coins/images/102176753/large/zcat.webp?1788637007"
   },
   {
    "symbol": "FTT",
@@ -1807,7 +1814,11 @@
     "solana": "79yTpy8uwmAkrdgZdq6ZSBTvxKsgPrNqTLvYQBh1pump"
    },
    "first_pool": "2024-10-16T22:38:20Z",
-   "liquidity_usd": 365776.47
+   "liquidity_usd": 365776.47,
+   "verified": true,
+   "holders": 27296,
+   "twitter": "dolos_diary",
+   "image": "https://coin-images.coingecko.com/coins/images/51622/large/dolos_200.jpg?1731659298"
   },
   {
    "symbol": "CORE",
@@ -2388,7 +2399,11 @@
     "solana": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5"
    },
    "first_pool": "2024-03-26T05:26:00Z",
-   "liquidity_usd": 11829803.67
+   "liquidity_usd": 11829803.67,
+   "verified": true,
+   "holders": 156530,
+   "twitter": "mew",
+   "image": "https://coin-images.coingecko.com/coins/images/36440/large/MEW.png?1711442286"
   },
   {
    "symbol": "SPARK",
@@ -2765,7 +2780,11 @@
     "solana": "CFNRDaxFcvRwRSNnA5cHrCCr6AHhk9dNkHWpRUjNupFL"
    },
    "first_pool": "2026-08-13T12:29:41Z",
-   "liquidity_usd": 89022.01
+   "liquidity_usd": 89022.01,
+   "verified": true,
+   "holders": 6765,
+   "twitter": "RayCat_Solana",
+   "image": "https://coin-images.coingecko.com/coins/images/102176773/large/5odvlfddqijvfrzedylna2xd0fes.?1788680477"
   },
   {
    "symbol": "STOCK",
@@ -3467,6 +3486,13 @@
    "solana_candidates": 8
   },
   {
+   "symbol": "MONERO",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 7
+  },
+  {
    "symbol": "RH",
    "status": "listed",
    "why": "name said on air is part of the listing",
@@ -3619,13 +3645,6 @@
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker",
    "solana_candidates": 0
-  },
-  {
-   "symbol": "MONERO",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 7
   },
   {
    "symbol": "MOON",
@@ -4940,7 +4959,11 @@
     "solana": "ZEXy1pqteRu3n13kdyh4LwPQknkFk3GzmMYMuNadWPo"
    },
    "first_pool": "2024-06-25T23:22:00Z",
-   "liquidity_usd": 257717.09
+   "liquidity_usd": 257717.09,
+   "verified": true,
+   "holders": 27212,
+   "twitter": "ZetaMarkets",
+   "image": "https://coin-images.coingecko.com/coins/images/38787/large/_ZEX-Token-200px.png?1718929220"
   },
   {
    "symbol": "404",
@@ -5394,7 +5417,11 @@
     "solana": "8vRnnknwERunJEEDtEFoxzaxbxGnEY61FPbx8uTVKsUD"
    },
    "first_pool": "2023-12-21T16:20:21Z",
-   "liquidity_usd": 24918.03
+   "liquidity_usd": 24918.03,
+   "verified": true,
+   "holders": 2616,
+   "twitter": "pepewifcoinsol",
+   "image": "https://coin-images.coingecko.com/coins/images/34028/large/IMG_7230.jpeg?1703674929"
   },
   {
    "symbol": "PIXELS",
@@ -5967,7 +5994,11 @@
     "solana": "omfgRBnxHsNJh6YeGbGAmWenNkenzsXyBXm3WDhmeta"
    },
    "first_pool": "2025-07-28T16:03:12Z",
-   "liquidity_usd": 620968.21
+   "liquidity_usd": 620968.21,
+   "verified": true,
+   "holders": 1725,
+   "twitter": "omnipair",
+   "image": "https://coin-images.coingecko.com/coins/images/68431/large/image_111142675_%281%29.png?1790778407"
   },
   {
    "symbol": "POD",
@@ -6033,7 +6064,11 @@
     "solana": "9VY2rDbtsBmTsBxoRF8hWSEUKGqnoQoe9V6W3JnjNgfm"
    },
    "first_pool": "2025-06-01T17:57:36Z",
-   "liquidity_usd": 230488.07
+   "liquidity_usd": 230488.07,
+   "verified": true,
+   "holders": 3770,
+   "twitter": "JatevoId",
+   "image": "https://coin-images.coingecko.com/coins/images/66606/large/index.jpg?1749889504"
   },
   {
    "symbol": "BAYC",
@@ -6130,7 +6165,11 @@
     "glue": "0x461da3759fdb8f0b7b0aca8a0a48a91daaaddf27"
    },
    "first_pool": "2025-07-17T01:36:06Z",
-   "liquidity_usd": 540513.34
+   "liquidity_usd": 540513.34,
+   "verified": true,
+   "holders": 4448,
+   "twitter": "americadotfun",
+   "image": "https://coin-images.coingecko.com/coins/images/69198/large/2.png?1757836350"
   },
   {
    "symbol": "CLED",
@@ -6510,7 +6549,12 @@
     "solana": "y4JiNFzBPofqiCpuDTcVq11nhUDQoDzeK1UBCoXxF9y"
    },
    "first_pool": "2026-05-12T01:34:55Z",
-   "liquidity_usd": 13732.45
+   "liquidity_usd": 13732.45,
+   "verified": true,
+   "holders": 338,
+   "twitter": "LaunchCovenant",
+   "graduated_at": "2026-05-12T01:37:20.000Z",
+   "image": "https://coin-images.coingecko.com/coins/images/102173396/large/Alternate_Logo_v3.jpg?1779344175"
   },
   {
    "symbol": "GENIE",
@@ -6636,7 +6680,12 @@
     "solana": "6nR8wBnfsmXfcdDr1hovJKjvFQxNSidN6XFyfAFZpump"
    },
    "first_pool": "2025-09-16T00:36:53Z",
-   "liquidity_usd": 390009.86
+   "liquidity_usd": 390009.86,
+   "verified": true,
+   "holders": 10840,
+   "twitter": "GeorgePlayClash",
+   "graduated_at": "2025-09-16T01:12:06.000Z",
+   "image": "https://coin-images.coingecko.com/coins/images/69554/large/682794wqoqtox6imt9rvnkfoci27.?1758961550"
   },
   {
    "symbol": "FRAUD",
@@ -7397,7 +7446,12 @@
     "solana": "6pKDTUavWbdHH27nUBeZNGDSmg3gw5XMGq6gAPUf264F"
    },
    "first_pool": "2025-11-05T20:53:27Z",
-   "liquidity_usd": 11267.59
+   "liquidity_usd": 11267.59,
+   "verified": true,
+   "holders": 1276,
+   "twitter": "ZKForge_io",
+   "graduated_at": "2025-11-06T12:24:47.000Z",
+   "image": "https://coin-images.coingecko.com/coins/images/70570/large/zkfg.png?1762561379"
   },
   {
    "symbol": "ZOTH",
@@ -7634,7 +7688,12 @@
     "solana": "Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump"
    },
    "first_pool": "2026-05-22T17:47:24Z",
-   "liquidity_usd": 192830.49
+   "liquidity_usd": 192830.49,
+   "verified": true,
+   "holders": 20176,
+   "twitter": "PlayKintara",
+   "graduated_at": "2026-05-22T17:47:23.000Z",
+   "image": "https://coin-images.coingecko.com/coins/images/102173474/large/fqh1kyqexcnpjt8420afe6bjhb00.?1779705768"
   },
   {
    "symbol": "KITSU",
@@ -7715,7 +7774,11 @@
     "solana": "FCPMdpvwxtWBvgDDsPuBb6wyf41ik2gtPqNN9jWSBAGS"
    },
    "first_pool": "2025-09-10T16:56:32Z",
-   "liquidity_usd": 82292.3
+   "liquidity_usd": 82292.3,
+   "verified": true,
+   "holders": 1081,
+   "twitter": "pizzintwatch",
+   "image": "https://coin-images.coingecko.com/coins/images/69255/large/PPW_logo.png?1757965285"
   },
   {
    "symbol": "PVE",
@@ -8775,7 +8838,11 @@
     "solana": "H8xQ6poBjB9DTPMDTKWzWPrnxu4bDEhybxiouF8Ppump"
    },
    "first_pool": "2025-06-07T00:30:20Z",
-   "liquidity_usd": 563605.79
+   "liquidity_usd": 563605.79,
+   "verified": true,
+   "holders": 10856,
+   "twitter": "TokabuTheSpirit",
+   "image": "https://coin-images.coingecko.com/coins/images/66772/large/tokaby_logo.png?1752656543"
   },
   {
    "symbol": "TRAC",
@@ -9725,7 +9792,11 @@
     "solana": "GMcThHFBnN6zjB2Mvbgdi19A2m35g81y7B1AKhgGbonk"
    },
    "first_pool": "2025-07-09T18:31:37Z",
-   "liquidity_usd": 17635.03
+   "liquidity_usd": 17635.03,
+   "verified": true,
+   "holders": 1103,
+   "twitter": "tradevala",
+   "image": "https://coin-images.coingecko.com/coins/images/67486/large/5pgw7kzgf5p5wcuon5tyg06zt7ke.?1752941518"
   },
   {
    "symbol": "VSK",
@@ -10509,7 +10580,12 @@
     "solana": "BCXpjsHYmgVpRKdv4EQv1RARhYagnnwPkJjYbvM6bonk"
    },
    "first_pool": "2025-11-25T11:03:19Z",
-   "liquidity_usd": 45394.15
+   "liquidity_usd": 45394.15,
+   "verified": true,
+   "holders": 4169,
+   "twitter": "flyingkethorse",
+   "graduated_at": "2025-11-25T11:03:18.000Z",
+   "image": "https://coin-images.coingecko.com/coins/images/70961/large/fkh.png?1764836533"
   },
   {
    "symbol": "FLPR",
@@ -10979,7 +11055,12 @@
     "solana": "EpXtn6xGoZ4Y45vRjiDUHSCGbBoJD5FaEqZbF98YswH1"
    },
    "first_pool": "2026-08-20T01:31:14Z",
-   "liquidity_usd": 71638.95
+   "liquidity_usd": 71638.95,
+   "verified": true,
+   "holders": 3647,
+   "twitter": "SP3NDdotshop",
+   "graduated_at": "2026-08-20T01:31:14.000Z",
+   "image": "https://coin-images.coingecko.com/coins/images/102175745/large/spend.jpg?1787297858"
   },
   {
    "symbol": "MAGNET",
@@ -11438,7 +11519,12 @@
     "solana": "eyfwpQxwtUgC8Vmvk1daRxeLe3RTA9FrpK1HHrFpump"
    },
    "first_pool": "2026-10-04T19:54:05Z",
-   "liquidity_usd": 1984.04
+   "liquidity_usd": 1984.04,
+   "verified": true,
+   "holders": 275,
+   "twitter": "PlagueOnSol_",
+   "graduated_at": "2026-10-04T23:09:01.000Z",
+   "image": "https://coin-images.coingecko.com/coins/images/102179126/large/plague-coingecko-logo-200x200.png?1791245150"
   },
   {
    "symbol": "PLAY",
@@ -12119,7 +12205,11 @@
     "robinhood": "0xbbb8ef3181661512ceab66e0b213c29211b24b6c"
    },
    "first_pool": "2025-05-18T22:24:23Z",
-   "liquidity_usd": 839847.48
+   "liquidity_usd": 839847.48,
+   "verified": true,
+   "holders": 14858,
+   "twitter": "usduc_official",
+   "image": "https://coin-images.coingecko.com/coins/images/56006/large/usduc-logo.jpg?1748000956"
   },
   {
    "symbol": "USDY",
@@ -12368,7 +12458,11 @@
     "solana": "76RZeKinKT3jRx7aQZsV8TuDfB31f9HAQLwqp4Vcpump"
    },
    "first_pool": "2025-04-10T17:20:20Z",
-   "liquidity_usd": 18032.24
+   "liquidity_usd": 18032.24,
+   "verified": true,
+   "holders": 1966,
+   "twitter": "Hyper_Wo",
+   "image": "https://coin-images.coingecko.com/coins/images/55187/large/1000004013.jpg?1744440307"
   },
   {
    "symbol": "WOLF",
@@ -12807,7 +12901,11 @@
     "solana": "Goatm5cqggssKRUwbMnPhHXKtN5SDGEP57qjwTSHD1Xf"
    },
    "first_pool": "2025-01-16T15:37:54Z",
-   "liquidity_usd": 42376.15
+   "liquidity_usd": 42376.15,
+   "verified": true,
+   "holders": 6709,
+   "twitter": "GoatIndexAI",
+   "image": "https://coin-images.coingecko.com/coins/images/53892/large/1.png?1737658516"
   },
   {
    "symbol": "AICC",
@@ -13066,7 +13164,11 @@
     "solana": "GfkfESc5A4EkxCGWsymNY4ZfkCDdvtB7ajCybLfYL1Qq"
    },
    "first_pool": "2024-04-08T00:33:52Z",
-   "liquidity_usd": 40540.77
+   "liquidity_usd": 40540.77,
+   "verified": true,
+   "holders": 835,
+   "twitter": "AOCSol",
+   "image": "https://coin-images.coingecko.com/coins/images/37600/large/pfp-transparent.png?1714986189"
   },
   {
    "symbol": "AOT",
@@ -13460,7 +13562,11 @@
     "solana": "6d5zHW5B8RkGKd51Lpb9RqFQSqDudr9GJgZ1SgQZpump"
    },
    "first_pool": "2024-10-27T17:57:12Z",
-   "liquidity_usd": 263831.17
+   "liquidity_usd": 263831.17,
+   "verified": true,
+   "holders": 8543,
+   "twitter": "AVbeingsCTO",
+   "image": "https://coin-images.coingecko.com/coins/images/51295/large/logo_hd.webp?1730599885"
   },
   {
    "symbol": "AVI",
@@ -13913,7 +14019,11 @@
     "solana": "3psH1Mj1f7yUfaD5gh6Zj7epE8hhrMkMETgv5TshQA4o"
    },
    "first_pool": "2024-03-03T18:33:54Z",
-   "liquidity_usd": 609412.85
+   "liquidity_usd": 609412.85,
+   "verified": true,
+   "holders": 25381,
+   "twitter": "boden4pres",
+   "image": "https://coin-images.coingecko.com/coins/images/35872/large/boden.jpeg?1709974700"
   },
   {
    "symbol": "BOLAX",
@@ -14440,7 +14550,11 @@
     "solana": "D9cCcaA7ByHST1zj4KMLCXM4iZJgKfvYhsbYCvBfpump"
    },
    "first_pool": "2026-07-23T15:21:31Z",
-   "liquidity_usd": 4286.36
+   "liquidity_usd": 4286.36,
+   "verified": true,
+   "holders": 558,
+   "graduated_at": "2026-07-24T07:49:41.000Z",
+   "image": "https://coin-images.coingecko.com/coins/images/102174799/large/b6km8lxcbvbs8r22jv9a6jcskbge.?1784966780"
   },
   {
    "symbol": "CHAOS",
@@ -14485,7 +14599,11 @@
     "base": "0xc43f3ae305a92043bd9b62ebd2fe14f7547ee485"
    },
    "first_pool": "2024-03-06T20:44:14Z",
-   "liquidity_usd": 475302.0
+   "liquidity_usd": 475302.0,
+   "verified": true,
+   "holders": 9147,
+   "twitter": "ChintaiNexus",
+   "image": "https://coin-images.coingecko.com/coins/images/10349/large/logo-white-bg-dark.png?1733475849"
   },
   {
    "symbol": "CHICKY",
@@ -14839,7 +14957,11 @@
     "solana": "Fc7tEqyfHPoWQXdiAqx62d7WeuH7Zq1DHwa2ihDpump"
    },
    "first_pool": "2025-04-21T23:14:16Z",
-   "liquidity_usd": 29298.64
+   "liquidity_usd": 29298.64,
+   "verified": true,
+   "holders": 913,
+   "twitter": "eigencode_dev",
+   "image": "https://coin-images.coingecko.com/coins/images/55505/large/mum.png?1746434186"
   },
   {
    "symbol": "CODEX",
@@ -16120,7 +16242,12 @@
     "solana": "CTPoyCwkjMvoJwU4xvZZqoD8tiYk6yDchySiN5gGpump"
    },
    "first_pool": "2026-08-27T00:03:44Z",
-   "liquidity_usd": 293446.37
+   "liquidity_usd": 293446.37,
+   "verified": true,
+   "holders": 24591,
+   "twitter": "apeonfone",
+   "graduated_at": "2026-08-27T00:03:44.000Z",
+   "image": "https://coin-images.coingecko.com/coins/images/102176480/large/4f8dx0m7hfvmbi1skahg5bjkwx7d.?1787890380"
   },
   {
    "symbol": "FOUND",
@@ -17847,7 +17974,11 @@
     "solana": "HhUVkZ1qz8vfMqZDemLyxBFxrHFKVSYAk7a6227Lpump"
    },
    "first_pool": "2024-12-18T15:58:16Z",
-   "liquidity_usd": 161530.4
+   "liquidity_usd": 161530.4,
+   "verified": true,
+   "holders": 5913,
+   "twitter": "Li_memecoin",
+   "image": "https://coin-images.coingecko.com/coins/images/53203/large/IMG_7088.jpeg?1735661468"
   },
   {
    "symbol": "LIDR",
@@ -18083,6 +18214,13 @@
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker",
    "solana_candidates": 0
+  },
+  {
+   "symbol": "LTO",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "name said on air matches no solana token",
+   "solana_candidates": 8
   },
   {
    "symbol": "LUCE",
@@ -19301,7 +19439,12 @@
     "solana": "FPfi9q1AixdUeWQVPFHJMJQ7a43S78dm6UZ4fzN4pump"
    },
    "first_pool": "2026-08-09T07:35:38Z",
-   "liquidity_usd": 16681.31
+   "liquidity_usd": 16681.31,
+   "verified": true,
+   "holders": 1821,
+   "twitter": "plan9nosis",
+   "graduated_at": "2026-08-09T07:46:27.000Z",
+   "image": "https://coin-images.coingecko.com/coins/images/102175494/large/j2hr2km9zwx70quibuvwyldzd8lk.?1786443311"
   },
   {
    "symbol": "NOTTO",
@@ -19549,7 +19692,11 @@
     "solana": "BK5GJDHXs9Nhnn4fcJrTauZ4guii5oEw7Cyxr6Ecpnqc"
    },
    "first_pool": "2025-01-17T08:16:10Z",
-   "liquidity_usd": 707.24
+   "liquidity_usd": 707.24,
+   "verified": true,
+   "holders": 115,
+   "twitter": "Optopia_AI",
+   "image": "https://coin-images.coingecko.com/coins/images/39332/large/OPAI.jpg?1721777150"
   },
   {
    "symbol": "OPEPIN",
@@ -19951,7 +20098,11 @@
     "solana": "5XqzzdodsNtAM8TtQyiqGVbD7GwLBBN7oVnRA3hLpump"
    },
    "first_pool": "2025-01-22T10:04:00Z",
-   "liquidity_usd": 111900.83
+   "liquidity_usd": 111900.83,
+   "verified": true,
+   "holders": 6973,
+   "twitter": "pillievers",
+   "image": "https://coin-images.coingecko.com/coins/images/54111/large/Pillnet_icon_200x200.png?1772875909"
   },
   {
    "symbol": "PINA",
@@ -20629,7 +20780,11 @@
     "solana": "D7yP4ycfsRWUGYionGpi64sLF2ddZ2JXxuRAti2M7uck"
    },
    "first_pool": "2024-12-29T14:32:41Z",
-   "liquidity_usd": 110747.98
+   "liquidity_usd": 110747.98,
+   "verified": true,
+   "holders": 2410,
+   "twitter": "blackrack_ai",
+   "image": "https://coin-images.coingecko.com/coins/images/53220/large/RACKS.png?1735752700"
   },
   {
    "symbol": "RADI",
@@ -20903,7 +21058,11 @@
     "solana": "yoPRbNPxDHFF5tfT66GP6E5SboxYjnuGWFW859Cpump"
    },
    "first_pool": "2025-08-12T06:20:07Z",
-   "liquidity_usd": 16746.1
+   "liquidity_usd": 16746.1,
+   "verified": true,
+   "holders": 4505,
+   "graduated_at": "2025-08-12T06:30:26.000Z",
+   "image": "https://coin-images.coingecko.com/coins/images/68898/large/RISK_Logo.png?1756915173"
   },
   {
    "symbol": "RITUAL",
@@ -21648,7 +21807,11 @@
     "solana": "HPePUpxriuXvUYkm9qUn1CaQeN5Z7yNL46XUTytWthvm"
    },
    "first_pool": "2025-05-30T23:22:26Z",
-   "liquidity_usd": 20330.96
+   "liquidity_usd": 20330.96,
+   "verified": true,
+   "holders": 714,
+   "twitter": "SmartPracticeAI",
+   "image": "https://coin-images.coingecko.com/coins/images/69157/large/1000133037.jpg?1758079463"
   },
   {
    "symbol": "SN3",
@@ -21893,7 +22056,11 @@
     "solana": "6q387cQFB2bobtdJGAMVVW5NoVL94KKmHXmEPgwUpump"
    },
    "first_pool": "2024-09-11T07:14:25Z",
-   "liquidity_usd": 17581.65
+   "liquidity_usd": 17581.65,
+   "verified": true,
+   "holders": 1873,
+   "twitter": "GigaStacyCTO",
+   "image": "https://coin-images.coingecko.com/coins/images/50611/large/Stacy_200200.jpg?1728474575"
   },
   {
    "symbol": "STAKE",
@@ -22283,7 +22450,11 @@
     "solana": "CwjWKarykhGRoBHpeKJDRCo3Gsp6woxCQEaM8uSbjupx"
    },
    "first_pool": "2025-08-22T23:10:21Z",
-   "liquidity_usd": 46791.4
+   "liquidity_usd": 46791.4,
+   "verified": true,
+   "holders": 489,
+   "twitter": "tocatcg",
+   "image": "https://coin-images.coingecko.com/coins/images/68875/large/fe6WGzDY_400x400.jpg?1756886053"
   },
   {
    "symbol": "TCGU",
@@ -23796,7 +23967,11 @@
     "solana": "CxpGDVrX2rA6penHD2zhopPYNMXAtXutizWSktwytZ18"
    },
    "first_pool": "2025-04-25T09:44:04Z",
-   "liquidity_usd": 22635.9
+   "liquidity_usd": 22635.9,
+   "verified": true,
+   "holders": 1955,
+   "twitter": "Zala_AI",
+   "image": "https://coin-images.coingecko.com/coins/images/55528/large/coin_final.png?1746541551"
   },
   {
    "symbol": "ZAPPY",
@@ -24002,7 +24177,11 @@
     "solana": "5mXL4MPYzSgbKe74Ufpw3xgxtzPmch54wSdYUR4dxZSi"
    },
    "first_pool": "2024-05-01T04:10:19Z",
-   "liquidity_usd": 2626.61
+   "liquidity_usd": 2626.61,
+   "verified": true,
+   "holders": 329,
+   "twitter": "SummitBullion",
+   "image": "https://coin-images.coingecko.com/coins/images/71342/large/Avatar_Dark_%282%29.png?1767439429"
   }
  ]
 }

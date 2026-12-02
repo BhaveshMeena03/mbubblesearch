@@ -1,14 +1,14 @@
 {
- "built_at": "2026-12-02T06:49:21+00:00",
+ "built_at": "2026-12-02T07:11:59+00:00",
  "source": "Coingecko API: /onchain/networks/solana/tokens/{address}/ohlcv/day and /ohlcv/minute",
  "checked": {
-  "mentions_read": 757,
-  "mentions_kept": 493,
-  "mentions_rejected": 264,
+  "mentions_read": 854,
+  "mentions_kept": 568,
+  "mentions_rejected": 286,
   "tokens_left_off": {
+   "native to ethereum": 20,
    "a stablecoin": 18,
-   "native to ethereum": 18,
-   "no price history for the day it was named": 8,
+   "no price history for the day it was named": 10,
    "a wrapped copy": 6,
    "native to binance-smart-chain": 2,
    "native to base": 2,
@@ -517,6 +517,106 @@
     "podcast"
    ],
    "first_show": "threadguy",
+   "tied_first": []
+  },
+  {
+   "symbol": "MLG",
+   "name": "360noscope420blazeit",
+   "mint": "7XJiwLDrjzxDYdZipnJXzpr1iDTmK55XixSFAa7JgNEL",
+   "coingecko_id": "360noscope420blazeit",
+   "first_pool": "2024-04-20T23:12:41Z",
+   "verified": true,
+   "holders": 22738,
+   "twitter": "mlgsolana420",
+   "image": "https://coin-images.coingecko.com/coins/images/51079/large/MLGTICKERIMAGE2_%283%29.png?1732899940",
+   "liquidity_usd": 1000480.54,
+   "price_now": 0.00033172531766271753,
+   "shows": {
+    "podcast": {
+     "episode_id": "x-2052486417154969659",
+     "title": "LIVE W/ MIZKIF: Market Bubble EP 2 - Presented by @Polymarket",
+     "date": "2026-05-07",
+     "format": "",
+     "start_seconds": 10665.0,
+     "link": "https://x.com/MarketBubble/status/2052486417154969659?t=10665",
+     "kind": "analysis",
+     "note": "Discussed as a gamer culture coin purchased at 3 million market cap that ran to 200 million dollars; described as an easy 20x trade that made people rich.",
+     "said": "you and me went band for band on mlg",
+     "precision": "minute",
+     "when": "2026-05-07T23:28:54+00:00",
+     "watch": "https://x.com/MarketBubble/status/2052486417154969659?t=10665",
+     "price": 0.0013055031512481268,
+     "d7": 3.7,
+     "d30": -43.4,
+     "now": -74.6,
+     "peak": 39.1,
+     "peak_date": "2026-05-11"
+    },
+    "mcg": {
+     "episode_id": "FVSdhpK8Lvs",
+     "title": "ICM.Run: Internet Capital Markets, Tokenization, Incubator Vision & More",
+     "date": "2025-08-28",
+     "format": "interview",
+     "start_seconds": 5945.0,
+     "link": "https://www.youtube.com/watch?v=FVSdhpK8Lvs&t=5945s",
+     "kind": "mention",
+     "note": "Speaker said they were lining up to sell MLG on a stream.",
+     "said": "I was lining up to sell my MLG on that [expletive] stream.",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=FVSdhpK8Lvs&t=5945s",
+     "price": 0.005529950485541019,
+     "d7": -8.3,
+     "d30": -31.9,
+     "now": -94.0,
+     "peak": 0.0,
+     "peak_date": "2025-08-28"
+    },
+    "threadguy": {
+     "episode_id": "-A0rmPYG0s0",
+     "title": "I Taught Adin Ross How To Trade Memecoins",
+     "date": "2025-02-04",
+     "format": "interview",
+     "start_seconds": 337.0,
+     "link": "https://www.youtube.com/watch?v=-A0rmPYG0s0&t=337s",
+     "kind": "analysis",
+     "note": "Speaker walked through buying MLG token using DexScreener and Jupiter DEX, discussing contract address lookup, wallet connection, and swap mechanics; stated intention to buy 50 MLG tokens and allocate 50 to another coin and 50 to chat.",
+     "said": "MLG.",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=-A0rmPYG0s0&t=337s",
+     "price": 0.10549544404906398,
+     "d7": -47.3,
+     "d30": -89.7,
+     "now": -99.7,
+     "peak": 0.0,
+     "peak_date": "2025-02-04"
+    },
+    "rasmr": {
+     "episode_id": "CRyObEBe0J4",
+     "title": "How Mitch turned $1 into $5,000,000 with Crypto...",
+     "date": "2025-01-14",
+     "format": "interview",
+     "start_seconds": 1298.0,
+     "link": "https://www.youtube.com/watch?v=CRyObEBe0J4&t=1298s",
+     "kind": "analysis",
+     "note": "Discussed as a meme coin with Phase Bank's involvement; speaker expressed regret for not buying it, noting they enjoy card games and should have purchased it.",
+     "said": "are do you hold mlg no that was like my biggest fumble",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=CRyObEBe0J4&t=1298s",
+     "price": 0.111710146753913,
+     "d7": -18.3,
+     "d30": -48.3,
+     "now": -99.7,
+     "peak": 39.8,
+     "peak_date": "2025-02-03"
+    }
+   },
+   "order": [
+    "rasmr",
+    "threadguy",
+    "mcg",
+    "podcast"
+   ],
+   "first_show": "rasmr",
    "tied_first": []
   },
   {
@@ -1150,6 +1250,85 @@
     "threadguy",
     "rasmr",
     "podcast"
+   ],
+   "first_show": "threadguy",
+   "tied_first": []
+  },
+  {
+   "symbol": "BULLY",
+   "name": "Dolos The Bully",
+   "mint": "79yTpy8uwmAkrdgZdq6ZSBTvxKsgPrNqTLvYQBh1pump",
+   "coingecko_id": "dolos-the-bully",
+   "first_pool": "2024-10-16T22:38:20Z",
+   "verified": true,
+   "holders": 27296,
+   "twitter": "dolos_diary",
+   "image": "https://coin-images.coingecko.com/coins/images/51622/large/dolos_200.jpg?1731659298",
+   "liquidity_usd": 365776.47,
+   "price_now": 0.0001051501078625855,
+   "shows": {
+    "mcg": {
+     "episode_id": "ciuM5aJsxBo",
+     "title": "Primis Protocol $PRIMIS: Pricing layer for AI compute, $324K ARR, ex $BULLY founder",
+     "date": "2026-03-16",
+     "format": "interview",
+     "start_seconds": 152.0,
+     "link": "https://www.youtube.com/watch?v=ciuM5aJsxBo&t=152s",
+     "kind": "analysis",
+     "note": "Project founder discussed launching Doolos diary and the Bully token as an experiment to gain exposure during the AI agents wave, achieving 50,000 followers on TikTok with 10 million views, reaching an all-time high around 260 million dollar market cap before declining from October 2024 to March-April 2025.",
+     "said": "that's why we started Doolos diary and the token bully",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=ciuM5aJsxBo&t=152s",
+     "price": 0.0002272489233835255,
+     "d7": -10.8,
+     "d30": -15.8,
+     "now": -53.7,
+     "peak": 0.0,
+     "peak_date": "2026-03-16"
+    },
+    "threadguy": {
+     "episode_id": "4myAKRLTZXU",
+     "title": "The CRAZY Future Of AI Crypto... ft. D_Gilz",
+     "date": "2024-11-24",
+     "format": "interview",
+     "start_seconds": 1882.0,
+     "link": "https://www.youtube.com/watch?v=4myAKRLTZXU&t=1882s",
+     "kind": "analysis",
+     "note": "Speaker held a bag that eventually became worth almost a million; discussed as an example of coins that don't do anything for a while before mooning.",
+     "said": "Like, Bully, I was sitting on that bag forever.",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=4myAKRLTZXU&t=1882s",
+     "price": 0.161203498786579,
+     "d7": -16.2,
+     "d30": -71.6,
+     "now": -99.9,
+     "peak": 49.4,
+     "peak_date": "2024-11-28"
+    },
+    "rasmr": {
+     "episode_id": "oxUKp1XHyUo",
+     "title": "Meet The Creators Of $BULLY... (the future of AI)",
+     "date": "2024-12-16",
+     "format": "interview",
+     "start_seconds": 41.0,
+     "link": "https://www.youtube.com/watch?v=oxUKp1XHyUo&t=41s",
+     "kind": "analysis",
+     "note": "Discussed at 20K market cap when first mentioned; speaker bought between 100-120 million market cap; charts described as interesting.",
+     "said": "it was like around 20K market cap for Bully.",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=oxUKp1XHyUo&t=41s",
+     "price": 0.07919106274256808,
+     "d7": -43.4,
+     "d30": -21.7,
+     "now": -99.9,
+     "peak": 37.0,
+     "peak_date": "2024-12-20"
+    }
+   },
+   "order": [
+    "threadguy",
+    "rasmr",
+    "mcg"
    ],
    "first_show": "threadguy",
    "tied_first": []
@@ -2033,6 +2212,89 @@
    "tied_first": []
   },
   {
+   "symbol": "ZCAT",
+   "name": "Anonymous Cat",
+   "mint": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
+   "coingecko_id": "anonymous-cat",
+   "first_pool": "2026-08-30T23:29:55Z",
+   "verified": true,
+   "holders": 28868,
+   "twitter": "",
+   "image": "https://coin-images.coingecko.com/coins/images/102176753/large/zcat.webp?1788637007",
+   "liquidity_usd": 870294.58,
+   "price_now": 0.020546422989017918,
+   "shows": {
+    "podcast": {
+     "episode_id": "x-2098149424623132694",
+     "title": "HUNTER BIDEN: Market Bubble Episode 19 - Presented by Polymarket",
+     "date": "2026-09-10",
+     "format": "",
+     "start_seconds": 3727.0,
+     "link": "https://x.com/MarketBubble/status/2098149424623132694?t=3727",
+     "kind": "analysis",
+     "note": "Speaker discusses holding Zcat, describing it as a stock fund token paired with Zcash that airdrops Zcash to holders through trading fees, noting it fills a gap for meme tokens on Zcash but may have restrictive trading taxes.",
+     "said": "Yeah, I currently have a I kind of have Zcat.",
+     "precision": "minute",
+     "when": "2026-09-10T21:41:46+00:00",
+     "watch": "https://x.com/MarketBubble/status/2098149424623132694?t=3727",
+     "price": 0.0994402688594457,
+     "d7": 31.0,
+     "d30": -52.8,
+     "now": -79.3,
+     "peak": 31.2,
+     "peak_date": "2026-09-19"
+    },
+    "mcg": {
+     "episode_id": "ZSBmoD9oLw8",
+     "title": "\ud83d\udd34 LIVE: The Battle Of Blockchains | Solana vs Robinhood | Market Update + Interviews",
+     "date": "2026-09-08",
+     "format": "stream",
+     "start_seconds": 12927.0,
+     "link": "https://www.youtube.com/watch?v=ZSBmoD9oLw8&t=12927s",
+     "kind": "analysis",
+     "note": "Leader in don tokens strategy, paired with Zcash according to speaker's analysis.",
+     "said": "see the leader is Zcat, which is paired with Zcash.",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=ZSBmoD9oLw8&t=12927s",
+     "price": 0.12955333105275227,
+     "d7": -29.8,
+     "d30": -62.5,
+     "now": -84.1,
+     "peak": 0.7,
+     "peak_date": "2026-09-19"
+    },
+    "threadguy": {
+     "episode_id": "pWUa7CEpw-M",
+     "title": "MARKET OPEN: Onchain BULL MARKET, The MEMORY TRADE is BACK, Anthropic S-1",
+     "date": "2026-09-08",
+     "format": "stream",
+     "start_seconds": 7827.0,
+     "link": "https://www.youtube.com/watch?v=pWUa7CEpw-M&t=7827s",
+     "kind": "mention",
+     "note": "Mentioned as an example of a token that went over $100 million in valuation.",
+     "said": "Zcat went over $100 million, guys.",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=pWUa7CEpw-M&t=7827s",
+     "price": 0.12955333105275227,
+     "d7": -29.8,
+     "d30": -62.5,
+     "now": -84.1,
+     "peak": 0.7,
+     "peak_date": "2026-09-19"
+    }
+   },
+   "order": [
+    "mcg",
+    "threadguy",
+    "podcast"
+   ],
+   "first_show": "",
+   "tied_first": [
+    "mcg",
+    "threadguy"
+   ]
+  },
+  {
    "symbol": "ANI",
    "name": "Ani Grok Companion",
    "mint": "9tqjeRS1swj36Ee5C1iGiwAxjQJNGAVCzaTLwFY8bonk",
@@ -2753,6 +3015,67 @@
    "tied_first": []
   },
   {
+   "symbol": "MEW",
+   "name": "cat in a dogs world",
+   "mint": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
+   "coingecko_id": "cat-in-a-dogs-world",
+   "first_pool": "2024-03-26T05:26:00Z",
+   "verified": true,
+   "holders": 156530,
+   "twitter": "mew",
+   "image": "https://coin-images.coingecko.com/coins/images/36440/large/MEW.png?1711442286",
+   "liquidity_usd": 11829803.67,
+   "price_now": 0.0003039176203264088,
+   "shows": {
+    "podcast": {
+     "episode_id": "x-2098149424623132694",
+     "title": "HUNTER BIDEN: Market Bubble Episode 19 - Presented by Polymarket",
+     "date": "2026-09-10",
+     "format": "",
+     "start_seconds": 2106.0,
+     "link": "https://x.com/MarketBubble/status/2098149424623132694?t=2106",
+     "kind": "mention",
+     "note": "Named as a meme coin on Solana that performed well last cycle.",
+     "said": "Popcat, Mew, a ton of these on chain coins do really well last cycle.",
+     "precision": "minute",
+     "when": "2026-09-10T21:14:45+00:00",
+     "watch": "https://x.com/MarketBubble/status/2098149424623132694?t=2106",
+     "price": 0.00039713268779982785,
+     "d7": -0.1,
+     "d30": 20.3,
+     "now": -23.5,
+     "peak": 37.2,
+     "peak_date": "2026-10-04"
+    },
+    "rasmr": {
+     "episode_id": "prpEhMWtUn4",
+     "title": "LIVE: Black Monday | Weekend Recap | Talkin Markets & Onchain | Trenching Live",
+     "date": "2026-10-19",
+     "format": "stream",
+     "start_seconds": 6353.0,
+     "link": "https://www.youtube.com/watch?v=prpEhMWtUn4&t=6353s",
+     "kind": "mention",
+     "note": "Listed with market cap of 700 million, mentioned multiple times in a list of token values.",
+     "said": "Mew was 700 mil.",
+     "precision": "minute",
+     "when": "2026-10-19T18:12:45+00:00",
+     "watch": "https://x.com/i/broadcasts/1RKZzBEmqjoKB?t=6353",
+     "price": 0.00040720285775876555,
+     "d7": 5.8,
+     "d30": -25.3,
+     "now": -25.4,
+     "peak": 22.5,
+     "peak_date": "2026-10-22"
+    }
+   },
+   "order": [
+    "podcast",
+    "rasmr"
+   ],
+   "first_show": "podcast",
+   "tied_first": []
+  },
+  {
    "symbol": "OPAL",
    "name": "Opal",
    "mint": "2PzS5SYYWjUFvzXNFaMmRkpjkxGX6R5v8DnKYtdcpump",
@@ -2921,6 +3244,66 @@
      "now": -94.4,
      "peak": 0.0,
      "peak_date": "2026-10-28"
+    }
+   },
+   "order": [
+    "mcg",
+    "rasmr"
+   ],
+   "first_show": "mcg",
+   "tied_first": []
+  },
+  {
+   "symbol": "RAYCAT",
+   "name": "Raydium Cat",
+   "mint": "CFNRDaxFcvRwRSNnA5cHrCCr6AHhk9dNkHWpRUjNupFL",
+   "coingecko_id": "raydium-cat",
+   "first_pool": "2026-08-13T12:29:41Z",
+   "verified": true,
+   "holders": 6765,
+   "twitter": "RayCat_Solana",
+   "image": "https://coin-images.coingecko.com/coins/images/102176773/large/5odvlfddqijvfrzedylna2xd0fes.?1788680477",
+   "liquidity_usd": 89022.01,
+   "price_now": 0.00022382152516344753,
+   "shows": {
+    "mcg": {
+     "episode_id": "UbKsP6WCsPs",
+     "title": "\ud83d\udd34 LIVE: Market Cooling Off | Buy The Dip? | Market Update + Interviews",
+     "date": "2026-09-10",
+     "format": "stream",
+     "start_seconds": 1099.0,
+     "link": "https://www.youtube.com/watch?v=UbKsP6WCsPs&t=1099s",
+     "kind": "analysis",
+     "note": "Speaker details thesis on Raycat as a reflection token paired to Raydium. Described as a leverage bet on the Stocks ecosystem. Speaker bought the dip with small size and notes the chart looks good.",
+     "said": "And the thesis on Raycat is pretty simple.",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=UbKsP6WCsPs&t=1099s",
+     "price": 0.007186560506507161,
+     "d7": -14.9,
+     "d30": -88.9,
+     "now": -96.9,
+     "peak": 44.2,
+     "peak_date": "2026-09-11"
+    },
+    "rasmr": {
+     "episode_id": "NSAKWJeQxSA",
+     "title": "LIVE: Everything Is Dipping | What I Plan on Doing | I Met Gunna | NYFW Was a Movie",
+     "date": "2026-09-14",
+     "format": "stream",
+     "start_seconds": 1351.0,
+     "link": "https://www.youtube.com/watch?v=NSAKWJeQxSA&t=1351s",
+     "kind": "analysis",
+     "note": "Speaker states they are holding tight on Raycat and considers it the best stonk coin.",
+     "said": "Am I holding tight on Raycat I think I am yeah I think it the best stonk coin",
+     "precision": "minute",
+     "when": "2026-09-14T16:02:30+00:00",
+     "watch": "https://x.com/i/broadcasts/1yKAPwBbvYoxb?t=1423",
+     "price": 0.007652902350617114,
+     "d7": 6.0,
+     "d30": -90.6,
+     "now": -97.1,
+     "peak": 6.0,
+     "peak_date": "2026-09-21"
     }
    },
    "order": [
@@ -3305,6 +3688,45 @@
    "tied_first": []
   },
   {
+   "symbol": "AOL",
+   "name": "America's Official Launchpad",
+   "mint": "2oQNkePakuPbHzrVVkQ875WHeewLHCd2cAwfwiLQbonk",
+   "coingecko_id": "america-s-official-launchpad",
+   "first_pool": "2025-07-17T01:36:06Z",
+   "verified": true,
+   "holders": 4448,
+   "twitter": "americadotfun",
+   "image": "https://coin-images.coingecko.com/coins/images/69198/large/2.png?1757836350",
+   "liquidity_usd": 540513.34,
+   "price_now": 0.0001521773866715044,
+   "shows": {
+    "mcg": {
+     "episode_id": "5jCHeFohJNE",
+     "title": "AmericaDotFun: USD1 Hub on Solana, V2 in Days, $75M Volume + Big-Backed Political Launch | MCG Show",
+     "date": "2026-01-05",
+     "format": "interview",
+     "start_seconds": 587.0,
+     "link": "https://www.youtube.com/watch?v=5jCHeFohJNE&t=587s",
+     "kind": "analysis",
+     "note": "Discussed as a required payment of $200 worth of AOL token to launch permissionless tokens on America Fund; part of a system designed to filter out bad actors and scams.",
+     "said": "AOL token to do it.",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=5jCHeFohJNE&t=587s",
+     "price": 0.009496974265515986,
+     "d7": -35.4,
+     "d30": -72.4,
+     "now": -98.4,
+     "peak": 1.5,
+     "peak_date": "2026-01-06"
+    }
+   },
+   "order": [
+    "mcg"
+   ],
+   "first_show": "mcg",
+   "tied_first": []
+  },
+  {
    "symbol": "API",
    "name": "API",
    "mint": "apiANKWvjcSFhavFEXvuE5wX8n312sVFtRpLQpX1api",
@@ -3384,6 +3806,45 @@
    "tied_first": []
   },
   {
+   "symbol": "AVB",
+   "name": "Autonomous Virtual Beings",
+   "mint": "6d5zHW5B8RkGKd51Lpb9RqFQSqDudr9GJgZ1SgQZpump",
+   "coingecko_id": "autonomous-virtual-beings",
+   "first_pool": "2024-10-27T17:57:12Z",
+   "verified": true,
+   "holders": 8543,
+   "twitter": "AVbeingsCTO",
+   "image": "https://coin-images.coingecko.com/coins/images/51295/large/logo_hd.webp?1730599885",
+   "liquidity_usd": 263831.17,
+   "price_now": 0.0001544254884664347,
+   "shows": {
+    "mcg": {
+     "episode_id": "G3CGZ5z12ZY",
+     "title": "x402 the future of the internet? With @yashhsm of SendAI",
+     "date": "2025-10-28",
+     "format": "stream",
+     "start_seconds": 519.0,
+     "link": "https://www.youtube.com/watch?v=G3CGZ5z12ZY&t=519s",
+     "kind": "analysis",
+     "note": "Described as an OG in the AI sector; speaker initially faded the move but became interested after learning the head of AI at MetaMask and AI lead at Ethereum Foundation are involved; currently at 5 million market cap and implementing ERC 80004 standard.",
+     "said": "So that's why I initially faded the AVB uh move",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=G3CGZ5z12ZY&t=519s",
+     "price": 0.00849663264743362,
+     "d7": -77.1,
+     "d30": -77.9,
+     "now": -98.2,
+     "peak": 0.0,
+     "peak_date": "2025-10-28"
+    }
+   },
+   "order": [
+    "mcg"
+   ],
+   "first_show": "mcg",
+   "tied_first": []
+  },
+  {
    "symbol": "AVO",
    "name": "Avo",
    "mint": "GdZ9rwHyKcriLdbSzhtEFLe5MLs7Vk6AY1aE5ei7nsmP",
@@ -3420,6 +3881,45 @@
     "mcg"
    ],
    "first_show": "mcg",
+   "tied_first": []
+  },
+  {
+   "symbol": "BODEN",
+   "name": "Jeo Boden",
+   "mint": "3psH1Mj1f7yUfaD5gh6Zj7epE8hhrMkMETgv5TshQA4o",
+   "coingecko_id": "jeo-boden",
+   "first_pool": "2024-03-03T18:33:54Z",
+   "verified": true,
+   "holders": 25381,
+   "twitter": "boden4pres",
+   "image": "https://coin-images.coingecko.com/coins/images/35872/large/boden.jpeg?1709974700",
+   "liquidity_usd": 609412.85,
+   "price_now": 0.0010669619157406118,
+   "shows": {
+    "threadguy": {
+     "episode_id": "DItmwHSVUjQ",
+     "title": "How to get FILTHY RICH from Crypto ft. Tradermayne",
+     "date": "2024-11-14",
+     "format": "interview",
+     "start_seconds": 2964.0,
+     "link": "https://www.youtube.com/watch?v=DItmwHSVUjQ&t=2964s",
+     "kind": "analysis",
+     "note": "Reached nearly a billion dollar valuation but collapsed after failing to achieve expected growth; described as dead with no one caring about it anymore.",
+     "said": "Bowdoin, I think, went to a billion almost.",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=DItmwHSVUjQ&t=2964s",
+     "price": 0.004065151778456534,
+     "d7": 2.5,
+     "d30": -19.5,
+     "now": -73.8,
+     "peak": 97.3,
+     "peak_date": "2025-02-02"
+    }
+   },
+   "order": [
+    "threadguy"
+   ],
+   "first_show": "threadguy",
    "tied_first": []
   },
   {
@@ -3855,6 +4355,45 @@
    "tied_first": []
   },
   {
+   "symbol": "CVT",
+   "name": "Covenant Foundation",
+   "mint": "y4JiNFzBPofqiCpuDTcVq11nhUDQoDzeK1UBCoXxF9y",
+   "coingecko_id": "covenant-foundation",
+   "first_pool": "2026-05-12T01:34:55Z",
+   "verified": true,
+   "holders": 338,
+   "twitter": "LaunchCovenant",
+   "image": "https://coin-images.coingecko.com/coins/images/102173396/large/Alternate_Logo_v3.jpg?1779344175",
+   "liquidity_usd": 13732.45,
+   "price_now": 1.6752664415710453e-05,
+   "shows": {
+    "mcg": {
+     "episode_id": "6s2rJfz01jQ",
+     "title": "\ud83d\udd34  LIVE: The First Pullback is Here. Time to Sell or Look For Entries? | Market Updates + Alpha",
+     "date": "2026-05-12",
+     "format": "stream",
+     "start_seconds": 10915.0,
+     "link": "https://www.youtube.com/watch?v=6s2rJfz01jQ&t=10915s",
+     "kind": "mention",
+     "note": "CVT is described as a new launch that looks cool, but no substantive analysis is provided.",
+     "said": "CVT looks very cool.",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=6s2rJfz01jQ&t=10915s",
+     "price": 0.00026467272497476856,
+     "d7": 88.9,
+     "d30": -25.2,
+     "now": -93.7,
+     "peak": 238.2,
+     "peak_date": "2026-05-16"
+    }
+   },
+   "order": [
+    "mcg"
+   ],
+   "first_show": "mcg",
+   "tied_first": []
+  },
+  {
    "symbol": "DEXTER",
    "name": "Dexter AI",
    "mint": "EfPoo4wWgxKVToit7yX5VtXXBrhao4G8L7vrbKy6pump",
@@ -3924,6 +4463,45 @@
      "now": 143.8,
      "peak": 843.6,
      "peak_date": "2026-10-02"
+    }
+   },
+   "order": [
+    "mcg"
+   ],
+   "first_show": "mcg",
+   "tied_first": []
+  },
+  {
+   "symbol": "FKH",
+   "name": "Flying Ketamine Horse",
+   "mint": "BCXpjsHYmgVpRKdv4EQv1RARhYagnnwPkJjYbvM6bonk",
+   "coingecko_id": "flying-ketamine-horse",
+   "first_pool": "2025-11-25T11:03:19Z",
+   "verified": true,
+   "holders": 4169,
+   "twitter": "flyingkethorse",
+   "image": "https://coin-images.coingecko.com/coins/images/70961/large/fkh.png?1764836533",
+   "liquidity_usd": 45394.15,
+   "price_now": 2.5586577622225992e-05,
+   "shows": {
+    "mcg": {
+     "episode_id": "_MYaYuhaTP4",
+     "title": "Ownership supercycle incoming? w/ @DefiFranz on @MCGlive X @AssetDash",
+     "date": "2025-12-11",
+     "format": "stream",
+     "start_seconds": 11977.0,
+     "link": "https://www.youtube.com/watch?v=_MYaYuhaTP4&t=11977s",
+     "kind": "analysis",
+     "note": "Speaker discussed FKH as a meme token, noted it showed strength and pumped from 140K to 2 mil, mentioned connection to a White House narrative and World Liberty Fi, and stated they were eyeing pullbacks on it.",
+     "said": "Oh, FKH, man. FKH, another one that I've been kind of eyeing here a little bit.",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=_MYaYuhaTP4&t=11977s",
+     "price": 0.008430114104454151,
+     "d7": -53.0,
+     "d30": -18.2,
+     "now": -99.7,
+     "peak": 123.0,
+     "peak_date": "2025-12-31"
     }
    },
    "order": [
@@ -4009,6 +4587,46 @@
     "threadguy"
    ],
    "first_show": "threadguy",
+   "tied_first": []
+  },
+  {
+   "symbol": "FONE",
+   "name": "apeonfone",
+   "mint": "CTPoyCwkjMvoJwU4xvZZqoD8tiYk6yDchySiN5gGpump",
+   "coingecko_id": "apeonfone",
+   "first_pool": "2026-08-27T00:03:44Z",
+   "verified": true,
+   "holders": 24591,
+   "twitter": "apeonfone",
+   "image": "https://coin-images.coingecko.com/coins/images/102176480/large/4f8dx0m7hfvmbi1skahg5bjkwx7d.?1787890380",
+   "liquidity_usd": 293446.37,
+   "price_now": 0.000687243016515698,
+   "shows": {
+    "rasmr": {
+     "episode_id": "eNYgyvAXIeE",
+     "title": "LIVE: Road to Seven Figures | Searching for the Next 100X | Talking Everything Onchain",
+     "date": "2026-09-01",
+     "format": "stream",
+     "start_seconds": 6486.0,
+     "link": "https://www.youtube.com/watch?v=eNYgyvAXIeE&t=6486s",
+     "kind": "analysis",
+     "note": "Speaker describes Fone as the driving narrative of the on-chain cycle right now and states it is already in their price range.",
+     "said": "one is phone f-o-n-e i think it's the driving narrative of the on-chain cycle right now",
+     "precision": "minute",
+     "when": "2026-09-01T18:30:45+00:00",
+     "watch": "https://x.com/i/broadcasts/1pJdRDnmdEQKW?t=6486",
+     "price": 0.012848692626397104,
+     "d7": -52.1,
+     "d30": -51.8,
+     "now": -94.7,
+     "peak": 49.0,
+     "peak_date": "2026-09-02"
+    }
+   },
+   "order": [
+    "rasmr"
+   ],
+   "first_show": "rasmr",
    "tied_first": []
   },
   {
@@ -4484,6 +5102,45 @@
    "tied_first": []
   },
   {
+   "symbol": "JTVO",
+   "name": "Jatevo",
+   "mint": "9VY2rDbtsBmTsBxoRF8hWSEUKGqnoQoe9V6W3JnjNgfm",
+   "coingecko_id": "jatevo",
+   "first_pool": "2025-06-01T17:57:36Z",
+   "verified": true,
+   "holders": 3770,
+   "twitter": "JatevoId",
+   "image": "https://coin-images.coingecko.com/coins/images/66606/large/index.jpg?1749889504",
+   "liquidity_usd": 230488.07,
+   "price_now": 0.00015106237370316722,
+   "shows": {
+    "mcg": {
+     "episode_id": "59sU_69N5f0",
+     "title": "Luca (Founder of JTVO) : From Startup to $7M, Tokenomics & Asia Market Growth | MCG Show",
+     "date": "2025-08-23",
+     "format": "interview",
+     "start_seconds": 164.0,
+     "link": "https://www.youtube.com/watch?v=59sU_69N5f0&t=164s",
+     "kind": "analysis",
+     "note": "Lucas discusses JTVO as a decentralized inference platform token he launched in April 2025, describing its moat as offering decentralized AI inference faster than centralized alternatives like OpenAI and DeepSeek.",
+     "said": "Let's uh let's hear about what what's JTVO?",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=59sU_69N5f0&t=164s",
+     "price": 0.00023661561231497802,
+     "d7": 49.4,
+     "d30": 123.6,
+     "now": -36.2,
+     "peak": 1152.1,
+     "peak_date": "2026-06-22"
+    }
+   },
+   "order": [
+    "mcg"
+   ],
+   "first_show": "mcg",
+   "tied_first": []
+  },
+  {
    "symbol": "KARMA",
    "name": "Karma",
    "mint": "EdN7mEndu6esJox7WxDdPhGZhmhYkFN9bTgsAxnNpump",
@@ -4553,6 +5210,45 @@
      "now": -56.5,
      "peak": 28.9,
      "peak_date": "2025-10-29"
+    }
+   },
+   "order": [
+    "mcg"
+   ],
+   "first_show": "mcg",
+   "tied_first": []
+  },
+  {
+   "symbol": "KINS",
+   "name": "Kintara",
+   "mint": "Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump",
+   "coingecko_id": "kintara",
+   "first_pool": "2026-05-22T17:47:24Z",
+   "verified": true,
+   "holders": 20176,
+   "twitter": "PlayKintara",
+   "image": "https://coin-images.coingecko.com/coins/images/102173474/large/fqh1kyqexcnpjt8420afe6bjhb00.?1779705768",
+   "liquidity_usd": 192830.49,
+   "price_now": 0.0003993805757682355,
+   "shows": {
+    "mcg": {
+     "episode_id": "YQWB9LmC_Yc",
+     "title": "\ud83d\udd34 LIVE NOW: Hyperliquid Hits New ATH | Solana Utility Szn + Market Updates",
+     "date": "2026-05-29",
+     "format": "stream",
+     "start_seconds": 11363.0,
+     "link": "https://www.youtube.com/watch?v=YQWB9LmC_Yc&t=11363s",
+     "kind": "analysis",
+     "note": "Speaker analyzed Kins token with a 2% pool and 75K TVL, 4% 24-hour fees to TVL ratio, and discussed liquidity provision strategy for the token.",
+     "said": "Let me let me check Kins real quick and then maybe we can repo.",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=YQWB9LmC_Yc&t=11363s",
+     "price": 0.0013970141746933791,
+     "d7": 38.8,
+     "d30": 822.4,
+     "now": -71.4,
+     "peak": 1270.8,
+     "peak_date": "2026-06-18"
     }
    },
    "order": [
@@ -4748,6 +5444,46 @@
      "now": null,
      "peak": 47.6,
      "peak_date": "2025-12-05"
+    }
+   },
+   "order": [
+    "mcg"
+   ],
+   "first_show": "mcg",
+   "tied_first": []
+  },
+  {
+   "symbol": "MADE",
+   "name": "SelfMade by SP3ND",
+   "mint": "EpXtn6xGoZ4Y45vRjiDUHSCGbBoJD5FaEqZbF98YswH1",
+   "coingecko_id": "selfmade-by-sp3nd",
+   "first_pool": "2026-08-20T01:31:14Z",
+   "verified": true,
+   "holders": 3647,
+   "twitter": "SP3NDdotshop",
+   "image": "https://coin-images.coingecko.com/coins/images/102175745/large/spend.jpg?1787297858",
+   "liquidity_usd": 71638.95,
+   "price_now": 0.0002294187318759501,
+   "shows": {
+    "mcg": {
+     "episode_id": "n-1Tj9Emstc",
+     "title": "\ud83d\udd34 LIVE: Bitcoin Holding Above $82.5K | Calm Before the Storm?",
+     "date": "2026-10-13",
+     "format": "stream",
+     "start_seconds": 7430.0,
+     "link": "https://www.youtube.com/watch?v=n-1Tj9Emstc&t=7430s",
+     "kind": "analysis",
+     "note": "Speaker notes Made is an AI bot that bought its own hardware using Spend platform, questions the scaling potential and business model.",
+     "said": "with made is just it it seems like it's an ai bought that",
+     "precision": "minute",
+     "when": "2026-10-13T18:08:07+00:00",
+     "watch": "https://x.com/i/broadcasts/1yxBePodyaLJN?t=7428",
+     "price": 0.0012300667156563425,
+     "d7": -55.3,
+     "d30": -78.5,
+     "now": -81.3,
+     "peak": 5.6,
+     "peak_date": "2026-10-15"
     }
    },
    "order": [
@@ -5228,6 +5964,45 @@
    "tied_first": []
   },
   {
+   "symbol": "NOSIS",
+   "name": "9gnosis",
+   "mint": "FPfi9q1AixdUeWQVPFHJMJQ7a43S78dm6UZ4fzN4pump",
+   "coingecko_id": "9gnosis",
+   "first_pool": "2026-08-09T07:35:38Z",
+   "verified": true,
+   "holders": 1821,
+   "twitter": "plan9nosis",
+   "image": "https://coin-images.coingecko.com/coins/images/102175494/large/j2hr2km9zwx70quibuvwyldzd8lk.?1786443311",
+   "liquidity_usd": 16681.31,
+   "price_now": 1.0737559931585124e-05,
+   "shows": {
+    "mcg": {
+     "episode_id": "AImBDqEWd8E",
+     "title": "\ud83d\udd34 LIVE: Robinhood Chain Exploding | Ceilings Rising | Market Update + Interviews",
+     "date": "2026-08-25",
+     "format": "stream",
+     "start_seconds": 15379.0,
+     "link": "https://www.youtube.com/watch?v=AImBDqEWd8E&t=15379s",
+     "kind": "mention",
+     "note": "Nosis was mentioned as a project on Solana that the Tomato developer is now working on as an agentic experiment.",
+     "said": "oh, Nosis on Salana as well.",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=AImBDqEWd8E&t=15379s",
+     "price": 0.0005975092001995015,
+     "d7": -28.0,
+     "d30": -64.7,
+     "now": -98.2,
+     "peak": 213.7,
+     "peak_date": "2026-08-26"
+    }
+   },
+   "order": [
+    "mcg"
+   ],
+   "first_show": "mcg",
+   "tied_first": []
+  },
+  {
    "symbol": "ORCA",
    "name": "Orca",
    "mint": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
@@ -5421,6 +6196,46 @@
     "threadguy"
    ],
    "first_show": "threadguy",
+   "tied_first": []
+  },
+  {
+   "symbol": "PLAGUE",
+   "name": "Russian Plague",
+   "mint": "eyfwpQxwtUgC8Vmvk1daRxeLe3RTA9FrpK1HHrFpump",
+   "coingecko_id": "russian-plague",
+   "first_pool": "2026-10-04T19:54:05Z",
+   "verified": true,
+   "holders": 275,
+   "twitter": "PlagueOnSol_",
+   "image": "https://coin-images.coingecko.com/coins/images/102179126/large/plague-coingecko-logo-200x200.png?1791245150",
+   "liquidity_usd": 1984.04,
+   "price_now": null,
+   "shows": {
+    "rasmr": {
+     "episode_id": "B8kDiT2EJ2o",
+     "title": "LIVE: The Return | My Korea Trip Recap | Trenching With My FNF | Finding the Next 100X | MISS ME?!",
+     "date": "2026-10-05",
+     "format": "stream",
+     "start_seconds": 2492.0,
+     "link": "https://www.youtube.com/watch?v=B8kDiT2EJ2o&t=2492s",
+     "kind": "analysis",
+     "note": "Identified as a coin; later mentioned as trending on pump.fun.",
+     "said": "Plague is a coin.",
+     "precision": "minute",
+     "when": "2026-10-05T17:18:24+00:00",
+     "watch": "https://x.com/i/broadcasts/1nxeLMQywbWJX?t=2488",
+     "price": 0.0002829190358011769,
+     "d7": null,
+     "d30": null,
+     "now": null,
+     "peak": null,
+     "peak_date": null
+    }
+   },
+   "order": [
+    "rasmr"
+   ],
+   "first_show": "rasmr",
    "tied_first": []
   },
   {
@@ -6050,6 +6865,84 @@
    "tied_first": []
   },
   {
+   "symbol": "SMRT",
+   "name": "SmartPractice",
+   "mint": "HPePUpxriuXvUYkm9qUn1CaQeN5Z7yNL46XUTytWthvm",
+   "coingecko_id": "smartpractice",
+   "first_pool": "2025-05-30T23:22:26Z",
+   "verified": true,
+   "holders": 714,
+   "twitter": "SmartPracticeAI",
+   "image": "https://coin-images.coingecko.com/coins/images/69157/large/1000133037.jpg?1758079463",
+   "liquidity_usd": 20330.96,
+   "price_now": 6.503879227261314e-06,
+   "shows": {
+    "mcg": {
+     "episode_id": "GT9_xZ0Jfkk",
+     "title": "Talking all things AI with @MetaInside and @atmdotday",
+     "date": "2025-11-11",
+     "format": "stream",
+     "start_seconds": 1747.0,
+     "link": "https://www.youtube.com/watch?v=GT9_xZ0Jfkk&t=1747s",
+     "kind": "analysis",
+     "note": "Token that caught a pump; recently covered on their show and recommended to someone looking for low cap opportunities.",
+     "said": "Look at SMRT up there, too.",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=GT9_xZ0Jfkk&t=1747s",
+     "price": 0.00030955130281182637,
+     "d7": -44.7,
+     "d30": -95.0,
+     "now": -97.9,
+     "peak": 0.0,
+     "peak_date": "2025-11-11"
+    }
+   },
+   "order": [
+    "mcg"
+   ],
+   "first_show": "mcg",
+   "tied_first": []
+  },
+  {
+   "symbol": "STACY",
+   "name": "Giga Stacy",
+   "mint": "6q387cQFB2bobtdJGAMVVW5NoVL94KKmHXmEPgwUpump",
+   "coingecko_id": "giga-stacy",
+   "first_pool": "2024-09-11T07:14:25Z",
+   "verified": true,
+   "holders": 1873,
+   "twitter": "GigaStacyCTO",
+   "image": "https://coin-images.coingecko.com/coins/images/50611/large/Stacy_200200.jpg?1728474575",
+   "liquidity_usd": 17581.65,
+   "price_now": 8.746598491203359e-06,
+   "shows": {
+    "rasmr": {
+     "episode_id": "unmREbbBYME",
+     "title": "LIVE: Catching the Next Runner | Chill Trenching Stream | !fomo",
+     "date": "2026-08-30",
+     "format": "stream",
+     "start_seconds": 3526.0,
+     "link": "https://www.youtube.com/watch?v=unmREbbBYME&t=3526s",
+     "kind": "analysis",
+     "note": "Speakers discuss Stacy as a meme coin described as the female version of Giga Chat with no utility; one speaker mentioned flipping it profitably.",
+     "said": "Stacey to me bro",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=unmREbbBYME&t=3526s",
+     "price": 1.4523723758565535e-05,
+     "d7": -9.9,
+     "d30": 4.8,
+     "now": -39.8,
+     "peak": 4.8,
+     "peak_date": "2026-09-27"
+    }
+   },
+   "order": [
+    "rasmr"
+   ],
+   "first_show": "rasmr",
+   "tied_first": []
+  },
+  {
    "symbol": "STEP",
    "name": "Step",
    "mint": "StepAscQoEioFxxWGnh2sLBDFp9d8rvKz2Yp39iDpyT",
@@ -6207,6 +7100,45 @@
    "tied_first": []
   },
   {
+   "symbol": "TOKABU",
+   "name": "The Spirit of Gambling",
+   "mint": "H8xQ6poBjB9DTPMDTKWzWPrnxu4bDEhybxiouF8Ppump",
+   "coingecko_id": "the-spirit-of-gambling",
+   "first_pool": "2025-06-07T00:30:20Z",
+   "verified": true,
+   "holders": 10856,
+   "twitter": "TokabuTheSpirit",
+   "image": "https://coin-images.coingecko.com/coins/images/66772/large/tokaby_logo.png?1752656543",
+   "liquidity_usd": 563605.79,
+   "price_now": 0.0009490273936665832,
+   "shows": {
+    "threadguy": {
+     "episode_id": "Jou6Hq1duyg",
+     "title": "Ubermendes: The TRUTH of Crypto Trading, $PUMP's Future, ICMs and More | TG Podcast",
+     "date": "2025-08-18",
+     "format": "interview",
+     "start_seconds": 1194.0,
+     "link": "https://www.youtube.com/watch?v=Jou6Hq1duyg&t=1194s",
+     "kind": "analysis",
+     "note": "Speaker describes Tokabu as really good and mentions buying it after Troll broke out because pump coins are returned to the platform.",
+     "said": "Tokabu is really good.",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=Jou6Hq1duyg&t=1194s",
+     "price": 0.05188659713069755,
+     "d7": -30.2,
+     "d30": -38.9,
+     "now": -98.2,
+     "peak": 0.0,
+     "peak_date": "2025-08-18"
+    }
+   },
+   "order": [
+    "threadguy"
+   ],
+   "first_show": "threadguy",
+   "tied_first": []
+  },
+  {
    "symbol": "TOPG",
    "name": "Top G",
    "mint": "8NH3AfwkizHmbVd83SSxc2YbsFmFL4m2BeepvL6upump",
@@ -6246,6 +7178,45 @@
    "tied_first": []
   },
   {
+   "symbol": "USDUC",
+   "name": "Unstable Coin",
+   "mint": "CB9dDufT3ZuQXqqSfa1c5kY935TEreyBw9XJXxHKpump",
+   "coingecko_id": "unstable-coin",
+   "first_pool": "2025-05-18T22:24:23Z",
+   "verified": true,
+   "holders": 14858,
+   "twitter": "usduc_official",
+   "image": "https://coin-images.coingecko.com/coins/images/56006/large/usduc-logo.jpg?1748000956",
+   "liquidity_usd": 839847.48,
+   "price_now": 0.0014116004408656205,
+   "shows": {
+    "threadguy": {
+     "episode_id": "DRR5T1bSAOU",
+     "title": "Why The End Of Memecoins Is Near w/ KookCapitalLLC",
+     "date": "2025-07-07",
+     "format": "interview",
+     "start_seconds": 196.0,
+     "link": "https://www.youtube.com/watch?v=DRR5T1bSAOU&t=196s",
+     "kind": "analysis",
+     "note": "Speaker's last significant trade; described as a good coin but not suitable for current environment to reach billions in valuation.",
+     "said": "Like my last thing approaching a trade in size would be like USDUC.",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=DRR5T1bSAOU&t=196s",
+     "price": 0.017434549891686642,
+     "d7": -34.1,
+     "d30": 62.1,
+     "now": -91.9,
+     "peak": 272.1,
+     "peak_date": "2025-08-31"
+    }
+   },
+   "order": [
+    "threadguy"
+   ],
+   "first_show": "threadguy",
+   "tied_first": []
+  },
+  {
    "symbol": "VALOR",
    "name": "VALOR",
    "mint": "3wPQhXYqy861Nhoc4bahtpf7G3e89XCLfZ67ptEfZUSA",
@@ -6276,6 +7247,45 @@
      "now": -97.5,
      "peak": 0.0,
      "peak_date": "2026-01-05"
+    }
+   },
+   "order": [
+    "mcg"
+   ],
+   "first_show": "mcg",
+   "tied_first": []
+  },
+  {
+   "symbol": "VCM",
+   "name": "VALA CAPITAL MARKETS",
+   "mint": "GMcThHFBnN6zjB2Mvbgdi19A2m35g81y7B1AKhgGbonk",
+   "coingecko_id": "vala-capital-markets",
+   "first_pool": "2025-07-09T18:31:37Z",
+   "verified": true,
+   "holders": 1103,
+   "twitter": "tradevala",
+   "image": "https://coin-images.coingecko.com/coins/images/67486/large/5pgw7kzgf5p5wcuon5tyg06zt7ke.?1752941518",
+   "liquidity_usd": 17635.03,
+   "price_now": 1.6692900706067357e-06,
+   "shows": {
+    "mcg": {
+     "episode_id": "P7rTA8MXAiE",
+     "title": "TradeVala: Push Behind $VCM, Creator Perks, Sparks Rewards + More!",
+     "date": "2025-09-22",
+     "format": "interview",
+     "start_seconds": 189.0,
+     "link": "https://www.youtube.com/watch?v=P7rTA8MXAiE&t=189s",
+     "kind": "analysis",
+     "note": "A points system called 'sparks' will be convertible to VCM token once opened; users earn VCM by posting, commenting, liking, swapping, and tipping on the platform.",
+     "said": "points and these points will be convertible to VCM",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=P7rTA8MXAiE&t=189s",
+     "price": 0.0004531224492890736,
+     "d7": -44.1,
+     "d30": -76.7,
+     "now": -99.6,
+     "peak": 0.0,
+     "peak_date": "2025-09-22"
     }
    },
    "order": [
@@ -6834,6 +7844,45 @@
    "tied_first": []
   },
   {
+   "symbol": "ZALA",
+   "name": "Z\u25b3L\u25b3 \u25b3I",
+   "mint": "CxpGDVrX2rA6penHD2zhopPYNMXAtXutizWSktwytZ18",
+   "coingecko_id": "z-l-i",
+   "first_pool": "2025-04-25T09:44:04Z",
+   "verified": true,
+   "holders": 1955,
+   "twitter": "Zala_AI",
+   "image": "https://coin-images.coingecko.com/coins/images/55528/large/coin_final.png?1746541551",
+   "liquidity_usd": 22635.9,
+   "price_now": 7.024722912042162e-06,
+   "shows": {
+    "mcg": {
+     "episode_id": "nUOvUrp_JDw",
+     "title": "DevFunPump with RxbiXyz: Innovating Launchpads & Incubating $PUMP Projects | MCG Podcast",
+     "date": "2025-10-23",
+     "format": "interview",
+     "start_seconds": 761.0,
+     "link": "https://www.youtube.com/watch?v=nUOvUrp_JDw&t=761s",
+     "kind": "mention",
+     "note": "Zala is a token that was incubated and launched on the Dev Fund Pump platform and remains active on the platform.",
+     "said": "Zala is another token that",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=nUOvUrp_JDw&t=761s",
+     "price": 9.018487722521788e-05,
+     "d7": -17.3,
+     "d30": -66.6,
+     "now": -92.2,
+     "peak": 107.8,
+     "peak_date": "2025-10-27"
+    }
+   },
+   "order": [
+    "mcg"
+   ],
+   "first_show": "mcg",
+   "tied_first": []
+  },
+  {
    "symbol": "ZAUTH",
    "name": "Zauthx402",
    "mint": "DNhQZ1CE9qZ2FNrVhsCXwQJ2vZG8ufZkcYakTS5Jpump",
@@ -6981,6 +8030,45 @@
      "now": -99.4,
      "peak": 81.9,
      "peak_date": "2026-05-31"
+    }
+   },
+   "order": [
+    "mcg"
+   ],
+   "first_show": "mcg",
+   "tied_first": []
+  },
+  {
+   "symbol": "ZKFG",
+   "name": "ZKForge",
+   "mint": "6pKDTUavWbdHH27nUBeZNGDSmg3gw5XMGq6gAPUf264F",
+   "coingecko_id": "zkforge",
+   "first_pool": "2025-11-05T20:53:27Z",
+   "verified": true,
+   "holders": 1276,
+   "twitter": "ZKForge_io",
+   "image": "https://coin-images.coingecko.com/coins/images/70570/large/zkfg.png?1762561379",
+   "liquidity_usd": 11267.59,
+   "price_now": 5.1392138155963295e-06,
+   "shows": {
+    "mcg": {
+     "episode_id": "xsjRJt3znHM",
+     "title": "NEW LAUNCHS ON SOAR AND METADAO? w/@ranger_finance on @MCGlive X @AssetDash",
+     "date": "2025-12-03",
+     "format": "stream",
+     "start_seconds": 5214.0,
+     "link": "https://www.youtube.com/watch?v=xsjRJt3znHM&t=5214s",
+     "kind": "analysis",
+     "note": "Discussed as a Metadow project in early stage consolidation post-launch; speakers noted the protocol and technical side hold weight, with whale interest observed (200k whale buy), though team still working on identity and product.",
+     "said": "Oh, this is the ZKFG ticker. Got it.",
+     "precision": "day",
+     "watch": "https://www.youtube.com/watch?v=xsjRJt3znHM&t=5214s",
+     "price": 0.00026997981463592984,
+     "d7": 6.1,
+     "d30": -78.4,
+     "now": -98.1,
+     "peak": 51.5,
+     "peak_date": "2025-12-08"
     }
    },
    "order": [

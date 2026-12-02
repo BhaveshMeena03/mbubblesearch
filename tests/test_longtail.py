@@ -827,3 +827,17 @@ def test_only_tokens_that_began_on_solana_belong_on_the_board():
     assert longtail_onchain.not_a_solana_token({"asset_platform_id": None}) == "the coin of its own chain"
     assert longtail_onchain.not_a_solana_token(
         {"asset_platform_id": "solana", "categories": ["Stablecoins", "USD Stablecoin"]}) == "a stablecoin"
+
+
+def test_only_matches_the_transcript_can_settle_go_to_reading():
+    from scripts import build_longtail
+
+    base = {"solana": "MINT", "first_pool": "2026-08-30T00:00:00Z"}
+    assert build_longtail.worth_reading({**base, "status": "listed"})
+    # Coingecko's only listing for ZCAT is called Anonymous Cat
+    assert build_longtail.worth_reading({**base, "status": "likely", "coingecko_id": "anonymous-cat"})
+    # a token with the name but no listing could be any copy
+    assert not build_longtail.worth_reading({**base, "status": "likely"})
+    assert not build_longtail.worth_reading({**base, "status": "unresolved", "coingecko_id": "x"})
+    assert not build_longtail.worth_reading({"status": "listed", "first_pool": "2026-08-30"})
+    assert not build_longtail.worth_reading({"status": "listed", "solana": "MINT"})
