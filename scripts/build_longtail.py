@@ -12,6 +12,7 @@ data/.longtail_cache/ so a second run asks for nothing (--refresh to redo).
 from __future__ import annotations
 
 import argparse
+import gzip
 import json
 import sys
 import time
@@ -35,7 +36,13 @@ PACE = 0.15      # seconds between calls, well under the plan's limit
 
 
 def load(name: str):
-    with open(DATA / name) as f:
+    """A data file, or its packed copy. data/episodes.json is not in the
+    repo, only episodes.json.gz is."""
+    path = DATA / name
+    if not path.is_file():
+        with gzip.open(DATA / f"{name}.gz", "rt") as f:
+            return json.load(f)
+    with open(path) as f:
         return json.load(f)
 
 

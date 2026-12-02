@@ -36,7 +36,27 @@ def test_all_four_shows_are_lined_up():
     assert set(longtail.SHOWS) == {"podcast", "mcg", "threadguy", "rasmr"}
     for mentions, dates in longtail.SHOWS.values():
         assert (ROOT / "data" / mentions).is_file()
-        assert (ROOT / "data" / dates).is_file()
+        # the raw episode file stays off the repo, its packed copy is in
+        assert (ROOT / "data" / dates).is_file() or (ROOT / "data" / f"{dates}.gz").is_file()
+
+
+def test_the_line_up_builds_from_what_is_in_the_repo(tmp_path, monkeypatch):
+    # a fresh clone has episodes.json.gz and no episodes.json
+    from scripts import build_longtail
+
+    data = tmp_path / "data"
+    data.mkdir()
+    for mentions, dates in longtail.SHOWS.values():
+        (data / mentions).write_text((ROOT / "data" / mentions).read_text())
+        packed = ROOT / "data" / f"{dates}.gz"
+        if packed.is_file():
+            (data / f"{dates}.gz").write_bytes(packed.read_bytes())
+        else:
+            (data / dates).write_text((ROOT / "data" / dates).read_text())
+    monkeypatch.setattr(build_longtail, "DATA", data)
+    tokens = build_longtail.build()
+    assert len(tokens) > 2000
+    assert any("podcast" in t["shows"] for t in tokens)
 
 
 def test_clean_symbol():
