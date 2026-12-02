@@ -519,9 +519,20 @@ def test_facts_reads_what_the_page_needs():
     }}}
     assert longtail_onchain.facts(info) == {
         "name": "ni hao cat", "coingecko_id": "ni-hao-cat-2", "verified": True,
-        "holders": 50254, "twitter": "iAmNihaoCat", "graduated_at": "2026-10-25T16:43:14Z",
+        "holders": 50254, "twitter": "iAmNihaoCat", "graduated_at": "2026-10-25T16:43:14Z", "image": "",
     }
     assert longtail_onchain.facts({})["verified"] is False
+
+
+def test_a_logo_is_only_taken_from_coingeckos_own_hosts():
+    ok = "https://coin-images.coingecko.com/coins/images/67564/large/new-logo.png?1767815344"
+    assert longtail_onchain.image_url(ok) == ok
+    assert longtail_onchain.image_url("https://assets.geckoterminal.com/abc.png").startswith("https://assets.")
+    assert longtail_onchain.image_url("http://coin-images.coingecko.com/x.png") == ""
+    assert longtail_onchain.image_url("https://evil.example/x.png") == ""
+    assert longtail_onchain.image_url("javascript:alert(1)") == ""
+    assert longtail_onchain.image_url("missing.png") == ""
+    assert longtail_onchain.image_url(None) == ""
 
 
 def test_a_timeout_is_tried_again(monkeypatch):
@@ -724,3 +735,95 @@ def test_pool_before_is_the_deepest_pool_that_existed_that_day():
     assert longtail_onchain.pool_before(pools, "2026-06-01") == "NEW"
     assert longtail_onchain.pool_before(pools, "2022-12-31") == ""
     assert longtail_onchain.pool_before({}, "2024-08-29") == ""
+
+
+def test_mentions_after_gives_the_next_ones_too():
+    dates = {"a": {"date": "2026-06-16", "format": "stream"}, "b": {"date": "2026-06-20", "format": "stream"},
+             "old": {"date": "2024-07-29", "format": "stream"}}
+    moments = [moment("b", 50), moment("old", 10), moment("a", 900), moment("a", 30)]
+    got = longtail_prices.mentions_after(moments, dates, "2026-06-16T08:00:00Z", limit=2)
+    assert [(m["episode_id"], m["start_seconds"]) for m in got] == [("a", 30.0), ("a", 900.0)]
+    assert len(longtail_prices.mentions_after(moments, dates, "2026-06-16T08:00:00Z")) == 3
+
+
+def test_verdict_key_names_one_mention():
+    m = {"episode_id": "abc", "start_seconds": 3112.7}
+    assert longtail_prices.verdict_key("ANSEM", "mcg", m) == "ANSEM|mcg|abc|3112"
+
+
+def test_first_kept_skips_a_rejected_mention_and_stops_at_an_unread_one():
+    ms = [{"episode_id": "a", "start_seconds": 10.0}, {"episode_id": "b", "start_seconds": 20.0},
+          {"episode_id": "c", "start_seconds": 30.0}]
+    no = {"keep": False, "why": "about the person, not the coin"}
+    yes = {"keep": True, "why": "names the coin and its price"}
+    assert longtail_prices.first_kept("ANSEM", "mcg", ms, {"ANSEM|mcg|a|10": no, "ANSEM|mcg|b|20": yes}) == ms[1]
+    # the first was never read, so nothing later may be called the first
+    assert longtail_prices.first_kept("ANSEM", "mcg", ms, {"ANSEM|mcg|b|20": yes}) is None
+    # every one read was rejected
+    assert longtail_prices.first_kept("ANSEM", "mcg", ms[:1], {"ANSEM|mcg|a|10": no}) is None
+    assert longtail_prices.first_kept("ANSEM", "mcg", [], {}) is None
+    # a verdict for another show is not this show's verdict
+    assert longtail_prices.first_kept("ANSEM", "rasmr", ms, {"ANSEM|mcg|a|10": yes}) is None
+
+
+def test_passage_shows_the_lines_around_the_moment():
+    lines = [{"t": 30.0, "text": "too early"}, {"t": 100.0, "text": "before"}, {"t": 160.0, "text": "the line"},
+             {"t": 240.0, "text": "after"}, {"t": 400.0, "text": "too late"}]
+    assert longtail_prices.passage(lines, 160.0) == "   [1:40] before\n>> [2:40] the line\n   [4:00] after"
+    assert longtail_prices.passage([], 160.0) == ""
+
+
+def test_a_possessive_is_the_same_name():
+    assert longtail_identity.norm_name("Trump's coin") == "trump"
+    assert longtail_identity.said_names(["Trump", "Trump Coin", "Trump's coin"], "TRUMP") == []
+
+
+def test_one_shows_misheard_name_does_not_block_the_others():
+    # rasmr's transcript filed "cards" under Cardano
+    listings = [coin("collector-crypt", "cards", "Collector Crypt", solana="CARDS")]
+    token = {"symbol": "CARDS", "names": ["Cards", "Cardano"],
+             "shows": {"mcg": {"names": ["Cards"]}, "rasmr": {"names": ["Cardano"]}}}
+    got, why, basis = longtail_identity.pick_for_token(token, listings, {"collector-crypt": 182})
+    assert got["id"] == "collector-crypt"
+    assert basis == "rank"
+    # pooled, the wrong name would have blocked it
+    assert longtail_identity.pick_listing("CARDS", token["names"], listings, {"collector-crypt": 182})[0] is None
+
+
+def test_two_shows_pointing_at_two_coins_is_left_unanswered():
+    listings = [coin("mars-a", "mars", "Marscoin"), coin("mars-b", "mars", "Mars Rover")]
+    token = {"symbol": "MARS", "names": ["Marscoin", "Mars Rover"],
+             "shows": {"mcg": {"names": ["Marscoin"]}, "rasmr": {"names": ["Mars Rover"]}}}
+    assert longtail_identity.pick_for_token(token, listings, {}) == (None, "the shows point at different coins", "")
+
+
+def test_a_token_with_no_per_show_names_uses_the_pooled_ones():
+    listings = [coin("venice-token", "vvv", "Venice Token")]
+    got, why, basis = longtail_identity.pick_for_token({"symbol": "VVV", "names": ["Venice"]}, listings, {})
+    assert got["id"] == "venice-token" and basis == "name"
+
+
+def test_the_line_up_keeps_each_shows_own_names():
+    mcg = longtail.first_mentions([asset("CARDS", [moment("ep1", 10)], name="Cards")], DATES)
+    rasmr = longtail.first_mentions([asset("CARDS", [moment("ep2", 10)], name="Cardano")], DATES)
+    token = longtail.line_up({"mcg": mcg, "rasmr": rasmr})[0]
+    assert token["shows"]["mcg"]["names"] == ["Cards"]
+    assert token["shows"]["rasmr"]["names"] == ["Cardano"]
+    assert token["names"] == ["Cards", "Cardano"]
+
+
+def test_wrapped_and_bridged_copies_are_recognised():
+    assert longtail_onchain.is_copy("Wrapped Ether (Wormhole)")
+    assert longtail_onchain.is_copy("TerraUSD (Wormhole)")
+    assert longtail_onchain.is_copy("Bridged MAGA (Wormhole)")
+    assert not longtail_onchain.is_copy("Kled AI")
+    assert not longtail_onchain.is_copy(None)
+
+
+def test_only_tokens_that_began_on_solana_belong_on_the_board():
+    assert longtail_onchain.not_a_solana_token({"asset_platform_id": "solana", "categories": ["Meme"]}) == ""
+    assert longtail_onchain.not_a_solana_token({"asset_platform_id": "ethereum"}) == "native to ethereum"
+    # ApeCoin has its own chain now, so Coingecko gives it no platform at all
+    assert longtail_onchain.not_a_solana_token({"asset_platform_id": None}) == "the coin of its own chain"
+    assert longtail_onchain.not_a_solana_token(
+        {"asset_platform_id": "solana", "categories": ["Stablecoins", "USD Stablecoin"]}) == "a stablecoin"

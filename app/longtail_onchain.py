@@ -126,7 +126,18 @@ def facts(info: dict) -> dict:
         "holders": (a.get("holders") or {}).get("count"),
         "twitter": a.get("twitter_handle") or "",
         "graduated_at": launch.get("completed_at") or "",
+        "image": image_url(a.get("image_url")),
     }
+
+
+def image_url(raw: str | None) -> str:
+    """A token's logo, only when it is an https address on Coingecko's own hosts."""
+    url = (raw or "").strip()
+    for host in ("https://coin-images.coingecko.com/", "https://assets.coingecko.com/",
+                 "https://assets.geckoterminal.com/"):
+        if url.startswith(host):
+            return url
+    return ""
 
 
 def pool_before(pools: dict, day: str) -> str:
@@ -142,3 +153,25 @@ def pool_before(pools: dict, day: str) -> str:
         if made and made <= day and a.get("address"):
             old.append((float(a.get("reserve_in_usd") or 0), a["address"]))
     return max(old)[1] if old else ""
+
+
+def is_copy(name: str | None) -> bool:
+    """A wrapped or bridged copy of a coin that lives on another chain."""
+    lowered = (name or "").lower()
+    return any(word in lowered for word in ("wormhole", "bridged", "wrapped", "portal"))
+
+
+def not_a_solana_token(coin: dict) -> str:
+    """Why a Coingecko coin is not a token that began on Solana, '' if it is.
+
+    coin is the answer from /coins/{id}. A coin with no platform of its own
+    is the native coin of some chain, and a stablecoin was never "early".
+    """
+    if any("stablecoin" in (c or "").lower() for c in coin.get("categories") or []):
+        return "a stablecoin"
+    home = coin.get("asset_platform_id")
+    if home is None:
+        return "the coin of its own chain"
+    if home != NETWORK:
+        return f"native to {home}"
+    return ""

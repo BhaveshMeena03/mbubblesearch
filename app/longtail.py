@@ -100,6 +100,7 @@ def line_up(per_show: dict[str, dict[str, dict]]) -> list[dict]:
             token["shows"][show] = {
                 "mentions": row["mentions"],
                 "episodes": row["episodes"],
+                "names": list(row["names"]),
                 "first": row["first"],
             }
     out = []

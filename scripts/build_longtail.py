@@ -36,7 +36,10 @@ OUT = DATA / "longtail_candidates.json"
 TOKENS = DATA / "longtail_tokens.json"
 BOARD = DATA / "early.json"
 CHARTS = DATA / "early_charts.json"
+VERDICTS = DATA / "early_verdicts.json"
+CHECK_FIRST = 3  # mentions read per token per show, in case the first is not about the token
 CACHE = DATA / ".longtail_cache"
+REVIEW = CACHE / "review" / "passages.json"
 
 RANK_PAGES = 4  # 250 a page, so the top 1,000
 REFINE = 6       # candidates per ticker whose own pool list is read
@@ -152,6 +155,15 @@ def onchain(tokens: list[dict], rows: list[dict], refresh: bool, min_shows: int)
                         "first_pool": pick["first_pool"], "liquidity_usd": round(pick["liquidity_usd"], 2)})
             if pick["coingecko_id"]:
                 row["coingecko_id"] = pick["coingecko_id"]
+            else:
+                # Anyone can mint a token with a project's name. With no Coingecko
+                # listing, Coingecko's own verified mark is the only thing that
+                # tells the real one from a copy.
+                seen = longtail_onchain.facts(ask(
+                    f"onchain/info_{mint}.json", f"/onchain/networks/{longtail_onchain.NETWORK}/tokens/{mint}/info"))
+                if not seen["verified"]:
+                    row["status"] = "likely"
+                    row["why"] = "name matches, but the token is neither listed nor verified by coingecko"
         elif mint:
             pools = pools_of(mint)
             row["first_pool"] = longtail_onchain.first_pool(pools)
@@ -192,6 +204,72 @@ def moments_by_show() -> dict[str, dict]:
         links = load(LINKS[show]) if show in LINKS else {}
         out[show] = {"dates": longtail.episode_dates(load(dates_file)), "links": links, "moments": by_symbol}
     return out
+
+
+def lines_for(show: str, episode_id: str, podcast: dict, reader) -> list[dict] | None:
+    """One recording's lines with their seconds, None when not on this Mac."""
+    if show == "podcast":
+        return podcast.get(episode_id)
+    from app import local_cache
+    lines = local_cache.load_lines(show, episode_id)
+    if lines is None and reader is not None:
+        lines = reader(show, episode_id)
+    return lines
+
+
+def index_reader():
+    """Reads a recording's lines from Pinecone once and keeps them here."""
+    from pinecone import Pinecone
+
+    from app import egress
+    from app.config import get_settings
+    from scripts import extract_mcg_assets as extractor
+
+    settings = get_settings()
+    client = Pinecone(api_key=settings.pinecone_api_key)
+    indexes: dict[str, object] = {}
+
+    def read(show: str, episode_id: str) -> list[dict] | None:
+        spec = extractor.ARCHIVES[show]
+        name = spec["index"](settings)
+        if name not in indexes:
+            indexes[name] = egress.metered(client.Index(name), "longtail")
+        return extractor.timed_lines(show, indexes[name], spec["passages"](settings),
+                                     settings.embedding_dimension, episode_id, False)
+    return read
+
+
+def review(rows: list[dict], read_index: bool) -> None:
+    """Lay out what was said around each first mention, for a person to read."""
+    shows = moments_by_show()
+    podcast = {e["episode_id"]: e.get("segments") or [] for e in load("episodes.json")}
+    reader = index_reader() if read_index else None
+    verdicts = json.loads(VERDICTS.read_text()) if VERDICTS.is_file() else {}
+    items, blind = [], 0
+    for row in rows:
+        if row["status"] != "listed" or not row.get("solana") or not row.get("first_pool"):
+            continue
+        for show, data in shows.items():
+            found = longtail_prices.mentions_after(data["moments"].get(row["symbol"], []), data["dates"],
+                                                   row["first_pool"], CHECK_FIRST)
+            for m in found:
+                key = longtail_prices.verdict_key(row["symbol"], show, m)
+                lines = lines_for(show, m["episode_id"], podcast, reader)
+                said = longtail_prices.passage(lines or [], m["start_seconds"])
+                blind += 0 if said else 1
+                items.append({
+                    "key": key, "symbol": row["symbol"], "name": row.get("name") or "", "show": show,
+                    "date": m["date"], "title": m["title"], "seconds": m["start_seconds"],
+                    "note": m["note"], "passage": said, "verdict": verdicts.get(key),
+                })
+    REVIEW.parent.mkdir(parents=True, exist_ok=True)
+    REVIEW.write_text(json.dumps(items, indent=1))
+    unread = sum(1 for i in items if i["verdict"] is None)
+    print(f"{len(items)} mentions laid out, {unread} with no verdict yet, {blind} with no lines on this Mac")
+    if read_index:
+        from app import egress
+        print(f"pinecone read: {egress.snapshot()['since_start_mb']} MB")
+    print(f"wrote {REVIEW.relative_to(ROOT)}")
 
 
 def price(rows: list[dict], refresh: bool) -> tuple[list[dict], dict]:
@@ -257,33 +335,50 @@ def price(rows: list[dict], refresh: bool) -> tuple[list[dict], dict]:
             return float(got[0][4])
         return None
 
-    def native_chain(coin_id: str) -> str:
-        """The chain Coingecko says a coin lives on, '' when it does not say."""
+    def off_board(row: dict) -> str:
+        """Why a matched token does not belong on a board of Solana tokens, '' if it does."""
+        if longtail_onchain.is_copy(row.get("name")):
+            return "a wrapped copy"
+        if not row.get("coingecko_id"):
+            return ""
         try:
-            coin = ask(f"coin_{coin_id}.json", f"/coins/{coin_id}", localization="false", tickers="false",
-                       market_data="false", community_data="false", developer_data="false")
+            coin = ask(f"coin_{row['coingecko_id']}.json", f"/coins/{row['coingecko_id']}",
+                       localization="false", tickers="false", market_data="false",
+                       community_data="false", developer_data="false")
         except RuntimeError:
             return ""
-        return coin.get("asset_platform_id") or ""
+        return longtail_onchain.not_a_solana_token(coin)
 
+    verdicts = json.loads(VERDICTS.read_text()) if VERDICTS.is_file() else {}
     board = []
     charts = {}
-    bridged = []
+    left_out = Counter()
+    dropped = Counter()
     for row in rows:
         mint, born = row.get("solana"), row.get("first_pool")
         if row["status"] != "listed" or not mint or not born:
             continue
-        native = native_chain(row["coingecko_id"]) if row.get("coingecko_id") else ""
-        if native and native != longtail_onchain.NETWORK:
+        why_not = off_board(row)
+        if why_not:
             # Aave or Chainlink bridged over: its first Solana pool is not
             # when the coin began, so "who was early" would mean nothing
-            bridged.append(row["symbol"])
+            left_out[why_not] += 1
             continue
         named = {}
         for show, data in shows.items():
-            first = longtail_prices.first_after(data["moments"].get(row["symbol"], []), data["dates"], born)
-            if first:
-                named[show] = first
+            found = longtail_prices.mentions_after(data["moments"].get(row["symbol"], []), data["dates"],
+                                                   born, CHECK_FIRST)
+            if not found:
+                continue
+            # only a mention somebody read against the transcript and kept
+            first = longtail_prices.first_kept(row["symbol"], show, found, verdicts)
+            if first is None:
+                keys = [longtail_prices.verdict_key(row["symbol"], show, m) for m in found]
+                dropped["not read yet" if any(k not in verdicts for k in keys) else "not about the token"] += 1
+                continue
+            verdict = verdicts[longtail_prices.verdict_key(row["symbol"], show, first)]
+            first["said"] = verdict.get("quote") or ""
+            named[show] = first
         if not named:
             continue
         earliest = min(longtail_prices.day_start(m["date"]) for m in named.values())
@@ -323,6 +418,7 @@ def price(rows: list[dict], refresh: bool) -> tuple[list[dict], dict]:
             "verified": bool(row.get("verified")),
             "holders": row.get("holders"),
             "twitter": row.get("twitter") or "",
+            "image": row.get("image") or "",
             "liquidity_usd": row.get("liquidity_usd"),
             "price_now": now,
             "shows": named,
@@ -331,7 +427,11 @@ def price(rows: list[dict], refresh: bool) -> tuple[list[dict], dict]:
             "tied_first": same_day if tie else [],
         })
     print(f"coingecko prices: {api.calls} calls this run, {len(board)} tokens on the board, "
-          f"{len(bridged)} left out as bridged from another chain")
+          f"{sum(left_out.values())} matched tokens left off")
+    for why, n in left_out.most_common():
+        print(f"  {n} left off: {why}")
+    for why, n in dropped.most_common():
+        print(f"  {n} show mentions left off: {why}")
     board.sort(key=lambda t: (-len(t["shows"]), t["symbol"]))
     return board, charts
 
@@ -355,6 +455,10 @@ def main() -> None:
     parser.add_argument("--refresh", action="store_true", help="ask Coingecko again")
     parser.add_argument("--onchain", action="store_true",
                         help="with --identify: check each match on Solana (needs COINGECKO_API_KEY)")
+    parser.add_argument("--review", action="store_true",
+                        help="lay out what was said around each first mention, to be read")
+    parser.add_argument("--read-index", action="store_true",
+                        help="with --review: read missing lines from Pinecone, once, and keep them")
     parser.add_argument("--price", action="store_true",
                         help="price every matched Solana token from when it was named (needs the key)")
     parser.add_argument("--min-shows", type=int, default=2,
@@ -386,6 +490,9 @@ def main() -> None:
         }
         TOKENS.write_text(json.dumps(doc, indent=1) + "\n")
         print(f"wrote {TOKENS.relative_to(ROOT)}")
+
+    if args.review:
+        review(json.loads(TOKENS.read_text())["tokens"], args.read_index)
 
     if args.price:
         rows = json.loads(TOKENS.read_text())["tokens"]

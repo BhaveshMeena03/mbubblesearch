@@ -20,7 +20,9 @@ MIN_PART = 4
 
 def norm_name(name: str | None) -> str:
     """'Venice Token' -> 'venice'. Lower case, letters and digits only."""
-    words = re.findall(r"[a-z0-9]+", (name or "").lower())
+    # "Trump's coin" is the same name as "Trump coin"
+    text = re.sub(r"['\u2019]s\b", "", (name or "").lower())
+    words = re.findall(r"[a-z0-9]+", text)
     kept = [w for w in words if w not in FILLER]
     return "".join(kept or words)
 
@@ -110,6 +112,30 @@ def pick_listing(symbol: str, names: list[str], listings: list[dict],
 
 STATUS = {"name": "listed", "rank": "listed", "weak": "likely", "": "unresolved"}
 
+STRENGTH = {"name": 3, "rank": 2, "weak": 1, "": 0}
+
+
+def pick_for_token(token: dict, listings: list[dict], rank: dict[str, int]) -> tuple[dict | None, str, str]:
+    """Ask each show's own names first, then all of them pooled.
+
+    One show's transcript mishearing a name ("Cardano" for "cards") must
+    not block a match the other shows agree on. Two shows pointing at two
+    different coins is a real conflict and stays unanswered.
+    """
+    picks = []
+    for show in (token.get("shows") or {}).values():
+        names = show.get("names")
+        if names is None:
+            continue
+        coin, why, basis = pick_listing(token["symbol"], names, listings, rank)
+        if coin is not None:
+            picks.append((coin, why, basis))
+    if len({coin["id"] for coin, _, _ in picks}) > 1:
+        return None, "the shows point at different coins", ""
+    if picks:
+        return max(picks, key=lambda p: STRENGTH[p[2]])
+    return pick_listing(token["symbol"], token.get("names") or [], listings, rank)
+
 
 def identify(tokens: list[dict], coins: list[dict], rank: dict[str, int]) -> list[dict]:
     """One identity row per token from the line-up."""
@@ -119,7 +145,7 @@ def identify(tokens: list[dict], coins: list[dict], rank: dict[str, int]) -> lis
     out = []
     for token in tokens:
         symbol = token["symbol"]
-        coin, why, basis = pick_listing(symbol, token.get("names") or [], by_symbol.get(symbol, []), rank)
+        coin, why, basis = pick_for_token(token, by_symbol.get(symbol, []), rank)
         row = {"symbol": symbol, "status": STATUS[basis], "why": why}
         if coin:
             platforms = {k: v for k, v in (coin.get("platforms") or {}).items() if k and v}

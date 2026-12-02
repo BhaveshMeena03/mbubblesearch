@@ -96,8 +96,30 @@ def test_data_is_escaped_and_links_are_checked():
     for value in ("m.note", "t.name", "t.symbol", "t.mint"):
         assert f"esc({value})" in PAGE, value
     assert "safeUrl(m.watch || m.link)" in PAGE
-    # nothing from the board goes into the page without esc()
-    assert not re.search(r"\+ ?(?:m|t|f|r)\.(?:note|name|title|symbol|twitter) ?\+", PAGE)
+    assert "esc(m.said)" in PAGE
+    # The post text is the one place a raw field is joined to a string: it is
+    # percent-encoded whole, and the link it becomes is escaped where it is used.
+    post = PAGE[PAGE.index("function postUrl(t){"):PAGE.index("function tokenBody(t){")]
+    assert 'return "https://x.com/intent/post?text=" + encodeURIComponent(text);' in post
+    assert "esc(postUrl(t))" in PAGE
+    # nothing else from the board goes into the page without esc()
+    rest = PAGE.replace(post, "")
+    assert not re.search(r"\+ ?(?:m|t|f|r)\.(?:note|name|title|symbol|twitter|said|image) ?\+", rest)
+
+
+def test_logos_come_only_from_coingeckos_hosts_and_fail_quietly():
+    assert "coin-images\\.coingecko\\.com|assets\\.coingecko\\.com|assets\\.geckoterminal\\.com" in PAGE
+    assert "referrerpolicy='no-referrer'" in PAGE
+    assert 'document.addEventListener("error"' in PAGE
+    # no inline handlers written from data
+    assert "onerror=" not in PAGE and "onclick=" not in PAGE
+
+
+def test_the_tape_stops_for_people_who_asked_for_less_motion():
+    text = " ".join(PAGE.split())
+    assert "@media(prefers-reduced-motion:reduce){" in text
+    assert ".tape .run{animation:none}" in text
+    assert "tabindex='-1'" in PAGE and 'id="tape" aria-hidden="true"' in PAGE
 
 
 def test_coingecko_is_credited_the_way_its_guide_asks():

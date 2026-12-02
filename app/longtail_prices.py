@@ -51,34 +51,70 @@ def said_at(episode_id: str, seconds: float, links: dict[str, dict]) -> float | 
     return post_time(link["post"]) + seconds + offset
 
 
-def first_after(moments: list[dict], dates: dict[str, dict], first_pool: str) -> dict | None:
-    """The earliest mention on or after the day the token first traded.
+def mentions_after(moments: list[dict], dates: dict[str, dict], first_pool: str,
+                   limit: int = 3) -> list[dict]:
+    """The earliest mentions on or after the day the token first traded.
 
     The same ticker said before that day was about something else, the
-    site before the coin or an older coin with the name.
+    site before the coin or an older coin with the name. More than one is
+    returned because the first can turn out not to be about the token.
     """
     born = first_pool[:10]
-    best = None
+    found = []
     for m in moments:
         ep = dates.get(m.get("episode_id"))
         if ep is None or m.get("start_seconds") is None or ep["date"] < born:
             continue
-        key = (ep["date"], float(m["start_seconds"]))
-        if best is None or key < best[0]:
-            best = (key, m, ep)
-    if best is None:
-        return None
-    (day, seconds), m, ep = best
-    return {
-        "episode_id": m["episode_id"],
-        "title": m.get("episode_title") or "",
-        "date": day,
-        "format": ep["format"],
-        "start_seconds": seconds,
-        "link": m.get("deep_link") or "",
-        "kind": m.get("kind") or "",
-        "note": m.get("note") or "",
-    }
+        found.append(((ep["date"], float(m["start_seconds"])), m, ep))
+    found.sort(key=lambda f: f[0])
+    out = []
+    for (day, seconds), m, ep in found[:limit]:
+        out.append({
+            "episode_id": m["episode_id"],
+            "title": m.get("episode_title") or "",
+            "date": day,
+            "format": ep["format"],
+            "start_seconds": seconds,
+            "link": m.get("deep_link") or "",
+            "kind": m.get("kind") or "",
+            "note": m.get("note") or "",
+        })
+    return out
+
+
+def first_after(moments: list[dict], dates: dict[str, dict], first_pool: str) -> dict | None:
+    """The earliest mention on or after the day the token first traded."""
+    found = mentions_after(moments, dates, first_pool, limit=1)
+    return found[0] if found else None
+
+
+def verdict_key(symbol: str, show: str, mention: dict) -> str:
+    """How one mention is named in the hand-kept verdict file."""
+    return f"{symbol}|{show}|{mention['episode_id']}|{int(mention['start_seconds'])}"
+
+
+def first_kept(symbol: str, show: str, mentions: list[dict], verdicts: dict[str, dict]) -> dict | None:
+    """The earliest mention a person read and kept. One nobody has read
+    stops the search: a later mention cannot be called the first while an
+    earlier one is still unread."""
+    for mention in mentions:
+        verdict = verdicts.get(verdict_key(symbol, show, mention))
+        if verdict is None:
+            return None
+        if verdict.get("keep"):
+            return mention
+    return None
+
+
+def passage(lines: list[dict], seconds: float, before: float = 60, after: float = 90) -> str:
+    """What was said around a moment, each line with its time."""
+    out = []
+    for line in lines:
+        t = float(line.get("t") or 0)
+        if seconds - before <= t <= seconds + after:
+            mark = ">>" if abs(t - seconds) < 0.5 else "  "
+            out.append(f"{mark} [{int(t // 60)}:{int(t % 60):02d}] {line.get('text') or ''}")
+    return "\n".join(out)
 
 
 def day_start(day: str) -> int:
