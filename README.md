@@ -102,10 +102,10 @@ stablecoins are left off.
 3. A token that is neither listed nor verified by Coingecko is not taken
    on its name alone.
 4. Every first mention is read against the transcript, with the minute
-   around it. 757 were read and 264 thrown out: lines about a
+   around it. 854 were read and 286 thrown out: lines about a
    person, a company, an app, or another coin with the same name.
 
-That leaves 140 tokens and 213 first mentions on the board.
+That leaves 168 tokens and 249 first mentions on the board.
 
 ### Run it
 

@@ -988,7 +988,13 @@ _EARLY_BOARD = _ROOT / "data" / "early.json"
 _EARLY_CHARTS = _ROOT / "data" / "early_charts.json"
 
 
-@app.get("/v1/early", dependencies=[Depends(public_rate_limit)])
+# Both answers come from memory, and one visit reads the board once and the
+# charts once, so they get a roomier limit than the search routes. At the
+# search limit a visitor opening a handful of tokens was being refused.
+_early_rate_limit = RateLimiter(rpm=60)
+
+
+@app.get("/v1/early", dependencies=[Depends(_early_rate_limit)])
 async def early_board() -> JSONResponse:
     """Who named each token first, and what it did after."""
     shipped = _pm_file(_EARLY_BOARD)
@@ -1004,7 +1010,16 @@ async def early_board() -> JSONResponse:
     }, headers={"Cache-Control": "public, max-age=300"})
 
 
-@app.get("/v1/early/{symbol}/chart", dependencies=[Depends(public_rate_limit)])
+@app.get("/v1/early/charts", dependencies=[Depends(_early_rate_limit)])
+async def early_charts() -> JSONResponse:
+    """Every token's day closes at once: the page asks for them one time."""
+    charts = _pm_file(_EARLY_CHARTS).get("charts") or {}
+    if not charts:
+        raise HTTPException(status_code=503, detail="unavailable")
+    return JSONResponse({"charts": charts}, headers={"Cache-Control": "public, max-age=300"})
+
+
+@app.get("/v1/early/{symbol}/chart", dependencies=[Depends(_early_rate_limit)])
 async def early_chart(symbol: str) -> JSONResponse:
     """One token's day closes, from two weeks before it was first named."""
     ticker = longtail.clean_symbol(symbol)

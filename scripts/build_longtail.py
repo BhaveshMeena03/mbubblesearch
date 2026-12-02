@@ -47,6 +47,7 @@ PACE = 0.15      # seconds between calls, well under the plan's limit
 DAY_PAGES = 8    # each page of day candles reaches back about six months
 STALE = 6 * 3600  # a minute price older than this is not "when it was said"
 OLD_POOLS = 4     # older pools tried when the token's own history is too young
+THIN = 5          # fewer day candles than this after the mention is not a history
 
 # show -> the file pairing its YouTube ids with X broadcasts
 LINKS = {
@@ -362,19 +363,24 @@ def price(rows: list[dict], refresh: bool) -> tuple[list[dict], dict, dict]:
 
     def days_of(mint: str, back_to: int) -> list[list]:
         """Day candles from today back to the day it was first named."""
-        out = page_back(f"days_{mint}", f"{base}/{mint}/ohlcv/day", back_to, None,
+        own = page_back(f"days_{mint}", f"{base}/{mint}/ohlcv/day", back_to, None,
                         include_inactive_source="true")
-        day = datetime.fromtimestamp(back_to, UTC).date().isoformat()
-        # The token's own history follows a pool that can be younger than the
-        # mention. Older pools fill in the days before it, deepest first,
-        # until one of them reaches the day it was named.
-        for pool in older_pools(mint, day):
-            oldest = min((c[0] for c in out), default=None)
-            if oldest is not None and oldest <= back_to:
-                break
-            out.extend(page_back(f"pooldays_{pool}", f"{pools_at}/{pool}/ohlcv/day", back_to,
-                                 oldest - 1 if oldest else None, token=mint))
-        return sorted({c[0]: c for c in out}.values())
+        oldest = min((c[0] for c in own), default=None)
+        since = sum(1 for c in own if c[0] >= back_to)
+        # The token's own history follows its busiest pool today, which can be
+        # younger than the mention or barely traded. Older pools fill it in,
+        # deepest first. Where both have a day, the token's own candle wins.
+        filler: list[list] = []
+        if oldest is None or oldest > back_to or since < THIN:
+            day = datetime.fromtimestamp(back_to, UTC).date().isoformat()
+            for pool in older_pools(mint, day):
+                got = page_back(f"pooldays_{pool}", f"{pools_at}/{pool}/ohlcv/day", back_to, None, token=mint)
+                filler.extend(got)
+                if sum(1 for c in got if c[0] >= back_to) >= THIN:
+                    break
+        merged = {c[0]: c for c in filler}
+        merged.update({c[0]: c for c in own})
+        return sorted(merged.values())
 
     def minute_of(mint: str, when: float, day: str) -> float | None:
         """The price in the minute it was said, from the token or an older pool."""
@@ -451,7 +457,11 @@ def price(rows: list[dict], refresh: bool) -> tuple[list[dict], dict, dict]:
         tie = len(same_day) > 1 and any(named[s]["precision"] != "minute" for s in same_day)
         for m in named.values():
             del m["sort"]
-        charts[row["symbol"]] = longtail_prices.chart(days, earliest)
+        points = longtail_prices.chart(days, earliest)
+        if len(points) < 2:
+            left_out["traded for less than two days"] += 1
+            continue
+        charts[row["symbol"]] = points
         board.append({
             "symbol": row["symbol"],
             "name": row.get("name") or "",

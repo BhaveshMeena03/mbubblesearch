@@ -59,6 +59,35 @@ def test_a_board_that_is_not_there_is_a_503(tmp_path, monkeypatch):
         assert client.get("/v1/early").status_code == 503
 
 
+def test_every_chart_comes_in_one_request(tmp_path, monkeypatch):
+    from fastapi.testclient import TestClient
+
+    main = shipped(tmp_path, monkeypatch)
+    with TestClient(main.app) as client:
+        reply = client.get("/v1/early/charts")
+        assert reply.status_code == 200 and reply.json() == {"charts": CHARTS["charts"]}
+    # and the page asks for them that way, not one token at a time
+    assert 'fetch(API + "/v1/early/charts")' in PAGE
+    assert '"/chart")' not in PAGE
+
+
+def test_opening_many_tokens_is_never_refused(tmp_path, monkeypatch):
+    # a visitor clicking through twenty tokens and reloading a few times
+    from fastapi.testclient import TestClient
+
+    main = shipped(tmp_path, monkeypatch)
+    main._early_rate_limit._buckets.clear()
+    with TestClient(main.app) as client:
+        codes = [client.get("/v1/early").status_code for _ in range(4)]
+        codes += [client.get("/v1/early/charts").status_code for _ in range(4)]
+    assert codes == [200] * 8
+
+
+def test_a_chart_that_did_not_load_says_so_and_can_be_retried():
+    assert "The price history did not load." in PAGE and "data-retry" in PAGE
+    assert "CHARTS_FAILED = false;" in PAGE
+
+
 def test_the_chart_route_knows_only_tickers_on_the_board(tmp_path, monkeypatch):
     from fastapi.testclient import TestClient
 
@@ -153,10 +182,33 @@ def test_the_shipped_board_matches_what_the_page_reads():
         assert token["order"] and set(token["order"]) == set(token["shows"])
         assert token["symbol"] in charts
         assert not (token["first_show"] and token["tied_first"])
+        assert len(charts[token["symbol"]]) >= 2, token["symbol"]
+        assert all(p[1] > 0 for p in charts[token["symbol"]]), token["symbol"]
         for mention in token["shows"].values():
             assert mention["precision"] in ("minute", "day")
             assert mention["date"] >= token["first_pool"][:10]
             assert mention["watch"].startswith("https://")
+            assert mention["said"], token["symbol"]
+            if mention["price"] is None:
+                assert all(mention.get(k) is None for k in ("d7", "d30", "peak", "now")), token["symbol"]
+            else:
+                assert mention["price"] > 0
+                # nothing after the mention can be its best day if it was named at the top
+                assert mention["peak"] is not None and mention["peak"] >= 0, token["symbol"]
+                assert mention["peak_date"] >= mention["date"], token["symbol"]
+            if mention["precision"] == "minute":
+                assert mention["when"][:10] >= mention["date"], token["symbol"]
+
+
+def test_the_readme_counts_are_the_boards_counts():
+    import re
+
+    board = json.loads((ROOT / "data" / "early.json").read_text())
+    readme = (ROOT / "README.md").read_text()
+    checked = board["checked"]
+    mentions = sum(len(t["shows"]) for t in board["tokens"])
+    assert re.search(rf"{checked['mentions_read']} were read and {checked['mentions_rejected']} thrown out", readme)
+    assert f"That leaves {len(board['tokens'])} tokens and {mentions} first mentions" in readme
 
 
 # --- the page on its own, for someone with no API keys ----------------------
@@ -172,6 +224,8 @@ def test_the_standalone_server_answers_the_same_routes_with_no_keys():
     assert status == 200 and got["tokens"] and set(got) == {"built_at", "checked", "summary", "shows", "tokens"}
 
     symbol = got["tokens"][0]["symbol"]
+    status, _, body = serve_early.answer("/v1/early/charts")
+    assert status == 200 and symbol in json.loads(body)["charts"]
     status, _, body = serve_early.answer(f"/v1/early/{symbol.lower()}/chart")
     assert status == 200 and json.loads(body)["symbol"] == symbol
     assert serve_early.answer("/v1/early/NOPE/chart")[0] == 404

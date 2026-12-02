@@ -53,6 +53,8 @@ def answer(path: str) -> tuple[int, str, bytes]:
         return 200, "text/html; charset=utf-8", (DEMO / "early.html").read_bytes()
     if path == "/v1/early":
         return 200, "application/json", json.dumps(board()).encode()
+    if path == "/v1/early/charts":
+        return 200, "application/json", json.dumps({"charts": json.loads(CHARTS.read_text()).get("charts") or {}}).encode()
     parts = path.strip("/").split("/")
     if len(parts) == 4 and parts[:2] == ["v1", "early"] and parts[3] == "chart":
         found = chart(parts[2])

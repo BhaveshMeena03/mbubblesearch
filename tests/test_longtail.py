@@ -841,3 +841,14 @@ def test_only_matches_the_transcript_can_settle_go_to_reading():
     assert not build_longtail.worth_reading({**base, "status": "unresolved", "coingecko_id": "x"})
     assert not build_longtail.worth_reading({"status": "listed", "first_pool": "2026-08-30"})
     assert not build_longtail.worth_reading({"status": "listed", "solana": "MINT"})
+
+
+def test_a_token_named_at_its_top_peaks_at_zero_not_below():
+    # named at 1.0 in the minute, every close after it was lower
+    days = [candle(0, 0.99), candle(1, 0.8), candle(7, 0.5), candle(30, 0.2)]
+    got = longtail_prices.outcome(1.0, JUL1 + 3600, days, 0.2)
+    assert got["peak"] == 0.0
+    assert got["peak_date"] == "2026-07-01"
+    assert got["now"] == -80.0
+    # with no price it has no peak either
+    assert longtail_prices.outcome(None, JUL1, days, 0.2)["peak"] is None

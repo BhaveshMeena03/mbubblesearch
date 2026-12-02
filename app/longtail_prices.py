@@ -177,6 +177,10 @@ def outcome(price: float | None, when: float, days: list[list], now: float | Non
     """What a token did after it was named at this price."""
     d7, d30 = after(days, when, 7), after(days, when, 30)
     peak = peak_since(days, when)
+    if price and (peak is None or peak["price"] < price):
+        # Named at the top: nothing after it closed higher, so the best it
+        # did after being named is where it was named.
+        peak = {"price": price, "date": datetime.fromtimestamp(when, UTC).date().isoformat()}
     return {
         "price": price,
         "d7": change(price, d7),
@@ -206,7 +210,7 @@ def watch_link(link: str, episode_id: str, seconds: float, links: dict[str, dict
 def chart(days: list[list], since: float, points: int = 160) -> list[list]:
     """Day closes from two weeks before it was first named to today,
     thinned to what a small chart can show."""
-    kept = [[int(c[0]), float(c[4])] for c in days if c[0] >= since - 14 * DAY]
+    kept = [[int(c[0]), float(f"{float(c[4]):.6g}")] for c in days if c[0] >= since - 14 * DAY]
     if len(kept) <= points:
         return kept
     step = (len(kept) - 1) / (points - 1)
