@@ -504,3 +504,64 @@ def test_a_failed_download_keeps_its_place_in_the_queue(tmp_path, monkeypatch):
                                 {"newest": "1", "unplaced": {NEW_CLIP: {"held": 0}}},
                                 [], replies, [OTHER_SHOW])
     assert state["unplaced"] == {NEW_CLIP: {"held": 0}}
+
+
+# --- a newest id past X's seven days -------------------------------------
+
+def _id_at(seconds: float) -> str:
+    """An X post id made at this moment."""
+    return str((int(seconds * 1000) - place.X_EPOCH_MS) << 22)
+
+
+def test_a_newest_id_inside_the_week_is_kept():
+    now = 1_796_000_000.0
+    fresh = _id_at(now - 2 * 86400)
+    assert place.usable_since(fresh, now) == fresh
+    assert place.usable_since(None, now) is None
+
+
+def test_a_newest_id_past_the_week_is_dropped_and_the_gap_is_said(capsys):
+    now = 1_796_000_000.0
+    assert place.usable_since(_id_at(now - 10 * 86400), now) is None
+    assert "by hand" in capsys.readouterr().out
+
+
+def test_the_search_never_sends_x_an_id_it_refuses(monkeypatch):
+    # From 30 Nov 2026 every run sent a 23 Nov id, X answered 400, and the
+    # newest id never moved, so the recordings search failed for good.
+    import httpx
+
+    from app import config
+
+    sent = []
+
+    class Reply:
+        status_code = 200
+
+        def json(self):
+            return {"data": [{"id": "2128537517569802685"}], "meta": {}}
+
+    class Client:
+        def __init__(self, **kw):
+            pass
+
+        async def __aenter__(self):
+            return self
+
+        async def __aexit__(self, *exc):
+            return False
+
+        async def get(self, url, params, headers):
+            sent.append(dict(params))
+            return Reply()
+
+    class Settings:
+        x_api_key = x_api_secret = x_access_token = x_access_secret = "k"
+
+    monkeypatch.setattr(httpx, "AsyncClient", Client)
+    monkeypatch.setattr(config, "get_settings", lambda: Settings())
+    import asyncio
+
+    stale = _id_at(1_700_000_000.0)
+    assert asyncio.run(place.search(stale, "from:MarketBubble")) == ["2128537517569802685"]
+    assert sent and "since_id" not in sent[0]

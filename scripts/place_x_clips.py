@@ -125,6 +125,30 @@ def posted_on(post: str) -> date:
     return datetime.fromtimestamp(((int(post) >> 22) + X_EPOCH_MS) / 1000, UTC).date()
 
 
+SEARCH_DAYS = 6.5  # X's recent search covers seven; keep clear of the edge
+
+
+def usable_since(since_id: str | None, now: float | None = None) -> str | None:
+    """since_id while X's recent search still takes it, else None.
+
+    X answers HTTP 400 to a since_id older than seven days, and a failed
+    search never moves the newest id on, so it failed every run after:
+    "recordings on x" from 30 Nov to 3 Dec 2026. With None the search reads
+    the whole last week. What came before that week is said, to be checked
+    by hand.
+    """
+    if not since_id:
+        return None
+    posted = ((int(since_id) >> 22) + X_EPOCH_MS) / 1000
+    now = time.time() if now is None else now
+    if now - posted < SEARCH_DAYS * 86400:
+        return since_id
+    print(f"  newest read was {posted_on(since_id)}, past X's seven days: reading "
+          f"the last week; check from {posted_on(since_id)} to "
+          f"{datetime.fromtimestamp(now - SEARCH_DAYS * 86400, UTC).date()} by hand")
+    return None
+
+
 def _json_rows(path: Path) -> list[dict]:
     rows = json.loads(path.read_text()) if path.exists() else []
     rows = rows if isinstance(rows, list) else rows.get("episodes", [])
@@ -452,6 +476,7 @@ async def search(since_id: str | None, query: str | None = None) -> list[str]:
     cred = XCredentials(settings.x_api_key, settings.x_api_secret,
                         settings.x_access_token, settings.x_access_secret)
     url = f"{API}/tweets/search/recent"
+    since_id = usable_since(since_id)
     found: list[str] = []
     token = None
     async with httpx.AsyncClient(timeout=30) as http:
