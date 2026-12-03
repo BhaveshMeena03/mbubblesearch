@@ -418,3 +418,36 @@ def test_the_check_runs_before_anything_is_downloaded():
     src = Path(ingest_mcg.__file__).read_text()
     body = src[src.index("def prepare(item: dict)"):]
     assert body.index("still_processing(") < body.index("fetch_audio(")
+
+
+# --- rows shelved while YouTube refused the date lookup -------------------
+
+def test_undated_rows_get_their_date_on_the_next_run(monkeypatch, tmp_path):
+    shelf = tmp_path / "shelf.json"
+    shelf.write_text(json.dumps([
+        {"id": "old", "published_at": "2026-11-01"},
+        {"id": "stream", "published_at": ""},
+        {"id": "blocked", "published_at": ""},
+    ]))
+    monkeypatch.setattr(ingest_mcg, "SHELF", shelf)
+    asked = []
+
+    def lookup(video_id):
+        asked.append(video_id)
+        return {"stream": "2026-11-30"}.get(video_id, "")
+
+    assert ingest_mcg.fill_dates(lookup) == (["stream"], ["blocked"])
+    # a row that already has its date is never looked up again
+    assert asked == ["stream", "blocked"]
+    rows = ingest_mcg.shelf()
+    assert [r["id"] for r in rows] == ["stream", "old", "blocked"]
+    assert rows[0]["published_at"] == "2026-11-30"
+
+
+def test_a_shelf_with_every_date_is_left_alone(monkeypatch, tmp_path):
+    shelf = tmp_path / "shelf.json"
+    shelf.write_text('[{"id": "a", "published_at": "2026-11-01"}]')
+    before = shelf.stat().st_mtime_ns
+    monkeypatch.setattr(ingest_mcg, "SHELF", shelf)
+    assert ingest_mcg.fill_dates(lambda v: pytest.fail("looked up")) == ([], [])
+    assert shelf.stat().st_mtime_ns == before

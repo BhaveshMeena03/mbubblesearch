@@ -614,6 +614,34 @@ def add_to_shelf(row: dict) -> None:
     SHELF.write_text(json.dumps(rows, indent=1))
 
 
+def fill_dates(lookup=None) -> tuple[list[str], list[str]]:
+    """Date the shelf rows that went on without one.
+
+    The date is a separate YouTube lookup, and when YouTube turns it away
+    the episode is shelved anyway with an empty date. 36 ThreadGuy rows
+    sat like that (the 30 Nov market open among them): the site listed
+    them last and the who-was-early board skipped them. Every run asks
+    again for those rows, one at a time. Returns (dated, still undated).
+    """
+    lookup = lookup or published
+    rows = shelf()
+    dated, missing = [], []
+    for row in rows:
+        if row.get("published_at"):
+            continue
+        day = lookup(row["id"])
+        if day:
+            row["published_at"] = day
+            dated.append(row["id"])
+        else:
+            missing.append(row["id"])
+    if dated:
+        rows.sort(key=lambda r: (r.get("published_at") or "", r["id"]),
+                  reverse=True)
+        SHELF.write_text(json.dumps(rows, indent=1))
+    return dated, missing
+
+
 async def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--archive", default="mcg", choices=sorted(ARCHIVES),
@@ -670,6 +698,12 @@ async def main() -> int:
         # shelf row until the new copy is written (shelve).
     else:
         todo = pending(args.limit)
+    if not args.list:
+        dated, missing = fill_dates()
+        if dated:
+            print(f"  dated {len(dated)} shelf row(s): {', '.join(dated)}")
+        if missing:
+            print(f"  still no date for {len(missing)}: {', '.join(missing)}")
     if args.only:
         todo = [t for t in todo if t["id"] == args.only]
     capped = 0
