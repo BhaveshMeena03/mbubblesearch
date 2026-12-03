@@ -232,7 +232,7 @@ async def main() -> int:
                     index = PodcastIndex(namespace=settings.mcg_namespace,
                                          index_name=settings.mcg_pinecone_index).index
                 segments = await asyncio.to_thread(
-                    mcg_transcript.rebuild, index, settings.mcg_namespace,
+                    mcg_transcript.lines_for, "mcg", index, settings.mcg_namespace,
                     settings.embedding_dimension, vid)
             if not segments:
                 raise ValueError("no transcript for it")

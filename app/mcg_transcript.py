@@ -84,3 +84,22 @@ def rebuild(index, namespace: str, dimension: int, video_id: str) -> list[dict]:
                for m in found.get("matches", [])]
     windows.sort(key=lambda w: float(w[0]))
     return to_segments([w[1] for w in windows])
+
+
+def lines_for(archive: str, index, namespace: str, dimension: int,
+              video_id: str) -> list[dict]:
+    """The copy on this Mac first, the index only when there is none.
+
+    Every episode ingested since the caches went in (Oct 2026) keeps its
+    lines here, so the morning notes read nothing back. What the index has
+    to give is kept for next time.
+    """
+    from . import local_cache
+
+    lines = local_cache.load_lines(archive, video_id)
+    if lines:
+        return lines
+    lines = rebuild(index, namespace, dimension, video_id)
+    if lines:
+        local_cache.put_lines(archive, video_id, lines)
+    return lines

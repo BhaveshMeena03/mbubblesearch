@@ -417,7 +417,7 @@ async def main() -> int:
         started = time.monotonic()
         try:
             segments = await asyncio.to_thread(
-                mcg_transcript.rebuild, index, settings.threadguy_namespace,
+                mcg_transcript.lines_for, "threadguy", index, settings.threadguy_namespace,
                 settings.embedding_dimension, vid)
             if not segments:
                 raise ValueError("no transcript in the index")

@@ -386,3 +386,36 @@ def test_the_call_leaves_room_for_thinking():
     client = Replies(reply(GOOD))
     asyncio.run(summ.summarize(client, "m", ROW, SEGMENTS))
     assert client.sent[0]["max_tokens"] >= 8000
+
+
+# --- the notes read this Mac's lines, not the index -----------------------
+
+def test_notes_read_this_macs_lines_before_the_index(monkeypatch, tmp_path):
+    from app import local_cache, mcg_transcript
+
+    monkeypatch.setattr(local_cache, "LINES", tmp_path)
+    local_cache.put_lines("threadguy", "vid", [{"t": 0, "text": "hi"}])
+
+    def read_the_index(*args):
+        raise AssertionError("read the index for lines this Mac has")
+
+    monkeypatch.setattr(mcg_transcript, "rebuild", read_the_index)
+    assert mcg_transcript.lines_for("threadguy", None, "ns", 4, "vid") == [{"t": 0, "text": "hi"}]
+
+
+def test_lines_the_index_gave_are_kept_for_next_time(monkeypatch, tmp_path):
+    from app import local_cache, mcg_transcript
+
+    monkeypatch.setattr(local_cache, "LINES", tmp_path)
+    monkeypatch.setattr(mcg_transcript, "rebuild", lambda *args: [{"t": 5, "text": "read once"}])
+    assert mcg_transcript.lines_for("mcg", None, "ns", 4, "new") == [{"t": 5, "text": "read once"}]
+    assert local_cache.load_lines("mcg", "new") == [{"t": 5, "text": "read once"}]
+
+
+def test_both_notes_scripts_go_through_the_local_copy():
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parent.parent
+    for script in ("summarize_threadguy.py", "summarize_mcg.py"):
+        text = (root / "scripts" / script).read_text()
+        assert "mcg_transcript.lines_for" in text and "mcg_transcript.rebuild" not in text, script
