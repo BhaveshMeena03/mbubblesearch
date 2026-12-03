@@ -581,7 +581,8 @@ async def shelve(index, item: dict, kept: list[dict], date: str,
     if stale:
         drop_passages(stale)
     if replace:
-        local_cache.forget(ARCHIVE, item["id"])
+        # the tokens stay: they are still in the store
+        local_cache.forget(ARCHIVE, item["id"], hits=False)
     # The passages, kept here as they were written, so the Sunday
     # exact-word rebuild never reads them back out of the index. And the
     # timed lines, so nothing that needs the times (clips, the calls

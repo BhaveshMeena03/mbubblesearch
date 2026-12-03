@@ -451,3 +451,24 @@ def test_a_shelf_with_every_date_is_left_alone(monkeypatch, tmp_path):
     monkeypatch.setattr(ingest_mcg, "SHELF", shelf)
     assert ingest_mcg.fill_dates(lambda v: pytest.fail("looked up")) == ([], [])
     assert shelf.stat().st_mtime_ns == before
+
+
+def test_a_redo_keeps_the_episodes_tokens(redo):
+    # The store keeps an episode's tokens through a re-transcription. When
+    # the copy here was dropped, the committed report stopped covering the
+    # store and the site read all 16 MB of it back at every boot.
+    events, cache = redo
+    cache.put_lines("threadguy", "vid", _segs(3))
+    cache.put_hits("threadguy", "vid", [{"symbol": "SOL", "episode_id": "vid"}])
+    asyncio.run(ingest_mcg.shelve(_FakeIndex(events, ["kept", "new1", "new2"]),
+                                  ITEM, _segs(5), "2026-05-15", replace=True))
+    assert "vid" in cache.load_hits("threadguy")
+
+
+def test_taking_an_episode_out_still_drops_everything_kept_here(redo):
+    _, cache = redo
+    cache.put_lines("threadguy", "vid", _segs(3))
+    cache.put_hits("threadguy", "vid", [{"symbol": "SOL", "episode_id": "vid"}])
+    cache.forget("threadguy", "vid")
+    assert cache.load_lines("threadguy", "vid") is None
+    assert "vid" not in (cache.load_hits("threadguy") or {})

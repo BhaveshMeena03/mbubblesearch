@@ -103,10 +103,17 @@ def load_lines(archive: str, episode_id: str) -> list[dict] | None:
     return json.loads(gzip.decompress(path.read_bytes()))
 
 
-def forget(archive: str, episode_id: str) -> None:
+def forget(archive: str, episode_id: str, hits: bool = True) -> None:
     """An episode taken out of the index comes out of here too, or a
-    re-transcription would sit beside its own broken copy."""
-    for path in (HITS / archive / f"{_safe(episode_id)}.json",
-                 WINDOWS / archive / f"{_safe(episode_id)}.json.gz",
-                 LINES / archive / f"{_safe(episode_id)}.json.gz"):
+    re-transcription would sit beside its own broken copy.
+
+    hits=False keeps its tokens: a re-transcription leaves them in the
+    store, and the report built from here has to keep covering the store
+    or the site reads all of it back. 82 ThreadGuy redos dropped theirs
+    and every boot read 16 MB (found 3 Dec 2026)."""
+    paths = [WINDOWS / archive / f"{_safe(episode_id)}.json.gz",
+             LINES / archive / f"{_safe(episode_id)}.json.gz"]
+    if hits:
+        paths.append(HITS / archive / f"{_safe(episode_id)}.json")
+    for path in paths:
         path.unlink(missing_ok=True)
