@@ -4,8 +4,8 @@
    "symbol": "BTC",
    "name": "Bitcoin",
    "asset_class": "crypto",
-   "mentions": 2946,
-   "analysis": 1669,
+   "mentions": 2948,
+   "analysis": 1671,
    "moments": [
     {
      "episode_id": "-A0rmPYG0s0",
@@ -13110,6 +13110,24 @@
      "deep_link": "https://www.youtube.com/watch?v=VUrAER50FtQ&t=142s",
      "kind": "mention",
      "note": "Mentioned in passing when interviewer asks what assets the speaker was trading on perpetual futures."
+    },
+    {
+     "episode_id": "Vf8ssj3So48",
+     "episode_title": "AI is Destroying Crypto, GCR Calls the Bottom, and The Jensen Huang Hearing [Stream Recap]",
+     "start_seconds": 182.0,
+     "timestamp": "3:02",
+     "deep_link": "https://www.youtube.com/watch?v=Vf8ssj3So48&t=182s",
+     "kind": "analysis",
+     "note": "Discussed as experiencing lowest price since January 2024 amid quantum computing concerns; speaker mentions waking up and longing BTC despite being mostly in cash."
+    },
+    {
+     "episode_id": "Vf8ssj3So48",
+     "episode_title": "AI is Destroying Crypto, GCR Calls the Bottom, and The Jensen Huang Hearing [Stream Recap]",
+     "start_seconds": 2847.0,
+     "timestamp": "47:27",
+     "deep_link": "https://www.youtube.com/watch?v=Vf8ssj3So48&t=2847s",
+     "kind": "analysis",
+     "note": "Bitcoin discussed in context of a 52-week retrace and post-quantum cryptography upgrade considerations."
     },
     {
      "episode_id": "VhMbXC-MJ6Q",
@@ -26522,7 +26540,7 @@
      "note": "Speaker describes Bitcoin as being in free fall and characterizes the price action over 295 days as extremely painful."
     }
    ],
-   "episode_count": 552,
+   "episode_count": 553,
    "single_reference": false
   },
   {
@@ -53544,7 +53562,7 @@
    "symbol": "ETH",
    "name": "Ethereum",
    "asset_class": "crypto",
-   "mentions": 1043,
+   "mentions": 1044,
    "analysis": 474,
    "moments": [
     {
@@ -58282,6 +58300,15 @@
      "note": "Mentioned as an L1 blockchain that Celeste should be compared to."
     },
     {
+     "episode_id": "Vf8ssj3So48",
+     "episode_title": "AI is Destroying Crypto, GCR Calls the Bottom, and The Jensen Huang Hearing [Stream Recap]",
+     "start_seconds": 381.0,
+     "timestamp": "6:21",
+     "deep_link": "https://www.youtube.com/watch?v=Vf8ssj3So48&t=381s",
+     "kind": "mention",
+     "note": "GCR replied to a tweet saying 'eth to 10k'."
+    },
+    {
      "episode_id": "VwETXnQ5aUs",
      "episode_title": "How To Survive In Crypto Right Now w/ EasyEats",
      "start_seconds": 218.0,
@@ -62935,7 +62962,7 @@
      "note": "Ethereum price quoted at 1750 (implied dollars)."
     }
    ],
-   "episode_count": 409,
+   "episode_count": 410,
    "single_reference": false
   },
   {
@@ -67642,8 +67669,8 @@
    "symbol": "NVDA",
    "name": "NVIDIA",
    "asset_class": "stock",
-   "mentions": 701,
-   "analysis": 316,
+   "mentions": 706,
+   "analysis": 320,
    "moments": [
     {
      "episode_id": "-QwoqW8T3js",
@@ -70578,6 +70605,51 @@
      "deep_link": "https://www.youtube.com/watch?v=VSp9sS-uA74&t=1326s",
      "kind": "mention",
      "note": "Speaker mentions alignment with NVIDIA regarding technical customers wanting control over compute, models, data stack, and alpha."
+    },
+    {
+     "episode_id": "Vf8ssj3So48",
+     "episode_title": "AI is Destroying Crypto, GCR Calls the Bottom, and The Jensen Huang Hearing [Stream Recap]",
+     "start_seconds": 783.0,
+     "timestamp": "13:03",
+     "deep_link": "https://www.youtube.com/watch?v=Vf8ssj3So48&t=783s",
+     "kind": "mention",
+     "note": "Mentioned as sitting at the heart of the AI ecosystem and central to a global competition for AI dominance."
+    },
+    {
+     "episode_id": "Vf8ssj3So48",
+     "episode_title": "AI is Destroying Crypto, GCR Calls the Bottom, and The Jensen Huang Hearing [Stream Recap]",
+     "start_seconds": 989.0,
+     "timestamp": "16:29",
+     "deep_link": "https://www.youtube.com/watch?v=Vf8ssj3So48&t=989s",
+     "kind": "analysis",
+     "note": "Mentioned in congressional hearing context regarding allegations of selling advanced chips to China and military companies, chip smuggling, export control violations, and lobbying against restrictions."
+    },
+    {
+     "episode_id": "Vf8ssj3So48",
+     "episode_title": "AI is Destroying Crypto, GCR Calls the Bottom, and The Jensen Huang Hearing [Stream Recap]",
+     "start_seconds": 1268.0,
+     "timestamp": "21:08",
+     "deep_link": "https://www.youtube.com/watch?v=Vf8ssj3So48&t=1268s",
+     "kind": "analysis",
+     "note": "Multiple allegations discussed: NVIDIA pledged $25 million to Trump's inauguration ballroom; President Trump reportedly owns tens of millions of dollars of NVIDIA stock; Commerce Secretary's family allegedly holds NVIDIA stock; focus on NVIDIA's sales to China and national security implications."
+    },
+    {
+     "episode_id": "Vf8ssj3So48",
+     "episode_title": "AI is Destroying Crypto, GCR Calls the Bottom, and The Jensen Huang Hearing [Stream Recap]",
+     "start_seconds": 1615.0,
+     "timestamp": "26:55",
+     "deep_link": "https://www.youtube.com/watch?v=Vf8ssj3So48&t=1615s",
+     "kind": "analysis",
+     "note": "CEO testified about NVIDIA's restricted chip sales policies, diversion to China, investigations into Megaspeed customer, and security measures, in what appears to be a congressional hearing."
+    },
+    {
+     "episode_id": "Vf8ssj3So48",
+     "episode_title": "AI is Destroying Crypto, GCR Calls the Bottom, and The Jensen Huang Hearing [Stream Recap]",
+     "start_seconds": 2019.0,
+     "timestamp": "33:39",
+     "deep_link": "https://www.youtube.com/watch?v=Vf8ssj3So48&t=2019s",
+     "kind": "analysis",
+     "note": "NVIDIA sold hundreds of thousands of chips to customers in China and filed export license applications with the Commerce Department; the company made a 75% profit margin on those chips."
     },
     {
      "episode_id": "VwzVPobrVdQ",
@@ -73955,7 +74027,7 @@
      "note": "Speaker discusses NVIDIA as an important chart and references where people step in, indicating price action analysis."
     }
    ],
-   "episode_count": 280,
+   "episode_count": 281,
    "single_reference": false
   },
   {
@@ -83301,8 +83373,8 @@
    "symbol": "MSTR",
    "name": "MicroStrategy",
    "asset_class": "stock",
-   "mentions": 219,
-   "analysis": 131,
+   "mentions": 220,
+   "analysis": 132,
    "moments": [
     {
      "episode_id": "-UvxA7RkP3w",
@@ -84167,6 +84239,15 @@
      "deep_link": "https://www.youtube.com/watch?v=VLWCREihZNI&t=147s",
      "kind": "analysis",
      "note": "Speaker notes that Saylor sold $600 million worth of MSTR stock and that the MSTR-Bitcoin ratio is quite stable, indicating MSTR sell flows are similar to Bitcoin sell flows."
+    },
+    {
+     "episode_id": "Vf8ssj3So48",
+     "episode_title": "AI is Destroying Crypto, GCR Calls the Bottom, and The Jensen Huang Hearing [Stream Recap]",
+     "start_seconds": 2823.0,
+     "timestamp": "47:03",
+     "deep_link": "https://www.youtube.com/watch?v=Vf8ssj3So48&t=2823s",
+     "kind": "analysis",
+     "note": "MSTR is down 15 percent; speaker refers to its chart as looking terrible."
     },
     {
      "episode_id": "VhMbXC-MJ6Q",
@@ -85276,7 +85357,7 @@
      "note": "Doomer is short Micron (likely MicroStrategy given ticker 'Micron' pronunciation garble) from 73.9, up 20 million on the position despite choppiness."
     }
    ],
-   "episode_count": 146,
+   "episode_count": 147,
    "single_reference": false
   },
   {
@@ -88039,7 +88120,7 @@
    "symbol": "HOOD",
    "name": "Robinhood",
    "asset_class": "stock",
-   "mentions": 224,
+   "mentions": 225,
    "analysis": 119,
    "moments": [
     {
@@ -89060,6 +89141,15 @@
      "note": "Speaker noted 'hood is happy' and 'hood is having a fucking day' regarding an announcement."
     },
     {
+     "episode_id": "Vf8ssj3So48",
+     "episode_title": "AI is Destroying Crypto, GCR Calls the Bottom, and The Jensen Huang Hearing [Stream Recap]",
+     "start_seconds": 2823.0,
+     "timestamp": "47:03",
+     "deep_link": "https://www.youtube.com/watch?v=Vf8ssj3So48&t=2823s",
+     "kind": "mention",
+     "note": "HOOD is down 6 percent."
+    },
+    {
      "episode_id": "XLZO42nzxzI",
      "episode_title": "Bitcoin is 63K!? Crypto is FINISHED? - Market Updates & News (LIVE)",
      "start_seconds": 2994.0,
@@ -90059,7 +90149,7 @@
      "note": "Referenced as an example of a stock the speaker analyzed on YouTube streams."
     }
    ],
-   "episode_count": 146,
+   "episode_count": 147,
    "single_reference": false
   },
   {
@@ -125602,7 +125692,7 @@
    "symbol": "IGV",
    "name": "iShares Global Tech ETF",
    "asset_class": "index",
-   "mentions": 148,
+   "mentions": 149,
    "analysis": 58,
    "moments": [
     {
@@ -126335,6 +126425,15 @@
      "note": "IGV mentioned as lower the day."
     },
     {
+     "episode_id": "Vf8ssj3So48",
+     "episode_title": "AI is Destroying Crypto, GCR Calls the Bottom, and The Jensen Huang Hearing [Stream Recap]",
+     "start_seconds": 2818.0,
+     "timestamp": "46:58",
+     "deep_link": "https://www.youtube.com/watch?v=Vf8ssj3So48&t=2818s",
+     "kind": "mention",
+     "note": "IGV is up 1.3."
+    },
+    {
      "episode_id": "VwzVPobrVdQ",
      "episode_title": "LIVE: Bitcoin & Saylor Are TUMBLING... Micron Earnings Today (HUGE)!! Fear Is Rising... oh no.",
      "start_seconds": 5646.0,
@@ -126938,7 +127037,7 @@
      "note": "IGV mentioned as down 1 percent."
     }
    ],
-   "episode_count": 113,
+   "episode_count": 114,
    "single_reference": false
   },
   {
@@ -133787,6 +133886,971 @@
    "single_reference": false
   },
   {
+   "symbol": "BNB",
+   "name": "Binance Coin",
+   "asset_class": "crypto",
+   "mentions": 106,
+   "analysis": 45,
+   "moments": [
+    {
+     "episode_id": "0cocnhGklPs",
+     "episode_title": "Robinhood's New Chain, Fumbling $100k, and the Market Got Bored of War",
+     "start_seconds": 1978.0,
+     "timestamp": "32:58",
+     "deep_link": "https://www.youtube.com/watch?v=0cocnhGklPs&t=1978s",
+     "kind": "mention",
+     "note": "Briefly mentioned regarding a market for GPT 5.0; speaker expresses disinterest."
+    },
+    {
+     "episode_id": "2XwsEzCz-ag",
+     "episode_title": "MARKET OPEN: Trying ANCIENT MREs, Midterms AREN'T LOOKING GOOD, The NEXT AI TRADE",
+     "start_seconds": 4434.0,
+     "timestamp": "1:13:54",
+     "deep_link": "https://www.youtube.com/watch?v=2XwsEzCz-ag&t=4434s",
+     "kind": "analysis",
+     "note": "Binance experienced a security breach involving hackers using fake job interviews to gain access to internal crypto wallets, resulting in $6.34 billion being exploited."
+    },
+    {
+     "episode_id": "3TtLaaHnfTY",
+     "episode_title": "How Hyperliquid Has Transcended Crypto... [Stream Recap]",
+     "start_seconds": 777.0,
+     "timestamp": "12:57",
+     "deep_link": "https://www.youtube.com/watch?v=3TtLaaHnfTY&t=777s",
+     "kind": "mention",
+     "note": "Speaker mentioned shorting BNB and ETH as a basket."
+    },
+    {
+     "episode_id": "3VUoLudQz5M",
+     "episode_title": "MARKET OPEN: BITCOIN Back Above $80K, NVDA CRUSHES Earnings, The AI TRADE is BACK",
+     "start_seconds": 6341.0,
+     "timestamp": "1:45:41",
+     "deep_link": "https://www.youtube.com/watch?v=3VUoLudQz5M&t=6341s",
+     "kind": "mention",
+     "note": "Named as a chain where narrative coins and Elon tweet tokens do not run."
+    },
+    {
+     "episode_id": "4DOeu7wKHGA",
+     "episode_title": "Domah: Prediction Markets, Insider Trading, Advice and More | TG Podcast",
+     "start_seconds": 2097.0,
+     "timestamp": "34:57",
+     "deep_link": "https://www.youtube.com/watch?v=4DOeu7wKHGA&t=2097s",
+     "kind": "mention",
+     "note": "Speaker mentioned BNB as an example of an unknowable asset price movement compared to prediction markets."
+    },
+    {
+     "episode_id": "5-6QFnh7k0o",
+     "episode_title": "MARKET OPEN: Revisiting the WORST DAY in Crypto History, The 10/10 ANNIVERSARY, OpenAI SUCKS",
+     "start_seconds": 460.0,
+     "timestamp": "7:40",
+     "deep_link": "https://www.youtube.com/watch?v=5-6QFnh7k0o&t=460s",
+     "kind": "mention",
+     "note": "Speaker mentions 'BNB season' during a bull market period."
+    },
+    {
+     "episode_id": "6nHD74mucaU",
+     "episode_title": "Tulip King: Perp DEXs, Bitcoin in 2026, ASTER and More | TG Podcast",
+     "start_seconds": 346.0,
+     "timestamp": "5:46",
+     "deep_link": "https://www.youtube.com/watch?v=6nHD74mucaU&t=346s",
+     "kind": "mention",
+     "note": "Speaker states CZ's BNB bags were obviously huge."
+    },
+    {
+     "episode_id": "6nHD74mucaU",
+     "episode_title": "Tulip King: Perp DEXs, Bitcoin in 2026, ASTER and More | TG Podcast",
+     "start_seconds": 2172.0,
+     "timestamp": "36:12",
+     "deep_link": "https://www.youtube.com/watch?v=6nHD74mucaU&t=2172s",
+     "kind": "analysis",
+     "note": "Speaker recalls detecting BNB price activity by observing chain transaction volume causing server stress during a previous market cycle."
+    },
+    {
+     "episode_id": "73scp-pz4GQ",
+     "episode_title": "kel - The Full Zcash Thesis, Building Conviction, and Going Against the Crowd",
+     "start_seconds": 900.0,
+     "timestamp": "15:00",
+     "deep_link": "https://www.youtube.com/watch?v=73scp-pz4GQ&t=900s",
+     "kind": "mention",
+     "note": "Referenced as a comparison target ('flip bnb which was like 100 billion maybe give or take') in discussion of potential valuation milestones."
+    },
+    {
+     "episode_id": "9NjxSMozkl8",
+     "episode_title": "Mando: How To Win Trading, Bear Market, Advice and More | TG Podcast",
+     "start_seconds": 943.0,
+     "timestamp": "15:43",
+     "deep_link": "https://www.youtube.com/watch?v=9NjxSMozkl8&t=943s",
+     "kind": "analysis",
+     "note": "Described as looking better than a lot of other L1s at the moment; also mentioned as moving after Ethereum in altcoin breakout sequence."
+    },
+    {
+     "episode_id": "9NjxSMozkl8",
+     "episode_title": "Mando: How To Win Trading, Bear Market, Advice and More | TG Podcast",
+     "start_seconds": 1426.0,
+     "timestamp": "23:46",
+     "deep_link": "https://www.youtube.com/watch?v=9NjxSMozkl8&t=1426s",
+     "kind": "mention",
+     "note": "Speaker mentioned being in BNB as an example of always being in the best coin."
+    },
+    {
+     "episode_id": "AXlFSMz3qhE",
+     "episode_title": "The OFFICIAL 2025 Crypto Awards (FULL VOD)",
+     "start_seconds": 876.0,
+     "timestamp": "14:36",
+     "deep_link": "https://www.youtube.com/watch?v=AXlFSMz3qhE&t=876s",
+     "kind": "analysis",
+     "note": "Discussed as part of a voting meta where people either loved or hated the 'BNB meta' trend; speaker mentions BNB season lasted about 12-13 days."
+    },
+    {
+     "episode_id": "AXlFSMz3qhE",
+     "episode_title": "The OFFICIAL 2025 Crypto Awards (FULL VOD)",
+     "start_seconds": 5257.0,
+     "timestamp": "1:27:37",
+     "deep_link": "https://www.youtube.com/watch?v=AXlFSMz3qhE&t=5257s",
+     "kind": "mention",
+     "note": "Referenced as a price target comparison for Hyperliquid; speaker mentions the goal was for Hyperliquid to flip BNB."
+    },
+    {
+     "episode_id": "AnZoDRy4RUk",
+     "episode_title": "MARKET OPEN: Crypto BULL MARKET is RAGING, Bessent\u2019s $1T INTERVENTION, MEMORY TRADE is OVER",
+     "start_seconds": 4611.0,
+     "timestamp": "1:16:51",
+     "deep_link": "https://www.youtube.com/watch?v=AnZoDRy4RUk&t=4611s",
+     "kind": "mention",
+     "note": "Named in a list of holdings but no specific analysis provided."
+    },
+    {
+     "episode_id": "B4oxWYTiULI",
+     "episode_title": "Good Alexander - Why Hyperliquid Really Pumped",
+     "start_seconds": 3126.0,
+     "timestamp": "52:06",
+     "deep_link": "https://www.youtube.com/watch?v=B4oxWYTiULI&t=3126s",
+     "kind": "mention",
+     "note": "Speaker references Hyper Liquid BNB and Binance volume on-chain."
+    },
+    {
+     "episode_id": "B4oxWYTiULI",
+     "episode_title": "Good Alexander - Why Hyperliquid Really Pumped",
+     "start_seconds": 4341.0,
+     "timestamp": "1:12:21",
+     "deep_link": "https://www.youtube.com/watch?v=B4oxWYTiULI&t=4341s",
+     "kind": "mention",
+     "note": "Mentioned as operating outside the U.S., listed as one of the speaker's long positions."
+    },
+    {
+     "episode_id": "BJphreY_h7s",
+     "episode_title": "MARKET OPEN: Crypto Bull Market Resumed!!! Trump Mentions Hyperliquid!? Anthropic & OpenAI IPO Soon",
+     "start_seconds": 1800.0,
+     "timestamp": "30:00",
+     "deep_link": "https://www.youtube.com/watch?v=BJphreY_h7s&t=1800s",
+     "kind": "mention",
+     "note": "Speaker mentions buying 'the bull on BNB' as an example of tokenized assets that will be tradable on apps like Phantom."
+    },
+    {
+     "episode_id": "DC1f4o0Q_mI",
+     "episode_title": "Diogenes: Networking in Crypto, Perps, $USDH and More | TG Podcast",
+     "start_seconds": 3491.0,
+     "timestamp": "58:11",
+     "deep_link": "https://www.youtube.com/watch?v=DC1f4o0Q_mI&t=3491s",
+     "kind": "analysis",
+     "note": "Speaker discusses CFTC path for Binance to operate in the U.S. and notes that within one or two years Americans may be able to set up Binance accounts."
+    },
+    {
+     "episode_id": "Drpch8XmPuQ",
+     "episode_title": "Arjun Sethi: Kraken CEO, $1.5B NinjaTrader Acquisition, Memecoins and More | TG Podcast",
+     "start_seconds": 1829.0,
+     "timestamp": "30:29",
+     "deep_link": "https://www.youtube.com/watch?v=Drpch8XmPuQ&t=1829s",
+     "kind": "mention",
+     "note": "Speaker mentions partnering with BNB as a decentralized blockchain platform to support tokenized securities."
+    },
+    {
+     "episode_id": "Dukxu9OYeFc",
+     "episode_title": "Ansem - Never Been This Bullish & the Billion Dollar Wallet",
+     "start_seconds": 444.0,
+     "timestamp": "7:24",
+     "deep_link": "https://www.youtube.com/watch?v=Dukxu9OYeFc&t=444s",
+     "kind": "mention",
+     "note": "Listed as one of the really big exchanges."
+    },
+    {
+     "episode_id": "ENYJVZngi5I",
+     "episode_title": "MARKET OPEN: AI HACKING is OUT OF CONTROL, The AI Trade is in TROUBLE, What's NEXT for Crypto?",
+     "start_seconds": 4024.0,
+     "timestamp": "1:07:04",
+     "deep_link": "https://www.youtube.com/watch?v=ENYJVZngi5I&t=4024s",
+     "kind": "analysis",
+     "note": "Speaker discusses closing a BNB position, plus 128."
+    },
+    {
+     "episode_id": "ENYJVZngi5I",
+     "episode_title": "MARKET OPEN: AI HACKING is OUT OF CONTROL, The AI Trade is in TROUBLE, What's NEXT for Crypto?",
+     "start_seconds": 5924.0,
+     "timestamp": "1:38:44",
+     "deep_link": "https://www.youtube.com/watch?v=ENYJVZngi5I&t=5924s",
+     "kind": "mention",
+     "note": "Mentioned as having experienced a hack, alongside reports of other exchange hacks."
+    },
+    {
+     "episode_id": "ENYJVZngi5I",
+     "episode_title": "MARKET OPEN: AI HACKING is OUT OF CONTROL, The AI Trade is in TROUBLE, What's NEXT for Crypto?",
+     "start_seconds": 6516.0,
+     "timestamp": "1:48:36",
+     "deep_link": "https://www.youtube.com/watch?v=ENYJVZngi5I&t=6516s",
+     "kind": "mention",
+     "note": "Binance was referenced as an example where a hack occurred through a weak entry point at the company."
+    },
+    {
+     "episode_id": "EOkDv8qm8ik",
+     "episode_title": "MARKET OPEN: Binance Suffers the BIGGEST HACK EVER, Stocks are in EVEN WORSE SHAPE, HAPPY FRIDAY",
+     "start_seconds": 1150.0,
+     "timestamp": "19:10",
+     "deep_link": "https://www.youtube.com/watch?v=EOkDv8qm8ik&t=1150s",
+     "kind": "analysis",
+     "note": "Speaker shorted BNB during Binance hack panic, noting that BNB's supply is controlled by Binance making it a poor short in that scenario."
+    },
+    {
+     "episode_id": "EOkDv8qm8ik",
+     "episode_title": "MARKET OPEN: Binance Suffers the BIGGEST HACK EVER, Stocks are in EVEN WORSE SHAPE, HAPPY FRIDAY",
+     "start_seconds": 1504.0,
+     "timestamp": "25:04",
+     "deep_link": "https://www.youtube.com/watch?v=EOkDv8qm8ik&t=1504s",
+     "kind": "mention",
+     "note": "Speaker referenced Binance exchange being hacked for approximately 10 minutes before anyone noticed."
+    },
+    {
+     "episode_id": "EOkDv8qm8ik",
+     "episode_title": "MARKET OPEN: Binance Suffers the BIGGEST HACK EVER, Stocks are in EVEN WORSE SHAPE, HAPPY FRIDAY",
+     "start_seconds": 3747.0,
+     "timestamp": "1:02:27",
+     "deep_link": "https://www.youtube.com/watch?v=EOkDv8qm8ik&t=3747s",
+     "kind": "mention",
+     "note": "BNB mentioned with minus 30 on a position."
+    },
+    {
+     "episode_id": "EOkDv8qm8ik",
+     "episode_title": "MARKET OPEN: Binance Suffers the BIGGEST HACK EVER, Stocks are in EVEN WORSE SHAPE, HAPPY FRIDAY",
+     "start_seconds": 4976.0,
+     "timestamp": "1:22:56",
+     "deep_link": "https://www.youtube.com/watch?v=EOkDv8qm8ik&t=4976s",
+     "kind": "analysis",
+     "note": "Speaker mentioned attempting to short BNB after a Binance hack announcement, but said it didn't go well."
+    },
+    {
+     "episode_id": "EOkDv8qm8ik",
+     "episode_title": "MARKET OPEN: Binance Suffers the BIGGEST HACK EVER, Stocks are in EVEN WORSE SHAPE, HAPPY FRIDAY",
+     "start_seconds": 6646.0,
+     "timestamp": "1:50:46",
+     "deep_link": "https://www.youtube.com/watch?v=EOkDv8qm8ik&t=6646s",
+     "kind": "mention",
+     "note": "Listed as one of the token assets held by Binance to cover stolen assets."
+    },
+    {
+     "episode_id": "EOkDv8qm8ik",
+     "episode_title": "MARKET OPEN: Binance Suffers the BIGGEST HACK EVER, Stocks are in EVEN WORSE SHAPE, HAPPY FRIDAY",
+     "start_seconds": 7700.0,
+     "timestamp": "2:08:20",
+     "deep_link": "https://www.youtube.com/watch?v=EOkDv8qm8ik&t=7700s",
+     "kind": "analysis",
+     "note": "Binance, the world's largest cryptocurrency exchange, was hacked for $6.3 billion, described as the largest hack in cyber security history, with the company stating they will make all customer funds whole."
+    },
+    {
+     "episode_id": "F9YVIjlD6TI",
+     "episode_title": "It\u2019s NOT over!? Crypto is bouncing? - Market Updates & News (LIVE)",
+     "start_seconds": 3706.0,
+     "timestamp": "1:01:46",
+     "deep_link": "https://www.youtube.com/watch?v=F9YVIjlD6TI&t=3706s",
+     "kind": "mention",
+     "note": "Speaker mentions Binance breaking on a specific date as a potential explanation for market moves."
+    },
+    {
+     "episode_id": "HkKHhQDPqy0",
+     "episode_title": "MARKET OPEN: Hyperliquid & ICE SAVED CRYPTO, Google KILLED the AI Trade... NOW WHAT?",
+     "start_seconds": 7244.0,
+     "timestamp": "2:00:44",
+     "deep_link": "https://www.youtube.com/watch?v=HkKHhQDPqy0&t=7244s",
+     "kind": "analysis",
+     "note": "Speaker prefers BNB over ETH because BNB generates fees, and still thinks BNB is reasonable even after a run."
+    },
+    {
+     "episode_id": "HreeTDG4pbE",
+     "episode_title": "LIVE: US vs IRAN War CONTINUES! Oil is BACK UP... Rory Johnston Interview TODAY",
+     "start_seconds": 8269.0,
+     "timestamp": "2:17:49",
+     "deep_link": "https://www.youtube.com/watch?v=HreeTDG4pbE&t=8269s",
+     "kind": "mention",
+     "note": "Mentioned in relation to a rumored Binance IPO and CZ's narrative control efforts."
+    },
+    {
+     "episode_id": "HreeTDG4pbE",
+     "episode_title": "LIVE: US vs IRAN War CONTINUES! Oil is BACK UP... Rory Johnston Interview TODAY",
+     "start_seconds": 9832.0,
+     "timestamp": "2:43:52",
+     "deep_link": "https://www.youtube.com/watch?v=HreeTDG4pbE&t=9832s",
+     "kind": "mention",
+     "note": "They made Binance and killed OKX for a while, then started issues with the CCP."
+    },
+    {
+     "episode_id": "IEYOkbUHbwI",
+     "episode_title": "MARKET OPEN: Anthropic Wants to OFF EVERYONE, Crypto is ON FIRE, Bessent VS THE WORLD",
+     "start_seconds": 3818.0,
+     "timestamp": "1:03:38",
+     "deep_link": "https://www.youtube.com/watch?v=IEYOkbUHbwI&t=3818s",
+     "kind": "mention",
+     "note": "Speaker mentions 'bnb dat is at 50', referencing a price level."
+    },
+    {
+     "episode_id": "IwVx3sbCK5o",
+     "episode_title": "Brandon Hong: $25M+ Trades, Crypto Market Future, and More | TG Podcast",
+     "start_seconds": 1123.0,
+     "timestamp": "18:43",
+     "deep_link": "https://www.youtube.com/watch?v=IwVx3sbCK5o&t=1123s",
+     "kind": "mention",
+     "note": "Referenced as the blockchain where SafeMoon and other early meme coins were launched."
+    },
+    {
+     "episode_id": "JR4M9v9_2zE",
+     "episode_title": "How Hyperliquid Revolutionized Crypto... w/ Flood & FrankDeGods",
+     "start_seconds": 470.0,
+     "timestamp": "7:50",
+     "deep_link": "https://www.youtube.com/watch?v=JR4M9v9_2zE&t=470s",
+     "kind": "analysis",
+     "note": "Discussed as an exchange competitor to Hyperliquid; speakers note it offers special lower latency endpoints for trading firms, potentially giving certain traders an edge over manual traders."
+    },
+    {
+     "episode_id": "JR4M9v9_2zE",
+     "episode_title": "How Hyperliquid Revolutionized Crypto... w/ Flood & FrankDeGods",
+     "start_seconds": 812.0,
+     "timestamp": "13:32",
+     "deep_link": "https://www.youtube.com/watch?v=JR4M9v9_2zE&t=812s",
+     "kind": "analysis",
+     "note": "Used as a comparison model for how Hyperliquid token could trade; characterized as a cult meme token that benefits from CZ's market support and token buybacks; discussed as having meaningful community value despite cashflows and burns being 'meaningless'."
+    },
+    {
+     "episode_id": "JR4M9v9_2zE",
+     "episode_title": "How Hyperliquid Revolutionized Crypto... w/ Flood & FrankDeGods",
+     "start_seconds": 1019.0,
+     "timestamp": "16:59",
+     "deep_link": "https://www.youtube.com/watch?v=JR4M9v9_2zE&t=1019s",
+     "kind": "analysis",
+     "note": "Discussed as a comparison for Hyperliquid token potential; noted that CZ likely owns a lot of it and there aren't many sellers, with speakers calling BNB a 'weird asset' with 'weird things' happening at Binance."
+    },
+    {
+     "episode_id": "JR4M9v9_2zE",
+     "episode_title": "How Hyperliquid Revolutionized Crypto... w/ Flood & FrankDeGods",
+     "start_seconds": 1331.0,
+     "timestamp": "22:11",
+     "deep_link": "https://www.youtube.com/watch?v=JR4M9v9_2zE&t=1331s",
+     "kind": "analysis",
+     "note": "Discussed as the target for Hyperliquid to surpass; speakers analyze the path to flipping BNB and compare Binance's market position, profitability, and counterparty risk relative to competitors."
+    },
+    {
+     "episode_id": "JR4M9v9_2zE",
+     "episode_title": "How Hyperliquid Revolutionized Crypto... w/ Flood & FrankDeGods",
+     "start_seconds": 2593.0,
+     "timestamp": "43:13",
+     "deep_link": "https://www.youtube.com/watch?v=JR4M9v9_2zE&t=2593s",
+     "kind": "mention",
+     "note": "Mentioned briefly when comparing the Hyperliquid team's token buyback strategy to CZ's actions with BNB."
+    },
+    {
+     "episode_id": "JjuK-L9miWk",
+     "episode_title": "Johann Kerbrat - Robinhood's Crypto Comeback, Onboarding Retail & Tokenization",
+     "start_seconds": 1391.0,
+     "timestamp": "23:11",
+     "deep_link": "https://www.youtube.com/watch?v=JjuK-L9miWk&t=1391s",
+     "kind": "mention",
+     "note": "Speaker mentioned BNB Chain as an example of an exchange blockchain that has been successful at integrating with its exchange (Binance), with tokens successful on BNB Chain being able to get listed on Binance."
+    },
+    {
+     "episode_id": "KHzjOlNzXqo",
+     "episode_title": "Why Crypto Will Reach New Highs in 2025... w/ Ansem",
+     "start_seconds": 4732.0,
+     "timestamp": "1:18:52",
+     "deep_link": "https://www.youtube.com/watch?v=KHzjOlNzXqo&t=4732s",
+     "kind": "mention",
+     "note": "Speaker mentioned BNB is good and noted that Binance-related assets tend to perform well."
+    },
+    {
+     "episode_id": "LDykU1HsoZI",
+     "episode_title": "MARKET OPEN: FOMC TODAY, Crypto CLARITY FAILED, Kevin Warsh Has the WORLD AT HIS MERCY",
+     "start_seconds": 8644.0,
+     "timestamp": "2:24:04",
+     "deep_link": "https://www.youtube.com/watch?v=LDykU1HsoZI&t=8644s",
+     "kind": "analysis",
+     "note": "Speaker argues BNB has misallocated monetary premium; projects price could fall to $300-$400."
+    },
+    {
+     "episode_id": "NukUEGbzQeA",
+     "episode_title": "Nexus: How to Trade News, Making $1M in Crypto, How To Make It and More | TG Podcast",
+     "start_seconds": 237.0,
+     "timestamp": "3:57",
+     "deep_link": "https://www.youtube.com/watch?v=NukUEGbzQeA&t=237s",
+     "kind": "analysis",
+     "note": "Speaker longed BNB after hearing that Binance would buy out FTX, then shorted both after learning it would not happen."
+    },
+    {
+     "episode_id": "QVuAQw_gG6A",
+     "episode_title": "BINANCE HACK: EMERGENCY STREAM",
+     "start_seconds": 151.0,
+     "timestamp": "2:31",
+     "deep_link": "https://www.youtube.com/watch?v=QVuAQw_gG6A&t=151s",
+     "kind": "analysis",
+     "note": "BNB price discussed at 712 during conversation about Binance hack and market impact."
+    },
+    {
+     "episode_id": "QVuAQw_gG6A",
+     "episode_title": "BINANCE HACK: EMERGENCY STREAM",
+     "start_seconds": 549.0,
+     "timestamp": "9:09",
+     "deep_link": "https://www.youtube.com/watch?v=QVuAQw_gG6A&t=549s",
+     "kind": "analysis",
+     "note": "Speaker mentions shorting BNB and discusses price action, noting it's at 5.6 and discussing the dust settlement on it."
+    },
+    {
+     "episode_id": "QVuAQw_gG6A",
+     "episode_title": "BINANCE HACK: EMERGENCY STREAM",
+     "start_seconds": 1232.0,
+     "timestamp": "20:32",
+     "deep_link": "https://www.youtube.com/watch?v=QVuAQw_gG6A&t=1232s",
+     "kind": "analysis",
+     "note": "Speaker mentions first inclination was to short BNB, referencing it as the obvious trading move."
+    },
+    {
+     "episode_id": "QVuAQw_gG6A",
+     "episode_title": "BINANCE HACK: EMERGENCY STREAM",
+     "start_seconds": 1453.0,
+     "timestamp": "24:13",
+     "deep_link": "https://www.youtube.com/watch?v=QVuAQw_gG6A&t=1453s",
+     "kind": "analysis",
+     "note": "Speaker shorted BNB multiple times (four times mentioned) in response to Binance being hacked."
+    },
+    {
+     "episode_id": "QVuAQw_gG6A",
+     "episode_title": "BINANCE HACK: EMERGENCY STREAM",
+     "start_seconds": 2314.0,
+     "timestamp": "38:34",
+     "deep_link": "https://www.youtube.com/watch?v=QVuAQw_gG6A&t=2314s",
+     "kind": "analysis",
+     "note": "Speaker references the biggest exchange in the world being exploited, leading to sizing decisions; later mentions that users who lost money on Binance will be made whole with a 5.5 billion dollar compensation."
+    },
+    {
+     "episode_id": "QnCS6QQ-828",
+     "episode_title": "LIVE: The GoodAlexander Interview",
+     "start_seconds": 3630.0,
+     "timestamp": "1:00:30",
+     "deep_link": "https://www.youtube.com/watch?v=QnCS6QQ-828&t=3630s",
+     "kind": "analysis",
+     "note": "Mentioned alongside ETH and Hyperliquid; Binance does a lot of volume on on-chain stocks."
+    },
+    {
+     "episode_id": "QxxEyW06XRU",
+     "episode_title": "MARKET OPEN: The Meta PUMP CONTINUES, Zcash at $1,600, ALT SEASON is REAL, TIRED OF WINNING",
+     "start_seconds": 4564.0,
+     "timestamp": "1:16:04",
+     "deep_link": "https://www.youtube.com/watch?v=QxxEyW06XRU&t=4564s",
+     "kind": "analysis",
+     "note": "Speaker mentions 'Looking for a BNB long' and discusses rationale for the position."
+    },
+    {
+     "episode_id": "SPO1-Oj6sJk",
+     "episode_title": "MARKET OPEN: The LEOPOLD Aftermath. AI Stocks Are BACK... What Happens NEXT? LAST Stream for a WEEK",
+     "start_seconds": 4584.0,
+     "timestamp": "1:16:24",
+     "deep_link": "https://www.youtube.com/watch?v=SPO1-Oj6sJk&t=4584s",
+     "kind": "mention",
+     "note": "Speaker mentioned Binance Coins as a long position."
+    },
+    {
+     "episode_id": "Ua3fzBOuN-4",
+     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
+     "start_seconds": 2118.0,
+     "timestamp": "35:18",
+     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=2118s",
+     "kind": "mention",
+     "note": "Referenced in comparison where someone claims Hyperliquid is bigger than BNB."
+    },
+    {
+     "episode_id": "Ua3fzBOuN-4",
+     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
+     "start_seconds": 3724.0,
+     "timestamp": "1:02:04",
+     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=3724s",
+     "kind": "mention",
+     "note": "Speaker mentions BNB gigasending and calls it bullish."
+    },
+    {
+     "episode_id": "UxKnMBWB77E",
+     "episode_title": "LIVE: WW3 CONTINUES.. - Bitcoin is $75K!? - The AI Bubble is GROWING. - Market Updates & News",
+     "start_seconds": 3388.0,
+     "timestamp": "56:28",
+     "deep_link": "https://www.youtube.com/watch?v=UxKnMBWB77E&t=3388s",
+     "kind": "mention",
+     "note": "Mentioned as up 4% while altcoins are not rallying significantly."
+    },
+    {
+     "episode_id": "Vf8ssj3So48",
+     "episode_title": "AI is Destroying Crypto, GCR Calls the Bottom, and The Jensen Huang Hearing [Stream Recap]",
+     "start_seconds": 2823.0,
+     "timestamp": "47:03",
+     "deep_link": "https://www.youtube.com/watch?v=Vf8ssj3So48&t=2823s",
+     "kind": "analysis",
+     "note": "BNB Chain has been preparing for post-quantum security for months."
+    },
+    {
+     "episode_id": "XLZO42nzxzI",
+     "episode_title": "Bitcoin is 63K!? Crypto is FINISHED? - Market Updates & News (LIVE)",
+     "start_seconds": 547.0,
+     "timestamp": "9:07",
+     "deep_link": "https://www.youtube.com/watch?v=XLZO42nzxzI&t=547s",
+     "kind": "mention",
+     "note": "BNB listed among altcoins down 10% or more."
+    },
+    {
+     "episode_id": "XnhxH4Y5dI8",
+     "episode_title": "LIVE: Stocks ATH!! Saylor SOLD Bitcoin..!? Anthropic IPO Is Here!!!! HYPE to $100!?",
+     "start_seconds": 2391.0,
+     "timestamp": "39:51",
+     "deep_link": "https://www.youtube.com/watch?v=XnhxH4Y5dI8&t=2391s",
+     "kind": "mention",
+     "note": "Mentioned as having pumped before Lite/Lighter pumped."
+    },
+    {
+     "episode_id": "YrJaNiPHEz0",
+     "episode_title": "MARKET OPEN: Elon Musk SAVED AMERICA, Crypto is BACK, Quantum is a SCAM, HAPPY FRIDAY",
+     "start_seconds": 4042.0,
+     "timestamp": "1:07:22",
+     "deep_link": "https://www.youtube.com/watch?v=YrJaNiPHEz0&t=4042s",
+     "kind": "analysis",
+     "note": "Short position with unspecified returns."
+    },
+    {
+     "episode_id": "Zc7gZiQkwNA",
+     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
+     "start_seconds": 6936.0,
+     "timestamp": "1:55:36",
+     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=6936s",
+     "kind": "mention",
+     "note": "Referenced as a comparison point for market cap targets (100B) for another coin."
+    },
+    {
+     "episode_id": "al1M7HzuL_k",
+     "episode_title": "MARKET OPEN: Crypto REFUSES to Die... The Memory Trade is Back. AI Took Over Runescape..!?",
+     "start_seconds": 4457.0,
+     "timestamp": "1:14:17",
+     "deep_link": "https://www.youtube.com/watch?v=al1M7HzuL_k&t=4457s",
+     "kind": "mention",
+     "note": "Speaker references '42 mil on BNB' and asks if Pancake Swap is pumping on this."
+    },
+    {
+     "episode_id": "bUE_wihxzi4",
+     "episode_title": "The OFFICIAL 2026 Crypto Predictions... ft. Polymarket & Delphi",
+     "start_seconds": 3361.0,
+     "timestamp": "56:01",
+     "deep_link": "https://www.youtube.com/watch?v=bUE_wihxzi4&t=3361s",
+     "kind": "mention",
+     "note": "Mentioned as a token described as 'way off' and having no chance to flip Ethereum."
+    },
+    {
+     "episode_id": "bUE_wihxzi4",
+     "episode_title": "The OFFICIAL 2026 Crypto Predictions... ft. Polymarket & Delphi",
+     "start_seconds": 4680.0,
+     "timestamp": "1:18:00",
+     "deep_link": "https://www.youtube.com/watch?v=bUE_wihxzi4&t=4680s",
+     "kind": "mention",
+     "note": "BNB was named as part of the top 10 crypto assets."
+    },
+    {
+     "episode_id": "cax_yGq6fss",
+     "episode_title": "STOCK MARKET OPEN: Jensen's AFFAIR Killed the Market, Crypto Should NEVER Be Cool, WHERE DO WE GO?",
+     "start_seconds": 4395.0,
+     "timestamp": "1:13:15",
+     "deep_link": "https://www.youtube.com/watch?v=cax_yGq6fss&t=4395s",
+     "kind": "analysis",
+     "note": "Mentioned as 'BNB short'; speaker notes it as 'a brave one' position."
+    },
+    {
+     "episode_id": "cfaX5Toj6NQ",
+     "episode_title": "Tulip King - Zcash to a Trillion, Onchain Options & AI-Secured Bitcoin",
+     "start_seconds": 912.0,
+     "timestamp": "15:12",
+     "deep_link": "https://www.youtube.com/watch?v=cfaX5Toj6NQ&t=912s",
+     "kind": "analysis",
+     "note": "Grouped as L1 coin with misallocated monetary premium; projected to decline to around 300-400 dollars."
+    },
+    {
+     "episode_id": "dwwYOsR7cJs",
+     "episode_title": "Heart: How To Win With Perps, BTC's Future, Vibecoding and More | TG Podcast",
+     "start_seconds": 48.0,
+     "timestamp": "0:48",
+     "deep_link": "https://www.youtube.com/watch?v=dwwYOsR7cJs&t=48s",
+     "kind": "mention",
+     "note": "Speaker mentioned Binance Coin as one of the main plays in 2021."
+    },
+    {
+     "episode_id": "eciXnEh0gMQ",
+     "episode_title": "GoodAlexander - Why Anthropic Isn\u2019t Worth $1.5 Trillion",
+     "start_seconds": 2266.0,
+     "timestamp": "37:46",
+     "deep_link": "https://www.youtube.com/watch?v=eciXnEh0gMQ&t=2266s",
+     "kind": "analysis",
+     "note": "Discussed as generating fees; speaker thinks it's still reasonable as a fee-generating asset."
+    },
+    {
+     "episode_id": "efq61vbmotM",
+     "episode_title": "Cupsey & Jack Duval on Memecoins, Crypto's Future, and More | TG Podcast",
+     "start_seconds": 2274.0,
+     "timestamp": "37:54",
+     "deep_link": "https://www.youtube.com/watch?v=efq61vbmotM&t=2274s",
+     "kind": "analysis",
+     "note": "Speaker extensively discussed the BNB season as an example of on-chain incentives and platform direction, noting high volume and CZ retweets as drivers, though the platform fumbled execution."
+    },
+    {
+     "episode_id": "f4muN17ShUk",
+     "episode_title": "How to ACTUALLY Trade Bitcoin in 2025 w/ CryptoKaleo",
+     "start_seconds": 922.0,
+     "timestamp": "15:22",
+     "deep_link": "https://www.youtube.com/watch?v=f4muN17ShUk&t=922s",
+     "kind": "analysis",
+     "note": "Speaker states BNB was the highest trade from a pure P&L perspective and was long 25,000 BNB at the peak, describing it as a massive position."
+    },
+    {
+     "episode_id": "fXqruddnXXE",
+     "episode_title": "How to Survive in the Post-AGI world... w/ Alex Good",
+     "start_seconds": 3936.0,
+     "timestamp": "1:05:36",
+     "deep_link": "https://www.youtube.com/watch?v=fXqruddnXXE&t=3936s",
+     "kind": "mention",
+     "note": "Referenced as an example of an umbrella asset/ecosystem comparable to Berkshire Hathaway."
+    },
+    {
+     "episode_id": "gRFE903_eGQ",
+     "episode_title": "LEOPOLD LIQUIDATED LIVE: Ken Griffin is The Grim Reaper, Uniswap V4 Hooks, and a Postmortem",
+     "start_seconds": 73.0,
+     "timestamp": "1:13",
+     "deep_link": "https://www.youtube.com/watch?v=gRFE903_eGQ&t=73s",
+     "kind": "mention",
+     "note": "BNB coin mentioned at 40 million holding."
+    },
+    {
+     "episode_id": "i1EN4GMnRz8",
+     "episode_title": "Gwart & Robert Chang: Trenching, BNB, Buybacks and More | TG Podcast",
+     "start_seconds": 785.0,
+     "timestamp": "13:05",
+     "deep_link": "https://www.youtube.com/watch?v=i1EN4GMnRz8&t=785s",
+     "kind": "analysis",
+     "note": "Discussed as having one of the best-looking charts in crypto; noted for being held widely and mentioned as having an exchange coin pump narrative; speakers discuss its buyback program and tokenomics as inspiration for Hyperliquid's design."
+    },
+    {
+     "episode_id": "i1EN4GMnRz8",
+     "episode_title": "Gwart & Robert Chang: Trenching, BNB, Buybacks and More | TG Podcast",
+     "start_seconds": 1081.0,
+     "timestamp": "18:01",
+     "deep_link": "https://www.youtube.com/watch?v=i1EN4GMnRz8&t=1081s",
+     "kind": "mention",
+     "note": "Referenced as liquidity may have been stolen from BNB to another asset."
+    },
+    {
+     "episode_id": "iSxUEEab1ig",
+     "episode_title": "Luke Belmar Reveals How To Get RICH With Memecoins in 2026",
+     "start_seconds": 1157.0,
+     "timestamp": "19:17",
+     "deep_link": "https://www.youtube.com/watch?v=iSxUEEab1ig&t=1157s",
+     "kind": "mention",
+     "note": "Speaker referenced DEXs built on BNB and Binance Smart Chain when researching alternatives after CZ's apparent intention to compete with Uniswap."
+    },
+    {
+     "episode_id": "j0epPxE3ry8",
+     "episode_title": "Orangie: Memecoins in 2025, Trading Advice, BEST Traders and More | TG Podcast",
+     "start_seconds": 572.0,
+     "timestamp": "9:32",
+     "deep_link": "https://www.youtube.com/watch?v=j0epPxE3ry8&t=572s",
+     "kind": "analysis",
+     "note": "Discussed as part of a meta where traders bridged tokens over with size; speaker noted breaking even on a 70k round trip after the week-long window closed."
+    },
+    {
+     "episode_id": "jqmaX9Aw5Qc",
+     "episode_title": "Haseeb: Crypto VCs, Prediction Markets, Crypto & AI and More | TG Podcast",
+     "start_seconds": 1235.0,
+     "timestamp": "20:35",
+     "deep_link": "https://www.youtube.com/watch?v=jqmaX9Aw5Qc&t=1235s",
+     "kind": "mention",
+     "note": "Speaker discusses BNB Chain as an example of a blockchain chain that is not perceived as credibly neutral, contrasting it with Base."
+    },
+    {
+     "episode_id": "mhlj7R97I8w",
+     "episode_title": "MARKET OPEN: AI BROKE THE INTERNET, Interviewing a Cybersecurity EXPERT, TAP IN",
+     "start_seconds": 3683.0,
+     "timestamp": "1:01:23",
+     "deep_link": "https://www.youtube.com/watch?v=mhlj7R97I8w&t=3683s",
+     "kind": "mention",
+     "note": "Crypto noted as green."
+    },
+    {
+     "episode_id": "njti7q3YhQU",
+     "episode_title": "rehashing the worst day in crypto history",
+     "start_seconds": 74.0,
+     "timestamp": "1:14",
+     "deep_link": "https://www.youtube.com/watch?v=njti7q3YhQU&t=74s",
+     "kind": "mention",
+     "note": "Speaker noted it was BNB season during the on-chain season."
+    },
+    {
+     "episode_id": "njti7q3YhQU",
+     "episode_title": "rehashing the worst day in crypto history",
+     "start_seconds": 860.0,
+     "timestamp": "14:20",
+     "deep_link": "https://www.youtube.com/watch?v=njti7q3YhQU&t=860s",
+     "kind": "analysis",
+     "note": "BNB was down 50% one year after October 10, 2021."
+    },
+    {
+     "episode_id": "pEPTBDpqPvk",
+     "episode_title": "Austin: Making Crypto Faster, DoubleZero Token, Solana Trading and More | TG Podcast",
+     "start_seconds": 863.0,
+     "timestamp": "14:23",
+     "deep_link": "https://www.youtube.com/watch?v=pEPTBDpqPvk&t=863s",
+     "kind": "mention",
+     "note": "Binance mentioned as a reference point for price movements and orderbook pricing that traders compare against when trading on Solana."
+    },
+    {
+     "episode_id": "q3qc-F6ZI8Q",
+     "episode_title": "Explaining Trump's $2B Quantum Portfolio... [Stream Recap]",
+     "start_seconds": 2770.0,
+     "timestamp": "46:10",
+     "deep_link": "https://www.youtube.com/watch?v=q3qc-F6ZI8Q&t=2770s",
+     "kind": "mention",
+     "note": "Named in passing as an example of speculation platforms that produced tremendous upside in past cycles."
+    },
+    {
+     "episode_id": "rPSJiD5jSvk",
+     "episode_title": "TraderMayne: Bitcoin Price Targets, BEST Trading Advice, Altseason and More | TG Podcast",
+     "start_seconds": 616.0,
+     "timestamp": "10:16",
+     "deep_link": "https://www.youtube.com/watch?v=rPSJiD5jSvk&t=616s",
+     "kind": "analysis",
+     "note": "Speaker mentioned having some BNB and stated they are willing to gamble on it, noting that the chart looks good and doesn't go down, with discussion of potential BNB season."
+    },
+    {
+     "episode_id": "rPSJiD5jSvk",
+     "episode_title": "TraderMayne: Bitcoin Price Targets, BEST Trading Advice, Altseason and More | TG Podcast",
+     "start_seconds": 1950.0,
+     "timestamp": "32:30",
+     "deep_link": "https://www.youtube.com/watch?v=rPSJiD5jSvk&t=1950s",
+     "kind": "mention",
+     "note": "Speaker uses BNB as a comparison point for understanding Hyperliquid as a token investment."
+    },
+    {
+     "episode_id": "rPSJiD5jSvk",
+     "episode_title": "TraderMayne: Bitcoin Price Targets, BEST Trading Advice, Altseason and More | TG Podcast",
+     "start_seconds": 2266.0,
+     "timestamp": "37:46",
+     "deep_link": "https://www.youtube.com/watch?v=rPSJiD5jSvk&t=2266s",
+     "kind": "analysis",
+     "note": "Discussed in context of BNB Chain tokens during 2020-2021; associated with numerous token launches, scams, and rugs including SafeMoon."
+    },
+    {
+     "episode_id": "rPSJiD5jSvk",
+     "episode_title": "TraderMayne: Bitcoin Price Targets, BEST Trading Advice, Altseason and More | TG Podcast",
+     "start_seconds": 2618.0,
+     "timestamp": "43:38",
+     "deep_link": "https://www.youtube.com/watch?v=rPSJiD5jSvk&t=2618s",
+     "kind": "mention",
+     "note": "CZ was giving out free BNB to people that signed up when Binance launched."
+    },
+    {
+     "episode_id": "rPSJiD5jSvk",
+     "episode_title": "TraderMayne: Bitcoin Price Targets, BEST Trading Advice, Altseason and More | TG Podcast",
+     "start_seconds": 3570.0,
+     "timestamp": "59:30",
+     "deep_link": "https://www.youtube.com/watch?v=rPSJiD5jSvk&t=3570s",
+     "kind": "analysis",
+     "note": "Speaker analyzes BNB price action using Fibonacci levels from old bull run, identifies resistance areas around $1,800, and discusses using higher lows as invalidation points on the four-hour chart."
+    },
+    {
+     "episode_id": "rPSJiD5jSvk",
+     "episode_title": "TraderMayne: Bitcoin Price Targets, BEST Trading Advice, Altseason and More | TG Podcast",
+     "start_seconds": 3785.0,
+     "timestamp": "1:03:05",
+     "deep_link": "https://www.youtube.com/watch?v=rPSJiD5jSvk&t=3785s",
+     "kind": "mention",
+     "note": "Named in passing as an example of assets that pump when Bitcoin pumps."
+    },
+    {
+     "episode_id": "sTWZI8u9f2s",
+     "episode_title": "Binance Founder CZ on Memecoins, Aster, BNB vs SOL and More | TG Podcast",
+     "start_seconds": 385.0,
+     "timestamp": "6:25",
+     "deep_link": "https://www.youtube.com/watch?v=sTWZI8u9f2s&t=385s",
+     "kind": "mention",
+     "note": "Speaker mentions protecting BNB investors as shareholders."
+    },
+    {
+     "episode_id": "sTWZI8u9f2s",
+     "episode_title": "Binance Founder CZ on Memecoins, Aster, BNB vs SOL and More | TG Podcast",
+     "start_seconds": 593.0,
+     "timestamp": "9:53",
+     "deep_link": "https://www.youtube.com/watch?v=sTWZI8u9f2s&t=593s",
+     "kind": "mention",
+     "note": "Speaker states commitment to the BNB chain ecosystem through investment activities."
+    },
+    {
+     "episode_id": "sTWZI8u9f2s",
+     "episode_title": "Binance Founder CZ on Memecoins, Aster, BNB vs SOL and More | TG Podcast",
+     "start_seconds": 1033.0,
+     "timestamp": "17:13",
+     "deep_link": "https://www.youtube.com/watch?v=sTWZI8u9f2s&t=1033s",
+     "kind": "analysis",
+     "note": "Speaker discusses BNB chain as a utility and trading liquidity-centric blockchain comprising multiple technical blockchains including Greenfield, BNB Smart Chain, and opBNB, and compares its meme coin activity to Solana's."
+    },
+    {
+     "episode_id": "sTWZI8u9f2s",
+     "episode_title": "Binance Founder CZ on Memecoins, Aster, BNB vs SOL and More | TG Podcast",
+     "start_seconds": 1373.0,
+     "timestamp": "22:53",
+     "deep_link": "https://www.youtube.com/watch?v=sTWZI8u9f2s&t=1373s",
+     "kind": "analysis",
+     "note": "Speaker states they spend more time in the BNB chain ecosystem, notes it is very lively with active development, and discusses infrastructure improvements for meme coin activity on BNB."
+    },
+    {
+     "episode_id": "sTWZI8u9f2s",
+     "episode_title": "Binance Founder CZ on Memecoins, Aster, BNB vs SOL and More | TG Podcast",
+     "start_seconds": 1730.0,
+     "timestamp": "28:50",
+     "deep_link": "https://www.youtube.com/watch?v=sTWZI8u9f2s&t=1730s",
+     "kind": "analysis",
+     "note": "Speaker discusses a rise of Chinese tickers on the BNB chain and describes the meme coin culture that emerged on the BNB chain."
+    },
+    {
+     "episode_id": "sTWZI8u9f2s",
+     "episode_title": "Binance Founder CZ on Memecoins, Aster, BNB vs SOL and More | TG Podcast",
+     "start_seconds": 2118.0,
+     "timestamp": "35:18",
+     "deep_link": "https://www.youtube.com/watch?v=sTWZI8u9f2s&t=2118s",
+     "kind": "analysis",
+     "note": "Discussion of BNB chain's unique vertical integration with Binance exchange, where projects can launch on-chain, get listed on Aster, then Binance Alpha, then Binance spot\u2014framed as a potential competitive edge over Solana."
+    },
+    {
+     "episode_id": "sTWZI8u9f2s",
+     "episode_title": "Binance Founder CZ on Memecoins, Aster, BNB vs SOL and More | TG Podcast",
+     "start_seconds": 3328.0,
+     "timestamp": "55:28",
+     "deep_link": "https://www.youtube.com/watch?v=sTWZI8u9f2s&t=3328s",
+     "kind": "mention",
+     "note": "BNB mentioned in passing when discussing meme coins on BNB and Solana."
+    },
+    {
+     "episode_id": "sTWZI8u9f2s",
+     "episode_title": "Binance Founder CZ on Memecoins, Aster, BNB vs SOL and More | TG Podcast",
+     "start_seconds": 3731.0,
+     "timestamp": "1:02:11",
+     "deep_link": "https://www.youtube.com/watch?v=sTWZI8u9f2s&t=3731s",
+     "kind": "mention",
+     "note": "CZ's success at BNB and everything built on top of it was mentioned as something the speaker is rooting for."
+    },
+    {
+     "episode_id": "u5R6fuW-fXs",
+     "episode_title": "How AI Agents will Automate Your Life... (Parallel & AIWayfinder)",
+     "start_seconds": 754.0,
+     "timestamp": "12:34",
+     "deep_link": "https://www.youtube.com/watch?v=u5R6fuW-fXs&t=754s",
+     "kind": "mention",
+     "note": "Binance Smart Chain listed as one of eight networks supported by Wayfinder."
+    },
+    {
+     "episode_id": "unYLBBrs0YM",
+     "episode_title": "The Greatest Crypto Debate You NEED To Watch... (Haseeb vs Santiago)",
+     "start_seconds": 1094.0,
+     "timestamp": "18:14",
+     "deep_link": "https://www.youtube.com/watch?v=unYLBBrs0YM&t=1094s",
+     "kind": "analysis",
+     "note": "Identified as one of the top chains with enormous stability and capture; characterized as a titan of the industry with very strong moats."
+    },
+    {
+     "episode_id": "unYLBBrs0YM",
+     "episode_title": "The Greatest Crypto Debate You NEED To Watch... (Haseeb vs Santiago)",
+     "start_seconds": 2603.0,
+     "timestamp": "43:23",
+     "deep_link": "https://www.youtube.com/watch?v=unYLBBrs0YM&t=2603s",
+     "kind": "mention",
+     "note": "Mentioned as trading at 400 times price to sales in valuation comparison."
+    },
+    {
+     "episode_id": "v_2b7mZbDKs",
+     "episode_title": "TraderMayne - What It Was Like Trading Crypto In 2013",
+     "start_seconds": 4009.0,
+     "timestamp": "1:06:49",
+     "deep_link": "https://www.youtube.com/watch?v=v_2b7mZbDKs&t=4009s",
+     "kind": "mention",
+     "note": "Hyperliquid is compared to BNB in terms of trading characteristics."
+    },
+    {
+     "episode_id": "vy4v4DlVKvc",
+     "episode_title": "LIVE: War is OVER! Hyperliquid ALL TIME HIGHS... STOCKS ARE RIPPING! I LOVE MY LIFE!!!!!",
+     "start_seconds": 9693.0,
+     "timestamp": "2:41:33",
+     "deep_link": "https://www.youtube.com/watch?v=vy4v4DlVKvc&t=9693s",
+     "kind": "analysis",
+     "note": "Speaker mentions Binance Coin as an example of past platforms that enabled novel speculation and produced tremendous upside during cycles."
+    },
+    {
+     "episode_id": "xFNpcQjcuVE",
+     "episode_title": "LIVE: Hyperliquid Is LEGAL!!! SAAS is BACK... Stocks Are RIPPINGGGG!!!!!!! Trump RUGGED War..!?",
+     "start_seconds": 2718.0,
+     "timestamp": "45:18",
+     "deep_link": "https://www.youtube.com/watch?v=xFNpcQjcuVE&t=2718s",
+     "kind": "analysis",
+     "note": "Speakers suggest shorting BNB and ETH as a basket strategy; one notes BNB looks 'pretty horrid' from a chart perspective."
+    },
+    {
+     "episode_id": "xNn_oX8zRJU",
+     "episode_title": "The Insider Kid Who Stole $40,000,000 of Crypto (LIVE)",
+     "start_seconds": 2457.0,
+     "timestamp": "40:57",
+     "deep_link": "https://www.youtube.com/watch?v=xNn_oX8zRJU&t=2457s",
+     "kind": "analysis",
+     "note": "BNB season was really hot in October, with Binance life and related tokens ripping to hundreds of millions of dollars over two weeks."
+    },
+    {
+     "episode_id": "xkYHBboXqd8",
+     "episode_title": "MARKET OPEN: I SOLD ZCASH, The GUARANTEED 4-Year Cycle Bottom is in TWO DAYS, The Pope vs Anthropic",
+     "start_seconds": 4568.0,
+     "timestamp": "1:16:08",
+     "deep_link": "https://www.youtube.com/watch?v=xkYHBboXqd8&t=4568s",
+     "kind": "analysis",
+     "note": "Down 100 on BNB."
+    },
+    {
+     "episode_id": "xl5iN1U2yN4",
+     "episode_title": "MARKET OPEN: onchain is HOT, Korean Stocks CRASHING Still, Kevin Warsh was a Mistake...",
+     "start_seconds": 608.0,
+     "timestamp": "10:08",
+     "deep_link": "https://www.youtube.com/watch?v=xl5iN1U2yN4&t=608s",
+     "kind": "mention",
+     "note": "Mentioned as being at 40 million and holding."
+    },
+    {
+     "episode_id": "xyvr_WlgnSw",
+     "episode_title": "Crypto is BOTTOMED. Is the Bear Market OVER? - Market Updates & News (LIVE)",
+     "start_seconds": 3728.0,
+     "timestamp": "1:02:08",
+     "deep_link": "https://www.youtube.com/watch?v=xyvr_WlgnSw&t=3728s",
+     "kind": "mention",
+     "note": "Speaker references trading on Binance Smart Chain as one of the different blockchain areas they engaged with."
+    },
+    {
+     "episode_id": "zJALUEwRrWo",
+     "episode_title": "MARKET OPEN: PumpFun Revenue is SURGING, NBIS CRUSHES Earnings, CPI TODAY",
+     "start_seconds": 10974.0,
+     "timestamp": "3:02:54",
+     "deep_link": "https://www.youtube.com/watch?v=zJALUEwRrWo&t=10974s",
+     "kind": "mention",
+     "note": "Mentioned as a comparison for the trade structure of Hyperliquid."
+    }
+   ],
+   "episode_count": 69,
+   "single_reference": false
+  },
+  {
    "symbol": "RBLX",
    "name": "Roblox",
    "asset_class": "stock",
@@ -134647,7 +135711,7 @@
    "symbol": "COIN",
    "name": "Coinbase",
    "asset_class": "stock",
-   "mentions": 160,
+   "mentions": 161,
    "analysis": 44,
    "moments": [
     {
@@ -135389,6 +136453,15 @@
      "note": "Stock down 2%."
     },
     {
+     "episode_id": "Vf8ssj3So48",
+     "episode_title": "AI is Destroying Crypto, GCR Calls the Bottom, and The Jensen Huang Hearing [Stream Recap]",
+     "start_seconds": 2823.0,
+     "timestamp": "47:03",
+     "deep_link": "https://www.youtube.com/watch?v=Vf8ssj3So48&t=2823s",
+     "kind": "mention",
+     "note": "Coinbase is down 10 percent."
+    },
+    {
      "episode_id": "XLZO42nzxzI",
      "episode_title": "Bitcoin is 63K!? Crypto is FINISHED? - Market Updates & News (LIVE)",
      "start_seconds": 2997.0,
@@ -136091,963 +137164,7 @@
      "note": "Down 3% in the market overview."
     }
    ],
-   "episode_count": 116,
-   "single_reference": false
-  },
-  {
-   "symbol": "BNB",
-   "name": "Binance Coin",
-   "asset_class": "crypto",
-   "mentions": 105,
-   "analysis": 44,
-   "moments": [
-    {
-     "episode_id": "0cocnhGklPs",
-     "episode_title": "Robinhood's New Chain, Fumbling $100k, and the Market Got Bored of War",
-     "start_seconds": 1978.0,
-     "timestamp": "32:58",
-     "deep_link": "https://www.youtube.com/watch?v=0cocnhGklPs&t=1978s",
-     "kind": "mention",
-     "note": "Briefly mentioned regarding a market for GPT 5.0; speaker expresses disinterest."
-    },
-    {
-     "episode_id": "2XwsEzCz-ag",
-     "episode_title": "MARKET OPEN: Trying ANCIENT MREs, Midterms AREN'T LOOKING GOOD, The NEXT AI TRADE",
-     "start_seconds": 4434.0,
-     "timestamp": "1:13:54",
-     "deep_link": "https://www.youtube.com/watch?v=2XwsEzCz-ag&t=4434s",
-     "kind": "analysis",
-     "note": "Binance experienced a security breach involving hackers using fake job interviews to gain access to internal crypto wallets, resulting in $6.34 billion being exploited."
-    },
-    {
-     "episode_id": "3TtLaaHnfTY",
-     "episode_title": "How Hyperliquid Has Transcended Crypto... [Stream Recap]",
-     "start_seconds": 777.0,
-     "timestamp": "12:57",
-     "deep_link": "https://www.youtube.com/watch?v=3TtLaaHnfTY&t=777s",
-     "kind": "mention",
-     "note": "Speaker mentioned shorting BNB and ETH as a basket."
-    },
-    {
-     "episode_id": "3VUoLudQz5M",
-     "episode_title": "MARKET OPEN: BITCOIN Back Above $80K, NVDA CRUSHES Earnings, The AI TRADE is BACK",
-     "start_seconds": 6341.0,
-     "timestamp": "1:45:41",
-     "deep_link": "https://www.youtube.com/watch?v=3VUoLudQz5M&t=6341s",
-     "kind": "mention",
-     "note": "Named as a chain where narrative coins and Elon tweet tokens do not run."
-    },
-    {
-     "episode_id": "4DOeu7wKHGA",
-     "episode_title": "Domah: Prediction Markets, Insider Trading, Advice and More | TG Podcast",
-     "start_seconds": 2097.0,
-     "timestamp": "34:57",
-     "deep_link": "https://www.youtube.com/watch?v=4DOeu7wKHGA&t=2097s",
-     "kind": "mention",
-     "note": "Speaker mentioned BNB as an example of an unknowable asset price movement compared to prediction markets."
-    },
-    {
-     "episode_id": "5-6QFnh7k0o",
-     "episode_title": "MARKET OPEN: Revisiting the WORST DAY in Crypto History, The 10/10 ANNIVERSARY, OpenAI SUCKS",
-     "start_seconds": 460.0,
-     "timestamp": "7:40",
-     "deep_link": "https://www.youtube.com/watch?v=5-6QFnh7k0o&t=460s",
-     "kind": "mention",
-     "note": "Speaker mentions 'BNB season' during a bull market period."
-    },
-    {
-     "episode_id": "6nHD74mucaU",
-     "episode_title": "Tulip King: Perp DEXs, Bitcoin in 2026, ASTER and More | TG Podcast",
-     "start_seconds": 346.0,
-     "timestamp": "5:46",
-     "deep_link": "https://www.youtube.com/watch?v=6nHD74mucaU&t=346s",
-     "kind": "mention",
-     "note": "Speaker states CZ's BNB bags were obviously huge."
-    },
-    {
-     "episode_id": "6nHD74mucaU",
-     "episode_title": "Tulip King: Perp DEXs, Bitcoin in 2026, ASTER and More | TG Podcast",
-     "start_seconds": 2172.0,
-     "timestamp": "36:12",
-     "deep_link": "https://www.youtube.com/watch?v=6nHD74mucaU&t=2172s",
-     "kind": "analysis",
-     "note": "Speaker recalls detecting BNB price activity by observing chain transaction volume causing server stress during a previous market cycle."
-    },
-    {
-     "episode_id": "73scp-pz4GQ",
-     "episode_title": "kel - The Full Zcash Thesis, Building Conviction, and Going Against the Crowd",
-     "start_seconds": 900.0,
-     "timestamp": "15:00",
-     "deep_link": "https://www.youtube.com/watch?v=73scp-pz4GQ&t=900s",
-     "kind": "mention",
-     "note": "Referenced as a comparison target ('flip bnb which was like 100 billion maybe give or take') in discussion of potential valuation milestones."
-    },
-    {
-     "episode_id": "9NjxSMozkl8",
-     "episode_title": "Mando: How To Win Trading, Bear Market, Advice and More | TG Podcast",
-     "start_seconds": 943.0,
-     "timestamp": "15:43",
-     "deep_link": "https://www.youtube.com/watch?v=9NjxSMozkl8&t=943s",
-     "kind": "analysis",
-     "note": "Described as looking better than a lot of other L1s at the moment; also mentioned as moving after Ethereum in altcoin breakout sequence."
-    },
-    {
-     "episode_id": "9NjxSMozkl8",
-     "episode_title": "Mando: How To Win Trading, Bear Market, Advice and More | TG Podcast",
-     "start_seconds": 1426.0,
-     "timestamp": "23:46",
-     "deep_link": "https://www.youtube.com/watch?v=9NjxSMozkl8&t=1426s",
-     "kind": "mention",
-     "note": "Speaker mentioned being in BNB as an example of always being in the best coin."
-    },
-    {
-     "episode_id": "AXlFSMz3qhE",
-     "episode_title": "The OFFICIAL 2025 Crypto Awards (FULL VOD)",
-     "start_seconds": 876.0,
-     "timestamp": "14:36",
-     "deep_link": "https://www.youtube.com/watch?v=AXlFSMz3qhE&t=876s",
-     "kind": "analysis",
-     "note": "Discussed as part of a voting meta where people either loved or hated the 'BNB meta' trend; speaker mentions BNB season lasted about 12-13 days."
-    },
-    {
-     "episode_id": "AXlFSMz3qhE",
-     "episode_title": "The OFFICIAL 2025 Crypto Awards (FULL VOD)",
-     "start_seconds": 5257.0,
-     "timestamp": "1:27:37",
-     "deep_link": "https://www.youtube.com/watch?v=AXlFSMz3qhE&t=5257s",
-     "kind": "mention",
-     "note": "Referenced as a price target comparison for Hyperliquid; speaker mentions the goal was for Hyperliquid to flip BNB."
-    },
-    {
-     "episode_id": "AnZoDRy4RUk",
-     "episode_title": "MARKET OPEN: Crypto BULL MARKET is RAGING, Bessent\u2019s $1T INTERVENTION, MEMORY TRADE is OVER",
-     "start_seconds": 4611.0,
-     "timestamp": "1:16:51",
-     "deep_link": "https://www.youtube.com/watch?v=AnZoDRy4RUk&t=4611s",
-     "kind": "mention",
-     "note": "Named in a list of holdings but no specific analysis provided."
-    },
-    {
-     "episode_id": "B4oxWYTiULI",
-     "episode_title": "Good Alexander - Why Hyperliquid Really Pumped",
-     "start_seconds": 3126.0,
-     "timestamp": "52:06",
-     "deep_link": "https://www.youtube.com/watch?v=B4oxWYTiULI&t=3126s",
-     "kind": "mention",
-     "note": "Speaker references Hyper Liquid BNB and Binance volume on-chain."
-    },
-    {
-     "episode_id": "B4oxWYTiULI",
-     "episode_title": "Good Alexander - Why Hyperliquid Really Pumped",
-     "start_seconds": 4341.0,
-     "timestamp": "1:12:21",
-     "deep_link": "https://www.youtube.com/watch?v=B4oxWYTiULI&t=4341s",
-     "kind": "mention",
-     "note": "Mentioned as operating outside the U.S., listed as one of the speaker's long positions."
-    },
-    {
-     "episode_id": "BJphreY_h7s",
-     "episode_title": "MARKET OPEN: Crypto Bull Market Resumed!!! Trump Mentions Hyperliquid!? Anthropic & OpenAI IPO Soon",
-     "start_seconds": 1800.0,
-     "timestamp": "30:00",
-     "deep_link": "https://www.youtube.com/watch?v=BJphreY_h7s&t=1800s",
-     "kind": "mention",
-     "note": "Speaker mentions buying 'the bull on BNB' as an example of tokenized assets that will be tradable on apps like Phantom."
-    },
-    {
-     "episode_id": "DC1f4o0Q_mI",
-     "episode_title": "Diogenes: Networking in Crypto, Perps, $USDH and More | TG Podcast",
-     "start_seconds": 3491.0,
-     "timestamp": "58:11",
-     "deep_link": "https://www.youtube.com/watch?v=DC1f4o0Q_mI&t=3491s",
-     "kind": "analysis",
-     "note": "Speaker discusses CFTC path for Binance to operate in the U.S. and notes that within one or two years Americans may be able to set up Binance accounts."
-    },
-    {
-     "episode_id": "Drpch8XmPuQ",
-     "episode_title": "Arjun Sethi: Kraken CEO, $1.5B NinjaTrader Acquisition, Memecoins and More | TG Podcast",
-     "start_seconds": 1829.0,
-     "timestamp": "30:29",
-     "deep_link": "https://www.youtube.com/watch?v=Drpch8XmPuQ&t=1829s",
-     "kind": "mention",
-     "note": "Speaker mentions partnering with BNB as a decentralized blockchain platform to support tokenized securities."
-    },
-    {
-     "episode_id": "Dukxu9OYeFc",
-     "episode_title": "Ansem - Never Been This Bullish & the Billion Dollar Wallet",
-     "start_seconds": 444.0,
-     "timestamp": "7:24",
-     "deep_link": "https://www.youtube.com/watch?v=Dukxu9OYeFc&t=444s",
-     "kind": "mention",
-     "note": "Listed as one of the really big exchanges."
-    },
-    {
-     "episode_id": "ENYJVZngi5I",
-     "episode_title": "MARKET OPEN: AI HACKING is OUT OF CONTROL, The AI Trade is in TROUBLE, What's NEXT for Crypto?",
-     "start_seconds": 4024.0,
-     "timestamp": "1:07:04",
-     "deep_link": "https://www.youtube.com/watch?v=ENYJVZngi5I&t=4024s",
-     "kind": "analysis",
-     "note": "Speaker discusses closing a BNB position, plus 128."
-    },
-    {
-     "episode_id": "ENYJVZngi5I",
-     "episode_title": "MARKET OPEN: AI HACKING is OUT OF CONTROL, The AI Trade is in TROUBLE, What's NEXT for Crypto?",
-     "start_seconds": 5924.0,
-     "timestamp": "1:38:44",
-     "deep_link": "https://www.youtube.com/watch?v=ENYJVZngi5I&t=5924s",
-     "kind": "mention",
-     "note": "Mentioned as having experienced a hack, alongside reports of other exchange hacks."
-    },
-    {
-     "episode_id": "ENYJVZngi5I",
-     "episode_title": "MARKET OPEN: AI HACKING is OUT OF CONTROL, The AI Trade is in TROUBLE, What's NEXT for Crypto?",
-     "start_seconds": 6516.0,
-     "timestamp": "1:48:36",
-     "deep_link": "https://www.youtube.com/watch?v=ENYJVZngi5I&t=6516s",
-     "kind": "mention",
-     "note": "Binance was referenced as an example where a hack occurred through a weak entry point at the company."
-    },
-    {
-     "episode_id": "EOkDv8qm8ik",
-     "episode_title": "MARKET OPEN: Binance Suffers the BIGGEST HACK EVER, Stocks are in EVEN WORSE SHAPE, HAPPY FRIDAY",
-     "start_seconds": 1150.0,
-     "timestamp": "19:10",
-     "deep_link": "https://www.youtube.com/watch?v=EOkDv8qm8ik&t=1150s",
-     "kind": "analysis",
-     "note": "Speaker shorted BNB during Binance hack panic, noting that BNB's supply is controlled by Binance making it a poor short in that scenario."
-    },
-    {
-     "episode_id": "EOkDv8qm8ik",
-     "episode_title": "MARKET OPEN: Binance Suffers the BIGGEST HACK EVER, Stocks are in EVEN WORSE SHAPE, HAPPY FRIDAY",
-     "start_seconds": 1504.0,
-     "timestamp": "25:04",
-     "deep_link": "https://www.youtube.com/watch?v=EOkDv8qm8ik&t=1504s",
-     "kind": "mention",
-     "note": "Speaker referenced Binance exchange being hacked for approximately 10 minutes before anyone noticed."
-    },
-    {
-     "episode_id": "EOkDv8qm8ik",
-     "episode_title": "MARKET OPEN: Binance Suffers the BIGGEST HACK EVER, Stocks are in EVEN WORSE SHAPE, HAPPY FRIDAY",
-     "start_seconds": 3747.0,
-     "timestamp": "1:02:27",
-     "deep_link": "https://www.youtube.com/watch?v=EOkDv8qm8ik&t=3747s",
-     "kind": "mention",
-     "note": "BNB mentioned with minus 30 on a position."
-    },
-    {
-     "episode_id": "EOkDv8qm8ik",
-     "episode_title": "MARKET OPEN: Binance Suffers the BIGGEST HACK EVER, Stocks are in EVEN WORSE SHAPE, HAPPY FRIDAY",
-     "start_seconds": 4976.0,
-     "timestamp": "1:22:56",
-     "deep_link": "https://www.youtube.com/watch?v=EOkDv8qm8ik&t=4976s",
-     "kind": "analysis",
-     "note": "Speaker mentioned attempting to short BNB after a Binance hack announcement, but said it didn't go well."
-    },
-    {
-     "episode_id": "EOkDv8qm8ik",
-     "episode_title": "MARKET OPEN: Binance Suffers the BIGGEST HACK EVER, Stocks are in EVEN WORSE SHAPE, HAPPY FRIDAY",
-     "start_seconds": 6646.0,
-     "timestamp": "1:50:46",
-     "deep_link": "https://www.youtube.com/watch?v=EOkDv8qm8ik&t=6646s",
-     "kind": "mention",
-     "note": "Listed as one of the token assets held by Binance to cover stolen assets."
-    },
-    {
-     "episode_id": "EOkDv8qm8ik",
-     "episode_title": "MARKET OPEN: Binance Suffers the BIGGEST HACK EVER, Stocks are in EVEN WORSE SHAPE, HAPPY FRIDAY",
-     "start_seconds": 7700.0,
-     "timestamp": "2:08:20",
-     "deep_link": "https://www.youtube.com/watch?v=EOkDv8qm8ik&t=7700s",
-     "kind": "analysis",
-     "note": "Binance, the world's largest cryptocurrency exchange, was hacked for $6.3 billion, described as the largest hack in cyber security history, with the company stating they will make all customer funds whole."
-    },
-    {
-     "episode_id": "F9YVIjlD6TI",
-     "episode_title": "It\u2019s NOT over!? Crypto is bouncing? - Market Updates & News (LIVE)",
-     "start_seconds": 3706.0,
-     "timestamp": "1:01:46",
-     "deep_link": "https://www.youtube.com/watch?v=F9YVIjlD6TI&t=3706s",
-     "kind": "mention",
-     "note": "Speaker mentions Binance breaking on a specific date as a potential explanation for market moves."
-    },
-    {
-     "episode_id": "HkKHhQDPqy0",
-     "episode_title": "MARKET OPEN: Hyperliquid & ICE SAVED CRYPTO, Google KILLED the AI Trade... NOW WHAT?",
-     "start_seconds": 7244.0,
-     "timestamp": "2:00:44",
-     "deep_link": "https://www.youtube.com/watch?v=HkKHhQDPqy0&t=7244s",
-     "kind": "analysis",
-     "note": "Speaker prefers BNB over ETH because BNB generates fees, and still thinks BNB is reasonable even after a run."
-    },
-    {
-     "episode_id": "HreeTDG4pbE",
-     "episode_title": "LIVE: US vs IRAN War CONTINUES! Oil is BACK UP... Rory Johnston Interview TODAY",
-     "start_seconds": 8269.0,
-     "timestamp": "2:17:49",
-     "deep_link": "https://www.youtube.com/watch?v=HreeTDG4pbE&t=8269s",
-     "kind": "mention",
-     "note": "Mentioned in relation to a rumored Binance IPO and CZ's narrative control efforts."
-    },
-    {
-     "episode_id": "HreeTDG4pbE",
-     "episode_title": "LIVE: US vs IRAN War CONTINUES! Oil is BACK UP... Rory Johnston Interview TODAY",
-     "start_seconds": 9832.0,
-     "timestamp": "2:43:52",
-     "deep_link": "https://www.youtube.com/watch?v=HreeTDG4pbE&t=9832s",
-     "kind": "mention",
-     "note": "They made Binance and killed OKX for a while, then started issues with the CCP."
-    },
-    {
-     "episode_id": "IEYOkbUHbwI",
-     "episode_title": "MARKET OPEN: Anthropic Wants to OFF EVERYONE, Crypto is ON FIRE, Bessent VS THE WORLD",
-     "start_seconds": 3818.0,
-     "timestamp": "1:03:38",
-     "deep_link": "https://www.youtube.com/watch?v=IEYOkbUHbwI&t=3818s",
-     "kind": "mention",
-     "note": "Speaker mentions 'bnb dat is at 50', referencing a price level."
-    },
-    {
-     "episode_id": "IwVx3sbCK5o",
-     "episode_title": "Brandon Hong: $25M+ Trades, Crypto Market Future, and More | TG Podcast",
-     "start_seconds": 1123.0,
-     "timestamp": "18:43",
-     "deep_link": "https://www.youtube.com/watch?v=IwVx3sbCK5o&t=1123s",
-     "kind": "mention",
-     "note": "Referenced as the blockchain where SafeMoon and other early meme coins were launched."
-    },
-    {
-     "episode_id": "JR4M9v9_2zE",
-     "episode_title": "How Hyperliquid Revolutionized Crypto... w/ Flood & FrankDeGods",
-     "start_seconds": 470.0,
-     "timestamp": "7:50",
-     "deep_link": "https://www.youtube.com/watch?v=JR4M9v9_2zE&t=470s",
-     "kind": "analysis",
-     "note": "Discussed as an exchange competitor to Hyperliquid; speakers note it offers special lower latency endpoints for trading firms, potentially giving certain traders an edge over manual traders."
-    },
-    {
-     "episode_id": "JR4M9v9_2zE",
-     "episode_title": "How Hyperliquid Revolutionized Crypto... w/ Flood & FrankDeGods",
-     "start_seconds": 812.0,
-     "timestamp": "13:32",
-     "deep_link": "https://www.youtube.com/watch?v=JR4M9v9_2zE&t=812s",
-     "kind": "analysis",
-     "note": "Used as a comparison model for how Hyperliquid token could trade; characterized as a cult meme token that benefits from CZ's market support and token buybacks; discussed as having meaningful community value despite cashflows and burns being 'meaningless'."
-    },
-    {
-     "episode_id": "JR4M9v9_2zE",
-     "episode_title": "How Hyperliquid Revolutionized Crypto... w/ Flood & FrankDeGods",
-     "start_seconds": 1019.0,
-     "timestamp": "16:59",
-     "deep_link": "https://www.youtube.com/watch?v=JR4M9v9_2zE&t=1019s",
-     "kind": "analysis",
-     "note": "Discussed as a comparison for Hyperliquid token potential; noted that CZ likely owns a lot of it and there aren't many sellers, with speakers calling BNB a 'weird asset' with 'weird things' happening at Binance."
-    },
-    {
-     "episode_id": "JR4M9v9_2zE",
-     "episode_title": "How Hyperliquid Revolutionized Crypto... w/ Flood & FrankDeGods",
-     "start_seconds": 1331.0,
-     "timestamp": "22:11",
-     "deep_link": "https://www.youtube.com/watch?v=JR4M9v9_2zE&t=1331s",
-     "kind": "analysis",
-     "note": "Discussed as the target for Hyperliquid to surpass; speakers analyze the path to flipping BNB and compare Binance's market position, profitability, and counterparty risk relative to competitors."
-    },
-    {
-     "episode_id": "JR4M9v9_2zE",
-     "episode_title": "How Hyperliquid Revolutionized Crypto... w/ Flood & FrankDeGods",
-     "start_seconds": 2593.0,
-     "timestamp": "43:13",
-     "deep_link": "https://www.youtube.com/watch?v=JR4M9v9_2zE&t=2593s",
-     "kind": "mention",
-     "note": "Mentioned briefly when comparing the Hyperliquid team's token buyback strategy to CZ's actions with BNB."
-    },
-    {
-     "episode_id": "JjuK-L9miWk",
-     "episode_title": "Johann Kerbrat - Robinhood's Crypto Comeback, Onboarding Retail & Tokenization",
-     "start_seconds": 1391.0,
-     "timestamp": "23:11",
-     "deep_link": "https://www.youtube.com/watch?v=JjuK-L9miWk&t=1391s",
-     "kind": "mention",
-     "note": "Speaker mentioned BNB Chain as an example of an exchange blockchain that has been successful at integrating with its exchange (Binance), with tokens successful on BNB Chain being able to get listed on Binance."
-    },
-    {
-     "episode_id": "KHzjOlNzXqo",
-     "episode_title": "Why Crypto Will Reach New Highs in 2025... w/ Ansem",
-     "start_seconds": 4732.0,
-     "timestamp": "1:18:52",
-     "deep_link": "https://www.youtube.com/watch?v=KHzjOlNzXqo&t=4732s",
-     "kind": "mention",
-     "note": "Speaker mentioned BNB is good and noted that Binance-related assets tend to perform well."
-    },
-    {
-     "episode_id": "LDykU1HsoZI",
-     "episode_title": "MARKET OPEN: FOMC TODAY, Crypto CLARITY FAILED, Kevin Warsh Has the WORLD AT HIS MERCY",
-     "start_seconds": 8644.0,
-     "timestamp": "2:24:04",
-     "deep_link": "https://www.youtube.com/watch?v=LDykU1HsoZI&t=8644s",
-     "kind": "analysis",
-     "note": "Speaker argues BNB has misallocated monetary premium; projects price could fall to $300-$400."
-    },
-    {
-     "episode_id": "NukUEGbzQeA",
-     "episode_title": "Nexus: How to Trade News, Making $1M in Crypto, How To Make It and More | TG Podcast",
-     "start_seconds": 237.0,
-     "timestamp": "3:57",
-     "deep_link": "https://www.youtube.com/watch?v=NukUEGbzQeA&t=237s",
-     "kind": "analysis",
-     "note": "Speaker longed BNB after hearing that Binance would buy out FTX, then shorted both after learning it would not happen."
-    },
-    {
-     "episode_id": "QVuAQw_gG6A",
-     "episode_title": "BINANCE HACK: EMERGENCY STREAM",
-     "start_seconds": 151.0,
-     "timestamp": "2:31",
-     "deep_link": "https://www.youtube.com/watch?v=QVuAQw_gG6A&t=151s",
-     "kind": "analysis",
-     "note": "BNB price discussed at 712 during conversation about Binance hack and market impact."
-    },
-    {
-     "episode_id": "QVuAQw_gG6A",
-     "episode_title": "BINANCE HACK: EMERGENCY STREAM",
-     "start_seconds": 549.0,
-     "timestamp": "9:09",
-     "deep_link": "https://www.youtube.com/watch?v=QVuAQw_gG6A&t=549s",
-     "kind": "analysis",
-     "note": "Speaker mentions shorting BNB and discusses price action, noting it's at 5.6 and discussing the dust settlement on it."
-    },
-    {
-     "episode_id": "QVuAQw_gG6A",
-     "episode_title": "BINANCE HACK: EMERGENCY STREAM",
-     "start_seconds": 1232.0,
-     "timestamp": "20:32",
-     "deep_link": "https://www.youtube.com/watch?v=QVuAQw_gG6A&t=1232s",
-     "kind": "analysis",
-     "note": "Speaker mentions first inclination was to short BNB, referencing it as the obvious trading move."
-    },
-    {
-     "episode_id": "QVuAQw_gG6A",
-     "episode_title": "BINANCE HACK: EMERGENCY STREAM",
-     "start_seconds": 1453.0,
-     "timestamp": "24:13",
-     "deep_link": "https://www.youtube.com/watch?v=QVuAQw_gG6A&t=1453s",
-     "kind": "analysis",
-     "note": "Speaker shorted BNB multiple times (four times mentioned) in response to Binance being hacked."
-    },
-    {
-     "episode_id": "QVuAQw_gG6A",
-     "episode_title": "BINANCE HACK: EMERGENCY STREAM",
-     "start_seconds": 2314.0,
-     "timestamp": "38:34",
-     "deep_link": "https://www.youtube.com/watch?v=QVuAQw_gG6A&t=2314s",
-     "kind": "analysis",
-     "note": "Speaker references the biggest exchange in the world being exploited, leading to sizing decisions; later mentions that users who lost money on Binance will be made whole with a 5.5 billion dollar compensation."
-    },
-    {
-     "episode_id": "QnCS6QQ-828",
-     "episode_title": "LIVE: The GoodAlexander Interview",
-     "start_seconds": 3630.0,
-     "timestamp": "1:00:30",
-     "deep_link": "https://www.youtube.com/watch?v=QnCS6QQ-828&t=3630s",
-     "kind": "analysis",
-     "note": "Mentioned alongside ETH and Hyperliquid; Binance does a lot of volume on on-chain stocks."
-    },
-    {
-     "episode_id": "QxxEyW06XRU",
-     "episode_title": "MARKET OPEN: The Meta PUMP CONTINUES, Zcash at $1,600, ALT SEASON is REAL, TIRED OF WINNING",
-     "start_seconds": 4564.0,
-     "timestamp": "1:16:04",
-     "deep_link": "https://www.youtube.com/watch?v=QxxEyW06XRU&t=4564s",
-     "kind": "analysis",
-     "note": "Speaker mentions 'Looking for a BNB long' and discusses rationale for the position."
-    },
-    {
-     "episode_id": "SPO1-Oj6sJk",
-     "episode_title": "MARKET OPEN: The LEOPOLD Aftermath. AI Stocks Are BACK... What Happens NEXT? LAST Stream for a WEEK",
-     "start_seconds": 4584.0,
-     "timestamp": "1:16:24",
-     "deep_link": "https://www.youtube.com/watch?v=SPO1-Oj6sJk&t=4584s",
-     "kind": "mention",
-     "note": "Speaker mentioned Binance Coins as a long position."
-    },
-    {
-     "episode_id": "Ua3fzBOuN-4",
-     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
-     "start_seconds": 2118.0,
-     "timestamp": "35:18",
-     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=2118s",
-     "kind": "mention",
-     "note": "Referenced in comparison where someone claims Hyperliquid is bigger than BNB."
-    },
-    {
-     "episode_id": "Ua3fzBOuN-4",
-     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
-     "start_seconds": 3724.0,
-     "timestamp": "1:02:04",
-     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=3724s",
-     "kind": "mention",
-     "note": "Speaker mentions BNB gigasending and calls it bullish."
-    },
-    {
-     "episode_id": "UxKnMBWB77E",
-     "episode_title": "LIVE: WW3 CONTINUES.. - Bitcoin is $75K!? - The AI Bubble is GROWING. - Market Updates & News",
-     "start_seconds": 3388.0,
-     "timestamp": "56:28",
-     "deep_link": "https://www.youtube.com/watch?v=UxKnMBWB77E&t=3388s",
-     "kind": "mention",
-     "note": "Mentioned as up 4% while altcoins are not rallying significantly."
-    },
-    {
-     "episode_id": "XLZO42nzxzI",
-     "episode_title": "Bitcoin is 63K!? Crypto is FINISHED? - Market Updates & News (LIVE)",
-     "start_seconds": 547.0,
-     "timestamp": "9:07",
-     "deep_link": "https://www.youtube.com/watch?v=XLZO42nzxzI&t=547s",
-     "kind": "mention",
-     "note": "BNB listed among altcoins down 10% or more."
-    },
-    {
-     "episode_id": "XnhxH4Y5dI8",
-     "episode_title": "LIVE: Stocks ATH!! Saylor SOLD Bitcoin..!? Anthropic IPO Is Here!!!! HYPE to $100!?",
-     "start_seconds": 2391.0,
-     "timestamp": "39:51",
-     "deep_link": "https://www.youtube.com/watch?v=XnhxH4Y5dI8&t=2391s",
-     "kind": "mention",
-     "note": "Mentioned as having pumped before Lite/Lighter pumped."
-    },
-    {
-     "episode_id": "YrJaNiPHEz0",
-     "episode_title": "MARKET OPEN: Elon Musk SAVED AMERICA, Crypto is BACK, Quantum is a SCAM, HAPPY FRIDAY",
-     "start_seconds": 4042.0,
-     "timestamp": "1:07:22",
-     "deep_link": "https://www.youtube.com/watch?v=YrJaNiPHEz0&t=4042s",
-     "kind": "analysis",
-     "note": "Short position with unspecified returns."
-    },
-    {
-     "episode_id": "Zc7gZiQkwNA",
-     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
-     "start_seconds": 6936.0,
-     "timestamp": "1:55:36",
-     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=6936s",
-     "kind": "mention",
-     "note": "Referenced as a comparison point for market cap targets (100B) for another coin."
-    },
-    {
-     "episode_id": "al1M7HzuL_k",
-     "episode_title": "MARKET OPEN: Crypto REFUSES to Die... The Memory Trade is Back. AI Took Over Runescape..!?",
-     "start_seconds": 4457.0,
-     "timestamp": "1:14:17",
-     "deep_link": "https://www.youtube.com/watch?v=al1M7HzuL_k&t=4457s",
-     "kind": "mention",
-     "note": "Speaker references '42 mil on BNB' and asks if Pancake Swap is pumping on this."
-    },
-    {
-     "episode_id": "bUE_wihxzi4",
-     "episode_title": "The OFFICIAL 2026 Crypto Predictions... ft. Polymarket & Delphi",
-     "start_seconds": 3361.0,
-     "timestamp": "56:01",
-     "deep_link": "https://www.youtube.com/watch?v=bUE_wihxzi4&t=3361s",
-     "kind": "mention",
-     "note": "Mentioned as a token described as 'way off' and having no chance to flip Ethereum."
-    },
-    {
-     "episode_id": "bUE_wihxzi4",
-     "episode_title": "The OFFICIAL 2026 Crypto Predictions... ft. Polymarket & Delphi",
-     "start_seconds": 4680.0,
-     "timestamp": "1:18:00",
-     "deep_link": "https://www.youtube.com/watch?v=bUE_wihxzi4&t=4680s",
-     "kind": "mention",
-     "note": "BNB was named as part of the top 10 crypto assets."
-    },
-    {
-     "episode_id": "cax_yGq6fss",
-     "episode_title": "STOCK MARKET OPEN: Jensen's AFFAIR Killed the Market, Crypto Should NEVER Be Cool, WHERE DO WE GO?",
-     "start_seconds": 4395.0,
-     "timestamp": "1:13:15",
-     "deep_link": "https://www.youtube.com/watch?v=cax_yGq6fss&t=4395s",
-     "kind": "analysis",
-     "note": "Mentioned as 'BNB short'; speaker notes it as 'a brave one' position."
-    },
-    {
-     "episode_id": "cfaX5Toj6NQ",
-     "episode_title": "Tulip King - Zcash to a Trillion, Onchain Options & AI-Secured Bitcoin",
-     "start_seconds": 912.0,
-     "timestamp": "15:12",
-     "deep_link": "https://www.youtube.com/watch?v=cfaX5Toj6NQ&t=912s",
-     "kind": "analysis",
-     "note": "Grouped as L1 coin with misallocated monetary premium; projected to decline to around 300-400 dollars."
-    },
-    {
-     "episode_id": "dwwYOsR7cJs",
-     "episode_title": "Heart: How To Win With Perps, BTC's Future, Vibecoding and More | TG Podcast",
-     "start_seconds": 48.0,
-     "timestamp": "0:48",
-     "deep_link": "https://www.youtube.com/watch?v=dwwYOsR7cJs&t=48s",
-     "kind": "mention",
-     "note": "Speaker mentioned Binance Coin as one of the main plays in 2021."
-    },
-    {
-     "episode_id": "eciXnEh0gMQ",
-     "episode_title": "GoodAlexander - Why Anthropic Isn\u2019t Worth $1.5 Trillion",
-     "start_seconds": 2266.0,
-     "timestamp": "37:46",
-     "deep_link": "https://www.youtube.com/watch?v=eciXnEh0gMQ&t=2266s",
-     "kind": "analysis",
-     "note": "Discussed as generating fees; speaker thinks it's still reasonable as a fee-generating asset."
-    },
-    {
-     "episode_id": "efq61vbmotM",
-     "episode_title": "Cupsey & Jack Duval on Memecoins, Crypto's Future, and More | TG Podcast",
-     "start_seconds": 2274.0,
-     "timestamp": "37:54",
-     "deep_link": "https://www.youtube.com/watch?v=efq61vbmotM&t=2274s",
-     "kind": "analysis",
-     "note": "Speaker extensively discussed the BNB season as an example of on-chain incentives and platform direction, noting high volume and CZ retweets as drivers, though the platform fumbled execution."
-    },
-    {
-     "episode_id": "f4muN17ShUk",
-     "episode_title": "How to ACTUALLY Trade Bitcoin in 2025 w/ CryptoKaleo",
-     "start_seconds": 922.0,
-     "timestamp": "15:22",
-     "deep_link": "https://www.youtube.com/watch?v=f4muN17ShUk&t=922s",
-     "kind": "analysis",
-     "note": "Speaker states BNB was the highest trade from a pure P&L perspective and was long 25,000 BNB at the peak, describing it as a massive position."
-    },
-    {
-     "episode_id": "fXqruddnXXE",
-     "episode_title": "How to Survive in the Post-AGI world... w/ Alex Good",
-     "start_seconds": 3936.0,
-     "timestamp": "1:05:36",
-     "deep_link": "https://www.youtube.com/watch?v=fXqruddnXXE&t=3936s",
-     "kind": "mention",
-     "note": "Referenced as an example of an umbrella asset/ecosystem comparable to Berkshire Hathaway."
-    },
-    {
-     "episode_id": "gRFE903_eGQ",
-     "episode_title": "LEOPOLD LIQUIDATED LIVE: Ken Griffin is The Grim Reaper, Uniswap V4 Hooks, and a Postmortem",
-     "start_seconds": 73.0,
-     "timestamp": "1:13",
-     "deep_link": "https://www.youtube.com/watch?v=gRFE903_eGQ&t=73s",
-     "kind": "mention",
-     "note": "BNB coin mentioned at 40 million holding."
-    },
-    {
-     "episode_id": "i1EN4GMnRz8",
-     "episode_title": "Gwart & Robert Chang: Trenching, BNB, Buybacks and More | TG Podcast",
-     "start_seconds": 785.0,
-     "timestamp": "13:05",
-     "deep_link": "https://www.youtube.com/watch?v=i1EN4GMnRz8&t=785s",
-     "kind": "analysis",
-     "note": "Discussed as having one of the best-looking charts in crypto; noted for being held widely and mentioned as having an exchange coin pump narrative; speakers discuss its buyback program and tokenomics as inspiration for Hyperliquid's design."
-    },
-    {
-     "episode_id": "i1EN4GMnRz8",
-     "episode_title": "Gwart & Robert Chang: Trenching, BNB, Buybacks and More | TG Podcast",
-     "start_seconds": 1081.0,
-     "timestamp": "18:01",
-     "deep_link": "https://www.youtube.com/watch?v=i1EN4GMnRz8&t=1081s",
-     "kind": "mention",
-     "note": "Referenced as liquidity may have been stolen from BNB to another asset."
-    },
-    {
-     "episode_id": "iSxUEEab1ig",
-     "episode_title": "Luke Belmar Reveals How To Get RICH With Memecoins in 2026",
-     "start_seconds": 1157.0,
-     "timestamp": "19:17",
-     "deep_link": "https://www.youtube.com/watch?v=iSxUEEab1ig&t=1157s",
-     "kind": "mention",
-     "note": "Speaker referenced DEXs built on BNB and Binance Smart Chain when researching alternatives after CZ's apparent intention to compete with Uniswap."
-    },
-    {
-     "episode_id": "j0epPxE3ry8",
-     "episode_title": "Orangie: Memecoins in 2025, Trading Advice, BEST Traders and More | TG Podcast",
-     "start_seconds": 572.0,
-     "timestamp": "9:32",
-     "deep_link": "https://www.youtube.com/watch?v=j0epPxE3ry8&t=572s",
-     "kind": "analysis",
-     "note": "Discussed as part of a meta where traders bridged tokens over with size; speaker noted breaking even on a 70k round trip after the week-long window closed."
-    },
-    {
-     "episode_id": "jqmaX9Aw5Qc",
-     "episode_title": "Haseeb: Crypto VCs, Prediction Markets, Crypto & AI and More | TG Podcast",
-     "start_seconds": 1235.0,
-     "timestamp": "20:35",
-     "deep_link": "https://www.youtube.com/watch?v=jqmaX9Aw5Qc&t=1235s",
-     "kind": "mention",
-     "note": "Speaker discusses BNB Chain as an example of a blockchain chain that is not perceived as credibly neutral, contrasting it with Base."
-    },
-    {
-     "episode_id": "mhlj7R97I8w",
-     "episode_title": "MARKET OPEN: AI BROKE THE INTERNET, Interviewing a Cybersecurity EXPERT, TAP IN",
-     "start_seconds": 3683.0,
-     "timestamp": "1:01:23",
-     "deep_link": "https://www.youtube.com/watch?v=mhlj7R97I8w&t=3683s",
-     "kind": "mention",
-     "note": "Crypto noted as green."
-    },
-    {
-     "episode_id": "njti7q3YhQU",
-     "episode_title": "rehashing the worst day in crypto history",
-     "start_seconds": 74.0,
-     "timestamp": "1:14",
-     "deep_link": "https://www.youtube.com/watch?v=njti7q3YhQU&t=74s",
-     "kind": "mention",
-     "note": "Speaker noted it was BNB season during the on-chain season."
-    },
-    {
-     "episode_id": "njti7q3YhQU",
-     "episode_title": "rehashing the worst day in crypto history",
-     "start_seconds": 860.0,
-     "timestamp": "14:20",
-     "deep_link": "https://www.youtube.com/watch?v=njti7q3YhQU&t=860s",
-     "kind": "analysis",
-     "note": "BNB was down 50% one year after October 10, 2021."
-    },
-    {
-     "episode_id": "pEPTBDpqPvk",
-     "episode_title": "Austin: Making Crypto Faster, DoubleZero Token, Solana Trading and More | TG Podcast",
-     "start_seconds": 863.0,
-     "timestamp": "14:23",
-     "deep_link": "https://www.youtube.com/watch?v=pEPTBDpqPvk&t=863s",
-     "kind": "mention",
-     "note": "Binance mentioned as a reference point for price movements and orderbook pricing that traders compare against when trading on Solana."
-    },
-    {
-     "episode_id": "q3qc-F6ZI8Q",
-     "episode_title": "Explaining Trump's $2B Quantum Portfolio... [Stream Recap]",
-     "start_seconds": 2770.0,
-     "timestamp": "46:10",
-     "deep_link": "https://www.youtube.com/watch?v=q3qc-F6ZI8Q&t=2770s",
-     "kind": "mention",
-     "note": "Named in passing as an example of speculation platforms that produced tremendous upside in past cycles."
-    },
-    {
-     "episode_id": "rPSJiD5jSvk",
-     "episode_title": "TraderMayne: Bitcoin Price Targets, BEST Trading Advice, Altseason and More | TG Podcast",
-     "start_seconds": 616.0,
-     "timestamp": "10:16",
-     "deep_link": "https://www.youtube.com/watch?v=rPSJiD5jSvk&t=616s",
-     "kind": "analysis",
-     "note": "Speaker mentioned having some BNB and stated they are willing to gamble on it, noting that the chart looks good and doesn't go down, with discussion of potential BNB season."
-    },
-    {
-     "episode_id": "rPSJiD5jSvk",
-     "episode_title": "TraderMayne: Bitcoin Price Targets, BEST Trading Advice, Altseason and More | TG Podcast",
-     "start_seconds": 1950.0,
-     "timestamp": "32:30",
-     "deep_link": "https://www.youtube.com/watch?v=rPSJiD5jSvk&t=1950s",
-     "kind": "mention",
-     "note": "Speaker uses BNB as a comparison point for understanding Hyperliquid as a token investment."
-    },
-    {
-     "episode_id": "rPSJiD5jSvk",
-     "episode_title": "TraderMayne: Bitcoin Price Targets, BEST Trading Advice, Altseason and More | TG Podcast",
-     "start_seconds": 2266.0,
-     "timestamp": "37:46",
-     "deep_link": "https://www.youtube.com/watch?v=rPSJiD5jSvk&t=2266s",
-     "kind": "analysis",
-     "note": "Discussed in context of BNB Chain tokens during 2020-2021; associated with numerous token launches, scams, and rugs including SafeMoon."
-    },
-    {
-     "episode_id": "rPSJiD5jSvk",
-     "episode_title": "TraderMayne: Bitcoin Price Targets, BEST Trading Advice, Altseason and More | TG Podcast",
-     "start_seconds": 2618.0,
-     "timestamp": "43:38",
-     "deep_link": "https://www.youtube.com/watch?v=rPSJiD5jSvk&t=2618s",
-     "kind": "mention",
-     "note": "CZ was giving out free BNB to people that signed up when Binance launched."
-    },
-    {
-     "episode_id": "rPSJiD5jSvk",
-     "episode_title": "TraderMayne: Bitcoin Price Targets, BEST Trading Advice, Altseason and More | TG Podcast",
-     "start_seconds": 3570.0,
-     "timestamp": "59:30",
-     "deep_link": "https://www.youtube.com/watch?v=rPSJiD5jSvk&t=3570s",
-     "kind": "analysis",
-     "note": "Speaker analyzes BNB price action using Fibonacci levels from old bull run, identifies resistance areas around $1,800, and discusses using higher lows as invalidation points on the four-hour chart."
-    },
-    {
-     "episode_id": "rPSJiD5jSvk",
-     "episode_title": "TraderMayne: Bitcoin Price Targets, BEST Trading Advice, Altseason and More | TG Podcast",
-     "start_seconds": 3785.0,
-     "timestamp": "1:03:05",
-     "deep_link": "https://www.youtube.com/watch?v=rPSJiD5jSvk&t=3785s",
-     "kind": "mention",
-     "note": "Named in passing as an example of assets that pump when Bitcoin pumps."
-    },
-    {
-     "episode_id": "sTWZI8u9f2s",
-     "episode_title": "Binance Founder CZ on Memecoins, Aster, BNB vs SOL and More | TG Podcast",
-     "start_seconds": 385.0,
-     "timestamp": "6:25",
-     "deep_link": "https://www.youtube.com/watch?v=sTWZI8u9f2s&t=385s",
-     "kind": "mention",
-     "note": "Speaker mentions protecting BNB investors as shareholders."
-    },
-    {
-     "episode_id": "sTWZI8u9f2s",
-     "episode_title": "Binance Founder CZ on Memecoins, Aster, BNB vs SOL and More | TG Podcast",
-     "start_seconds": 593.0,
-     "timestamp": "9:53",
-     "deep_link": "https://www.youtube.com/watch?v=sTWZI8u9f2s&t=593s",
-     "kind": "mention",
-     "note": "Speaker states commitment to the BNB chain ecosystem through investment activities."
-    },
-    {
-     "episode_id": "sTWZI8u9f2s",
-     "episode_title": "Binance Founder CZ on Memecoins, Aster, BNB vs SOL and More | TG Podcast",
-     "start_seconds": 1033.0,
-     "timestamp": "17:13",
-     "deep_link": "https://www.youtube.com/watch?v=sTWZI8u9f2s&t=1033s",
-     "kind": "analysis",
-     "note": "Speaker discusses BNB chain as a utility and trading liquidity-centric blockchain comprising multiple technical blockchains including Greenfield, BNB Smart Chain, and opBNB, and compares its meme coin activity to Solana's."
-    },
-    {
-     "episode_id": "sTWZI8u9f2s",
-     "episode_title": "Binance Founder CZ on Memecoins, Aster, BNB vs SOL and More | TG Podcast",
-     "start_seconds": 1373.0,
-     "timestamp": "22:53",
-     "deep_link": "https://www.youtube.com/watch?v=sTWZI8u9f2s&t=1373s",
-     "kind": "analysis",
-     "note": "Speaker states they spend more time in the BNB chain ecosystem, notes it is very lively with active development, and discusses infrastructure improvements for meme coin activity on BNB."
-    },
-    {
-     "episode_id": "sTWZI8u9f2s",
-     "episode_title": "Binance Founder CZ on Memecoins, Aster, BNB vs SOL and More | TG Podcast",
-     "start_seconds": 1730.0,
-     "timestamp": "28:50",
-     "deep_link": "https://www.youtube.com/watch?v=sTWZI8u9f2s&t=1730s",
-     "kind": "analysis",
-     "note": "Speaker discusses a rise of Chinese tickers on the BNB chain and describes the meme coin culture that emerged on the BNB chain."
-    },
-    {
-     "episode_id": "sTWZI8u9f2s",
-     "episode_title": "Binance Founder CZ on Memecoins, Aster, BNB vs SOL and More | TG Podcast",
-     "start_seconds": 2118.0,
-     "timestamp": "35:18",
-     "deep_link": "https://www.youtube.com/watch?v=sTWZI8u9f2s&t=2118s",
-     "kind": "analysis",
-     "note": "Discussion of BNB chain's unique vertical integration with Binance exchange, where projects can launch on-chain, get listed on Aster, then Binance Alpha, then Binance spot\u2014framed as a potential competitive edge over Solana."
-    },
-    {
-     "episode_id": "sTWZI8u9f2s",
-     "episode_title": "Binance Founder CZ on Memecoins, Aster, BNB vs SOL and More | TG Podcast",
-     "start_seconds": 3328.0,
-     "timestamp": "55:28",
-     "deep_link": "https://www.youtube.com/watch?v=sTWZI8u9f2s&t=3328s",
-     "kind": "mention",
-     "note": "BNB mentioned in passing when discussing meme coins on BNB and Solana."
-    },
-    {
-     "episode_id": "sTWZI8u9f2s",
-     "episode_title": "Binance Founder CZ on Memecoins, Aster, BNB vs SOL and More | TG Podcast",
-     "start_seconds": 3731.0,
-     "timestamp": "1:02:11",
-     "deep_link": "https://www.youtube.com/watch?v=sTWZI8u9f2s&t=3731s",
-     "kind": "mention",
-     "note": "CZ's success at BNB and everything built on top of it was mentioned as something the speaker is rooting for."
-    },
-    {
-     "episode_id": "u5R6fuW-fXs",
-     "episode_title": "How AI Agents will Automate Your Life... (Parallel & AIWayfinder)",
-     "start_seconds": 754.0,
-     "timestamp": "12:34",
-     "deep_link": "https://www.youtube.com/watch?v=u5R6fuW-fXs&t=754s",
-     "kind": "mention",
-     "note": "Binance Smart Chain listed as one of eight networks supported by Wayfinder."
-    },
-    {
-     "episode_id": "unYLBBrs0YM",
-     "episode_title": "The Greatest Crypto Debate You NEED To Watch... (Haseeb vs Santiago)",
-     "start_seconds": 1094.0,
-     "timestamp": "18:14",
-     "deep_link": "https://www.youtube.com/watch?v=unYLBBrs0YM&t=1094s",
-     "kind": "analysis",
-     "note": "Identified as one of the top chains with enormous stability and capture; characterized as a titan of the industry with very strong moats."
-    },
-    {
-     "episode_id": "unYLBBrs0YM",
-     "episode_title": "The Greatest Crypto Debate You NEED To Watch... (Haseeb vs Santiago)",
-     "start_seconds": 2603.0,
-     "timestamp": "43:23",
-     "deep_link": "https://www.youtube.com/watch?v=unYLBBrs0YM&t=2603s",
-     "kind": "mention",
-     "note": "Mentioned as trading at 400 times price to sales in valuation comparison."
-    },
-    {
-     "episode_id": "v_2b7mZbDKs",
-     "episode_title": "TraderMayne - What It Was Like Trading Crypto In 2013",
-     "start_seconds": 4009.0,
-     "timestamp": "1:06:49",
-     "deep_link": "https://www.youtube.com/watch?v=v_2b7mZbDKs&t=4009s",
-     "kind": "mention",
-     "note": "Hyperliquid is compared to BNB in terms of trading characteristics."
-    },
-    {
-     "episode_id": "vy4v4DlVKvc",
-     "episode_title": "LIVE: War is OVER! Hyperliquid ALL TIME HIGHS... STOCKS ARE RIPPING! I LOVE MY LIFE!!!!!",
-     "start_seconds": 9693.0,
-     "timestamp": "2:41:33",
-     "deep_link": "https://www.youtube.com/watch?v=vy4v4DlVKvc&t=9693s",
-     "kind": "analysis",
-     "note": "Speaker mentions Binance Coin as an example of past platforms that enabled novel speculation and produced tremendous upside during cycles."
-    },
-    {
-     "episode_id": "xFNpcQjcuVE",
-     "episode_title": "LIVE: Hyperliquid Is LEGAL!!! SAAS is BACK... Stocks Are RIPPINGGGG!!!!!!! Trump RUGGED War..!?",
-     "start_seconds": 2718.0,
-     "timestamp": "45:18",
-     "deep_link": "https://www.youtube.com/watch?v=xFNpcQjcuVE&t=2718s",
-     "kind": "analysis",
-     "note": "Speakers suggest shorting BNB and ETH as a basket strategy; one notes BNB looks 'pretty horrid' from a chart perspective."
-    },
-    {
-     "episode_id": "xNn_oX8zRJU",
-     "episode_title": "The Insider Kid Who Stole $40,000,000 of Crypto (LIVE)",
-     "start_seconds": 2457.0,
-     "timestamp": "40:57",
-     "deep_link": "https://www.youtube.com/watch?v=xNn_oX8zRJU&t=2457s",
-     "kind": "analysis",
-     "note": "BNB season was really hot in October, with Binance life and related tokens ripping to hundreds of millions of dollars over two weeks."
-    },
-    {
-     "episode_id": "xkYHBboXqd8",
-     "episode_title": "MARKET OPEN: I SOLD ZCASH, The GUARANTEED 4-Year Cycle Bottom is in TWO DAYS, The Pope vs Anthropic",
-     "start_seconds": 4568.0,
-     "timestamp": "1:16:08",
-     "deep_link": "https://www.youtube.com/watch?v=xkYHBboXqd8&t=4568s",
-     "kind": "analysis",
-     "note": "Down 100 on BNB."
-    },
-    {
-     "episode_id": "xl5iN1U2yN4",
-     "episode_title": "MARKET OPEN: onchain is HOT, Korean Stocks CRASHING Still, Kevin Warsh was a Mistake...",
-     "start_seconds": 608.0,
-     "timestamp": "10:08",
-     "deep_link": "https://www.youtube.com/watch?v=xl5iN1U2yN4&t=608s",
-     "kind": "mention",
-     "note": "Mentioned as being at 40 million and holding."
-    },
-    {
-     "episode_id": "xyvr_WlgnSw",
-     "episode_title": "Crypto is BOTTOMED. Is the Bear Market OVER? - Market Updates & News (LIVE)",
-     "start_seconds": 3728.0,
-     "timestamp": "1:02:08",
-     "deep_link": "https://www.youtube.com/watch?v=xyvr_WlgnSw&t=3728s",
-     "kind": "mention",
-     "note": "Speaker references trading on Binance Smart Chain as one of the different blockchain areas they engaged with."
-    },
-    {
-     "episode_id": "zJALUEwRrWo",
-     "episode_title": "MARKET OPEN: PumpFun Revenue is SURGING, NBIS CRUSHES Earnings, CPI TODAY",
-     "start_seconds": 10974.0,
-     "timestamp": "3:02:54",
-     "deep_link": "https://www.youtube.com/watch?v=zJALUEwRrWo&t=10974s",
-     "kind": "mention",
-     "note": "Mentioned as a comparison for the trade structure of Hyperliquid."
-    }
-   ],
-   "episode_count": 68,
+   "episode_count": 117,
    "single_reference": false
   },
   {
@@ -156774,7 +156891,7 @@
    "symbol": "EBAY",
    "name": "eBay",
    "asset_class": "stock",
-   "mentions": 46,
+   "mentions": 47,
    "analysis": 24,
    "moments": [
     {
@@ -156965,6 +157082,15 @@
      "deep_link": "https://www.youtube.com/watch?v=T8OaFXXQzu4&t=4167s",
      "kind": "analysis",
      "note": "eBay down four percent; Ryan Cohen considering partnership or joint venture with GameStop to leverage retail locations."
+    },
+    {
+     "episode_id": "Vf8ssj3So48",
+     "episode_title": "AI is Destroying Crypto, GCR Calls the Bottom, and The Jensen Huang Hearing [Stream Recap]",
+     "start_seconds": 2831.0,
+     "timestamp": "47:11",
+     "deep_link": "https://www.youtube.com/watch?v=Vf8ssj3So48&t=2831s",
+     "kind": "mention",
+     "note": "eBay is down 3 percent."
     },
     {
      "episode_id": "VwzVPobrVdQ",
@@ -157192,7 +157318,7 @@
      "note": "Up 1% in the market overview."
     }
    ],
-   "episode_count": 33,
+   "episode_count": 34,
    "single_reference": false
   },
   {
@@ -160498,7 +160624,7 @@
    "symbol": "NKE",
    "name": "Nike",
    "asset_class": "stock",
-   "mentions": 58,
+   "mentions": 59,
    "analysis": 20,
    "moments": [
     {
@@ -160743,6 +160869,15 @@
      "deep_link": "https://www.youtube.com/watch?v=T8OaFXXQzu4&t=4109s",
      "kind": "mention",
      "note": "Nike noted as red at market open."
+    },
+    {
+     "episode_id": "Vf8ssj3So48",
+     "episode_title": "AI is Destroying Crypto, GCR Calls the Bottom, and The Jensen Huang Hearing [Stream Recap]",
+     "start_seconds": 2839.0,
+     "timestamp": "47:19",
+     "deep_link": "https://www.youtube.com/watch?v=Vf8ssj3So48&t=2839s",
+     "kind": "mention",
+     "note": "Nike is down 2 percent."
     },
     {
      "episode_id": "VwzVPobrVdQ",
@@ -161024,7 +161159,7 @@
      "note": "Down 2.5% after a double beat (earnings beat), described negatively as unable to catch a break."
     }
    ],
-   "episode_count": 49,
+   "episode_count": 50,
    "single_reference": false
   },
   {
@@ -176255,7 +176390,7 @@
    "symbol": "SHOP",
    "name": "Shopify",
    "asset_class": "stock",
-   "mentions": 32,
+   "mentions": 33,
    "analysis": 10,
    "moments": [
     {
@@ -176392,6 +176527,15 @@
      "deep_link": "https://www.youtube.com/watch?v=Tqm4tpdVfj0&t=7200s",
      "kind": "analysis",
      "note": "Discussion of quarterly growth at 3.17 billion YoY, GMV crossing $100 billion in single quarter growing 35% YoY, operating income doubling to 382 million, 500 million free cash flow generation, and assessment of long-term commerce platform quality despite stock volatility from $150 to $95."
+    },
+    {
+     "episode_id": "Vf8ssj3So48",
+     "episode_title": "AI is Destroying Crypto, GCR Calls the Bottom, and The Jensen Huang Hearing [Stream Recap]",
+     "start_seconds": 2831.0,
+     "timestamp": "47:11",
+     "deep_link": "https://www.youtube.com/watch?v=Vf8ssj3So48&t=2831s",
+     "kind": "mention",
+     "note": "Shopify is down 3 percent."
     },
     {
      "episode_id": "XnhxH4Y5dI8",
@@ -176547,7 +176691,7 @@
      "note": "Down 1.5 points in market movement discussion."
     }
    ],
-   "episode_count": 30,
+   "episode_count": 31,
    "single_reference": false
   },
   {
@@ -180001,7 +180145,7 @@
    "symbol": "STUB",
    "name": "StubHub",
    "asset_class": "stock",
-   "mentions": 15,
+   "mentions": 16,
    "analysis": 9,
    "moments": [
     {
@@ -180048,6 +180192,15 @@
      "deep_link": "https://www.youtube.com/watch?v=PwRgJoth_g8&t=482s",
      "kind": "analysis",
      "note": "StubHub was bought by eBay for $300 million in 2007, Eric Baker bought it back from eBay for $4 billion in 2020, IPO'd at $8.6 billion, stock down 50% since IPO, then dropped 21% following announcement of CEO's hedge fund relationship; speaker sold their position."
+    },
+    {
+     "episode_id": "Vf8ssj3So48",
+     "episode_title": "AI is Destroying Crypto, GCR Calls the Bottom, and The Jensen Huang Hearing [Stream Recap]",
+     "start_seconds": 2831.0,
+     "timestamp": "47:11",
+     "deep_link": "https://www.youtube.com/watch?v=Vf8ssj3So48&t=2831s",
+     "kind": "mention",
+     "note": "StubHub mentioned as down; speaker criticizes it."
     },
     {
      "episode_id": "Y1f-62h_wk8",
@@ -180140,7 +180293,7 @@
      "note": "Discussed as trading very well; speakers analyzed it as having potential catalyst from World Cup tickets and considered it a long position due to fees and pricing."
     }
    ],
-   "episode_count": 13,
+   "episode_count": 14,
    "single_reference": false
   },
   {
@@ -182393,7 +182546,7 @@
    "symbol": "RDDT",
    "name": "Reddit",
    "asset_class": "stock",
-   "mentions": 38,
+   "mentions": 39,
    "analysis": 7,
    "moments": [
     {
@@ -182503,6 +182656,15 @@
      "deep_link": "https://www.youtube.com/watch?v=Tqm4tpdVfj0&t=7749s",
      "kind": "mention",
      "note": "Mentioned in context of DCF models and free cash flow discussion."
+    },
+    {
+     "episode_id": "Vf8ssj3So48",
+     "episode_title": "AI is Destroying Crypto, GCR Calls the Bottom, and The Jensen Huang Hearing [Stream Recap]",
+     "start_seconds": 2839.0,
+     "timestamp": "47:19",
+     "deep_link": "https://www.youtube.com/watch?v=Vf8ssj3So48&t=2839s",
+     "kind": "mention",
+     "note": "Reddit is down 2 percent."
     },
     {
      "episode_id": "XqrvDvpo-e4",
@@ -182739,7 +182901,7 @@
      "note": "Mentioned as a buy, described as not a bad buy."
     }
    ],
-   "episode_count": 34,
+   "episode_count": 35,
    "single_reference": false
   },
   {
@@ -187144,6 +187306,170 @@
    "single_reference": false
   },
   {
+   "symbol": "CIRCLE",
+   "name": "Circle",
+   "asset_class": "crypto",
+   "mentions": 17,
+   "analysis": 6,
+   "moments": [
+    {
+     "episode_id": "0oUG-qkv_K4",
+     "episode_title": "River: Best Traders of All Time, $PUMP's Future, and More | TG Podcast",
+     "start_seconds": 960.0,
+     "timestamp": "16:00",
+     "deep_link": "https://www.youtube.com/watch?v=0oUG-qkv_K4&t=960s",
+     "kind": "analysis",
+     "note": "Speaker discussed buying Circle and Circle IPO, mentioning they printed hard on it and tried to buy as much as possible."
+    },
+    {
+     "episode_id": "5e9dedNGgVY",
+     "episode_title": "MARKET OPEN: Robinhood BULL MARKET, I\u2019m BORED of AI Stocks, What Will WARSH DO?",
+     "start_seconds": 4102.0,
+     "timestamp": "1:08:22",
+     "deep_link": "https://www.youtube.com/watch?v=5e9dedNGgVY&t=4102s",
+     "kind": "analysis",
+     "note": "Speakers noted Circle is 'ripping' and credited Zach Jack for calling the move cleanly."
+    },
+    {
+     "episode_id": "5th9NXKEnW0",
+     "episode_title": "MARKET OPEN: GTA Trailer is MID, JACKSON HOLE TODAY, Crypto & Stocks in a BULL MARKET",
+     "start_seconds": 3515.0,
+     "timestamp": "58:35",
+     "deep_link": "https://www.youtube.com/watch?v=5th9NXKEnW0&t=3515s",
+     "kind": "mention",
+     "note": "Circle down 2 percent."
+    },
+    {
+     "episode_id": "84G-QwMas-g",
+     "episode_title": "LIVE: WW3 HAS BEGUN! - Bitcoin is RIPPING - Hyperliquid is BACK!? - Market Updates & News",
+     "start_seconds": 9640.0,
+     "timestamp": "2:40:40",
+     "deep_link": "https://www.youtube.com/watch?v=84G-QwMas-g&t=9640s",
+     "kind": "mention",
+     "note": "Mentioned as a top gainer alongside Hyperliquid Bitcoin."
+    },
+    {
+     "episode_id": "BXXsxZdJQvY",
+     "episode_title": "Ethena: Stablecoins, Building Ethena, DATs and More | TG Podcast",
+     "start_seconds": 1160.0,
+     "timestamp": "19:20",
+     "deep_link": "https://www.youtube.com/watch?v=BXXsxZdJQvY&t=1160s",
+     "kind": "mention",
+     "note": "Circle is getting bid to ridiculous valuations."
+    },
+    {
+     "episode_id": "DRR5T1bSAOU",
+     "episode_title": "Why The End Of Memecoins Is Near w/ KookCapitalLLC",
+     "start_seconds": 0.0,
+     "timestamp": "0:00",
+     "deep_link": "https://www.youtube.com/watch?v=DRR5T1bSAOU&t=0s",
+     "kind": "mention",
+     "note": "Mentioned as free money in passing."
+    },
+    {
+     "episode_id": "DRR5T1bSAOU",
+     "episode_title": "Why The End Of Memecoins Is Near w/ KookCapitalLLC",
+     "start_seconds": 651.0,
+     "timestamp": "10:51",
+     "deep_link": "https://www.youtube.com/watch?v=DRR5T1bSAOU&t=651s",
+     "kind": "analysis",
+     "note": "Speaker says you can hold Circle long term and notes that applied volatility is currently very high on it, making it a good trade for selling options."
+    },
+    {
+     "episode_id": "NdEtY83dC7k",
+     "episode_title": "Learning About Onchain Stocks, Hunter Biden's Coin, and AI",
+     "start_seconds": 1241.0,
+     "timestamp": "20:41",
+     "deep_link": "https://www.youtube.com/watch?v=NdEtY83dC7k&t=1241s",
+     "kind": "mention",
+     "note": "Circle down 3 percent."
+    },
+    {
+     "episode_id": "SPO1-Oj6sJk",
+     "episode_title": "MARKET OPEN: The LEOPOLD Aftermath. AI Stocks Are BACK... What Happens NEXT? LAST Stream for a WEEK",
+     "start_seconds": 4184.0,
+     "timestamp": "1:09:44",
+     "deep_link": "https://www.youtube.com/watch?v=SPO1-Oj6sJk&t=4184s",
+     "kind": "mention",
+     "note": "Down 5 mentioned in market update."
+    },
+    {
+     "episode_id": "Vf8ssj3So48",
+     "episode_title": "AI is Destroying Crypto, GCR Calls the Bottom, and The Jensen Huang Hearing [Stream Recap]",
+     "start_seconds": 2823.0,
+     "timestamp": "47:03",
+     "deep_link": "https://www.youtube.com/watch?v=Vf8ssj3So48&t=2823s",
+     "kind": "mention",
+     "note": "Circle is down 8 percent."
+    },
+    {
+     "episode_id": "WtN45Of-cnw",
+     "episode_title": "0xLaw: Turning $5k to $10M, Best Hustles, Trading Secrets and More | TG Podcast",
+     "start_seconds": 2207.0,
+     "timestamp": "36:47",
+     "deep_link": "https://www.youtube.com/watch?v=WtN45Of-cnw&t=2207s",
+     "kind": "analysis",
+     "note": "Speaker bought pre-IPO Circle roughly one month before IPO at approximately $5.5 billion valuation, expecting a 2 to 3x return based on T-bill earning rights, and sourced deal flow for fund clients who made 15-20 million collectively on the trade."
+    },
+    {
+     "episode_id": "al1M7HzuL_k",
+     "episode_title": "MARKET OPEN: Crypto REFUSES to Die... The Memory Trade is Back. AI Took Over Runescape..!?",
+     "start_seconds": 9050.0,
+     "timestamp": "2:30:50",
+     "deep_link": "https://www.youtube.com/watch?v=al1M7HzuL_k&t=9050s",
+     "kind": "mention",
+     "note": "Speaker asked 'What's Circle doing?' and noted it is up 4%, discussing volume and price targets around 65."
+    },
+    {
+     "episode_id": "bX6sTpFxkJs",
+     "episode_title": "MARKET OPEN: Robinhood Summit DESTROYS Onchain, SF Real Estate is MOONING, Is America an AI LAB?",
+     "start_seconds": 3424.0,
+     "timestamp": "57:04",
+     "deep_link": "https://www.youtube.com/watch?v=bX6sTpFxkJs&t=3424s",
+     "kind": "mention",
+     "note": "Circle down 0.3% during the trading session."
+    },
+    {
+     "episode_id": "cax_yGq6fss",
+     "episode_title": "STOCK MARKET OPEN: Jensen's AFFAIR Killed the Market, Crypto Should NEVER Be Cool, WHERE DO WE GO?",
+     "start_seconds": 4389.0,
+     "timestamp": "1:13:09",
+     "deep_link": "https://www.youtube.com/watch?v=cax_yGq6fss&t=4389s",
+     "kind": "analysis",
+     "note": "Discussed as a long position from 74 that is down 80%; speaker characterizes it as a 'Trump coin'."
+    },
+    {
+     "episode_id": "pYrJuX-yOwc",
+     "episode_title": "LIVE: Bitcoin is BACK! - America is in TROUBLE.. - US x IRAN war is NOT stopping.",
+     "start_seconds": 10034.0,
+     "timestamp": "2:47:14",
+     "deep_link": "https://www.youtube.com/watch?v=pYrJuX-yOwc&t=10034s",
+     "kind": "mention",
+     "note": "Named as one of the companies in the stablecoin trade ecosystem alongside Coinbase, Visa, and MasterCard."
+    },
+    {
+     "episode_id": "rXJ2IfbP4y4",
+     "episode_title": "The Economy is COOKED.. [Stream Recap]",
+     "start_seconds": 974.0,
+     "timestamp": "16:14",
+     "deep_link": "https://www.youtube.com/watch?v=rXJ2IfbP4y4&t=974s",
+     "kind": "analysis",
+     "note": "Circle up 12 percent on news about clarity legislation expected to pass soon; speaker describes the asset as untradable and states the market is over trading it despite escalation news."
+    },
+    {
+     "episode_id": "seP-cbLnSvU",
+     "episode_title": "MARKET OPEN: The AI Trade is FINISHED, PRIVACY is the ONLY WAY OUT, MIDTERMS UPDATE",
+     "start_seconds": 3610.0,
+     "timestamp": "1:00:10",
+     "deep_link": "https://www.youtube.com/watch?v=seP-cbLnSvU&t=3610s",
+     "kind": "mention",
+     "note": "Circle down 7%."
+    }
+   ],
+   "episode_count": 16,
+   "single_reference": false
+  },
+  {
    "symbol": "TRUTH",
    "name": "Truth Terminal",
    "asset_class": "crypto",
@@ -187469,161 +187795,6 @@
     }
    ],
    "episode_count": 12,
-   "single_reference": false
-  },
-  {
-   "symbol": "CIRCLE",
-   "name": "Circle",
-   "asset_class": "crypto",
-   "mentions": 16,
-   "analysis": 6,
-   "moments": [
-    {
-     "episode_id": "0oUG-qkv_K4",
-     "episode_title": "River: Best Traders of All Time, $PUMP's Future, and More | TG Podcast",
-     "start_seconds": 960.0,
-     "timestamp": "16:00",
-     "deep_link": "https://www.youtube.com/watch?v=0oUG-qkv_K4&t=960s",
-     "kind": "analysis",
-     "note": "Speaker discussed buying Circle and Circle IPO, mentioning they printed hard on it and tried to buy as much as possible."
-    },
-    {
-     "episode_id": "5e9dedNGgVY",
-     "episode_title": "MARKET OPEN: Robinhood BULL MARKET, I\u2019m BORED of AI Stocks, What Will WARSH DO?",
-     "start_seconds": 4102.0,
-     "timestamp": "1:08:22",
-     "deep_link": "https://www.youtube.com/watch?v=5e9dedNGgVY&t=4102s",
-     "kind": "analysis",
-     "note": "Speakers noted Circle is 'ripping' and credited Zach Jack for calling the move cleanly."
-    },
-    {
-     "episode_id": "5th9NXKEnW0",
-     "episode_title": "MARKET OPEN: GTA Trailer is MID, JACKSON HOLE TODAY, Crypto & Stocks in a BULL MARKET",
-     "start_seconds": 3515.0,
-     "timestamp": "58:35",
-     "deep_link": "https://www.youtube.com/watch?v=5th9NXKEnW0&t=3515s",
-     "kind": "mention",
-     "note": "Circle down 2 percent."
-    },
-    {
-     "episode_id": "84G-QwMas-g",
-     "episode_title": "LIVE: WW3 HAS BEGUN! - Bitcoin is RIPPING - Hyperliquid is BACK!? - Market Updates & News",
-     "start_seconds": 9640.0,
-     "timestamp": "2:40:40",
-     "deep_link": "https://www.youtube.com/watch?v=84G-QwMas-g&t=9640s",
-     "kind": "mention",
-     "note": "Mentioned as a top gainer alongside Hyperliquid Bitcoin."
-    },
-    {
-     "episode_id": "BXXsxZdJQvY",
-     "episode_title": "Ethena: Stablecoins, Building Ethena, DATs and More | TG Podcast",
-     "start_seconds": 1160.0,
-     "timestamp": "19:20",
-     "deep_link": "https://www.youtube.com/watch?v=BXXsxZdJQvY&t=1160s",
-     "kind": "mention",
-     "note": "Circle is getting bid to ridiculous valuations."
-    },
-    {
-     "episode_id": "DRR5T1bSAOU",
-     "episode_title": "Why The End Of Memecoins Is Near w/ KookCapitalLLC",
-     "start_seconds": 0.0,
-     "timestamp": "0:00",
-     "deep_link": "https://www.youtube.com/watch?v=DRR5T1bSAOU&t=0s",
-     "kind": "mention",
-     "note": "Mentioned as free money in passing."
-    },
-    {
-     "episode_id": "DRR5T1bSAOU",
-     "episode_title": "Why The End Of Memecoins Is Near w/ KookCapitalLLC",
-     "start_seconds": 651.0,
-     "timestamp": "10:51",
-     "deep_link": "https://www.youtube.com/watch?v=DRR5T1bSAOU&t=651s",
-     "kind": "analysis",
-     "note": "Speaker says you can hold Circle long term and notes that applied volatility is currently very high on it, making it a good trade for selling options."
-    },
-    {
-     "episode_id": "NdEtY83dC7k",
-     "episode_title": "Learning About Onchain Stocks, Hunter Biden's Coin, and AI",
-     "start_seconds": 1241.0,
-     "timestamp": "20:41",
-     "deep_link": "https://www.youtube.com/watch?v=NdEtY83dC7k&t=1241s",
-     "kind": "mention",
-     "note": "Circle down 3 percent."
-    },
-    {
-     "episode_id": "SPO1-Oj6sJk",
-     "episode_title": "MARKET OPEN: The LEOPOLD Aftermath. AI Stocks Are BACK... What Happens NEXT? LAST Stream for a WEEK",
-     "start_seconds": 4184.0,
-     "timestamp": "1:09:44",
-     "deep_link": "https://www.youtube.com/watch?v=SPO1-Oj6sJk&t=4184s",
-     "kind": "mention",
-     "note": "Down 5 mentioned in market update."
-    },
-    {
-     "episode_id": "WtN45Of-cnw",
-     "episode_title": "0xLaw: Turning $5k to $10M, Best Hustles, Trading Secrets and More | TG Podcast",
-     "start_seconds": 2207.0,
-     "timestamp": "36:47",
-     "deep_link": "https://www.youtube.com/watch?v=WtN45Of-cnw&t=2207s",
-     "kind": "analysis",
-     "note": "Speaker bought pre-IPO Circle roughly one month before IPO at approximately $5.5 billion valuation, expecting a 2 to 3x return based on T-bill earning rights, and sourced deal flow for fund clients who made 15-20 million collectively on the trade."
-    },
-    {
-     "episode_id": "al1M7HzuL_k",
-     "episode_title": "MARKET OPEN: Crypto REFUSES to Die... The Memory Trade is Back. AI Took Over Runescape..!?",
-     "start_seconds": 9050.0,
-     "timestamp": "2:30:50",
-     "deep_link": "https://www.youtube.com/watch?v=al1M7HzuL_k&t=9050s",
-     "kind": "mention",
-     "note": "Speaker asked 'What's Circle doing?' and noted it is up 4%, discussing volume and price targets around 65."
-    },
-    {
-     "episode_id": "bX6sTpFxkJs",
-     "episode_title": "MARKET OPEN: Robinhood Summit DESTROYS Onchain, SF Real Estate is MOONING, Is America an AI LAB?",
-     "start_seconds": 3424.0,
-     "timestamp": "57:04",
-     "deep_link": "https://www.youtube.com/watch?v=bX6sTpFxkJs&t=3424s",
-     "kind": "mention",
-     "note": "Circle down 0.3% during the trading session."
-    },
-    {
-     "episode_id": "cax_yGq6fss",
-     "episode_title": "STOCK MARKET OPEN: Jensen's AFFAIR Killed the Market, Crypto Should NEVER Be Cool, WHERE DO WE GO?",
-     "start_seconds": 4389.0,
-     "timestamp": "1:13:09",
-     "deep_link": "https://www.youtube.com/watch?v=cax_yGq6fss&t=4389s",
-     "kind": "analysis",
-     "note": "Discussed as a long position from 74 that is down 80%; speaker characterizes it as a 'Trump coin'."
-    },
-    {
-     "episode_id": "pYrJuX-yOwc",
-     "episode_title": "LIVE: Bitcoin is BACK! - America is in TROUBLE.. - US x IRAN war is NOT stopping.",
-     "start_seconds": 10034.0,
-     "timestamp": "2:47:14",
-     "deep_link": "https://www.youtube.com/watch?v=pYrJuX-yOwc&t=10034s",
-     "kind": "mention",
-     "note": "Named as one of the companies in the stablecoin trade ecosystem alongside Coinbase, Visa, and MasterCard."
-    },
-    {
-     "episode_id": "rXJ2IfbP4y4",
-     "episode_title": "The Economy is COOKED.. [Stream Recap]",
-     "start_seconds": 974.0,
-     "timestamp": "16:14",
-     "deep_link": "https://www.youtube.com/watch?v=rXJ2IfbP4y4&t=974s",
-     "kind": "analysis",
-     "note": "Circle up 12 percent on news about clarity legislation expected to pass soon; speaker describes the asset as untradable and states the market is over trading it despite escalation news."
-    },
-    {
-     "episode_id": "seP-cbLnSvU",
-     "episode_title": "MARKET OPEN: The AI Trade is FINISHED, PRIVACY is the ONLY WAY OUT, MIDTERMS UPDATE",
-     "start_seconds": 3610.0,
-     "timestamp": "1:00:10",
-     "deep_link": "https://www.youtube.com/watch?v=seP-cbLnSvU&t=3610s",
-     "kind": "mention",
-     "note": "Circle down 7%."
-    }
-   ],
-   "episode_count": 15,
    "single_reference": false
   },
   {
@@ -190700,7 +190871,7 @@
    "symbol": "FIGMA",
    "name": "Figma",
    "asset_class": "stock",
-   "mentions": 18,
+   "mentions": 19,
    "analysis": 5,
    "moments": [
     {
@@ -190756,6 +190927,15 @@
      "deep_link": "https://www.youtube.com/watch?v=TTTSskn179c&t=7806s",
      "kind": "analysis",
      "note": "Speaker observes Figma bull posts appearing everywhere across social media."
+    },
+    {
+     "episode_id": "Vf8ssj3So48",
+     "episode_title": "AI is Destroying Crypto, GCR Calls the Bottom, and The Jensen Huang Hearing [Stream Recap]",
+     "start_seconds": 2831.0,
+     "timestamp": "47:11",
+     "deep_link": "https://www.youtube.com/watch?v=Vf8ssj3So48&t=2831s",
+     "kind": "mention",
+     "note": "Figma is down 5 percent."
     },
     {
      "episode_id": "XnhxH4Y5dI8",
@@ -190866,7 +191046,7 @@
      "note": "Referenced as down 90% as an example of disruption in the AI era."
     }
    ],
-   "episode_count": 18,
+   "episode_count": 19,
    "single_reference": false
   },
   {
@@ -191409,6 +191589,125 @@
    "single_reference": false
   },
   {
+   "symbol": "CORE",
+   "name": "Core Weave",
+   "asset_class": "crypto",
+   "mentions": 12,
+   "analysis": 5,
+   "moments": [
+    {
+     "episode_id": "8ePuL0cxNnA",
+     "episode_title": "MARKET OPEN: AI DOOM, Stocks are PANICKING, Dario Has LOST IT, Crypto CLARITY Coming Soon",
+     "start_seconds": 4765.0,
+     "timestamp": "1:19:25",
+     "deep_link": "https://www.youtube.com/watch?v=8ePuL0cxNnA&t=4765s",
+     "kind": "mention",
+     "note": "Trader position mentioned at 400 on Core Weave."
+    },
+    {
+     "episode_id": "BWpIVJef2Uk",
+     "episode_title": "The Stock Market Just Fooled Everyone... [Stream Recap]",
+     "start_seconds": 1345.0,
+     "timestamp": "22:25",
+     "deep_link": "https://www.youtube.com/watch?v=BWpIVJef2Uk&t=1345s",
+     "kind": "analysis",
+     "note": "Ashton Miller holds 10% stake in Core Scientific, described as Bitcoin miner converting power into AI."
+    },
+    {
+     "episode_id": "Bdr495HLGxk",
+     "episode_title": "MARKET OPEN: Anthropic S-1 TODAY, Elon KILLS Neoclouds, SOMEBODY SAVE CRYPTO",
+     "start_seconds": 4474.0,
+     "timestamp": "1:14:34",
+     "deep_link": "https://www.youtube.com/watch?v=Bdr495HLGxk&t=4474s",
+     "kind": "mention",
+     "note": "Short $1 million of Core at $96 million position, up $683,000."
+    },
+    {
+     "episode_id": "Bdr495HLGxk",
+     "episode_title": "MARKET OPEN: Anthropic S-1 TODAY, Elon KILLS Neoclouds, SOMEBODY SAVE CRYPTO",
+     "start_seconds": 4700.0,
+     "timestamp": "1:18:20",
+     "deep_link": "https://www.youtube.com/watch?v=Bdr495HLGxk&t=4700s",
+     "kind": "analysis",
+     "note": "Core bonds went parabolic; market discussion of neocloud funding issues; chart shown as horrifying."
+    },
+    {
+     "episode_id": "EBwX154F1ts",
+     "episode_title": "How AGI Might Break Crypto Forever... - Nic Carter",
+     "start_seconds": 1547.0,
+     "timestamp": "25:47",
+     "deep_link": "https://www.youtube.com/watch?v=EBwX154F1ts&t=1547s",
+     "kind": "analysis",
+     "note": "Speaker mentions Leo Ashenbrenner bought around $400 million of Core Weave, which prompted the speaker to buy the same stock and follow the portfolio."
+    },
+    {
+     "episode_id": "LwSPtWC0cXM",
+     "episode_title": "STOCK MARKET OPEN: Anthropic's WORST IPO EVER?, Markets in TROUBLE, LIGHTS OUT",
+     "start_seconds": 3567.0,
+     "timestamp": "59:27",
+     "deep_link": "https://www.youtube.com/watch?v=LwSPtWC0cXM&t=3567s",
+     "kind": "mention",
+     "note": "Core Weave down 7 percent, lowest since April 25."
+    },
+    {
+     "episode_id": "Vf8ssj3So48",
+     "episode_title": "AI is Destroying Crypto, GCR Calls the Bottom, and The Jensen Huang Hearing [Stream Recap]",
+     "start_seconds": 2818.0,
+     "timestamp": "46:58",
+     "deep_link": "https://www.youtube.com/watch?v=Vf8ssj3So48&t=2818s",
+     "kind": "mention",
+     "note": "Core is up percent."
+    },
+    {
+     "episode_id": "iSxUEEab1ig",
+     "episode_title": "Luke Belmar Reveals How To Get RICH With Memecoins in 2026",
+     "start_seconds": 2475.0,
+     "timestamp": "41:15",
+     "deep_link": "https://www.youtube.com/watch?v=iSxUEEab1ig&t=2475s",
+     "kind": "analysis",
+     "note": "Core mentioned as number one pick with highest TVL on Bitcoin."
+    },
+    {
+     "episode_id": "mWsvUgJbS4o",
+     "episode_title": "MARKET OPEN: Will US Ban China AI? Clarity Act Incoming? Did stocks bottom?",
+     "start_seconds": 5135.0,
+     "timestamp": "1:25:35",
+     "deep_link": "https://www.youtube.com/watch?v=mWsvUgJbS4o&t=5135s",
+     "kind": "analysis",
+     "note": "Mentioned as up five percent after being downgraded; chart action discussed as bearish then fake bearish."
+    },
+    {
+     "episode_id": "p38LjZJ1xWw",
+     "episode_title": "Watching Onchain Memes, Reviewing Tyga\u2019s Album, and Analyzing 13Fs",
+     "start_seconds": 1345.0,
+     "timestamp": "22:25",
+     "deep_link": "https://www.youtube.com/watch?v=p38LjZJ1xWw&t=1345s",
+     "kind": "mention",
+     "note": "Leopold Aschenbrenner held 4% of his portfolio in Core Scientific."
+    },
+    {
+     "episode_id": "pWUa7CEpw-M",
+     "episode_title": "MARKET OPEN: Onchain BULL MARKET, The MEMORY TRADE is BACK, Anthropic S-1",
+     "start_seconds": 3988.0,
+     "timestamp": "1:06:28",
+     "deep_link": "https://www.youtube.com/watch?v=pWUa7CEpw-M&t=3988s",
+     "kind": "mention",
+     "note": "Mentioned as up eight percent."
+    },
+    {
+     "episode_id": "vg_C4atXx3w",
+     "episode_title": "MARKET OPEN: Crypto is an AI LOSER, Meta Muse is BACK, The Anthropic IPO",
+     "start_seconds": 4615.0,
+     "timestamp": "1:16:55",
+     "deep_link": "https://www.youtube.com/watch?v=vg_C4atXx3w&t=4615s",
+     "kind": "mention",
+     "note": "Trader had a short position worth 700k on Core."
+    }
+   ],
+   "episode_count": 11,
+   "single_reference": false
+  },
+  {
    "symbol": "SKX",
    "name": "SK Hynix",
    "asset_class": "stock",
@@ -191623,116 +191922,6 @@
      "deep_link": "https://www.youtube.com/watch?v=qp6GP4MspAg&t=2914s",
      "kind": "analysis",
      "note": "The speakers discuss MSG Entertainment as a venue and live entertainment company that owns Madison Square Garden Arena, Radio City Musical Hall, Beacon Theater, and The Chicago Theater, presenting it as an alternative investment to the Knicks."
-    }
-   ],
-   "episode_count": 10,
-   "single_reference": false
-  },
-  {
-   "symbol": "CORE",
-   "name": "Core Weave",
-   "asset_class": "crypto",
-   "mentions": 11,
-   "analysis": 5,
-   "moments": [
-    {
-     "episode_id": "8ePuL0cxNnA",
-     "episode_title": "MARKET OPEN: AI DOOM, Stocks are PANICKING, Dario Has LOST IT, Crypto CLARITY Coming Soon",
-     "start_seconds": 4765.0,
-     "timestamp": "1:19:25",
-     "deep_link": "https://www.youtube.com/watch?v=8ePuL0cxNnA&t=4765s",
-     "kind": "mention",
-     "note": "Trader position mentioned at 400 on Core Weave."
-    },
-    {
-     "episode_id": "BWpIVJef2Uk",
-     "episode_title": "The Stock Market Just Fooled Everyone... [Stream Recap]",
-     "start_seconds": 1345.0,
-     "timestamp": "22:25",
-     "deep_link": "https://www.youtube.com/watch?v=BWpIVJef2Uk&t=1345s",
-     "kind": "analysis",
-     "note": "Ashton Miller holds 10% stake in Core Scientific, described as Bitcoin miner converting power into AI."
-    },
-    {
-     "episode_id": "Bdr495HLGxk",
-     "episode_title": "MARKET OPEN: Anthropic S-1 TODAY, Elon KILLS Neoclouds, SOMEBODY SAVE CRYPTO",
-     "start_seconds": 4474.0,
-     "timestamp": "1:14:34",
-     "deep_link": "https://www.youtube.com/watch?v=Bdr495HLGxk&t=4474s",
-     "kind": "mention",
-     "note": "Short $1 million of Core at $96 million position, up $683,000."
-    },
-    {
-     "episode_id": "Bdr495HLGxk",
-     "episode_title": "MARKET OPEN: Anthropic S-1 TODAY, Elon KILLS Neoclouds, SOMEBODY SAVE CRYPTO",
-     "start_seconds": 4700.0,
-     "timestamp": "1:18:20",
-     "deep_link": "https://www.youtube.com/watch?v=Bdr495HLGxk&t=4700s",
-     "kind": "analysis",
-     "note": "Core bonds went parabolic; market discussion of neocloud funding issues; chart shown as horrifying."
-    },
-    {
-     "episode_id": "EBwX154F1ts",
-     "episode_title": "How AGI Might Break Crypto Forever... - Nic Carter",
-     "start_seconds": 1547.0,
-     "timestamp": "25:47",
-     "deep_link": "https://www.youtube.com/watch?v=EBwX154F1ts&t=1547s",
-     "kind": "analysis",
-     "note": "Speaker mentions Leo Ashenbrenner bought around $400 million of Core Weave, which prompted the speaker to buy the same stock and follow the portfolio."
-    },
-    {
-     "episode_id": "LwSPtWC0cXM",
-     "episode_title": "STOCK MARKET OPEN: Anthropic's WORST IPO EVER?, Markets in TROUBLE, LIGHTS OUT",
-     "start_seconds": 3567.0,
-     "timestamp": "59:27",
-     "deep_link": "https://www.youtube.com/watch?v=LwSPtWC0cXM&t=3567s",
-     "kind": "mention",
-     "note": "Core Weave down 7 percent, lowest since April 25."
-    },
-    {
-     "episode_id": "iSxUEEab1ig",
-     "episode_title": "Luke Belmar Reveals How To Get RICH With Memecoins in 2026",
-     "start_seconds": 2475.0,
-     "timestamp": "41:15",
-     "deep_link": "https://www.youtube.com/watch?v=iSxUEEab1ig&t=2475s",
-     "kind": "analysis",
-     "note": "Core mentioned as number one pick with highest TVL on Bitcoin."
-    },
-    {
-     "episode_id": "mWsvUgJbS4o",
-     "episode_title": "MARKET OPEN: Will US Ban China AI? Clarity Act Incoming? Did stocks bottom?",
-     "start_seconds": 5135.0,
-     "timestamp": "1:25:35",
-     "deep_link": "https://www.youtube.com/watch?v=mWsvUgJbS4o&t=5135s",
-     "kind": "analysis",
-     "note": "Mentioned as up five percent after being downgraded; chart action discussed as bearish then fake bearish."
-    },
-    {
-     "episode_id": "p38LjZJ1xWw",
-     "episode_title": "Watching Onchain Memes, Reviewing Tyga\u2019s Album, and Analyzing 13Fs",
-     "start_seconds": 1345.0,
-     "timestamp": "22:25",
-     "deep_link": "https://www.youtube.com/watch?v=p38LjZJ1xWw&t=1345s",
-     "kind": "mention",
-     "note": "Leopold Aschenbrenner held 4% of his portfolio in Core Scientific."
-    },
-    {
-     "episode_id": "pWUa7CEpw-M",
-     "episode_title": "MARKET OPEN: Onchain BULL MARKET, The MEMORY TRADE is BACK, Anthropic S-1",
-     "start_seconds": 3988.0,
-     "timestamp": "1:06:28",
-     "deep_link": "https://www.youtube.com/watch?v=pWUa7CEpw-M&t=3988s",
-     "kind": "mention",
-     "note": "Mentioned as up eight percent."
-    },
-    {
-     "episode_id": "vg_C4atXx3w",
-     "episode_title": "MARKET OPEN: Crypto is an AI LOSER, Meta Muse is BACK, The Anthropic IPO",
-     "start_seconds": 4615.0,
-     "timestamp": "1:16:55",
-     "deep_link": "https://www.youtube.com/watch?v=vg_C4atXx3w&t=4615s",
-     "kind": "mention",
-     "note": "Trader had a short position worth 700k on Core."
     }
    ],
    "episode_count": 10,
@@ -221226,6 +221415,26 @@
    "single_reference": true
   },
   {
+   "symbol": "DOMA",
+   "name": "DOMA",
+   "asset_class": "crypto",
+   "mentions": 1,
+   "analysis": 1,
+   "moments": [
+    {
+     "episode_id": "Vf8ssj3So48",
+     "episode_title": "AI is Destroying Crypto, GCR Calls the Bottom, and The Jensen Huang Hearing [Stream Recap]",
+     "start_seconds": 441.0,
+     "timestamp": "7:21",
+     "deep_link": "https://www.youtube.com/watch?v=Vf8ssj3So48&t=441s",
+     "kind": "analysis",
+     "note": "Discussed as a prediction market token that a trader used to trade pre-crypto; also mentioned as a coin that was being 'mooned' and reached 850 price level."
+    }
+   ],
+   "episode_count": 1,
+   "single_reference": true
+  },
+  {
    "symbol": "DIME",
    "name": "Dime",
    "asset_class": "crypto",
@@ -227119,6 +227328,44 @@
    "single_reference": false
   },
   {
+   "symbol": "UNITY",
+   "name": "Unity Technologies",
+   "asset_class": "stock",
+   "mentions": 3,
+   "analysis": 0,
+   "moments": [
+    {
+     "episode_id": "-uarB5g12aY",
+     "episode_title": "MARKET OPEN: Russian PLAGUE OUTBREAK, I BOUGHT ZCASH BACK, Michael Burry vs the BULL MARKET",
+     "start_seconds": 807.0,
+     "timestamp": "13:27",
+     "deep_link": "https://www.youtube.com/watch?v=-uarB5g12aY&t=807s",
+     "kind": "mention",
+     "note": "Mentioned as one of Gavin Baker's fifth biggest holdings and described as 'ripping' with an unbelievable chart."
+    },
+    {
+     "episode_id": "17CBqFNR7r8",
+     "episode_title": "MARKET OPEN: Crypto is in TROUBLE, AI is BREAKING EVERYTHING, HAPPY 10/10",
+     "start_seconds": 358.0,
+     "timestamp": "5:58",
+     "deep_link": "https://www.youtube.com/watch?v=17CBqFNR7r8&t=358s",
+     "kind": "mention",
+     "note": "Mentioned as a gaming-related company in a list of potential discussion topics."
+    },
+    {
+     "episode_id": "Vf8ssj3So48",
+     "episode_title": "AI is Destroying Crypto, GCR Calls the Bottom, and The Jensen Huang Hearing [Stream Recap]",
+     "start_seconds": 2831.0,
+     "timestamp": "47:11",
+     "deep_link": "https://www.youtube.com/watch?v=Vf8ssj3So48&t=2831s",
+     "kind": "mention",
+     "note": "Unity is down 5 percent."
+    }
+   ],
+   "episode_count": 3,
+   "single_reference": false
+  },
+  {
    "symbol": "SKY",
    "name": "Sky",
    "asset_class": "crypto",
@@ -228130,35 +228377,6 @@
      "deep_link": "https://www.youtube.com/watch?v=kOYNRgzAlG0&t=1024s",
      "kind": "mention",
      "note": "Stock price noted at 680, up 1.5%; mentioned in context of adoption related to AI capabilities."
-    }
-   ],
-   "episode_count": 2,
-   "single_reference": false
-  },
-  {
-   "symbol": "UNITY",
-   "name": "Unity Technologies",
-   "asset_class": "stock",
-   "mentions": 2,
-   "analysis": 0,
-   "moments": [
-    {
-     "episode_id": "-uarB5g12aY",
-     "episode_title": "MARKET OPEN: Russian PLAGUE OUTBREAK, I BOUGHT ZCASH BACK, Michael Burry vs the BULL MARKET",
-     "start_seconds": 807.0,
-     "timestamp": "13:27",
-     "deep_link": "https://www.youtube.com/watch?v=-uarB5g12aY&t=807s",
-     "kind": "mention",
-     "note": "Mentioned as one of Gavin Baker's fifth biggest holdings and described as 'ripping' with an unbelievable chart."
-    },
-    {
-     "episode_id": "17CBqFNR7r8",
-     "episode_title": "MARKET OPEN: Crypto is in TROUBLE, AI is BREAKING EVERYTHING, HAPPY 10/10",
-     "start_seconds": 358.0,
-     "timestamp": "5:58",
-     "deep_link": "https://www.youtube.com/watch?v=17CBqFNR7r8&t=358s",
-     "kind": "mention",
-     "note": "Mentioned as a gaming-related company in a list of potential discussion topics."
     }
    ],
    "episode_count": 2,
@@ -240966,10 +241184,10 @@
    "single_reference": true
   }
  ],
- "total_hits": 24426,
+ "total_hits": 24449,
  "dropped_low_confidence": 1891,
  "dropped_not_an_asset": 1460,
- "episodes_processed": 674,
+ "episodes_processed": 675,
  "episode_ids": [
   "-A0rmPYG0s0",
   "-CYcuGbAnpI",
@@ -241311,6 +241529,7 @@
   "VSp9sS-uA74",
   "VUrAER50FtQ",
   "VVmiAgywfuA",
+  "Vf8ssj3So48",
   "VhMbXC-MJ6Q",
   "Vvq2nQSapPI",
   "VwETXnQ5aUs",
