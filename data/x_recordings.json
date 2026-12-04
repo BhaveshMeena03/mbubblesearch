@@ -1,5 +1,5 @@
 {
- "newest": "2124875319282917614",
+ "newest": "2128711124388651139",
  "posts": {
   "2052486417465627019": {
    "account": "blknoiz06",
@@ -457,6 +457,60 @@
   "2124875319282917614": {
    "account": "MarketBubble",
    "at": "2026-11-23",
+   "what": "leave",
+   "why": "a clip, placed by place_x_clips.py"
+  },
+  "2128582937620906355": {
+   "account": "blknoiz06",
+   "at": "2026-12-04",
+   "what": "indexed",
+   "why": "indexed"
+  },
+  "2128590685020606589": {
+   "account": "blknoiz06",
+   "at": "2026-12-04",
+   "what": "leave",
+   "why": "a clip, placed by place_x_clips.py"
+  },
+  "2128599694087733251": {
+   "account": "blknoiz06",
+   "at": "2026-12-04",
+   "what": "leave",
+   "why": "a clip, placed by place_x_clips.py"
+  },
+  "2128603626633388181": {
+   "account": "blknoiz06",
+   "at": "2026-12-04",
+   "what": "indexed",
+   "why": "indexed"
+  },
+  "2128606907590185160": {
+   "account": "blknoiz06",
+   "at": "2026-12-04",
+   "what": "leave",
+   "why": "a clip, placed by place_x_clips.py"
+  },
+  "2128608789662241248": {
+   "account": "MarketBubble",
+   "at": "2026-12-04",
+   "what": "indexed",
+   "why": "indexed"
+  },
+  "2128626835546394727": {
+   "account": "blknoiz06",
+   "at": "2026-12-04",
+   "what": "leave",
+   "why": "a clip, placed by place_x_clips.py"
+  },
+  "2128642941618999784": {
+   "account": "blknoiz06",
+   "at": "2026-12-04",
+   "what": "leave",
+   "why": "a clip, placed by place_x_clips.py"
+  },
+  "2128711124388651139": {
+   "account": "blknoiz06",
+   "at": "2026-12-04",
    "what": "leave",
    "why": "a clip, placed by place_x_clips.py"
   }
