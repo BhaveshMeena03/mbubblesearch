@@ -6620,5 +6620,50 @@
   "copies": 2,
   "heard_from": "captions",
   "placed": "2026-12-05"
+ },
+ "2129156807515836578": {
+  "account": "Kaiz_294",
+  "archive": "threadguy",
+  "episode_id": "UaNr2BGQLPc",
+  "start": 7600,
+  "end": 7656,
+  "before": "couple years uh maximum who knows is there like a point in this where you're like, you know what? I have to drop everything I'm doing and fight for working on this Bitcoin problem. I need to go lobby to be a Bitcoin core dev or whatever you have to do. Are you thinking this is on your horizon in the near term? Before I answer, Dev, you have something?",
+  "after": "custodian products that's all fine that's insane yeah um to your earlier question of like okay you know assume all the chains upgraded which they will like i have a hundred percent confidence on that one at least a lot of near and Zcash. Ethereum also seems to be pretty on top of it. Would we lobby to help Bitcoin? Well, I think they wouldn't accept the help, just knowing what I know about engineers and cryptographers. They usually don't like doing that. Even on Solana, they would just tell you to fuck off, basically. You can see this sort of with Tully's latest tweet. He tweeted something about Bitcoin migration, and Adam Back was like, your coin is a scam. Fuck off. Don't bother us. God, dude. Obviously, I'm exaggerating a little bit, but that was, in effect, what he said. So I don't think – like, they can't even really get agreement internally within the political faction. So getting other chains to help them doesn't seem realistic to me. And I don't think they need it. I think they will be fine. I think even in the worst case of, like, a botched migration, I think it probably sets us back a year or something, and then we recover. Like, I don't think, I really think people are extremely overplaying the doomsday here. Like, very overplaying it. Like,",
+  "after_at": 7656,
+  "duration": 61.1,
+  "matches": 108,
+  "copies": 1,
+  "heard_from": "audio",
+  "placed": "2026-12-05"
+ },
+ "2129177085147263248": {
+  "account": "MCGlive",
+  "archive": "mcg",
+  "episode_id": "eRJMVXqeC6Q",
+  "start": 6845,
+  "end": 7012,
+  "before": "was yeah that was pre that was pre uh pre-launch call out but um but yeah definitely definitely should definitely should look into that definitely should look i'll take note of it good shot good shot good shot i mean um you said you wanted to talk about fear and greed yeah we don't gotta take too much time just sitting on the sitting on this thing but i just",
+  "after": "got to stay patient. Also, Nick Carter just dropped this article, and I've seen a lot of people talk about it on the timeline, saying it's really good. So maybe we read through this, Chil, if you want to take – I think it's probably a five-minute read to read through it. Yeah, I'd like to read through this as well as the CoBC letter, end of crypto, or is it an opportunity one as well? Do you have a preference which one goes first? No, no, no. Take yours first. All right. This is from Nick Carter, an account I don't think I've actually ever really seen, but he's well followed clearly. But he dropped an article. Nick Carter is a Chad, bro. He's actually like super deep ETH guy. Oh, gee. Yeah, I actually actually love his takes. He's really good. Really great. Really great. Well, we're in for a treat then. How to resolve the market, how to resolve the matter of the Satoshi coins without a freeze. This is the argument on the timeline. Is it fair to freeze Satoshi's, you know, Satoshi's coins and fork? Or, you know, is that kind of going against the nature of Bitcoin? So he said, disclosure, CIV holds a position in Project 11 and I and CIV hold a long position in Bitcoin and other quantum exposed assets. So",
+  "after_at": 7012,
+  "duration": 172.7,
+  "matches": 340,
+  "copies": 1,
+  "heard_from": "captions",
+  "placed": "2026-12-05"
+ },
+ "2129180969747796420": {
+  "account": "Kaiz_294",
+  "archive": "threadguy",
+  "episode_id": "UaNr2BGQLPc",
+  "start": 5865,
+  "end": 5952,
+  "before": "you've lost far more, like you had far more breaks, not due to mathematical leakage, but due to people using the scheme incorrectly So if you talk to photographers before they would obsess over things like APIs like does this function have an extra argument that someone user could fuck up? So a lot of it was people trying to post schemes, people's dedicating way more time to break schemes.",
+  "after": "uh so who built wait that's insane that i did not know about that uh who designed the cryptography that like like i guess bitcoin like satoshi was like we're using this oh that's a question how do you know it's not backboard as well isn't that isn't it like a big rumor that that is nsa cia no okay so for these elliptic curves there's is a lot of cryptography has some magic numbers. So what you can do is you can say, here's the rules for how I'm going to go find the elliptic curve we use. Like, oh, the number must be a prime number. Maybe it has to end in a, be like divided by three, the remainder is one. You can add all the numbers in the curve should small you add a bunch of rules like this and say okay here i'm gonna pick a random seed like make me secure up the curve please hash it and keep grinding until i find a suitable up to curve that passes all my tests so that's a transparent process there's only one thing that's arbitrary what is that like initial message you put in there and you have to hope that like you picked a reasonable enough message and no one's going to question you whereas what the nsa was doing and NIST was doing",
+  "after_at": 5954,
+  "duration": 90.2,
+  "matches": 167,
+  "copies": 1,
+  "heard_from": "audio",
+  "placed": "2026-12-05"
  }
 }
