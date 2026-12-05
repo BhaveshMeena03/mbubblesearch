@@ -148,3 +148,35 @@ def test_asked_to_introduce_itself_it_still_does(caplog):
 def test_anyone_else_tagging_other_accounts_is_unaffected(caplog):
     m = own_post("@mbubbleSearch what did @blknoiz06 say about hype?", author="999")
     assert not stayed_quiet_tagging_others(bot(), m, caplog)
+
+
+# His post on 5 Dec 2026, word for word. It tags @notthreadguy, and got
+# silence for it, but the question on its own line is said to us.
+QUANTUM = ("btc traded $42,000 last night on the quantum scare\n\n"
+           "@mbubbleSearch did the cryptographer on @notthreadguy say "
+           "bitcoin's 256 bit elliptic curve is broken")
+
+
+def test_his_own_post_that_turns_to_this_account_with_a_question_is_answered(caplog):
+    assert not stayed_quiet_tagging_others(bot(), own_post(QUANTUM), caplog)
+
+
+def test_turns_to_us_reads_where_the_handle_sits():
+    from app.x_bot import turns_to_us
+    assert turns_to_us(QUANTUM)
+    assert turns_to_us("@mbubbleSearch what did @notthreadguy say about zcash?")
+    assert turns_to_us("big week. @mbubbleSearch, when did @Banks first mention hype")
+    # Telling readers to ask is not asking.
+    assert not turns_to_us(ANNOUNCEMENT)
+    assert not turns_to_us("try @mbubbleSearch, what @Banks said is all there")
+    # Opening a line with the handle and saying nothing to it.
+    assert not turns_to_us("@mbubbleSearch is how i found this @notthreadguy clip")
+    assert not turns_to_us("@mbubbleSearch")
+    assert not turns_to_us("")
+
+
+def test_a_line_that_describes_this_account_is_not_a_question():
+    from app.x_bot import turns_to_us
+    assert not turns_to_us("@mbubbleSearch is the best way to find @Banks calls")
+    assert not turns_to_us("@mbubbleSearch is why i caught the @notthreadguy call")
+    assert turns_to_us("@mbubbleSearch is @notthreadguy bullish on zcash")

@@ -866,6 +866,12 @@ _SENTENCE_END = re.compile(
     r"""(?:(?<=[.!?]["'\u201d\u2019)\]])|(?<=[.!?]))\s+""")
 
 
+def _open_quote(text: str) -> bool:
+    """Does this text open a quotation it has not closed yet?"""
+    return (text.count('"') % 2 == 1
+            or text.count("“") > text.count("”"))
+
+
 def _paragraphs(text: str, target: int = 240) -> str:
     """Break a long answer into blocks at sentence boundaries.
 
@@ -894,7 +900,11 @@ def _paragraphs(text: str, target: int = 240) -> str:
     blocks: list[str] = []
     current = ""
     for sentence in sentences:
-        if current and len(current) + 1 + len(sentence) > target:
+        # Never inside a quotation. On 5 Dec 2026 a quote of three sentences
+        # was cut after the first: `"a bit weaker, but it's totally fine.`
+        # ended one block with no closing mark and the rest opened the next.
+        if (current and len(current) + 1 + len(sentence) > target
+                and not _open_quote(current)):
             blocks.append(current)
             current = sentence
         else:
@@ -1223,6 +1233,33 @@ def tags_others(text: str, handle: str = "mbubbleSearch") -> bool:
     """Does this post tag anyone besides this account?"""
     tagged = {h[1:].lower() for h in _HANDLE.findall(strip_urls(text or ""))}
     return bool(tagged - {handle.lower()})
+
+
+def turns_to_us(text: str, handle: str = "mbubbleSearch") -> bool:
+    """Does the post open a line or sentence with this account and ask it something?
+
+    On 5 Dec 2026 the dev posted "btc traded $42,000 last night on the
+    quantum scare" and, on its own line, "@mbubbleSearch did the
+    cryptographer on @notthreadguy say bitcoin's 256 bit elliptic curve
+    is broken". It tags another account, so it got silence. But the
+    handle starts the line and a question follows it: that is said to us.
+    "ask @mbubbleSearch what @blknoiz06 said" is not, it tells readers
+    what to do.
+    """
+    found = re.compile(
+        rf"(?:^|[\n.!?]\s*)@{handle}\b[,:]?[ \t]*([^\n]*)", re.I
+    ).search(strip_urls(text or ""))
+    if not found:
+        return False
+    rest = found.group(1)
+    # "@mbubbleSearch is how i found this" opens with "is" and is about us.
+    if _DESCRIBES_ITSELF.match(rest) or _NAMES_US_AS_SUBJECT.match(rest):
+        return False
+    return asks_something(rest)
+
+
+_NAMES_US_AS_SUBJECT = re.compile(
+    r"(?i)^\W*(?:is|was|'s)\s+(?:how|what|why|where|when|who)\b")
 
 
 def automation_answer(question: str, site: str | None = None,
@@ -4521,9 +4558,11 @@ class MentionBot:
         # "ask @mbubbleSearch what @blknoiz06, @Banks, @notthreadguy,
         # @rasmr_eth, @MCGlive, elon or powell said and it takes you to the
         # exact second", an invitation, and the bot answered it with Banks
-        # losing six figures, tagging all six. A demo tags this account alone.
+        # losing six figures, tagging all six. A demo tags this account
+        # alone, or turns to it with a question (see turns_to_us).
         if dev and str(getattr(mention, "author_id", "")) == dev and \
-                tags_others(mention.text) and not summons(mention.text):
+                tags_others(mention.text) and not summons(mention.text) and \
+                not turns_to_us(mention.text):
             logger.info("%s is the dev tagging other accounts; staying quiet",
                         mention.id)
             return None

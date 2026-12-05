@@ -5009,3 +5009,23 @@ async def test_the_bot_never_posts_an_address_a_stranger_fed_it(tmp_path):
     assert client.posted, "the reply itself still goes out"
     for _, text in client.posted:
         assert DRAINER not in text and "@someone" not in text
+
+
+def test_paragraphs_never_split_inside_a_quotation():
+    """5 Dec 2026: a three-sentence quote was cut after its first sentence."""
+    from app.x_bot import _paragraphs
+    answer = (
+        "No, he said the opposite. Asked whether Bitcoin's 256-bit elliptic "
+        "curve crypto is broken, the expert's line was \"I still think the "
+        "answer is no\" (around 9:57). At around 12:40 he explained a new "
+        "cryptanalytic capability might take 256-bit down to 192 bits, and "
+        "\"192 bit is still totally acceptable.\" So crypto's curves are "
+        "\"a bit weaker, but it's totally fine. It's still secure. There's "
+        "absolutely no reason to worry today.\" The actual concern is 128-bit "
+        "elliptic curves, which could fall to 80 or 70 bits, but that is "
+        "\"not the cryptography that's used by cryptocurrencies\" (around 13:02).")
+    out = _paragraphs(answer)
+    assert "\n\n" in out
+    for block in out.split("\n\n"):
+        assert block.count('"') % 2 == 0, block
+    assert out.replace("\n\n", " ") == answer
