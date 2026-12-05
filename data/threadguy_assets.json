@@ -4,8 +4,8 @@
    "symbol": "BTC",
    "name": "Bitcoin",
    "asset_class": "crypto",
-   "mentions": 2981,
-   "analysis": 1695,
+   "mentions": 2990,
+   "analysis": 1700,
    "moments": [
     {
      "episode_id": "-A0rmPYG0s0",
@@ -22472,6 +22472,87 @@
      "note": "Speaker notes Bitcoin is down 50% from all-time highs and is retesting its previous all-time high from the past cycle."
     },
     {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 312.0,
+     "timestamp": "5:12",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=312s",
+     "kind": "analysis",
+     "note": "Bitcoin long liquidated at 52K price level during a market event that caused panic and overnight liquidations."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 631.0,
+     "timestamp": "10:31",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=631s",
+     "kind": "analysis",
+     "note": "Mentioned as being at lowest price since January 2024, down 60% from all-time high; speaker discusses longing BTC and charts future price action."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 974.0,
+     "timestamp": "16:14",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=974s",
+     "kind": "analysis",
+     "note": "Discussion of potential leverage on 3% of Bitcoin supply with billions in 11% interest debt; also mentions 300 Bitcoin mined in December 2009\u2013January 2010 that moved after 17 years of dormancy."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 2337.0,
+     "timestamp": "38:57",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=2337s",
+     "kind": "mention",
+     "note": "Speaker mentions Bitcoin in a hypothetical scenario about price going to zero in relation to NSA cryptography advisories."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 2511.0,
+     "timestamp": "41:51",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=2511s",
+     "kind": "mention",
+     "note": "Speaker asks about feeling secure behind Bitcoin in December 26th in the context of pre-quantum cryptography concerns."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 3231.0,
+     "timestamp": "53:51",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=3231s",
+     "kind": "analysis",
+     "note": "GCR's tweet mentioned 50K as an intrigued value zone since 2025, with cautionary advice about no leverage and buying only if you believe the core thesis."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 3342.0,
+     "timestamp": "55:42",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=3342s",
+     "kind": "analysis",
+     "note": "GCR replied to Web3Quant saying 'I don't believe Bitcoin tops till flips gold' in 2025."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 4485.0,
+     "timestamp": "1:14:45",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=4485s",
+     "kind": "mention",
+     "note": "BTC mentioned briefly in price discussion at 52.4."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 4816.0,
+     "timestamp": "1:20:16",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=4816s",
+     "kind": "mention",
+     "note": "Speakers reference 700 million dollars in bitcoin shorts on a perps leaderboard."
+    },
+    {
      "episode_id": "qYbGK1ycv2I",
      "episode_title": "MARKET OPEN: Pok\u00e9mon Cards have TOPPED, Bitcoin BREAKOUT?, Anthropic IPO is COMING",
      "start_seconds": 737.0,
@@ -26837,7 +26918,7 @@
      "note": "Speaker describes Bitcoin as being in free fall and characterizes the price action over 295 days as extremely painful."
     }
    ],
-   "episode_count": 556,
+   "episode_count": 557,
    "single_reference": false
   },
   {
@@ -38213,8 +38294,8 @@
    "symbol": "ZEC",
    "name": "Zcash",
    "asset_class": "crypto",
-   "mentions": 972,
-   "analysis": 551,
+   "mentions": 973,
+   "analysis": 552,
    "moments": [
     {
      "episode_id": "-IboaV4KXK8",
@@ -45849,6 +45930,15 @@
      "note": "Mentioned as interesting."
     },
     {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 4319.0,
+     "timestamp": "1:11:59",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=4319s",
+     "kind": "analysis",
+     "note": "Extensive discussion about Zcash's security vulnerabilities in a quantum-attack scenario, with speakers debating whether it represents a target for attackers due to privacy features that could hide fund theft."
+    },
+    {
      "episode_id": "qYbGK1ycv2I",
      "episode_title": "MARKET OPEN: Pok\u00e9mon Cards have TOPPED, Bitcoin BREAKOUT?, Anthropic IPO is COMING",
      "start_seconds": 724.0,
@@ -46965,7 +47055,7 @@
      "note": "Speaker mentioned ZEC at 1000 in passing, alongside Bitcoin at 74."
     }
    ],
-   "episode_count": 310,
+   "episode_count": 311,
    "single_reference": false
   },
   {
@@ -54003,8 +54093,8 @@
    "symbol": "ETH",
    "name": "Ethereum",
    "asset_class": "crypto",
-   "mentions": 1052,
-   "analysis": 477,
+   "mentions": 1057,
+   "analysis": 478,
    "moments": [
     {
      "episode_id": "-A0rmPYG0s0",
@@ -61828,6 +61918,51 @@
      "note": "Mentioned as mega eth of 10 alongside other assets described as fried."
     },
     {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 343.0,
+     "timestamp": "5:43",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=343s",
+     "kind": "mention",
+     "note": "Mentioned as safe alongside Bitcoin in a cryptographer's statement about an Anthropic incident."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 2778.0,
+     "timestamp": "46:18",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=2778s",
+     "kind": "mention",
+     "note": "Speaker states they hold exactly 200 euros of Ethereum and nothing else."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 2856.0,
+     "timestamp": "47:36",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=2856s",
+     "kind": "mention",
+     "note": "Vitalik Buterin runs Ethereum; mentioned in context of potential conflict of interest regarding his cryptography opinions."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 3338.0,
+     "timestamp": "55:38",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=3338s",
+     "kind": "analysis",
+     "note": "GCR tweeted 'ETH to 10K' in 2025."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 4131.0,
+     "timestamp": "1:08:51",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=4131s",
+     "kind": "mention",
+     "note": "Mentioned as 200 euros of ETH held by an unfortunate guest."
+    },
+    {
      "episode_id": "qYbGK1ycv2I",
      "episode_title": "MARKET OPEN: Pok\u00e9mon Cards have TOPPED, Bitcoin BREAKOUT?, Anthropic IPO is COMING",
      "start_seconds": 267.0,
@@ -63475,7 +63610,7 @@
      "note": "Ethereum price quoted at 1750 (implied dollars)."
     }
    ],
-   "episode_count": 413,
+   "episode_count": 414,
    "single_reference": false
   },
   {
@@ -68182,8 +68317,8 @@
    "symbol": "NVDA",
    "name": "NVIDIA",
    "asset_class": "stock",
-   "mentions": 716,
-   "analysis": 326,
+   "mentions": 734,
+   "analysis": 336,
    "moments": [
     {
      "episode_id": "-QwoqW8T3js",
@@ -73802,6 +73937,168 @@
      "note": "Speaker described NVIDIA as parent/subsidiary-like relationship with neocloudcompanies, and stated NVIDIA will reportedly pay them to rent back their GPUs when installed in data centers."
     },
     {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 5077.0,
+     "timestamp": "1:24:37",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=5077s",
+     "kind": "mention",
+     "note": "Mentioned as sitting at the heart of the AI ecosystem and subject of a congressional hearing on export controls and national security concerns."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 5416.0,
+     "timestamp": "1:30:16",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=5416s",
+     "kind": "analysis",
+     "note": "Discussed extensively regarding chip sales to China, export control issues, and stock ownership by Trump administration officials."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 5834.0,
+     "timestamp": "1:37:14",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=5834s",
+     "kind": "mention",
+     "note": "NVIDIA is discussed regarding export compliance, compliance roles, and the company's responsibilities related to AI chip sales and national security."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 6235.0,
+     "timestamp": "1:43:55",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=6235s",
+     "kind": "analysis",
+     "note": "Discussion of NVIDIA's revenue reporting change in June 2025 related to Singapore billing and chip shipments, and questions regarding revenue accounting from Southeast Asian countries and chip smuggling concerns."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 6676.0,
+     "timestamp": "1:51:16",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=6676s",
+     "kind": "analysis",
+     "note": "Discussion focused on alleged diversion of NVIDIA chips to China, with specific reference to Megaspeed purchasing $4.6 billion in NVIDIA chips and questioning about chip deployments and export licenses."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 6999.0,
+     "timestamp": "1:56:39",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=6999s",
+     "kind": "analysis",
+     "note": "Congressional testimony discusses NVIDIA's export control compliance, chip sales to China, and alleged misrepresentations to the Commerce Department, federal government, and investors regarding military applications and diversion of sensitive technology."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 7407.0,
+     "timestamp": "2:03:27",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=7407s",
+     "kind": "mention",
+     "note": "NVIDIA mentioned in context of national security and export control division creation."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 7760.0,
+     "timestamp": "2:09:20",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=7760s",
+     "kind": "analysis",
+     "note": "NVIDIA faced criticism regarding export rules; the company took a multibillion dollar write-off on inventory that could not be sold or repurposed due to export controls banning the H-20 chip, which was built only for China."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 8356.0,
+     "timestamp": "2:19:16",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=8356s",
+     "kind": "mention",
+     "note": "CEO testified about NVIDIA's compliance with U.S. export controls and was questioned about removal of a compliance statement from prior testimony."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 8611.0,
+     "timestamp": "2:23:31",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=8611s",
+     "kind": "analysis",
+     "note": "Discussion of stock market recovery when the CEO was reinstated, and references to NVIDIA being an American company leading in computing technology."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 9151.0,
+     "timestamp": "2:32:31",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=9151s",
+     "kind": "analysis",
+     "note": "Discussed extensively regarding chip sales to Megaspeed, including alleged preferential treatment, Blackwell chip transfers to China, and business relationships affecting NVIDIA's distribution decisions."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 9544.0,
+     "timestamp": "2:39:04",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=9544s",
+     "kind": "analysis",
+     "note": "NVIDIA has an obligation to look at the affiliates of companies on the no-sell list; the company is making a 75% profit margin on chips sold to Chinese customers; described as a leading chip design company."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 9650.0,
+     "timestamp": "2:40:50",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=9650s",
+     "kind": "mention",
+     "note": "NVIDIA is mentioned as the company where the CEO still works."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 10034.0,
+     "timestamp": "2:47:14",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=10034s",
+     "kind": "mention",
+     "note": "Referenced in discussion of export control rules regarding NVIDIA chips and technology."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 10430.0,
+     "timestamp": "2:53:50",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=10430s",
+     "kind": "analysis",
+     "note": "Congressional testimony discussing Nvidia's organizational structure, market capitalization of $3.6 trillion, role in national security, and corporate governance practices including compliance and export control issues."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 10812.0,
+     "timestamp": "3:00:12",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=10812s",
+     "kind": "analysis",
+     "note": "NVIDIA is discussed as a company that has dedicated significant funding to open models, invested in startup companies, and spent tens of billions of dollars to create NemoTron; also mentioned that the president made millions on NVIDIA stock."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 11297.0,
+     "timestamp": "3:08:17",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=11297s",
+     "kind": "mention",
+     "note": "Discussion of NVIDIA's proprietary data, hardware, security controls, and role in geopolitics and national security."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 12086.0,
+     "timestamp": "3:21:26",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=12086s",
+     "kind": "mention",
+     "note": "Speaker mentions NVIDIA at 151, referencing it in passing while discussing the day's events."
+    },
+    {
      "episode_id": "qYbGK1ycv2I",
      "episode_title": "MARKET OPEN: Pok\u00e9mon Cards have TOPPED, Bitcoin BREAKOUT?, Anthropic IPO is COMING",
      "start_seconds": 3904.0,
@@ -74630,7 +74927,7 @@
      "note": "Speaker discusses NVIDIA as an important chart and references where people step in, indicating price action analysis."
     }
    ],
-   "episode_count": 285,
+   "episode_count": 286,
    "single_reference": false
   },
   {
@@ -83994,8 +84291,8 @@
    "symbol": "MSTR",
    "name": "MicroStrategy",
    "asset_class": "stock",
-   "mentions": 221,
-   "analysis": 132,
+   "mentions": 222,
+   "analysis": 133,
    "moments": [
     {
      "episode_id": "-UvxA7RkP3w",
@@ -85654,6 +85951,15 @@
      "note": "MicroStrategy mentioned as being worth approximately $30 billion in a comparison about market valuations."
     },
     {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 996.0,
+     "timestamp": "16:36",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=996s",
+     "kind": "analysis",
+     "note": "Mentioned as a potential source of massive Bitcoin sells due to need to pay stretch dividends."
+    },
+    {
      "episode_id": "qp6GP4MspAg",
      "episode_title": "Jensen Huang Just SAVED The Stock Market... [Stream Recap]",
      "start_seconds": 1092.0,
@@ -85987,7 +86293,7 @@
      "note": "Doomer is short Micron (likely MicroStrategy given ticker 'Micron' pronunciation garble) from 73.9, up 20 million on the position despite choppiness."
     }
    ],
-   "episode_count": 148,
+   "episode_count": 149,
    "single_reference": false
   },
   {
@@ -104316,7 +104622,7 @@
    "symbol": "TSLA",
    "name": "Tesla",
    "asset_class": "stock",
-   "mentions": 263,
+   "mentions": 264,
    "analysis": 93,
    "moments": [
     {
@@ -106399,6 +106705,15 @@
      "note": "Speakers discuss potential merger between Tesla and SpaceX, mentioning possible exchange ratio agreement and year-end closure."
     },
     {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 1024.0,
+     "timestamp": "17:04",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=1024s",
+     "kind": "mention",
+     "note": "Referenced in context of potential Bitcoin holdings alongside SpaceX."
+    },
+    {
      "episode_id": "qbpw_xCObdQ",
      "episode_title": "SpaceX's IPO Just Changed The Stock Market Forever... [Stream Recap]",
      "start_seconds": 1978.0,
@@ -106687,7 +107002,7 @@
      "note": "The speaker jokes about making 'a little ditzy dally casual long on the final company to ever exist', appearing to reference Tesla in passing."
     }
    ],
-   "episode_count": 169,
+   "episode_count": 170,
    "single_reference": false
   },
   {
@@ -110082,7 +110397,7 @@
    "symbol": "XMR",
    "name": "Monero",
    "asset_class": "crypto",
-   "mentions": 208,
+   "mentions": 209,
    "analysis": 78,
    "moments": [
     {
@@ -111724,6 +112039,15 @@
      "note": "Mentioned in list of assets with poor chart conditions."
     },
     {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 1404.0,
+     "timestamp": "23:24",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=1404s",
+     "kind": "mention",
+     "note": "Mentioned in passing with speculation about privacy implications if all transactions were made public."
+    },
+    {
      "episode_id": "qYbGK1ycv2I",
      "episode_title": "MARKET OPEN: Pok\u00e9mon Cards have TOPPED, Bitcoin BREAKOUT?, Anthropic IPO is COMING",
      "start_seconds": 4329.0,
@@ -111958,15 +112282,15 @@
      "note": "Speaker describes Monero advocates as deeply committed to the project, referencing a Monero bull who lives for the project."
     }
    ],
-   "episode_count": 131,
+   "episode_count": 132,
    "single_reference": false
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "asset_class": "commodity",
-   "mentions": 135,
-   "analysis": 77,
+   "mentions": 136,
+   "analysis": 78,
    "moments": [
     {
      "episode_id": "-lHQ7vJTBDc",
@@ -112986,6 +113310,15 @@
      "note": "Speaker described gold as 'weak weak weak weak weak' and compared its historical 10-year consolidation breakout to Zcash's current chart pattern."
     },
     {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 4336.0,
+     "timestamp": "1:12:16",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=4336s",
+     "kind": "analysis",
+     "note": "Gold mentioned as up 3% with silver up 4% at the time of discussion."
+    },
+    {
      "episode_id": "rBw5a_iRHNs",
      "episode_title": "FULL Davos 2026 Recap & News + Why Crypto Is About To PUMP (LIVE)",
      "start_seconds": 4763.0,
@@ -113184,7 +113517,7 @@
      "note": "Referenced as trading parabolic like meme coins; noted as potentially holding value long-term despite short-term momentum-driven trading."
     }
    ],
-   "episode_count": 87,
+   "episode_count": 88,
    "single_reference": false
   },
   {
@@ -166346,6 +166679,494 @@
    "single_reference": false
   },
   {
+   "symbol": "NET",
+   "name": "Cloudflare",
+   "asset_class": "stock",
+   "mentions": 53,
+   "analysis": 17,
+   "moments": [
+    {
+     "episode_id": "-UvxA7RkP3w",
+     "episode_title": "MARKET OPEN: BITCOIN BREAKS $80K, NVDA Earnings TOMORROW, Anthropic is in TROUBLE",
+     "start_seconds": 4460.0,
+     "timestamp": "1:14:20",
+     "deep_link": "https://www.youtube.com/watch?v=-UvxA7RkP3w&t=4460s",
+     "kind": "analysis",
+     "note": "Tulip King mentioned positive cup and handle tweet; speaker notes chart looks really good."
+    },
+    {
+     "episode_id": "-kI_AMZrq9A",
+     "episode_title": "I Exposed The $50B Industry Behind Roblox..",
+     "start_seconds": 966.0,
+     "timestamp": "16:06",
+     "deep_link": "https://www.youtube.com/watch?v=-kI_AMZrq9A&t=966s",
+     "kind": "mention",
+     "note": "Mentioned in valuation comparison; Roblox is worth roughly the same as Cloudflare."
+    },
+    {
+     "episode_id": "-lHQ7vJTBDc",
+     "episode_title": "OG Sneaker Lore, Solana's Launchpad War, and Y2K",
+     "start_seconds": 1213.0,
+     "timestamp": "20:13",
+     "deep_link": "https://www.youtube.com/watch?v=-lHQ7vJTBDc&t=1213s",
+     "kind": "mention",
+     "note": "Cloudflare mentioned as up 1%."
+    },
+    {
+     "episode_id": "0wETxHSRzDY",
+     "episode_title": "Is SpaceX's IPO the TOP of the Stock Market? [Stream Recap]",
+     "start_seconds": 1235.0,
+     "timestamp": "20:35",
+     "deep_link": "https://www.youtube.com/watch?v=0wETxHSRzDY&t=1235s",
+     "kind": "mention",
+     "note": "Cloudflare down 7% on the day."
+    },
+    {
+     "episode_id": "1IyrmA7UyZU",
+     "episode_title": "MARKET OPEN: Crypto is ON FIRE, ROBINHOOD CHAIN is Coming, NVIDIA EARNINGS TODAY",
+     "start_seconds": 4216.0,
+     "timestamp": "1:10:16",
+     "deep_link": "https://www.youtube.com/watch?v=1IyrmA7UyZU&t=4216s",
+     "kind": "analysis",
+     "note": "Mentioned as having been discussed at around one million, currently at 6.7 and was high as 10."
+    },
+    {
+     "episode_id": "3xP1jjSlJgo",
+     "episode_title": "LIVE: Stocks DUMPING!! GoodAlex @ 5PM EST! SpaceX IPO on FRIDAY!!!!!!! WHAT IS GOING ON!!! MYTHOS!!!",
+     "start_seconds": 2847.0,
+     "timestamp": "47:27",
+     "deep_link": "https://www.youtube.com/watch?v=3xP1jjSlJgo&t=2847s",
+     "kind": "mention",
+     "note": "Cloudflare down 7% on the day."
+    },
+    {
+     "episode_id": "3xP1jjSlJgo",
+     "episode_title": "LIVE: Stocks DUMPING!! GoodAlex @ 5PM EST! SpaceX IPO on FRIDAY!!!!!!! WHAT IS GOING ON!!! MYTHOS!!!",
+     "start_seconds": 9400.0,
+     "timestamp": "2:36:40",
+     "deep_link": "https://www.youtube.com/watch?v=3xP1jjSlJgo&t=9400s",
+     "kind": "mention",
+     "note": "Speaker mentions Cloudflare as a publicly traded stock example of a company that AI models might automatically use without asking."
+    },
+    {
+     "episode_id": "5B1GLunfd7E",
+     "episode_title": "LIVE: Stocks Just NUKED! Mythos (WORLD ENDING AI) Just Launched.. SpaceX IPO Is ALMOST HERE!",
+     "start_seconds": 3126.0,
+     "timestamp": "52:06",
+     "deep_link": "https://www.youtube.com/watch?v=5B1GLunfd7E&t=3126s",
+     "kind": "mention",
+     "note": "Cloudflare down 5%."
+    },
+    {
+     "episode_id": "5InXzZkSEgE",
+     "episode_title": "LIVE: Stocks Are CRASHING!!!!!! AMC Rugged.. GG. TRUMP PUMPS QUANTUM! IBM! USA vs CUBA!?!?!?! WTFFF",
+     "start_seconds": 6611.0,
+     "timestamp": "1:50:11",
+     "deep_link": "https://www.youtube.com/watch?v=5InXzZkSEgE&t=6611s",
+     "kind": "mention",
+     "note": "Was down yesterday and is back up three percent today."
+    },
+    {
+     "episode_id": "6-igMd6Bzyw",
+     "episode_title": "STOCK MARKET OPEN: Anthropic IPO is TODAY, TomorrowX Summit RECAP, What's NEXT?",
+     "start_seconds": 767.0,
+     "timestamp": "12:47",
+     "deep_link": "https://www.youtube.com/watch?v=6-igMd6Bzyw&t=767s",
+     "kind": "mention",
+     "note": "Cloudflare leads, up 3.18%."
+    },
+    {
+     "episode_id": "6WP7HN3NYIg",
+     "episode_title": "MARKET OPEN: Did PumpFun SAVE ONCHAIN?, I BOUGHT CRYPTO BACK, Citrini, BIO & the Future of BALDING",
+     "start_seconds": 4330.0,
+     "timestamp": "1:12:10",
+     "deep_link": "https://www.youtube.com/watch?v=6WP7HN3NYIg&t=4330s",
+     "kind": "analysis",
+     "note": "Discussed in context of PHP security vulnerabilities; speakers debate whether to short or long Cloudflare on cybersecurity news."
+    },
+    {
+     "episode_id": "6WP7HN3NYIg",
+     "episode_title": "MARKET OPEN: Did PumpFun SAVE ONCHAIN?, I BOUGHT CRYPTO BACK, Citrini, BIO & the Future of BALDING",
+     "start_seconds": 6654.0,
+     "timestamp": "1:50:54",
+     "deep_link": "https://www.youtube.com/watch?v=6WP7HN3NYIg&t=6654s",
+     "kind": "mention",
+     "note": "Speaker mentions Cloudflare is up 5%."
+    },
+    {
+     "episode_id": "8ePuL0cxNnA",
+     "episode_title": "MARKET OPEN: AI DOOM, Stocks are PANICKING, Dario Has LOST IT, Crypto CLARITY Coming Soon",
+     "start_seconds": 4162.0,
+     "timestamp": "1:09:22",
+     "deep_link": "https://www.youtube.com/watch?v=8ePuL0cxNnA&t=4162s",
+     "kind": "mention",
+     "note": "Cloudflare described as pretty fucking green, performing well."
+    },
+    {
+     "episode_id": "Bdr495HLGxk",
+     "episode_title": "MARKET OPEN: Anthropic S-1 TODAY, Elon KILLS Neoclouds, SOMEBODY SAVE CRYPTO",
+     "start_seconds": 4503.0,
+     "timestamp": "1:15:03",
+     "deep_link": "https://www.youtube.com/watch?v=Bdr495HLGxk&t=4503s",
+     "kind": "mention",
+     "note": "Had a Cloudflare position that was closed."
+    },
+    {
+     "episode_id": "Bdr495HLGxk",
+     "episode_title": "MARKET OPEN: Anthropic S-1 TODAY, Elon KILLS Neoclouds, SOMEBODY SAVE CRYPTO",
+     "start_seconds": 5033.0,
+     "timestamp": "1:23:53",
+     "deep_link": "https://www.youtube.com/watch?v=Bdr495HLGxk&t=5033s",
+     "kind": "analysis",
+     "note": "Down 2 percent; speaker expresses fear about the stock."
+    },
+    {
+     "episode_id": "CguBBSmClLE",
+     "episode_title": "Druckenmiller Says It's Over, Anthropic IPO Goes Live, The Market Isnt Safe [Stream Recap]",
+     "start_seconds": 331.0,
+     "timestamp": "5:31",
+     "deep_link": "https://www.youtube.com/watch?v=CguBBSmClLE&t=331s",
+     "kind": "mention",
+     "note": "Cloudflare leads 318."
+    },
+    {
+     "episode_id": "ENYJVZngi5I",
+     "episode_title": "MARKET OPEN: AI HACKING is OUT OF CONTROL, The AI Trade is in TROUBLE, What's NEXT for Crypto?",
+     "start_seconds": 4319.0,
+     "timestamp": "1:11:59",
+     "deep_link": "https://www.youtube.com/watch?v=ENYJVZngi5I&t=4319s",
+     "kind": "mention",
+     "note": "Cloudflare is up 5 mentioned in market update; also referenced as 'Cloud for a little baby bounce'."
+    },
+    {
+     "episode_id": "HkKHhQDPqy0",
+     "episode_title": "MARKET OPEN: Hyperliquid & ICE SAVED CRYPTO, Google KILLED the AI Trade... NOW WHAT?",
+     "start_seconds": 7943.0,
+     "timestamp": "2:12:23",
+     "deep_link": "https://www.youtube.com/watch?v=HkKHhQDPqy0&t=7943s",
+     "kind": "mention",
+     "note": "Cloudflare mentioned with price action reference."
+    },
+    {
+     "episode_id": "ISJOX1zIk_w",
+     "episode_title": "MARKET OPEN: The AI Trade is FINISHED, Elon vs SoftBank, CRYPTO IS BACK, LGW",
+     "start_seconds": 4287.0,
+     "timestamp": "1:11:27",
+     "deep_link": "https://www.youtube.com/watch?v=ISJOX1zIk_w&t=4287s",
+     "kind": "mention",
+     "note": "Cloudflare is up 12."
+    },
+    {
+     "episode_id": "ISJOX1zIk_w",
+     "episode_title": "MARKET OPEN: The AI Trade is FINISHED, Elon vs SoftBank, CRYPTO IS BACK, LGW",
+     "start_seconds": 4746.0,
+     "timestamp": "1:19:06",
+     "deep_link": "https://www.youtube.com/watch?v=ISJOX1zIk_w&t=4746s",
+     "kind": "mention",
+     "note": "Jane Street owns 13% of Cloudflare."
+    },
+    {
+     "episode_id": "JR8mPLTmyzk",
+     "episode_title": "MARKET OPEN: Stocks Are RIPPING! The Problem With Memecoins... + Josh Kushner & Lakers Scandal!?",
+     "start_seconds": 6118.0,
+     "timestamp": "1:41:58",
+     "deep_link": "https://www.youtube.com/watch?v=JR8mPLTmyzk&t=6118s",
+     "kind": "analysis",
+     "note": "Speaker recounted buying call options on Cloudflare earnings five or six years ago, which resulted in losses when the stock declined 30%, and noted Cloudflare is a strong company."
+    },
+    {
+     "episode_id": "LAzdx45_qaY",
+     "episode_title": "I Asked A Cryptography Expert If Your Bitcoin Is Safe",
+     "start_seconds": 1300.0,
+     "timestamp": "21:40",
+     "deep_link": "https://www.youtube.com/watch?v=LAzdx45_qaY&t=1300s",
+     "kind": "mention",
+     "note": "Speaker mentions Cloudflare was up 12 in the pre-market as a result of Matthew Prince's announcement."
+    },
+    {
+     "episode_id": "M4W6UR0l1gA",
+     "episode_title": "Anthropic BANS OpenClaw! GEOPOLITICAL TENSION! | Market Updates & News (LIVE)",
+     "start_seconds": 4261.0,
+     "timestamp": "1:11:01",
+     "deep_link": "https://www.youtube.com/watch?v=M4W6UR0l1gA&t=4261s",
+     "kind": "mention",
+     "note": "Speaker asks if Cloudflare's stock is down and mentions the ticker is NET."
+    },
+    {
+     "episode_id": "M7SFA1Ag7ao",
+     "episode_title": "LIVE: Burry Is SHORT EVERYTHING!!!! OpenAI's NEW MODELS Are CRAZY... AI Trade Is BACK!?",
+     "start_seconds": 5839.0,
+     "timestamp": "1:37:19",
+     "deep_link": "https://www.youtube.com/watch?v=M7SFA1Ag7ao&t=5839s",
+     "kind": "mention",
+     "note": "Cloudflare is up 5 percent."
+    },
+    {
+     "episode_id": "Y-iYNqxPXDY",
+     "episode_title": "LIVE: Stocks DUMPING... BTC is 65K!? Pokemon Is EXPLODING!!!!! WTF IS GOING ON",
+     "start_seconds": 3639.0,
+     "timestamp": "1:00:39",
+     "deep_link": "https://www.youtube.com/watch?v=Y-iYNqxPXDY&t=3639s",
+     "kind": "mention",
+     "note": "Cloudflare is down 3%."
+    },
+    {
+     "episode_id": "YrJaNiPHEz0",
+     "episode_title": "MARKET OPEN: Elon Musk SAVED AMERICA, Crypto is BACK, Quantum is a SCAM, HAPPY FRIDAY",
+     "start_seconds": 3200.0,
+     "timestamp": "53:20",
+     "deep_link": "https://www.youtube.com/watch?v=YrJaNiPHEz0&t=3200s",
+     "kind": "mention",
+     "note": "Cloudflare flat."
+    },
+    {
+     "episode_id": "aJxtFxmCh2o",
+     "episode_title": "LIVE: Market OPEN! Saylor SOLD Bitcoin.. Ansem is at 400M WTF?! Is Crypto Finally BACK!!!",
+     "start_seconds": 4416.0,
+     "timestamp": "1:13:36",
+     "deep_link": "https://www.youtube.com/watch?v=aJxtFxmCh2o&t=4416s",
+     "kind": "mention",
+     "note": "Big AI name, up 4 percent."
+    },
+    {
+     "episode_id": "aoZ7cUvsncE",
+     "episode_title": "MARKET OPEN: Crypto is Pumping, Memory Stocks Are BACK, and What Will Happen to Oil?!",
+     "start_seconds": 2267.0,
+     "timestamp": "37:47",
+     "deep_link": "https://www.youtube.com/watch?v=aoZ7cUvsncE&t=2267s",
+     "kind": "analysis",
+     "note": "Cloudflare had some cool hype yesterday related to IBM; described as good."
+    },
+    {
+     "episode_id": "dGikax7s_oI",
+     "episode_title": "LIVE: Hantavirus is COMING..? - the Market is SCARED, Sam Altman is COOKED + Coinbase Earnings",
+     "start_seconds": 2949.0,
+     "timestamp": "49:09",
+     "deep_link": "https://www.youtube.com/watch?v=dGikax7s_oI&t=2949s",
+     "kind": "mention",
+     "note": "Speaker named Cloudflare in earnings review segment."
+    },
+    {
+     "episode_id": "dQhM3bgv-SI",
+     "episode_title": "LIVE: Micron x Anthropic!? Google Is Getting CRUSHED, Chinese AI Is TAKING OVER! SpaceX CRASHING!?",
+     "start_seconds": 6799.0,
+     "timestamp": "1:53:19",
+     "deep_link": "https://www.youtube.com/watch?v=dQhM3bgv-SI&t=6799s",
+     "kind": "mention",
+     "note": "Cloudflare was down 2.5% today."
+    },
+    {
+     "episode_id": "gMxsYjDkxCk",
+     "episode_title": "MARKET OPEN: South Korea Crashes the Stock Market, Elon vs Sam Altman, Robinhood is Saving Crypto?",
+     "start_seconds": 9093.0,
+     "timestamp": "2:31:33",
+     "deep_link": "https://www.youtube.com/watch?v=gMxsYjDkxCk&t=9093s",
+     "kind": "mention",
+     "note": "Cloudflare listed among biggest gainers."
+    },
+    {
+     "episode_id": "h7Rit9dS-KI",
+     "episode_title": "LIVE: SpaceX IPO!! War Is OVER... Elon Is A TRILLIONAIRE!? Touching Grass Is BACK...",
+     "start_seconds": 3272.0,
+     "timestamp": "54:32",
+     "deep_link": "https://www.youtube.com/watch?v=h7Rit9dS-KI&t=3272s",
+     "kind": "mention",
+     "note": "Cloudflare is up 0.5%."
+    },
+    {
+     "episode_id": "im56NguHosw",
+     "episode_title": "Why Are All Celebrities Scamming & The Value of The Hero Trade",
+     "start_seconds": 1330.0,
+     "timestamp": "22:10",
+     "deep_link": "https://www.youtube.com/watch?v=im56NguHosw&t=1330s",
+     "kind": "analysis",
+     "note": "Speaker recalls buying Cloudflare options on earnings five to six years ago; stock dropped 30% and speaker regrets not buying equity instead."
+    },
+    {
+     "episode_id": "ma5DVQEZNXI",
+     "episode_title": "MARKET OPEN: Anthropic Has LOST IT, Crypto is BATTLE TESTED, Day 2 of the SECURITY PANIC,",
+     "start_seconds": 2932.0,
+     "timestamp": "48:52",
+     "deep_link": "https://www.youtube.com/watch?v=ma5DVQEZNXI&t=2932s",
+     "kind": "mention",
+     "note": "Speaker mentioned they still hold Cloudflare for no particular reason."
+    },
+    {
+     "episode_id": "ma5DVQEZNXI",
+     "episode_title": "MARKET OPEN: Anthropic Has LOST IT, Crypto is BATTLE TESTED, Day 2 of the SECURITY PANIC,",
+     "start_seconds": 4550.0,
+     "timestamp": "1:15:50",
+     "deep_link": "https://www.youtube.com/watch?v=ma5DVQEZNXI&t=4550s",
+     "kind": "mention",
+     "note": "Speaker references a Cloudflare bounce in passing during commentary on stock movements."
+    },
+    {
+     "episode_id": "ma5DVQEZNXI",
+     "episode_title": "MARKET OPEN: Anthropic Has LOST IT, Crypto is BATTLE TESTED, Day 2 of the SECURITY PANIC,",
+     "start_seconds": 4943.0,
+     "timestamp": "1:22:23",
+     "deep_link": "https://www.youtube.com/watch?v=ma5DVQEZNXI&t=4943s",
+     "kind": "analysis",
+     "note": "Speaker mentioned buying Cloudflare and noted it was up 3.5% as the biggest gainer."
+    },
+    {
+     "episode_id": "ma5DVQEZNXI",
+     "episode_title": "MARKET OPEN: Anthropic Has LOST IT, Crypto is BATTLE TESTED, Day 2 of the SECURITY PANIC,",
+     "start_seconds": 8526.0,
+     "timestamp": "2:22:06",
+     "deep_link": "https://www.youtube.com/watch?v=ma5DVQEZNXI&t=8526s",
+     "kind": "analysis",
+     "note": "Speaker bought Cloudflare and it went up, but later sold it without being clear on the reason for the sale."
+    },
+    {
+     "episode_id": "mhlj7R97I8w",
+     "episode_title": "MARKET OPEN: AI BROKE THE INTERNET, Interviewing a Cybersecurity EXPERT, TAP IN",
+     "start_seconds": 2256.0,
+     "timestamp": "37:36",
+     "deep_link": "https://www.youtube.com/watch?v=mhlj7R97I8w&t=2256s",
+     "kind": "analysis",
+     "note": "Cloudflare up 2% in premarket after being down earlier; described as a cybersecurity service providing base-level security for websites."
+    },
+    {
+     "episode_id": "mhlj7R97I8w",
+     "episode_title": "MARKET OPEN: AI BROKE THE INTERNET, Interviewing a Cybersecurity EXPERT, TAP IN",
+     "start_seconds": 2665.0,
+     "timestamp": "44:25",
+     "deep_link": "https://www.youtube.com/watch?v=mhlj7R97I8w&t=2665s",
+     "kind": "analysis",
+     "note": "Speaker bought the stock because they felt it was positioned to benefit from cybersecurity needs."
+    },
+    {
+     "episode_id": "mhlj7R97I8w",
+     "episode_title": "MARKET OPEN: AI BROKE THE INTERNET, Interviewing a Cybersecurity EXPERT, TAP IN",
+     "start_seconds": 3338.0,
+     "timestamp": "55:38",
+     "deep_link": "https://www.youtube.com/watch?v=mhlj7R97I8w&t=3338s",
+     "kind": "analysis",
+     "note": "Stock mentioned as losing value; referenced again at $317 later in discussion."
+    },
+    {
+     "episode_id": "mhlj7R97I8w",
+     "episode_title": "MARKET OPEN: AI BROKE THE INTERNET, Interviewing a Cybersecurity EXPERT, TAP IN",
+     "start_seconds": 6760.0,
+     "timestamp": "1:52:40",
+     "deep_link": "https://www.youtube.com/watch?v=mhlj7R97I8w&t=6760s",
+     "kind": "analysis",
+     "note": "Discussed as a company that has stepped up to secure the internet, specifically in response to the PHP incident where they proactively changed rule sets for all users to block hacking attempts."
+    },
+    {
+     "episode_id": "mhlj7R97I8w",
+     "episode_title": "MARKET OPEN: AI BROKE THE INTERNET, Interviewing a Cybersecurity EXPERT, TAP IN",
+     "start_seconds": 7815.0,
+     "timestamp": "2:10:15",
+     "deep_link": "https://www.youtube.com/watch?v=mhlj7R97I8w&t=7815s",
+     "kind": "mention",
+     "note": "Speaker states they are long Cloudflare."
+    },
+    {
+     "episode_id": "mhlj7R97I8w",
+     "episode_title": "MARKET OPEN: AI BROKE THE INTERNET, Interviewing a Cybersecurity EXPERT, TAP IN",
+     "start_seconds": 8508.0,
+     "timestamp": "2:21:48",
+     "deep_link": "https://www.youtube.com/watch?v=mhlj7R97I8w&t=8508s",
+     "kind": "analysis",
+     "note": "Speaker mentions almost filling a position in Cloudflare yesterday but lacked conviction."
+    },
+    {
+     "episode_id": "mhlj7R97I8w",
+     "episode_title": "MARKET OPEN: AI BROKE THE INTERNET, Interviewing a Cybersecurity EXPERT, TAP IN",
+     "start_seconds": 8639.0,
+     "timestamp": "2:23:59",
+     "deep_link": "https://www.youtube.com/watch?v=mhlj7R97I8w&t=8639s",
+     "kind": "mention",
+     "note": "Cloudflare was named in a list of cybersecurity topics to discuss."
+    },
+    {
+     "episode_id": "mkHoYlTb5hQ",
+     "episode_title": "MARKET OPEN: FOMC TODAY, Anthropic SAVED the AI & Crypto Trade, BIG NEWS DAY",
+     "start_seconds": 5061.0,
+     "timestamp": "1:24:21",
+     "deep_link": "https://www.youtube.com/watch?v=mkHoYlTb5hQ&t=5061s",
+     "kind": "analysis",
+     "note": "Speaker states 'I love Cloudflare' multiple times, indicating a strong positive view."
+    },
+    {
+     "episode_id": "pDUwR75CG6s",
+     "episode_title": "Why OpenAI Is The Next Amazon - GoodAlexander",
+     "start_seconds": 4070.0,
+     "timestamp": "1:07:50",
+     "deep_link": "https://www.youtube.com/watch?v=pDUwR75CG6s&t=4070s",
+     "kind": "mention",
+     "note": "Speaker mentions Cloudflare as a publicly traded stock that codecs automatically spins up tunnels for and gives as an example of embedded advertising."
+    },
+    {
+     "episode_id": "pENPk4Kg_FA",
+     "episode_title": "STOCK MARKET OPEN: The JENSEN FILES, He is OUT... WHAT NOW?",
+     "start_seconds": 3516.0,
+     "timestamp": "58:36",
+     "deep_link": "https://www.youtube.com/watch?v=pENPk4Kg_FA&t=3516s",
+     "kind": "analysis",
+     "note": "Stock flat, back above 315."
+    },
+    {
+     "episode_id": "pEPTBDpqPvk",
+     "episode_title": "Austin: Making Crypto Faster, DoubleZero Token, Solana Trading and More | TG Podcast",
+     "start_seconds": 1966.0,
+     "timestamp": "32:46",
+     "deep_link": "https://www.youtube.com/watch?v=pEPTBDpqPvk&t=1966s",
+     "kind": "mention",
+     "note": "Mentioned as a comparable company to Double Zero's network infrastructure, cited as a $76 billion company."
+    },
+    {
+     "episode_id": "pVYFgn3_OC4",
+     "episode_title": "GoPro Goes to the Moon, Togi is a Trader Now, and What's up with Bitcoin",
+     "start_seconds": 1052.0,
+     "timestamp": "17:32",
+     "deep_link": "https://www.youtube.com/watch?v=pVYFgn3_OC4&t=1052s",
+     "kind": "mention",
+     "note": "Cloudflare down 1."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 555.0,
+     "timestamp": "9:15",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=555s",
+     "kind": "analysis",
+     "note": "CEO Matthew Prince posted on Twitter after NSA briefing; stock was up approximately 15% in pre-market trading."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 1438.0,
+     "timestamp": "23:58",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=1438s",
+     "kind": "mention",
+     "note": "Cloudflare stock mentioned as being up 15."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 2745.0,
+     "timestamp": "45:45",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=2745s",
+     "kind": "mention",
+     "note": "Speaker mentions Cloudflare stock was up 12% in pre-market following Matthew Prince's announcement."
+    },
+    {
+     "episode_id": "qbpw_xCObdQ",
+     "episode_title": "SpaceX's IPO Just Changed The Stock Market Forever... [Stream Recap]",
+     "start_seconds": 1043.0,
+     "timestamp": "17:23",
+     "deep_link": "https://www.youtube.com/watch?v=qbpw_xCObdQ&t=1043s",
+     "kind": "mention",
+     "note": "Up half percent."
+    }
+   ],
+   "episode_count": 38,
+   "single_reference": false
+  },
+  {
    "symbol": "TON",
    "name": "Toncoin",
    "asset_class": "crypto",
@@ -167683,467 +168504,6 @@
     }
    ],
    "episode_count": 48,
-   "single_reference": false
-  },
-  {
-   "symbol": "NET",
-   "name": "Cloudflare",
-   "asset_class": "stock",
-   "mentions": 50,
-   "analysis": 16,
-   "moments": [
-    {
-     "episode_id": "-UvxA7RkP3w",
-     "episode_title": "MARKET OPEN: BITCOIN BREAKS $80K, NVDA Earnings TOMORROW, Anthropic is in TROUBLE",
-     "start_seconds": 4460.0,
-     "timestamp": "1:14:20",
-     "deep_link": "https://www.youtube.com/watch?v=-UvxA7RkP3w&t=4460s",
-     "kind": "analysis",
-     "note": "Tulip King mentioned positive cup and handle tweet; speaker notes chart looks really good."
-    },
-    {
-     "episode_id": "-kI_AMZrq9A",
-     "episode_title": "I Exposed The $50B Industry Behind Roblox..",
-     "start_seconds": 966.0,
-     "timestamp": "16:06",
-     "deep_link": "https://www.youtube.com/watch?v=-kI_AMZrq9A&t=966s",
-     "kind": "mention",
-     "note": "Mentioned in valuation comparison; Roblox is worth roughly the same as Cloudflare."
-    },
-    {
-     "episode_id": "-lHQ7vJTBDc",
-     "episode_title": "OG Sneaker Lore, Solana's Launchpad War, and Y2K",
-     "start_seconds": 1213.0,
-     "timestamp": "20:13",
-     "deep_link": "https://www.youtube.com/watch?v=-lHQ7vJTBDc&t=1213s",
-     "kind": "mention",
-     "note": "Cloudflare mentioned as up 1%."
-    },
-    {
-     "episode_id": "0wETxHSRzDY",
-     "episode_title": "Is SpaceX's IPO the TOP of the Stock Market? [Stream Recap]",
-     "start_seconds": 1235.0,
-     "timestamp": "20:35",
-     "deep_link": "https://www.youtube.com/watch?v=0wETxHSRzDY&t=1235s",
-     "kind": "mention",
-     "note": "Cloudflare down 7% on the day."
-    },
-    {
-     "episode_id": "1IyrmA7UyZU",
-     "episode_title": "MARKET OPEN: Crypto is ON FIRE, ROBINHOOD CHAIN is Coming, NVIDIA EARNINGS TODAY",
-     "start_seconds": 4216.0,
-     "timestamp": "1:10:16",
-     "deep_link": "https://www.youtube.com/watch?v=1IyrmA7UyZU&t=4216s",
-     "kind": "analysis",
-     "note": "Mentioned as having been discussed at around one million, currently at 6.7 and was high as 10."
-    },
-    {
-     "episode_id": "3xP1jjSlJgo",
-     "episode_title": "LIVE: Stocks DUMPING!! GoodAlex @ 5PM EST! SpaceX IPO on FRIDAY!!!!!!! WHAT IS GOING ON!!! MYTHOS!!!",
-     "start_seconds": 2847.0,
-     "timestamp": "47:27",
-     "deep_link": "https://www.youtube.com/watch?v=3xP1jjSlJgo&t=2847s",
-     "kind": "mention",
-     "note": "Cloudflare down 7% on the day."
-    },
-    {
-     "episode_id": "3xP1jjSlJgo",
-     "episode_title": "LIVE: Stocks DUMPING!! GoodAlex @ 5PM EST! SpaceX IPO on FRIDAY!!!!!!! WHAT IS GOING ON!!! MYTHOS!!!",
-     "start_seconds": 9400.0,
-     "timestamp": "2:36:40",
-     "deep_link": "https://www.youtube.com/watch?v=3xP1jjSlJgo&t=9400s",
-     "kind": "mention",
-     "note": "Speaker mentions Cloudflare as a publicly traded stock example of a company that AI models might automatically use without asking."
-    },
-    {
-     "episode_id": "5B1GLunfd7E",
-     "episode_title": "LIVE: Stocks Just NUKED! Mythos (WORLD ENDING AI) Just Launched.. SpaceX IPO Is ALMOST HERE!",
-     "start_seconds": 3126.0,
-     "timestamp": "52:06",
-     "deep_link": "https://www.youtube.com/watch?v=5B1GLunfd7E&t=3126s",
-     "kind": "mention",
-     "note": "Cloudflare down 5%."
-    },
-    {
-     "episode_id": "5InXzZkSEgE",
-     "episode_title": "LIVE: Stocks Are CRASHING!!!!!! AMC Rugged.. GG. TRUMP PUMPS QUANTUM! IBM! USA vs CUBA!?!?!?! WTFFF",
-     "start_seconds": 6611.0,
-     "timestamp": "1:50:11",
-     "deep_link": "https://www.youtube.com/watch?v=5InXzZkSEgE&t=6611s",
-     "kind": "mention",
-     "note": "Was down yesterday and is back up three percent today."
-    },
-    {
-     "episode_id": "6-igMd6Bzyw",
-     "episode_title": "STOCK MARKET OPEN: Anthropic IPO is TODAY, TomorrowX Summit RECAP, What's NEXT?",
-     "start_seconds": 767.0,
-     "timestamp": "12:47",
-     "deep_link": "https://www.youtube.com/watch?v=6-igMd6Bzyw&t=767s",
-     "kind": "mention",
-     "note": "Cloudflare leads, up 3.18%."
-    },
-    {
-     "episode_id": "6WP7HN3NYIg",
-     "episode_title": "MARKET OPEN: Did PumpFun SAVE ONCHAIN?, I BOUGHT CRYPTO BACK, Citrini, BIO & the Future of BALDING",
-     "start_seconds": 4330.0,
-     "timestamp": "1:12:10",
-     "deep_link": "https://www.youtube.com/watch?v=6WP7HN3NYIg&t=4330s",
-     "kind": "analysis",
-     "note": "Discussed in context of PHP security vulnerabilities; speakers debate whether to short or long Cloudflare on cybersecurity news."
-    },
-    {
-     "episode_id": "6WP7HN3NYIg",
-     "episode_title": "MARKET OPEN: Did PumpFun SAVE ONCHAIN?, I BOUGHT CRYPTO BACK, Citrini, BIO & the Future of BALDING",
-     "start_seconds": 6654.0,
-     "timestamp": "1:50:54",
-     "deep_link": "https://www.youtube.com/watch?v=6WP7HN3NYIg&t=6654s",
-     "kind": "mention",
-     "note": "Speaker mentions Cloudflare is up 5%."
-    },
-    {
-     "episode_id": "8ePuL0cxNnA",
-     "episode_title": "MARKET OPEN: AI DOOM, Stocks are PANICKING, Dario Has LOST IT, Crypto CLARITY Coming Soon",
-     "start_seconds": 4162.0,
-     "timestamp": "1:09:22",
-     "deep_link": "https://www.youtube.com/watch?v=8ePuL0cxNnA&t=4162s",
-     "kind": "mention",
-     "note": "Cloudflare described as pretty fucking green, performing well."
-    },
-    {
-     "episode_id": "Bdr495HLGxk",
-     "episode_title": "MARKET OPEN: Anthropic S-1 TODAY, Elon KILLS Neoclouds, SOMEBODY SAVE CRYPTO",
-     "start_seconds": 4503.0,
-     "timestamp": "1:15:03",
-     "deep_link": "https://www.youtube.com/watch?v=Bdr495HLGxk&t=4503s",
-     "kind": "mention",
-     "note": "Had a Cloudflare position that was closed."
-    },
-    {
-     "episode_id": "Bdr495HLGxk",
-     "episode_title": "MARKET OPEN: Anthropic S-1 TODAY, Elon KILLS Neoclouds, SOMEBODY SAVE CRYPTO",
-     "start_seconds": 5033.0,
-     "timestamp": "1:23:53",
-     "deep_link": "https://www.youtube.com/watch?v=Bdr495HLGxk&t=5033s",
-     "kind": "analysis",
-     "note": "Down 2 percent; speaker expresses fear about the stock."
-    },
-    {
-     "episode_id": "CguBBSmClLE",
-     "episode_title": "Druckenmiller Says It's Over, Anthropic IPO Goes Live, The Market Isnt Safe [Stream Recap]",
-     "start_seconds": 331.0,
-     "timestamp": "5:31",
-     "deep_link": "https://www.youtube.com/watch?v=CguBBSmClLE&t=331s",
-     "kind": "mention",
-     "note": "Cloudflare leads 318."
-    },
-    {
-     "episode_id": "ENYJVZngi5I",
-     "episode_title": "MARKET OPEN: AI HACKING is OUT OF CONTROL, The AI Trade is in TROUBLE, What's NEXT for Crypto?",
-     "start_seconds": 4319.0,
-     "timestamp": "1:11:59",
-     "deep_link": "https://www.youtube.com/watch?v=ENYJVZngi5I&t=4319s",
-     "kind": "mention",
-     "note": "Cloudflare is up 5 mentioned in market update; also referenced as 'Cloud for a little baby bounce'."
-    },
-    {
-     "episode_id": "HkKHhQDPqy0",
-     "episode_title": "MARKET OPEN: Hyperliquid & ICE SAVED CRYPTO, Google KILLED the AI Trade... NOW WHAT?",
-     "start_seconds": 7943.0,
-     "timestamp": "2:12:23",
-     "deep_link": "https://www.youtube.com/watch?v=HkKHhQDPqy0&t=7943s",
-     "kind": "mention",
-     "note": "Cloudflare mentioned with price action reference."
-    },
-    {
-     "episode_id": "ISJOX1zIk_w",
-     "episode_title": "MARKET OPEN: The AI Trade is FINISHED, Elon vs SoftBank, CRYPTO IS BACK, LGW",
-     "start_seconds": 4287.0,
-     "timestamp": "1:11:27",
-     "deep_link": "https://www.youtube.com/watch?v=ISJOX1zIk_w&t=4287s",
-     "kind": "mention",
-     "note": "Cloudflare is up 12."
-    },
-    {
-     "episode_id": "ISJOX1zIk_w",
-     "episode_title": "MARKET OPEN: The AI Trade is FINISHED, Elon vs SoftBank, CRYPTO IS BACK, LGW",
-     "start_seconds": 4746.0,
-     "timestamp": "1:19:06",
-     "deep_link": "https://www.youtube.com/watch?v=ISJOX1zIk_w&t=4746s",
-     "kind": "mention",
-     "note": "Jane Street owns 13% of Cloudflare."
-    },
-    {
-     "episode_id": "JR8mPLTmyzk",
-     "episode_title": "MARKET OPEN: Stocks Are RIPPING! The Problem With Memecoins... + Josh Kushner & Lakers Scandal!?",
-     "start_seconds": 6118.0,
-     "timestamp": "1:41:58",
-     "deep_link": "https://www.youtube.com/watch?v=JR8mPLTmyzk&t=6118s",
-     "kind": "analysis",
-     "note": "Speaker recounted buying call options on Cloudflare earnings five or six years ago, which resulted in losses when the stock declined 30%, and noted Cloudflare is a strong company."
-    },
-    {
-     "episode_id": "LAzdx45_qaY",
-     "episode_title": "I Asked A Cryptography Expert If Your Bitcoin Is Safe",
-     "start_seconds": 1300.0,
-     "timestamp": "21:40",
-     "deep_link": "https://www.youtube.com/watch?v=LAzdx45_qaY&t=1300s",
-     "kind": "mention",
-     "note": "Speaker mentions Cloudflare was up 12 in the pre-market as a result of Matthew Prince's announcement."
-    },
-    {
-     "episode_id": "M4W6UR0l1gA",
-     "episode_title": "Anthropic BANS OpenClaw! GEOPOLITICAL TENSION! | Market Updates & News (LIVE)",
-     "start_seconds": 4261.0,
-     "timestamp": "1:11:01",
-     "deep_link": "https://www.youtube.com/watch?v=M4W6UR0l1gA&t=4261s",
-     "kind": "mention",
-     "note": "Speaker asks if Cloudflare's stock is down and mentions the ticker is NET."
-    },
-    {
-     "episode_id": "M7SFA1Ag7ao",
-     "episode_title": "LIVE: Burry Is SHORT EVERYTHING!!!! OpenAI's NEW MODELS Are CRAZY... AI Trade Is BACK!?",
-     "start_seconds": 5839.0,
-     "timestamp": "1:37:19",
-     "deep_link": "https://www.youtube.com/watch?v=M7SFA1Ag7ao&t=5839s",
-     "kind": "mention",
-     "note": "Cloudflare is up 5 percent."
-    },
-    {
-     "episode_id": "Y-iYNqxPXDY",
-     "episode_title": "LIVE: Stocks DUMPING... BTC is 65K!? Pokemon Is EXPLODING!!!!! WTF IS GOING ON",
-     "start_seconds": 3639.0,
-     "timestamp": "1:00:39",
-     "deep_link": "https://www.youtube.com/watch?v=Y-iYNqxPXDY&t=3639s",
-     "kind": "mention",
-     "note": "Cloudflare is down 3%."
-    },
-    {
-     "episode_id": "YrJaNiPHEz0",
-     "episode_title": "MARKET OPEN: Elon Musk SAVED AMERICA, Crypto is BACK, Quantum is a SCAM, HAPPY FRIDAY",
-     "start_seconds": 3200.0,
-     "timestamp": "53:20",
-     "deep_link": "https://www.youtube.com/watch?v=YrJaNiPHEz0&t=3200s",
-     "kind": "mention",
-     "note": "Cloudflare flat."
-    },
-    {
-     "episode_id": "aJxtFxmCh2o",
-     "episode_title": "LIVE: Market OPEN! Saylor SOLD Bitcoin.. Ansem is at 400M WTF?! Is Crypto Finally BACK!!!",
-     "start_seconds": 4416.0,
-     "timestamp": "1:13:36",
-     "deep_link": "https://www.youtube.com/watch?v=aJxtFxmCh2o&t=4416s",
-     "kind": "mention",
-     "note": "Big AI name, up 4 percent."
-    },
-    {
-     "episode_id": "aoZ7cUvsncE",
-     "episode_title": "MARKET OPEN: Crypto is Pumping, Memory Stocks Are BACK, and What Will Happen to Oil?!",
-     "start_seconds": 2267.0,
-     "timestamp": "37:47",
-     "deep_link": "https://www.youtube.com/watch?v=aoZ7cUvsncE&t=2267s",
-     "kind": "analysis",
-     "note": "Cloudflare had some cool hype yesterday related to IBM; described as good."
-    },
-    {
-     "episode_id": "dGikax7s_oI",
-     "episode_title": "LIVE: Hantavirus is COMING..? - the Market is SCARED, Sam Altman is COOKED + Coinbase Earnings",
-     "start_seconds": 2949.0,
-     "timestamp": "49:09",
-     "deep_link": "https://www.youtube.com/watch?v=dGikax7s_oI&t=2949s",
-     "kind": "mention",
-     "note": "Speaker named Cloudflare in earnings review segment."
-    },
-    {
-     "episode_id": "dQhM3bgv-SI",
-     "episode_title": "LIVE: Micron x Anthropic!? Google Is Getting CRUSHED, Chinese AI Is TAKING OVER! SpaceX CRASHING!?",
-     "start_seconds": 6799.0,
-     "timestamp": "1:53:19",
-     "deep_link": "https://www.youtube.com/watch?v=dQhM3bgv-SI&t=6799s",
-     "kind": "mention",
-     "note": "Cloudflare was down 2.5% today."
-    },
-    {
-     "episode_id": "gMxsYjDkxCk",
-     "episode_title": "MARKET OPEN: South Korea Crashes the Stock Market, Elon vs Sam Altman, Robinhood is Saving Crypto?",
-     "start_seconds": 9093.0,
-     "timestamp": "2:31:33",
-     "deep_link": "https://www.youtube.com/watch?v=gMxsYjDkxCk&t=9093s",
-     "kind": "mention",
-     "note": "Cloudflare listed among biggest gainers."
-    },
-    {
-     "episode_id": "h7Rit9dS-KI",
-     "episode_title": "LIVE: SpaceX IPO!! War Is OVER... Elon Is A TRILLIONAIRE!? Touching Grass Is BACK...",
-     "start_seconds": 3272.0,
-     "timestamp": "54:32",
-     "deep_link": "https://www.youtube.com/watch?v=h7Rit9dS-KI&t=3272s",
-     "kind": "mention",
-     "note": "Cloudflare is up 0.5%."
-    },
-    {
-     "episode_id": "im56NguHosw",
-     "episode_title": "Why Are All Celebrities Scamming & The Value of The Hero Trade",
-     "start_seconds": 1330.0,
-     "timestamp": "22:10",
-     "deep_link": "https://www.youtube.com/watch?v=im56NguHosw&t=1330s",
-     "kind": "analysis",
-     "note": "Speaker recalls buying Cloudflare options on earnings five to six years ago; stock dropped 30% and speaker regrets not buying equity instead."
-    },
-    {
-     "episode_id": "ma5DVQEZNXI",
-     "episode_title": "MARKET OPEN: Anthropic Has LOST IT, Crypto is BATTLE TESTED, Day 2 of the SECURITY PANIC,",
-     "start_seconds": 2932.0,
-     "timestamp": "48:52",
-     "deep_link": "https://www.youtube.com/watch?v=ma5DVQEZNXI&t=2932s",
-     "kind": "mention",
-     "note": "Speaker mentioned they still hold Cloudflare for no particular reason."
-    },
-    {
-     "episode_id": "ma5DVQEZNXI",
-     "episode_title": "MARKET OPEN: Anthropic Has LOST IT, Crypto is BATTLE TESTED, Day 2 of the SECURITY PANIC,",
-     "start_seconds": 4550.0,
-     "timestamp": "1:15:50",
-     "deep_link": "https://www.youtube.com/watch?v=ma5DVQEZNXI&t=4550s",
-     "kind": "mention",
-     "note": "Speaker references a Cloudflare bounce in passing during commentary on stock movements."
-    },
-    {
-     "episode_id": "ma5DVQEZNXI",
-     "episode_title": "MARKET OPEN: Anthropic Has LOST IT, Crypto is BATTLE TESTED, Day 2 of the SECURITY PANIC,",
-     "start_seconds": 4943.0,
-     "timestamp": "1:22:23",
-     "deep_link": "https://www.youtube.com/watch?v=ma5DVQEZNXI&t=4943s",
-     "kind": "analysis",
-     "note": "Speaker mentioned buying Cloudflare and noted it was up 3.5% as the biggest gainer."
-    },
-    {
-     "episode_id": "ma5DVQEZNXI",
-     "episode_title": "MARKET OPEN: Anthropic Has LOST IT, Crypto is BATTLE TESTED, Day 2 of the SECURITY PANIC,",
-     "start_seconds": 8526.0,
-     "timestamp": "2:22:06",
-     "deep_link": "https://www.youtube.com/watch?v=ma5DVQEZNXI&t=8526s",
-     "kind": "analysis",
-     "note": "Speaker bought Cloudflare and it went up, but later sold it without being clear on the reason for the sale."
-    },
-    {
-     "episode_id": "mhlj7R97I8w",
-     "episode_title": "MARKET OPEN: AI BROKE THE INTERNET, Interviewing a Cybersecurity EXPERT, TAP IN",
-     "start_seconds": 2256.0,
-     "timestamp": "37:36",
-     "deep_link": "https://www.youtube.com/watch?v=mhlj7R97I8w&t=2256s",
-     "kind": "analysis",
-     "note": "Cloudflare up 2% in premarket after being down earlier; described as a cybersecurity service providing base-level security for websites."
-    },
-    {
-     "episode_id": "mhlj7R97I8w",
-     "episode_title": "MARKET OPEN: AI BROKE THE INTERNET, Interviewing a Cybersecurity EXPERT, TAP IN",
-     "start_seconds": 2665.0,
-     "timestamp": "44:25",
-     "deep_link": "https://www.youtube.com/watch?v=mhlj7R97I8w&t=2665s",
-     "kind": "analysis",
-     "note": "Speaker bought the stock because they felt it was positioned to benefit from cybersecurity needs."
-    },
-    {
-     "episode_id": "mhlj7R97I8w",
-     "episode_title": "MARKET OPEN: AI BROKE THE INTERNET, Interviewing a Cybersecurity EXPERT, TAP IN",
-     "start_seconds": 3338.0,
-     "timestamp": "55:38",
-     "deep_link": "https://www.youtube.com/watch?v=mhlj7R97I8w&t=3338s",
-     "kind": "analysis",
-     "note": "Stock mentioned as losing value; referenced again at $317 later in discussion."
-    },
-    {
-     "episode_id": "mhlj7R97I8w",
-     "episode_title": "MARKET OPEN: AI BROKE THE INTERNET, Interviewing a Cybersecurity EXPERT, TAP IN",
-     "start_seconds": 6760.0,
-     "timestamp": "1:52:40",
-     "deep_link": "https://www.youtube.com/watch?v=mhlj7R97I8w&t=6760s",
-     "kind": "analysis",
-     "note": "Discussed as a company that has stepped up to secure the internet, specifically in response to the PHP incident where they proactively changed rule sets for all users to block hacking attempts."
-    },
-    {
-     "episode_id": "mhlj7R97I8w",
-     "episode_title": "MARKET OPEN: AI BROKE THE INTERNET, Interviewing a Cybersecurity EXPERT, TAP IN",
-     "start_seconds": 7815.0,
-     "timestamp": "2:10:15",
-     "deep_link": "https://www.youtube.com/watch?v=mhlj7R97I8w&t=7815s",
-     "kind": "mention",
-     "note": "Speaker states they are long Cloudflare."
-    },
-    {
-     "episode_id": "mhlj7R97I8w",
-     "episode_title": "MARKET OPEN: AI BROKE THE INTERNET, Interviewing a Cybersecurity EXPERT, TAP IN",
-     "start_seconds": 8508.0,
-     "timestamp": "2:21:48",
-     "deep_link": "https://www.youtube.com/watch?v=mhlj7R97I8w&t=8508s",
-     "kind": "analysis",
-     "note": "Speaker mentions almost filling a position in Cloudflare yesterday but lacked conviction."
-    },
-    {
-     "episode_id": "mhlj7R97I8w",
-     "episode_title": "MARKET OPEN: AI BROKE THE INTERNET, Interviewing a Cybersecurity EXPERT, TAP IN",
-     "start_seconds": 8639.0,
-     "timestamp": "2:23:59",
-     "deep_link": "https://www.youtube.com/watch?v=mhlj7R97I8w&t=8639s",
-     "kind": "mention",
-     "note": "Cloudflare was named in a list of cybersecurity topics to discuss."
-    },
-    {
-     "episode_id": "mkHoYlTb5hQ",
-     "episode_title": "MARKET OPEN: FOMC TODAY, Anthropic SAVED the AI & Crypto Trade, BIG NEWS DAY",
-     "start_seconds": 5061.0,
-     "timestamp": "1:24:21",
-     "deep_link": "https://www.youtube.com/watch?v=mkHoYlTb5hQ&t=5061s",
-     "kind": "analysis",
-     "note": "Speaker states 'I love Cloudflare' multiple times, indicating a strong positive view."
-    },
-    {
-     "episode_id": "pDUwR75CG6s",
-     "episode_title": "Why OpenAI Is The Next Amazon - GoodAlexander",
-     "start_seconds": 4070.0,
-     "timestamp": "1:07:50",
-     "deep_link": "https://www.youtube.com/watch?v=pDUwR75CG6s&t=4070s",
-     "kind": "mention",
-     "note": "Speaker mentions Cloudflare as a publicly traded stock that codecs automatically spins up tunnels for and gives as an example of embedded advertising."
-    },
-    {
-     "episode_id": "pENPk4Kg_FA",
-     "episode_title": "STOCK MARKET OPEN: The JENSEN FILES, He is OUT... WHAT NOW?",
-     "start_seconds": 3516.0,
-     "timestamp": "58:36",
-     "deep_link": "https://www.youtube.com/watch?v=pENPk4Kg_FA&t=3516s",
-     "kind": "analysis",
-     "note": "Stock flat, back above 315."
-    },
-    {
-     "episode_id": "pEPTBDpqPvk",
-     "episode_title": "Austin: Making Crypto Faster, DoubleZero Token, Solana Trading and More | TG Podcast",
-     "start_seconds": 1966.0,
-     "timestamp": "32:46",
-     "deep_link": "https://www.youtube.com/watch?v=pEPTBDpqPvk&t=1966s",
-     "kind": "mention",
-     "note": "Mentioned as a comparable company to Double Zero's network infrastructure, cited as a $76 billion company."
-    },
-    {
-     "episode_id": "pVYFgn3_OC4",
-     "episode_title": "GoPro Goes to the Moon, Togi is a Trader Now, and What's up with Bitcoin",
-     "start_seconds": 1052.0,
-     "timestamp": "17:32",
-     "deep_link": "https://www.youtube.com/watch?v=pVYFgn3_OC4&t=1052s",
-     "kind": "mention",
-     "note": "Cloudflare down 1."
-    },
-    {
-     "episode_id": "qbpw_xCObdQ",
-     "episode_title": "SpaceX's IPO Just Changed The Stock Market Forever... [Stream Recap]",
-     "start_seconds": 1043.0,
-     "timestamp": "17:23",
-     "deep_link": "https://www.youtube.com/watch?v=qbpw_xCObdQ&t=1043s",
-     "kind": "mention",
-     "note": "Up half percent."
-    }
-   ],
-   "episode_count": 37,
    "single_reference": false
   },
   {
@@ -211037,6 +211397,71 @@
    "single_reference": false
   },
   {
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "asset_class": "crypto",
+   "mentions": 6,
+   "analysis": 1,
+   "moments": [
+    {
+     "episode_id": "17CBqFNR7r8",
+     "episode_title": "MARKET OPEN: Crypto is in TROUBLE, AI is BREAKING EVERYTHING, HAPPY 10/10",
+     "start_seconds": 3208.0,
+     "timestamp": "53:28",
+     "deep_link": "https://www.youtube.com/watch?v=17CBqFNR7r8&t=3208s",
+     "kind": "analysis",
+     "note": "Speaker strongly states they would not buy Algorand regardless of quantum, AI, or math-related FUD, and notes Algorand uses lattices and the Falcon network."
+    },
+    {
+     "episode_id": "17CBqFNR7r8",
+     "episode_title": "MARKET OPEN: Crypto is in TROUBLE, AI is BREAKING EVERYTHING, HAPPY 10/10",
+     "start_seconds": 3853.0,
+     "timestamp": "1:04:13",
+     "deep_link": "https://www.youtube.com/watch?v=17CBqFNR7r8&t=3853s",
+     "kind": "mention",
+     "note": "A speaker mentions holding Algo and being in profit."
+    },
+    {
+     "episode_id": "SUtNB4f7msQ",
+     "episode_title": "MARKET OPEN: Crypto is in SHAMBLES, COGNITION BEEF, Who Cares About the US 10Y Yield?",
+     "start_seconds": 7266.0,
+     "timestamp": "2:01:06",
+     "deep_link": "https://www.youtube.com/watch?v=SUtNB4f7msQ&t=7266s",
+     "kind": "mention",
+     "note": "ZachXBT tweets that Algorand is a poverty ecosystem, suggesting exploiters view it as not worth looting due to small rewards."
+    },
+    {
+     "episode_id": "o2wf-0uVZeM",
+     "episode_title": "Micron's Record Blowout, Why Niche Is Cool Again, and the Saylor Overhang on Bitcoin",
+     "start_seconds": 1220.0,
+     "timestamp": "20:20",
+     "deep_link": "https://www.youtube.com/watch?v=o2wf-0uVZeM&t=1220s",
+     "kind": "mention",
+     "note": "Mentioned in context of tracking algorithmic traders' positions in relation to Micron trading activity."
+    },
+    {
+     "episode_id": "qTSnuZAB5js",
+     "episode_title": "LIVE: THE JENSEN NVDA HEARING",
+     "start_seconds": 1462.0,
+     "timestamp": "24:22",
+     "deep_link": "https://www.youtube.com/watch?v=qTSnuZAB5js&t=1462s",
+     "kind": "mention",
+     "note": "Algorand mentioned in passing with a brief dismissive comment."
+    },
+    {
+     "episode_id": "qYbGK1ycv2I",
+     "episode_title": "MARKET OPEN: Pok\u00e9mon Cards have TOPPED, Bitcoin BREAKOUT?, Anthropic IPO is COMING",
+     "start_seconds": 5345.0,
+     "timestamp": "1:29:05",
+     "deep_link": "https://www.youtube.com/watch?v=qYbGK1ycv2I&t=5345s",
+     "kind": "mention",
+     "note": "Speaker mentioned they are going to liquidate Algo and noted someone is short on it."
+    }
+   ],
+   "episode_count": 5,
+   "single_reference": false
+  },
+  {
    "symbol": "BLK",
    "name": "BlackRock",
    "asset_class": "stock",
@@ -211282,62 +211707,6 @@
      "deep_link": "https://www.youtube.com/watch?v=eciXnEh0gMQ&t=786s",
      "kind": "mention",
      "note": "Mentioned as having 20% more passengers year on year on cruise ships."
-    }
-   ],
-   "episode_count": 4,
-   "single_reference": false
-  },
-  {
-   "symbol": "ALGO",
-   "name": "Algorand",
-   "asset_class": "crypto",
-   "mentions": 5,
-   "analysis": 1,
-   "moments": [
-    {
-     "episode_id": "17CBqFNR7r8",
-     "episode_title": "MARKET OPEN: Crypto is in TROUBLE, AI is BREAKING EVERYTHING, HAPPY 10/10",
-     "start_seconds": 3208.0,
-     "timestamp": "53:28",
-     "deep_link": "https://www.youtube.com/watch?v=17CBqFNR7r8&t=3208s",
-     "kind": "analysis",
-     "note": "Speaker strongly states they would not buy Algorand regardless of quantum, AI, or math-related FUD, and notes Algorand uses lattices and the Falcon network."
-    },
-    {
-     "episode_id": "17CBqFNR7r8",
-     "episode_title": "MARKET OPEN: Crypto is in TROUBLE, AI is BREAKING EVERYTHING, HAPPY 10/10",
-     "start_seconds": 3853.0,
-     "timestamp": "1:04:13",
-     "deep_link": "https://www.youtube.com/watch?v=17CBqFNR7r8&t=3853s",
-     "kind": "mention",
-     "note": "A speaker mentions holding Algo and being in profit."
-    },
-    {
-     "episode_id": "SUtNB4f7msQ",
-     "episode_title": "MARKET OPEN: Crypto is in SHAMBLES, COGNITION BEEF, Who Cares About the US 10Y Yield?",
-     "start_seconds": 7266.0,
-     "timestamp": "2:01:06",
-     "deep_link": "https://www.youtube.com/watch?v=SUtNB4f7msQ&t=7266s",
-     "kind": "mention",
-     "note": "ZachXBT tweets that Algorand is a poverty ecosystem, suggesting exploiters view it as not worth looting due to small rewards."
-    },
-    {
-     "episode_id": "o2wf-0uVZeM",
-     "episode_title": "Micron's Record Blowout, Why Niche Is Cool Again, and the Saylor Overhang on Bitcoin",
-     "start_seconds": 1220.0,
-     "timestamp": "20:20",
-     "deep_link": "https://www.youtube.com/watch?v=o2wf-0uVZeM&t=1220s",
-     "kind": "mention",
-     "note": "Mentioned in context of tracking algorithmic traders' positions in relation to Micron trading activity."
-    },
-    {
-     "episode_id": "qYbGK1ycv2I",
-     "episode_title": "MARKET OPEN: Pok\u00e9mon Cards have TOPPED, Bitcoin BREAKOUT?, Anthropic IPO is COMING",
-     "start_seconds": 5345.0,
-     "timestamp": "1:29:05",
-     "deep_link": "https://www.youtube.com/watch?v=qYbGK1ycv2I&t=5345s",
-     "kind": "mention",
-     "note": "Speaker mentioned they are going to liquidate Algo and noted someone is short on it."
     }
    ],
    "episode_count": 4,
@@ -242158,10 +242527,10 @@
    "single_reference": true
   }
  ],
- "total_hits": 24556,
+ "total_hits": 24597,
  "dropped_low_confidence": 1900,
- "dropped_not_an_asset": 1465,
- "episodes_processed": 679,
+ "dropped_not_an_asset": 1467,
+ "episodes_processed": 680,
  "episode_ids": [
   "-A0rmPYG0s0",
   "-CYcuGbAnpI",
@@ -242733,6 +243102,7 @@
   "qMZrZYUrRYg",
   "qPJmxD9O8VQ",
   "qRn_l9RqYRA",
+  "qTSnuZAB5js",
   "qYbGK1ycv2I",
   "qbpw_xCObdQ",
   "qdNT1PbcWcI",
