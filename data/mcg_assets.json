@@ -4,7 +4,7 @@
    "symbol": "BTC",
    "name": "Bitcoin",
    "asset_class": "crypto",
-   "mentions": 1586,
+   "mentions": 1587,
    "analysis": 879,
    "moments": [
     {
@@ -8054,6 +8054,15 @@
      "note": "Mentioned as an example of a market that doesn't sleep and that they want to cover 24-hour news coverage for."
     },
     {
+     "episode_id": "Yo37VYSR5ic",
+     "episode_title": "Is $AEON saving Crypto!? | Full Interview",
+     "start_seconds": 53.0,
+     "timestamp": "0:53",
+     "deep_link": "https://www.youtube.com/watch?v=Yo37VYSR5ic&t=53s",
+     "kind": "mention",
+     "note": "The CEO of Net said he would not touch Bitcoin and doesn't own any, in context of discussing RSA and cryptography vulnerabilities."
+    },
+    {
      "episode_id": "YrvOaLceDD0",
      "episode_title": "JonesRida from LeftCurveDAO: Alpha Plays, Reclaiming ETH at $4200, Current Positions + More!",
      "start_seconds": 379.0,
@@ -14282,7 +14291,7 @@
      "note": "Speaker mentions companies using treasuries to buy Bitcoin."
     }
    ],
-   "episode_count": 410,
+   "episode_count": 411,
    "single_reference": false
   },
   {
@@ -64944,7 +64953,7 @@
    "symbol": "UNI",
    "name": "Uniswap V4",
    "asset_class": "crypto",
-   "mentions": 273,
+   "mentions": 274,
    "analysis": 128,
    "moments": [
     {
@@ -66244,6 +66253,15 @@
      "note": "Mentioned as a protocol expected to push V4 Hooks narrative."
     },
     {
+     "episode_id": "Yo37VYSR5ic",
+     "episode_title": "Is $AEON saving Crypto!? | Full Interview",
+     "start_seconds": 1814.0,
+     "timestamp": "30:14",
+     "deep_link": "https://www.youtube.com/watch?v=Yo37VYSR5ic&t=1814s",
+     "kind": "mention",
+     "note": "UniV4 Ux mentioned as an exotic use case the company is thinking about."
+    },
+    {
      "episode_id": "ZSBmoD9oLw8",
      "episode_title": "\ud83d\udd34 LIVE: The Battle Of Blockchains | Solana vs Robinhood | Market Update + Interviews",
      "start_seconds": 3264.0,
@@ -67405,7 +67423,7 @@
      "note": "Mentioned in context of ponds and V4 hooks, and as a way to trade on-chain via website."
     }
    ],
-   "episode_count": 135,
+   "episode_count": 136,
    "single_reference": false
   },
   {
@@ -132514,6 +132532,197 @@
    "single_reference": false
   },
   {
+   "symbol": "AON",
+   "name": "AON",
+   "asset_class": "crypto",
+   "mentions": 20,
+   "analysis": 17,
+   "moments": [
+    {
+     "episode_id": "20OApcj88ZM",
+     "episode_title": "\ud83d\udd34LIVE: Crypto Lagging. Will It Catch Up? | Market Updates + utility tokens to watch",
+     "start_seconds": 1568.0,
+     "timestamp": "26:08",
+     "deep_link": "https://www.youtube.com/watch?v=20OApcj88ZM&t=1568s",
+     "kind": "mention",
+     "note": "AI framework being discussed; speakers note its activity on GitHub and open source presence."
+    },
+    {
+     "episode_id": "20OApcj88ZM",
+     "episode_title": "\ud83d\udd34LIVE: Crypto Lagging. Will It Catch Up? | Market Updates + utility tokens to watch",
+     "start_seconds": 1714.0,
+     "timestamp": "28:34",
+     "deep_link": "https://www.youtube.com/watch?v=20OApcj88ZM&t=1714s",
+     "kind": "analysis",
+     "note": "Token that experienced a parabolic run with 11 days of straight green candles before pulling back to 5 million market cap; described as having been tokenized on Banker and going viral, with approximately 40 projects building on top of it."
+    },
+    {
+     "episode_id": "20OApcj88ZM",
+     "episode_title": "\ud83d\udd34LIVE: Crypto Lagging. Will It Catch Up? | Market Updates + utility tokens to watch",
+     "start_seconds": 3320.0,
+     "timestamp": "55:20",
+     "deep_link": "https://www.youtube.com/watch?v=20OApcj88ZM&t=3320s",
+     "kind": "analysis",
+     "note": "Described as a framework for building AI applications with multiple revenue models (self-hosted, subscription, pay-per-compute), fair token launch with no pre-sales, and plans to incubate multiple products and apps on top of the AON framework."
+    },
+    {
+     "episode_id": "20OApcj88ZM",
+     "episode_title": "\ud83d\udd34LIVE: Crypto Lagging. Will It Catch Up? | Market Updates + utility tokens to watch",
+     "start_seconds": 4018.0,
+     "timestamp": "1:06:58",
+     "deep_link": "https://www.youtube.com/watch?v=20OApcj88ZM&t=4018s",
+     "kind": "analysis",
+     "note": "Framework discussed with chart showing price history: went from sub-$300K over 60 days to $14-15 million in 12 days, then reset to $5.7 million with 43 builders in ecosystem."
+    },
+    {
+     "episode_id": "LW68UF8qOFc",
+     "episode_title": "\ud83d\udd34 LIVE: AI Quantum Fears Send Bitcoin to New Lows | Stocks Diverge (Present by @fomo)",
+     "start_seconds": 1443.0,
+     "timestamp": "24:03",
+     "deep_link": "https://www.youtube.com/watch?v=LW68UF8qOFc&t=1443s",
+     "kind": "analysis",
+     "note": "Mentioned as a project getting into feeds of new prospective investors; Aaron from Aon is brought on as a guest to discuss security updates."
+    },
+    {
+     "episode_id": "LW68UF8qOFc",
+     "episode_title": "\ud83d\udd34 LIVE: AI Quantum Fears Send Bitcoin to New Lows | Stocks Diverge (Present by @fomo)",
+     "start_seconds": 3499.0,
+     "timestamp": "58:19",
+     "deep_link": "https://www.youtube.com/watch?v=LW68UF8qOFc&t=3499s",
+     "kind": "analysis",
+     "note": "Token discussed in detail regarding business fundamentals ($25k monthly recurring revenue, trading fees), chart performance (up 33% since morning, potential 4X to $10M valuation), team execution on agent swarms narrative, and equity-backing through bedrock allocation."
+    },
+    {
+     "episode_id": "LW68UF8qOFc",
+     "episode_title": "\ud83d\udd34 LIVE: AI Quantum Fears Send Bitcoin to New Lows | Stocks Diverge (Present by @fomo)",
+     "start_seconds": 3743.0,
+     "timestamp": "1:02:23",
+     "deep_link": "https://www.youtube.com/watch?v=LW68UF8qOFc&t=3743s",
+     "kind": "analysis",
+     "note": "Speaker searched for the token on base and expressed interest in adding it to a watchlist; mentioned it was 'pretty sure their token represents some equity' and worked with Bedrock for legal structure."
+    },
+    {
+     "episode_id": "Yo37VYSR5ic",
+     "episode_title": "Is $AEON saving Crypto!? | Full Interview",
+     "start_seconds": 1272.0,
+     "timestamp": "21:12",
+     "deep_link": "https://www.youtube.com/watch?v=Yo37VYSR5ic&t=1272s",
+     "kind": "analysis",
+     "note": "Token discussed in detail regarding business model: 50% of revenue goes to buybacks, 50% to team and compute scaling; fair launched with zero initial supply, currently at approximately 22% supply; has 9,000 holders and 2.5 million market cap."
+    },
+    {
+     "episode_id": "Yo37VYSR5ic",
+     "episode_title": "Is $AEON saving Crypto!? | Full Interview",
+     "start_seconds": 1899.0,
+     "timestamp": "31:39",
+     "deep_link": "https://www.youtube.com/watch?v=Yo37VYSR5ic&t=1899s",
+     "kind": "analysis",
+     "note": "Described as a top project with strong metrics and product-market fit in security; speaker expresses bullishness on the token being discovered as a hedge."
+    },
+    {
+     "episode_id": "ZHGRCslUV3E",
+     "episode_title": "\ud83d\udd34 LIVE: BASE ECO on fire while markets are melting!  | Live Market Updates + Onchain Positioning",
+     "start_seconds": 1232.0,
+     "timestamp": "20:32",
+     "deep_link": "https://www.youtube.com/watch?v=ZHGRCslUV3E&t=1232s",
+     "kind": "analysis",
+     "note": "AI builder/agent token on base, part of AI rotation with autonomous agents and ecosystem plays, low market cap with leading AI basket gains and 50% of session millions in volume."
+    },
+    {
+     "episode_id": "ZHGRCslUV3E",
+     "episode_title": "\ud83d\udd34 LIVE: BASE ECO on fire while markets are melting!  | Live Market Updates + Onchain Positioning",
+     "start_seconds": 6257.0,
+     "timestamp": "1:44:17",
+     "deep_link": "https://www.youtube.com/watch?v=ZHGRCslUV3E&t=6257s",
+     "kind": "analysis",
+     "note": "AON described as an autonomous agent framework with no approval loops, built on Base; listed on major exchanges with 83 million combined users and 12 billion daily spot volume."
+    },
+    {
+     "episode_id": "ZHGRCslUV3E",
+     "episode_title": "\ud83d\udd34 LIVE: BASE ECO on fire while markets are melting!  | Live Market Updates + Onchain Positioning",
+     "start_seconds": 6614.0,
+     "timestamp": "1:50:14",
+     "deep_link": "https://www.youtube.com/watch?v=ZHGRCslUV3E&t=6614s",
+     "kind": "analysis",
+     "note": "Token discussed extensively with chart analysis showing price at 11 million with straight-line upward movement; speaker expresses skepticism about the chart pattern, notes 3,500 holders, cautions against buying at current price level, and analyzes the underlying autonomous agent framework and its differentiation from competitors."
+    },
+    {
+     "episode_id": "ZHGRCslUV3E",
+     "episode_title": "\ud83d\udd34 LIVE: BASE ECO on fire while markets are melting!  | Live Market Updates + Onchain Positioning",
+     "start_seconds": 7188.0,
+     "timestamp": "1:59:48",
+     "deep_link": "https://www.youtube.com/watch?v=ZHGRCslUV3E&t=7188s",
+     "kind": "analysis",
+     "note": "Discussed as an autonomous agent framework token; speakers debate its differentiation from competitors like OpenClaw and Hermes, noting the framework has 117 built-in skills and unclear token utility."
+    },
+    {
+     "episode_id": "ZHGRCslUV3E",
+     "episode_title": "\ud83d\udd34 LIVE: BASE ECO on fire while markets are melting!  | Live Market Updates + Onchain Positioning",
+     "start_seconds": 8783.0,
+     "timestamp": "2:26:23",
+     "deep_link": "https://www.youtube.com/watch?v=ZHGRCslUV3E&t=8783s",
+     "kind": "mention",
+     "note": "Speaker mentions being bullish on AON framework as an AI agent execution and swarm intelligence simulation combo."
+    },
+    {
+     "episode_id": "gXIKrblKj60",
+     "episode_title": "\ud83d\udd34 LIVE: BTC Struggles | TCG Parabola Continues | Stocks Hit New ATH |Market Updates",
+     "start_seconds": 3339.0,
+     "timestamp": "55:39",
+     "deep_link": "https://www.youtube.com/watch?v=gXIKrblKj60&t=3339s",
+     "kind": "mention",
+     "note": "Mentioned as a framework that could potentially be deployed on Hermes platform in one click."
+    },
+    {
+     "episode_id": "oSkWYs5rAGk",
+     "episode_title": "CLAWPUMP: ClawPump is the capital market for agents on Solana & Robinhood crypto chain.",
+     "start_seconds": 2355.0,
+     "timestamp": "39:15",
+     "deep_link": "https://www.youtube.com/watch?v=oSkWYs5rAGk&t=2355s",
+     "kind": "analysis",
+     "note": "Project with V4 hooks; working on security, compute, and onchain initiatives."
+    },
+    {
+     "episode_id": "weKS2zOK5dU",
+     "episode_title": "Aeon: The most autonomous agent framework",
+     "start_seconds": 118.0,
+     "timestamp": "1:58",
+     "deep_link": "https://www.youtube.com/watch?v=weKS2zOK5dU&t=118s",
+     "kind": "analysis",
+     "note": "Described as a new AI framework focused on background intelligence and autonomous agents that self-evolve and adapt; has been built over six months and includes security applications for companies like SpaceX and Vercel; AON onchain is being used to autonomously build Uniswap V4 hooks."
+    },
+    {
+     "episode_id": "weKS2zOK5dU",
+     "episode_title": "Aeon: The most autonomous agent framework",
+     "start_seconds": 359.0,
+     "timestamp": "5:59",
+     "deep_link": "https://www.youtube.com/watch?v=weKS2zOK5dU&t=359s",
+     "kind": "analysis",
+     "note": "The team discusses AON as a framework and product with compute resale and sharing capabilities; they mention billions of tokens being consumed weekly on AON and achieving 2.2 million secured stars across repositories including projects from Alibaba and SpaceX."
+    },
+    {
+     "episode_id": "weKS2zOK5dU",
+     "episode_title": "Aeon: The most autonomous agent framework",
+     "start_seconds": 768.0,
+     "timestamp": "12:48",
+     "deep_link": "https://www.youtube.com/watch?v=weKS2zOK5dU&t=768s",
+     "kind": "analysis",
+     "note": "AON is discussed as a project with buybacks, software-as-a-service features, and ownership structure; speakers discuss it as having legal rights embedded in contracts with 50% going to buybacks."
+    },
+    {
+     "episode_id": "xbQIfWj3OQs",
+     "episode_title": "\ud83d\udd34 LIVE: Markets Melting as Tariffs Return | AI Bubble Popped? | 2027 Outlook",
+     "start_seconds": 10597.0,
+     "timestamp": "2:56:37",
+     "deep_link": "https://www.youtube.com/watch?v=xbQIfWj3OQs&t=10597s",
+     "kind": "analysis",
+     "note": "Security-related project on base; up 24-25 percent, coinciding with AI balance and equities movements; holding well in market conditions."
+    }
+   ],
+   "episode_count": 8,
+   "single_reference": false
+  },
+  {
    "symbol": "FIRE",
    "name": "Fire",
    "asset_class": "crypto",
@@ -137942,179 +138151,6 @@
     }
    ],
    "episode_count": 12,
-   "single_reference": false
-  },
-  {
-   "symbol": "AON",
-   "name": "AON",
-   "asset_class": "crypto",
-   "mentions": 18,
-   "analysis": 15,
-   "moments": [
-    {
-     "episode_id": "20OApcj88ZM",
-     "episode_title": "\ud83d\udd34LIVE: Crypto Lagging. Will It Catch Up? | Market Updates + utility tokens to watch",
-     "start_seconds": 1568.0,
-     "timestamp": "26:08",
-     "deep_link": "https://www.youtube.com/watch?v=20OApcj88ZM&t=1568s",
-     "kind": "mention",
-     "note": "AI framework being discussed; speakers note its activity on GitHub and open source presence."
-    },
-    {
-     "episode_id": "20OApcj88ZM",
-     "episode_title": "\ud83d\udd34LIVE: Crypto Lagging. Will It Catch Up? | Market Updates + utility tokens to watch",
-     "start_seconds": 1714.0,
-     "timestamp": "28:34",
-     "deep_link": "https://www.youtube.com/watch?v=20OApcj88ZM&t=1714s",
-     "kind": "analysis",
-     "note": "Token that experienced a parabolic run with 11 days of straight green candles before pulling back to 5 million market cap; described as having been tokenized on Banker and going viral, with approximately 40 projects building on top of it."
-    },
-    {
-     "episode_id": "20OApcj88ZM",
-     "episode_title": "\ud83d\udd34LIVE: Crypto Lagging. Will It Catch Up? | Market Updates + utility tokens to watch",
-     "start_seconds": 3320.0,
-     "timestamp": "55:20",
-     "deep_link": "https://www.youtube.com/watch?v=20OApcj88ZM&t=3320s",
-     "kind": "analysis",
-     "note": "Described as a framework for building AI applications with multiple revenue models (self-hosted, subscription, pay-per-compute), fair token launch with no pre-sales, and plans to incubate multiple products and apps on top of the AON framework."
-    },
-    {
-     "episode_id": "20OApcj88ZM",
-     "episode_title": "\ud83d\udd34LIVE: Crypto Lagging. Will It Catch Up? | Market Updates + utility tokens to watch",
-     "start_seconds": 4018.0,
-     "timestamp": "1:06:58",
-     "deep_link": "https://www.youtube.com/watch?v=20OApcj88ZM&t=4018s",
-     "kind": "analysis",
-     "note": "Framework discussed with chart showing price history: went from sub-$300K over 60 days to $14-15 million in 12 days, then reset to $5.7 million with 43 builders in ecosystem."
-    },
-    {
-     "episode_id": "LW68UF8qOFc",
-     "episode_title": "\ud83d\udd34 LIVE: AI Quantum Fears Send Bitcoin to New Lows | Stocks Diverge (Present by @fomo)",
-     "start_seconds": 1443.0,
-     "timestamp": "24:03",
-     "deep_link": "https://www.youtube.com/watch?v=LW68UF8qOFc&t=1443s",
-     "kind": "analysis",
-     "note": "Mentioned as a project getting into feeds of new prospective investors; Aaron from Aon is brought on as a guest to discuss security updates."
-    },
-    {
-     "episode_id": "LW68UF8qOFc",
-     "episode_title": "\ud83d\udd34 LIVE: AI Quantum Fears Send Bitcoin to New Lows | Stocks Diverge (Present by @fomo)",
-     "start_seconds": 3499.0,
-     "timestamp": "58:19",
-     "deep_link": "https://www.youtube.com/watch?v=LW68UF8qOFc&t=3499s",
-     "kind": "analysis",
-     "note": "Token discussed in detail regarding business fundamentals ($25k monthly recurring revenue, trading fees), chart performance (up 33% since morning, potential 4X to $10M valuation), team execution on agent swarms narrative, and equity-backing through bedrock allocation."
-    },
-    {
-     "episode_id": "LW68UF8qOFc",
-     "episode_title": "\ud83d\udd34 LIVE: AI Quantum Fears Send Bitcoin to New Lows | Stocks Diverge (Present by @fomo)",
-     "start_seconds": 3743.0,
-     "timestamp": "1:02:23",
-     "deep_link": "https://www.youtube.com/watch?v=LW68UF8qOFc&t=3743s",
-     "kind": "analysis",
-     "note": "Speaker searched for the token on base and expressed interest in adding it to a watchlist; mentioned it was 'pretty sure their token represents some equity' and worked with Bedrock for legal structure."
-    },
-    {
-     "episode_id": "ZHGRCslUV3E",
-     "episode_title": "\ud83d\udd34 LIVE: BASE ECO on fire while markets are melting!  | Live Market Updates + Onchain Positioning",
-     "start_seconds": 1232.0,
-     "timestamp": "20:32",
-     "deep_link": "https://www.youtube.com/watch?v=ZHGRCslUV3E&t=1232s",
-     "kind": "analysis",
-     "note": "AI builder/agent token on base, part of AI rotation with autonomous agents and ecosystem plays, low market cap with leading AI basket gains and 50% of session millions in volume."
-    },
-    {
-     "episode_id": "ZHGRCslUV3E",
-     "episode_title": "\ud83d\udd34 LIVE: BASE ECO on fire while markets are melting!  | Live Market Updates + Onchain Positioning",
-     "start_seconds": 6257.0,
-     "timestamp": "1:44:17",
-     "deep_link": "https://www.youtube.com/watch?v=ZHGRCslUV3E&t=6257s",
-     "kind": "analysis",
-     "note": "AON described as an autonomous agent framework with no approval loops, built on Base; listed on major exchanges with 83 million combined users and 12 billion daily spot volume."
-    },
-    {
-     "episode_id": "ZHGRCslUV3E",
-     "episode_title": "\ud83d\udd34 LIVE: BASE ECO on fire while markets are melting!  | Live Market Updates + Onchain Positioning",
-     "start_seconds": 6614.0,
-     "timestamp": "1:50:14",
-     "deep_link": "https://www.youtube.com/watch?v=ZHGRCslUV3E&t=6614s",
-     "kind": "analysis",
-     "note": "Token discussed extensively with chart analysis showing price at 11 million with straight-line upward movement; speaker expresses skepticism about the chart pattern, notes 3,500 holders, cautions against buying at current price level, and analyzes the underlying autonomous agent framework and its differentiation from competitors."
-    },
-    {
-     "episode_id": "ZHGRCslUV3E",
-     "episode_title": "\ud83d\udd34 LIVE: BASE ECO on fire while markets are melting!  | Live Market Updates + Onchain Positioning",
-     "start_seconds": 7188.0,
-     "timestamp": "1:59:48",
-     "deep_link": "https://www.youtube.com/watch?v=ZHGRCslUV3E&t=7188s",
-     "kind": "analysis",
-     "note": "Discussed as an autonomous agent framework token; speakers debate its differentiation from competitors like OpenClaw and Hermes, noting the framework has 117 built-in skills and unclear token utility."
-    },
-    {
-     "episode_id": "ZHGRCslUV3E",
-     "episode_title": "\ud83d\udd34 LIVE: BASE ECO on fire while markets are melting!  | Live Market Updates + Onchain Positioning",
-     "start_seconds": 8783.0,
-     "timestamp": "2:26:23",
-     "deep_link": "https://www.youtube.com/watch?v=ZHGRCslUV3E&t=8783s",
-     "kind": "mention",
-     "note": "Speaker mentions being bullish on AON framework as an AI agent execution and swarm intelligence simulation combo."
-    },
-    {
-     "episode_id": "gXIKrblKj60",
-     "episode_title": "\ud83d\udd34 LIVE: BTC Struggles | TCG Parabola Continues | Stocks Hit New ATH |Market Updates",
-     "start_seconds": 3339.0,
-     "timestamp": "55:39",
-     "deep_link": "https://www.youtube.com/watch?v=gXIKrblKj60&t=3339s",
-     "kind": "mention",
-     "note": "Mentioned as a framework that could potentially be deployed on Hermes platform in one click."
-    },
-    {
-     "episode_id": "oSkWYs5rAGk",
-     "episode_title": "CLAWPUMP: ClawPump is the capital market for agents on Solana & Robinhood crypto chain.",
-     "start_seconds": 2355.0,
-     "timestamp": "39:15",
-     "deep_link": "https://www.youtube.com/watch?v=oSkWYs5rAGk&t=2355s",
-     "kind": "analysis",
-     "note": "Project with V4 hooks; working on security, compute, and onchain initiatives."
-    },
-    {
-     "episode_id": "weKS2zOK5dU",
-     "episode_title": "Aeon: The most autonomous agent framework",
-     "start_seconds": 118.0,
-     "timestamp": "1:58",
-     "deep_link": "https://www.youtube.com/watch?v=weKS2zOK5dU&t=118s",
-     "kind": "analysis",
-     "note": "Described as a new AI framework focused on background intelligence and autonomous agents that self-evolve and adapt; has been built over six months and includes security applications for companies like SpaceX and Vercel; AON onchain is being used to autonomously build Uniswap V4 hooks."
-    },
-    {
-     "episode_id": "weKS2zOK5dU",
-     "episode_title": "Aeon: The most autonomous agent framework",
-     "start_seconds": 359.0,
-     "timestamp": "5:59",
-     "deep_link": "https://www.youtube.com/watch?v=weKS2zOK5dU&t=359s",
-     "kind": "analysis",
-     "note": "The team discusses AON as a framework and product with compute resale and sharing capabilities; they mention billions of tokens being consumed weekly on AON and achieving 2.2 million secured stars across repositories including projects from Alibaba and SpaceX."
-    },
-    {
-     "episode_id": "weKS2zOK5dU",
-     "episode_title": "Aeon: The most autonomous agent framework",
-     "start_seconds": 768.0,
-     "timestamp": "12:48",
-     "deep_link": "https://www.youtube.com/watch?v=weKS2zOK5dU&t=768s",
-     "kind": "analysis",
-     "note": "AON is discussed as a project with buybacks, software-as-a-service features, and ownership structure; speakers discuss it as having legal rights embedded in contracts with 50% going to buybacks."
-    },
-    {
-     "episode_id": "xbQIfWj3OQs",
-     "episode_title": "\ud83d\udd34 LIVE: Markets Melting as Tariffs Return | AI Bubble Popped? | 2027 Outlook",
-     "start_seconds": 10597.0,
-     "timestamp": "2:56:37",
-     "deep_link": "https://www.youtube.com/watch?v=xbQIfWj3OQs&t=10597s",
-     "kind": "analysis",
-     "note": "Security-related project on base; up 24-25 percent, coinciding with AI balance and equities movements; holding well in market conditions."
-    }
-   ],
-   "episode_count": 7,
    "single_reference": false
   },
   {
@@ -165344,6 +165380,125 @@
    "single_reference": false
   },
   {
+   "symbol": "APE",
+   "name": "Bored Ape Yacht Club Token",
+   "asset_class": "crypto",
+   "mentions": 12,
+   "analysis": 4,
+   "moments": [
+    {
+     "episode_id": "GJ6FjrBDviM",
+     "episode_title": "The Blockchain Arcade for Graded Cards",
+     "start_seconds": 506.0,
+     "timestamp": "8:26",
+     "deep_link": "https://www.youtube.com/watch?v=GJ6FjrBDviM&t=506s",
+     "kind": "analysis",
+     "note": "The speaker received Ape token airdrop from holding Mutant Ape NFT, kept the token while selling the NFT at break-even, watched the token surge to $24 per token, then sold it all."
+    },
+    {
+     "episode_id": "LW68UF8qOFc",
+     "episode_title": "\ud83d\udd34 LIVE: AI Quantum Fears Send Bitcoin to New Lows | Stocks Diverge (Present by @fomo)",
+     "start_seconds": 1898.0,
+     "timestamp": "31:38",
+     "deep_link": "https://www.youtube.com/watch?v=LW68UF8qOFc&t=1898s",
+     "kind": "mention",
+     "note": "Mentioned as an example of a token with a vulnerability where smart contract configurations could be exploited to mint new tokens."
+    },
+    {
+     "episode_id": "PZ5E7taO1Yo",
+     "episode_title": "\ud83d\udd34 LIVE: RWA Memes Heating Up | Next Leg Soon? | Market Update + Interviews",
+     "start_seconds": 2141.0,
+     "timestamp": "35:41",
+     "deep_link": "https://www.youtube.com/watch?v=PZ5E7taO1Yo&t=2141s",
+     "kind": "mention",
+     "note": "The speaker mentions experience working with Apecoin token while running DeFi on Ape Chain as part of a subsidiary of Bored Ape Yacht Club."
+    },
+    {
+     "episode_id": "PZ5E7taO1Yo",
+     "episode_title": "\ud83d\udd34 LIVE: RWA Memes Heating Up | Next Leg Soon? | Market Update + Interviews",
+     "start_seconds": 2646.0,
+     "timestamp": "44:06",
+     "deep_link": "https://www.youtube.com/watch?v=PZ5E7taO1Yo&t=2646s",
+     "kind": "mention",
+     "note": "Speaker mentioned Apecoin as an example of a token associated with an NFT community that generated significant returns for early participants."
+    },
+    {
+     "episode_id": "QSRP-rTwfYE",
+     "episode_title": "\ud83d\udd34 LIVE: Calm Before the Storm | Onchain Weekly Recap",
+     "start_seconds": 3490.0,
+     "timestamp": "58:10",
+     "deep_link": "https://www.youtube.com/watch?v=QSRP-rTwfYE&t=3490s",
+     "kind": "mention",
+     "note": "Speaker mentions managing the ApeCoin asset on the DeFi side while working for ApeChain."
+    },
+    {
+     "episode_id": "Yo37VYSR5ic",
+     "episode_title": "Is $AEON saving Crypto!? | Full Interview",
+     "start_seconds": 343.0,
+     "timestamp": "5:43",
+     "deep_link": "https://www.youtube.com/watch?v=Yo37VYSR5ic&t=343s",
+     "kind": "mention",
+     "note": "Aaron mentioned APE token as an example of a smart contract that was exploited by finding a way to mint new tokens through parallel agent testing."
+    },
+    {
+     "episode_id": "akxWR63zdtk",
+     "episode_title": "The Hot $STONKBROKER Dev Appeared on MCG!",
+     "start_seconds": 304.0,
+     "timestamp": "5:04",
+     "deep_link": "https://www.youtube.com/watch?v=akxWR63zdtk&t=304s",
+     "kind": "mention",
+     "note": "Simple Farmer mentioned working for ApeChain and managing the ApeCoin asset on the DeFi side."
+    },
+    {
+     "episode_id": "dIsFawgT6DQ",
+     "episode_title": "\ud83d\udd34 LIVE: FOMO App Dominating | Onchain is HOT | Creator Coins Back? + Market Update",
+     "start_seconds": 3484.0,
+     "timestamp": "58:04",
+     "deep_link": "https://www.youtube.com/watch?v=dIsFawgT6DQ&t=3484s",
+     "kind": "mention",
+     "note": "Speaker mentions building on Apech Chain and holds a Mutant Ape NFT described as a Grail Mutant."
+    },
+    {
+     "episode_id": "dIsFawgT6DQ",
+     "episode_title": "\ud83d\udd34 LIVE: FOMO App Dominating | Onchain is HOT | Creator Coins Back? + Market Update",
+     "start_seconds": 3587.0,
+     "timestamp": "59:47",
+     "deep_link": "https://www.youtube.com/watch?v=dIsFawgT6DQ&t=3587s",
+     "kind": "analysis",
+     "note": "Used as an example of builders creating a worldwide exclusive membership club with physical events like Apefest and CEO engagement activities."
+    },
+    {
+     "episode_id": "dIsFawgT6DQ",
+     "episode_title": "\ud83d\udd34 LIVE: FOMO App Dominating | Onchain is HOT | Creator Coins Back? + Market Update",
+     "start_seconds": 4801.0,
+     "timestamp": "1:20:01",
+     "deep_link": "https://www.youtube.com/watch?v=dIsFawgT6DQ&t=4801s",
+     "kind": "analysis",
+     "note": "Blue merchant backing is in Apecoin on Robin Hood chain; arbitrage opportunity described between Apecoin merchant and green merchant."
+    },
+    {
+     "episode_id": "dIsFawgT6DQ",
+     "episode_title": "\ud83d\udd34 LIVE: FOMO App Dominating | Onchain is HOT | Creator Coins Back? + Market Update",
+     "start_seconds": 5522.0,
+     "timestamp": "1:32:02",
+     "deep_link": "https://www.youtube.com/watch?v=dIsFawgT6DQ&t=5522s",
+     "kind": "mention",
+     "note": "Speaker mentions that they want to bootstrap the price of Apecoin because Achain is their home chain."
+    },
+    {
+     "episode_id": "wsTdtrlI2I8",
+     "episode_title": "\ud83d\udd34 LIVE: Robinhood launchpad war drama | Live Market Updates + Onchain Positioning",
+     "start_seconds": 4304.0,
+     "timestamp": "1:11:44",
+     "deep_link": "https://www.youtube.com/watch?v=wsTdtrlI2I8&t=4304s",
+     "kind": "analysis",
+     "note": "Speaker describes work improving the Apecoin token and creating a strong narrative around it while at APCO."
+    }
+   ],
+   "episode_count": 8,
+   "single_reference": false
+  },
+  {
    "symbol": "TRX",
    "name": "Tron",
    "asset_class": "crypto",
@@ -165451,116 +165606,6 @@
     }
    ],
    "episode_count": 9,
-   "single_reference": false
-  },
-  {
-   "symbol": "APE",
-   "name": "Bored Ape Yacht Club Token",
-   "asset_class": "crypto",
-   "mentions": 11,
-   "analysis": 4,
-   "moments": [
-    {
-     "episode_id": "GJ6FjrBDviM",
-     "episode_title": "The Blockchain Arcade for Graded Cards",
-     "start_seconds": 506.0,
-     "timestamp": "8:26",
-     "deep_link": "https://www.youtube.com/watch?v=GJ6FjrBDviM&t=506s",
-     "kind": "analysis",
-     "note": "The speaker received Ape token airdrop from holding Mutant Ape NFT, kept the token while selling the NFT at break-even, watched the token surge to $24 per token, then sold it all."
-    },
-    {
-     "episode_id": "LW68UF8qOFc",
-     "episode_title": "\ud83d\udd34 LIVE: AI Quantum Fears Send Bitcoin to New Lows | Stocks Diverge (Present by @fomo)",
-     "start_seconds": 1898.0,
-     "timestamp": "31:38",
-     "deep_link": "https://www.youtube.com/watch?v=LW68UF8qOFc&t=1898s",
-     "kind": "mention",
-     "note": "Mentioned as an example of a token with a vulnerability where smart contract configurations could be exploited to mint new tokens."
-    },
-    {
-     "episode_id": "PZ5E7taO1Yo",
-     "episode_title": "\ud83d\udd34 LIVE: RWA Memes Heating Up | Next Leg Soon? | Market Update + Interviews",
-     "start_seconds": 2141.0,
-     "timestamp": "35:41",
-     "deep_link": "https://www.youtube.com/watch?v=PZ5E7taO1Yo&t=2141s",
-     "kind": "mention",
-     "note": "The speaker mentions experience working with Apecoin token while running DeFi on Ape Chain as part of a subsidiary of Bored Ape Yacht Club."
-    },
-    {
-     "episode_id": "PZ5E7taO1Yo",
-     "episode_title": "\ud83d\udd34 LIVE: RWA Memes Heating Up | Next Leg Soon? | Market Update + Interviews",
-     "start_seconds": 2646.0,
-     "timestamp": "44:06",
-     "deep_link": "https://www.youtube.com/watch?v=PZ5E7taO1Yo&t=2646s",
-     "kind": "mention",
-     "note": "Speaker mentioned Apecoin as an example of a token associated with an NFT community that generated significant returns for early participants."
-    },
-    {
-     "episode_id": "QSRP-rTwfYE",
-     "episode_title": "\ud83d\udd34 LIVE: Calm Before the Storm | Onchain Weekly Recap",
-     "start_seconds": 3490.0,
-     "timestamp": "58:10",
-     "deep_link": "https://www.youtube.com/watch?v=QSRP-rTwfYE&t=3490s",
-     "kind": "mention",
-     "note": "Speaker mentions managing the ApeCoin asset on the DeFi side while working for ApeChain."
-    },
-    {
-     "episode_id": "akxWR63zdtk",
-     "episode_title": "The Hot $STONKBROKER Dev Appeared on MCG!",
-     "start_seconds": 304.0,
-     "timestamp": "5:04",
-     "deep_link": "https://www.youtube.com/watch?v=akxWR63zdtk&t=304s",
-     "kind": "mention",
-     "note": "Simple Farmer mentioned working for ApeChain and managing the ApeCoin asset on the DeFi side."
-    },
-    {
-     "episode_id": "dIsFawgT6DQ",
-     "episode_title": "\ud83d\udd34 LIVE: FOMO App Dominating | Onchain is HOT | Creator Coins Back? + Market Update",
-     "start_seconds": 3484.0,
-     "timestamp": "58:04",
-     "deep_link": "https://www.youtube.com/watch?v=dIsFawgT6DQ&t=3484s",
-     "kind": "mention",
-     "note": "Speaker mentions building on Apech Chain and holds a Mutant Ape NFT described as a Grail Mutant."
-    },
-    {
-     "episode_id": "dIsFawgT6DQ",
-     "episode_title": "\ud83d\udd34 LIVE: FOMO App Dominating | Onchain is HOT | Creator Coins Back? + Market Update",
-     "start_seconds": 3587.0,
-     "timestamp": "59:47",
-     "deep_link": "https://www.youtube.com/watch?v=dIsFawgT6DQ&t=3587s",
-     "kind": "analysis",
-     "note": "Used as an example of builders creating a worldwide exclusive membership club with physical events like Apefest and CEO engagement activities."
-    },
-    {
-     "episode_id": "dIsFawgT6DQ",
-     "episode_title": "\ud83d\udd34 LIVE: FOMO App Dominating | Onchain is HOT | Creator Coins Back? + Market Update",
-     "start_seconds": 4801.0,
-     "timestamp": "1:20:01",
-     "deep_link": "https://www.youtube.com/watch?v=dIsFawgT6DQ&t=4801s",
-     "kind": "analysis",
-     "note": "Blue merchant backing is in Apecoin on Robin Hood chain; arbitrage opportunity described between Apecoin merchant and green merchant."
-    },
-    {
-     "episode_id": "dIsFawgT6DQ",
-     "episode_title": "\ud83d\udd34 LIVE: FOMO App Dominating | Onchain is HOT | Creator Coins Back? + Market Update",
-     "start_seconds": 5522.0,
-     "timestamp": "1:32:02",
-     "deep_link": "https://www.youtube.com/watch?v=dIsFawgT6DQ&t=5522s",
-     "kind": "mention",
-     "note": "Speaker mentions that they want to bootstrap the price of Apecoin because Achain is their home chain."
-    },
-    {
-     "episode_id": "wsTdtrlI2I8",
-     "episode_title": "\ud83d\udd34 LIVE: Robinhood launchpad war drama | Live Market Updates + Onchain Positioning",
-     "start_seconds": 4304.0,
-     "timestamp": "1:11:44",
-     "deep_link": "https://www.youtube.com/watch?v=wsTdtrlI2I8&t=4304s",
-     "kind": "analysis",
-     "note": "Speaker describes work improving the Apecoin token and creating a strong narrative around it while at APCO."
-    }
-   ],
-   "episode_count": 7,
    "single_reference": false
   },
   {
@@ -203324,6 +203369,26 @@
    "single_reference": true
   },
   {
+   "symbol": "XCR",
+   "name": "Aeon",
+   "asset_class": "crypto",
+   "mentions": 1,
+   "analysis": 1,
+   "moments": [
+    {
+     "episode_id": "Yo37VYSR5ic",
+     "episode_title": "Is $AEON saving Crypto!? | Full Interview",
+     "start_seconds": 923.0,
+     "timestamp": "15:23",
+     "deep_link": "https://www.youtube.com/watch?v=Yo37VYSR5ic&t=923s",
+     "kind": "analysis",
+     "note": "The token is mentioned as having $25,000 in monthly recurring revenue and is described as trending sideways but recently up, with the speaker noting the security angle could attract attention."
+    }
+   ],
+   "episode_count": 1,
+   "single_reference": true
+  },
+  {
    "symbol": "PREDI",
    "name": "PREDI",
    "asset_class": "crypto",
@@ -218964,6 +219029,46 @@
    "single_reference": true
   },
   {
+   "symbol": "PONM",
+   "name": "Pony Markets",
+   "asset_class": "crypto",
+   "mentions": 1,
+   "analysis": 0,
+   "moments": [
+    {
+     "episode_id": "Yo37VYSR5ic",
+     "episode_title": "Is $AEON saving Crypto!? | Full Interview",
+     "start_seconds": 580.0,
+     "timestamp": "9:40",
+     "deep_link": "https://www.youtube.com/watch?v=Yo37VYSR5ic&t=580s",
+     "kind": "mention",
+     "note": "Pony Markets was hacked a few weeks ago due to a small front-end script that exposed user gender or age data, resulting in a loss of a few million dollars."
+    }
+   ],
+   "episode_count": 1,
+   "single_reference": true
+  },
+  {
+   "symbol": "BNK",
+   "name": "Banker",
+   "asset_class": "crypto",
+   "mentions": 1,
+   "analysis": 0,
+   "moments": [
+    {
+     "episode_id": "Yo37VYSR5ic",
+     "episode_title": "Is $AEON saving Crypto!? | Full Interview",
+     "start_seconds": 1627.0,
+     "timestamp": "27:07",
+     "deep_link": "https://www.youtube.com/watch?v=Yo37VYSR5ic&t=1627s",
+     "kind": "mention",
+     "note": "Banker gave all their accumulated Aeon tokens and all Aeon fees to Aeon, resulting in approximately 5% more Aeon."
+    }
+   ],
+   "episode_count": 1,
+   "single_reference": true
+  },
+  {
    "symbol": "KCI",
    "name": "KCI (Prediction Market)",
    "asset_class": "crypto",
@@ -223984,10 +224089,10 @@
    "single_reference": true
   }
  ],
- "total_hits": 21873,
+ "total_hits": 21881,
  "dropped_low_confidence": 2600,
  "dropped_not_an_asset": 2459,
- "episodes_processed": 724,
+ "episodes_processed": 725,
  "episode_ids": [
   "-6Sccmoz7RQ",
   "-8z0M77EVZg",
@@ -224386,6 +224491,7 @@
   "YW3ArVrSUuo",
   "Yaq-3qdKkHE",
   "Yk1DqBHIlno",
+  "Yo37VYSR5ic",
   "YrvOaLceDD0",
   "YxXBgD90fYg",
   "Z4pX0bACiNI",
