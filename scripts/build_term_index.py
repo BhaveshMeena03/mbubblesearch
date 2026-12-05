@@ -117,7 +117,9 @@ def tokens(text: str) -> set[str]:
 # about" found nothing. Not the other archives: in ThreadGuy's 636 titles
 # three is not rare, and the same limit there made names of
 # "acquisition", "crashes", "joins" and "5x", measured that day.
-NAME_TITLES = {"podcast": 3}
+# Four since 5 Dec 2026: the Kraken interview was Mayne's fourth title and
+# the same query broke again. Four added "mayne" and nothing else.
+NAME_TITLES = {"podcast": 4}
 # Title words that reach the name tier and are not anybody. "sec" is the
 # regulator in three titles and "one sec" all through the speech; the
 # second is most of its 237 windows.

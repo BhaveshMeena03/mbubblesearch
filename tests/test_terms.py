@@ -373,10 +373,12 @@ def test_a_rare_word_is_merged_when_there_are_already_hits(tmp_path):
     assert index._index.asked == [["id0", "id1"]]
 
 
-def test_only_market_bubble_gets_the_three_title_limit():
+def test_only_market_bubble_gets_the_higher_title_limit():
     """Three titles is rare in 53 and common in 636: measured on 22 Oct
-    2026, ThreadGuy at three would have named "acquisition" and "5x"."""
+    2026, ThreadGuy at three would have named "acquisition" and "5x".
+    Four since 5 Dec 2026, Mayne's fourth title; four added "mayne" and
+    nothing else to Market Bubble's index."""
     sys.path.insert(0, str(ROOT / "scripts"))
     import build_term_index as b
-    assert b.NAME_TITLES == {"podcast": 3}
+    assert b.NAME_TITLES == {"podcast": 4}
     assert "sec" in b.NOT_NAMES
