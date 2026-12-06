@@ -162,6 +162,23 @@ def test_coingecko_is_credited_the_way_its_guide_asks():
         assert claim not in lowered, claim
 
 
+def test_the_top_credit_is_coingeckos_own_logo_linked_to_its_api():
+    from scripts import serve_early
+
+    link = re.search(r'<a class="by" href="([^"]+)"[^>]*>(.*?)</a>', PAGE, re.S)
+    assert link and link.group(1).startswith("https://www.coingecko.com/en/api")
+    assert "Price data provided by" in " ".join(link.group(2).split())
+    image = re.search(r'<img src="/demo/coingecko-api\.svg" alt="Coingecko API" width="(\d+)"', link.group(2))
+    assert image and int(image.group(1)) >= 155  # their smallest size on a screen
+
+    status, kind, logo = serve_early.answer("/demo/coingecko-api.svg")
+    assert status == 200 and kind == "image/svg+xml"
+    drawing = logo.decode()
+    assert drawing.startswith("<svg") and 'viewBox="0 0 1000 182"' in drawing
+    for risky in ("<script", "href=", "<image", "<foreignObject", "onload"):
+        assert risky not in drawing, risky
+
+
 def test_the_page_says_it_is_not_advice_and_how_a_row_got_there():
     text = " ".join(PAGE.split())
     assert "Not advice" in text

@@ -51,9 +51,10 @@
   .brand{font:600 11px/1 var(--mono);letter-spacing:.24em;text-transform:uppercase;
     color:var(--text);text-decoration:none}
   .brand span{color:var(--lime)}
-  .by{font:500 11px/1 var(--mono);letter-spacing:.08em;color:var(--muted);text-decoration:none;
-    border:1px solid var(--line);border-radius:999px;padding:8px 12px;background:var(--bg)}
-  .by b{color:var(--text);font-weight:600}
+  .by{display:inline-flex;align-items:center;gap:14px;font:500 11px/1 var(--mono);letter-spacing:.08em;
+    color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;
+    padding:9px 18px 9px 16px;background:var(--bg)}
+  .by img{display:block;width:160px;height:auto}
   .by:hover{border-color:var(--lime)}
 
   /* the tape: every token's change since it was first named, running under the header */
@@ -260,7 +261,8 @@
   <div class="topbar">
     <a class="brand" href="/home">MarketBubble<span>Search</span> · who was early</a>
     <a class="by" href="https://www.coingecko.com/en/api?utm_source=marketbubblesearch&utm_medium=referral"
-       target="_blank" rel="noopener">Price data <b>powered by Coingecko API</b></a>
+       target="_blank" rel="noopener">Price data provided by
+      <img src="/demo/coingecko-api.svg" alt="Coingecko API" width="160" height="29"></a>
   </div>
 
   <div class="tape" id="tape" aria-hidden="true"></div>
