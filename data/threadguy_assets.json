@@ -4,8 +4,8 @@
    "symbol": "BTC",
    "name": "Bitcoin",
    "asset_class": "crypto",
-   "mentions": 2990,
-   "analysis": 1700,
+   "mentions": 2993,
+   "analysis": 1703,
    "moments": [
     {
      "episode_id": "-A0rmPYG0s0",
@@ -3255,6 +3255,33 @@
      "deep_link": "https://www.youtube.com/watch?v=5th9NXKEnW0&t=11080s",
      "kind": "mention",
      "note": "Speaker mentions 'Bitcoin price?' in passing without further discussion."
+    },
+    {
+     "episode_id": "5xdSQyvIHxo",
+     "episode_title": "EMERGENCY STREAM: BITCOIN AT $42K",
+     "start_seconds": 415.0,
+     "timestamp": "6:55",
+     "deep_link": "https://www.youtube.com/watch?v=5xdSQyvIHxo&t=415s",
+     "kind": "analysis",
+     "note": "Speaker discusses at what price they would buy Bitcoin, mentioning if they see Bitcoin with a three in front (in the 30s range) they would move savings into it; notes current price at 42K after a bounce from lower levels."
+    },
+    {
+     "episode_id": "5xdSQyvIHxo",
+     "episode_title": "EMERGENCY STREAM: BITCOIN AT $42K",
+     "start_seconds": 707.0,
+     "timestamp": "11:47",
+     "deep_link": "https://www.youtube.com/watch?v=5xdSQyvIHxo&t=707s",
+     "kind": "analysis",
+     "note": "Mentioned as trading at 45k; discussed in context of price action and lowest monthly RSI in Bitcoin history."
+    },
+    {
+     "episode_id": "5xdSQyvIHxo",
+     "episode_title": "EMERGENCY STREAM: BITCOIN AT $42K",
+     "start_seconds": 1360.0,
+     "timestamp": "22:40",
+     "deep_link": "https://www.youtube.com/watch?v=5xdSQyvIHxo&t=1360s",
+     "kind": "analysis",
+     "note": "Bitcoin's price action is discussed, including a sweep down to 42K."
     },
     {
      "episode_id": "5y1bWYcLljc",
@@ -26918,14 +26945,14 @@
      "note": "Speaker describes Bitcoin as being in free fall and characterizes the price action over 295 days as extremely painful."
     }
    ],
-   "episode_count": 557,
+   "episode_count": 558,
    "single_reference": false
   },
   {
    "symbol": "SOL",
    "name": "Solana",
    "asset_class": "crypto",
-   "mentions": 1262,
+   "mentions": 1263,
    "analysis": 592,
    "moments": [
     {
@@ -28430,6 +28457,15 @@
      "deep_link": "https://www.youtube.com/watch?v=5th9NXKEnW0&t=10266s",
      "kind": "mention",
      "note": "Speaker mentions 'Solana inflation thing' in passing."
+    },
+    {
+     "episode_id": "5xdSQyvIHxo",
+     "episode_title": "EMERGENCY STREAM: BITCOIN AT $42K",
+     "start_seconds": 871.0,
+     "timestamp": "14:31",
+     "deep_link": "https://www.youtube.com/watch?v=5xdSQyvIHxo&t=871s",
+     "kind": "mention",
+     "note": "Mentioned as being flipped by Hyperliquid in price, cited as unbelievable."
     },
     {
      "episode_id": "5zD4kaipG64",
@@ -38287,15 +38323,15 @@
      "note": "Solana price quoted at 71 (implied dollars)."
     }
    ],
-   "episode_count": 447,
+   "episode_count": 448,
    "single_reference": false
   },
   {
    "symbol": "ZEC",
    "name": "Zcash",
    "asset_class": "crypto",
-   "mentions": 973,
-   "analysis": 552,
+   "mentions": 974,
+   "analysis": 553,
    "moments": [
     {
      "episode_id": "-IboaV4KXK8",
@@ -39277,6 +39313,15 @@
      "deep_link": "https://www.youtube.com/watch?v=5th9NXKEnW0&t=4225s",
      "kind": "analysis",
      "note": "Described as one of the only coins with utility; speaker notes nobody uses eCash."
+    },
+    {
+     "episode_id": "5xdSQyvIHxo",
+     "episode_title": "EMERGENCY STREAM: BITCOIN AT $42K",
+     "start_seconds": 1357.0,
+     "timestamp": "22:37",
+     "deep_link": "https://www.youtube.com/watch?v=5xdSQyvIHxo&t=1357s",
+     "kind": "analysis",
+     "note": "Speaker notes that Zcash isn't dipping when Bitcoin is, observing relative strength during a Bitcoin price action move to 42K."
     },
     {
      "episode_id": "5y1bWYcLljc",
@@ -47055,7 +47100,7 @@
      "note": "Speaker mentioned ZEC at 1000 in passing, alongside Bitcoin at 74."
     }
    ],
-   "episode_count": 311,
+   "episode_count": 312,
    "single_reference": false
   },
   {
@@ -54093,8 +54138,8 @@
    "symbol": "ETH",
    "name": "Ethereum",
    "asset_class": "crypto",
-   "mentions": 1057,
-   "analysis": 478,
+   "mentions": 1058,
+   "analysis": 479,
    "moments": [
     {
      "episode_id": "-A0rmPYG0s0",
@@ -55202,6 +55247,15 @@
      "deep_link": "https://www.youtube.com/watch?v=5th9NXKEnW0&t=3365s",
      "kind": "mention",
      "note": "ETH is at 2,500."
+    },
+    {
+     "episode_id": "5xdSQyvIHxo",
+     "episode_title": "EMERGENCY STREAM: BITCOIN AT $42K",
+     "start_seconds": 816.0,
+     "timestamp": "13:36",
+     "deep_link": "https://www.youtube.com/watch?v=5xdSQyvIHxo&t=816s",
+     "kind": "analysis",
+     "note": "Discussed as having been flipped in market cap by USDT; this outcome from a Polymarket prediction made in December."
     },
     {
      "episode_id": "5zD4kaipG64",
@@ -63610,7 +63664,7 @@
      "note": "Ethereum price quoted at 1750 (implied dollars)."
     }
    ],
-   "episode_count": 414,
+   "episode_count": 415,
    "single_reference": false
   },
   {
@@ -68317,8 +68371,8 @@
    "symbol": "NVDA",
    "name": "NVIDIA",
    "asset_class": "stock",
-   "mentions": 734,
-   "analysis": 336,
+   "mentions": 735,
+   "analysis": 337,
    "moments": [
     {
      "episode_id": "-QwoqW8T3js",
@@ -69066,6 +69120,15 @@
      "deep_link": "https://www.youtube.com/watch?v=5th9NXKEnW0&t=3750s",
      "kind": "analysis",
      "note": "NVIDIA flat at 227; also mentioned with a short position discussion and potential board seat implications if AI coin hits Doge valuation."
+    },
+    {
+     "episode_id": "5xdSQyvIHxo",
+     "episode_title": "EMERGENCY STREAM: BITCOIN AT $42K",
+     "start_seconds": 928.0,
+     "timestamp": "15:28",
+     "deep_link": "https://www.youtube.com/watch?v=5xdSQyvIHxo&t=928s",
+     "kind": "analysis",
+     "note": "Discussed as a short entry opportunity; noted that everyone on Hyperliquid perps is long on it."
     },
     {
      "episode_id": "5zD4kaipG64",
@@ -74927,7 +74990,7 @@
      "note": "Speaker discusses NVIDIA as an important chart and references where people step in, indicating price action analysis."
     }
    ],
-   "episode_count": 286,
+   "episode_count": 287,
    "single_reference": false
   },
   {
@@ -107009,7 +107072,7 @@
    "symbol": "QQQ",
    "name": "Invesco QQQ Trust",
    "asset_class": "index",
-   "mentions": 247,
+   "mentions": 248,
    "analysis": 91,
    "moments": [
     {
@@ -107326,6 +107389,15 @@
      "deep_link": "https://www.youtube.com/watch?v=5th9NXKEnW0&t=4216s",
      "kind": "mention",
      "note": "Q's are described as flat; NASDAQ flips green."
+    },
+    {
+     "episode_id": "5xdSQyvIHxo",
+     "episode_title": "EMERGENCY STREAM: BITCOIN AT $42K",
+     "start_seconds": 1011.0,
+     "timestamp": "16:51",
+     "deep_link": "https://www.youtube.com/watch?v=5xdSQyvIHxo&t=1011s",
+     "kind": "mention",
+     "note": "Mentioned when asking about how the Qs are performing."
     },
     {
      "episode_id": "5zD4kaipG64",
@@ -109236,7 +109308,7 @@
      "note": "NASDAQ is up 1.2 percent."
     }
    ],
-   "episode_count": 170,
+   "episode_count": 171,
    "single_reference": false
   },
   {
@@ -131115,6 +131187,881 @@
    "single_reference": false
   },
   {
+   "symbol": "USDT",
+   "name": "Tether",
+   "asset_class": "crypto",
+   "mentions": 96,
+   "analysis": 51,
+   "moments": [
+    {
+     "episode_id": "-A0rmPYG0s0",
+     "episode_title": "I Taught Adin Ross How To Trade Memecoins",
+     "start_seconds": 644.0,
+     "timestamp": "10:44",
+     "deep_link": "https://www.youtube.com/watch?v=-A0rmPYG0s0&t=644s",
+     "kind": "analysis",
+     "note": "Speaker moved $10 million that was held in Tether into Ethereum when ETH dropped to $2,500."
+    },
+    {
+     "episode_id": "-A0rmPYG0s0",
+     "episode_title": "I Taught Adin Ross How To Trade Memecoins",
+     "start_seconds": 860.0,
+     "timestamp": "14:20",
+     "deep_link": "https://www.youtube.com/watch?v=-A0rmPYG0s0&t=860s",
+     "kind": "mention",
+     "note": "Speaker referenced a Tether ETH buy made yesterday as a successful 'chat play'."
+    },
+    {
+     "episode_id": "-A0rmPYG0s0",
+     "episode_title": "I Taught Adin Ross How To Trade Memecoins",
+     "start_seconds": 1293.0,
+     "timestamp": "21:33",
+     "deep_link": "https://www.youtube.com/watch?v=-A0rmPYG0s0&t=1293s",
+     "kind": "mention",
+     "note": "Speaker mentions wanting to swap into Tether as a stablecoin position while waiting for Bitcoin price drops."
+    },
+    {
+     "episode_id": "-gN0jjE2AMk",
+     "episode_title": "The EVIL TRUTH Behind The Bitcoin Crash..",
+     "start_seconds": 1255.0,
+     "timestamp": "20:55",
+     "deep_link": "https://www.youtube.com/watch?v=-gN0jjE2AMk&t=1255s",
+     "kind": "analysis",
+     "note": "Speaker describes Tether as one of the biggest businesses in the world but notes that stablecoin holders did not make money from it."
+    },
+    {
+     "episode_id": "0MfIFr_-Vwc",
+     "episode_title": "The Leopold Aftermath, Ken Griffin's Playbook for Success, and Narrative Violations",
+     "start_seconds": 285.0,
+     "timestamp": "4:45",
+     "deep_link": "https://www.youtube.com/watch?v=0MfIFr_-Vwc&t=285s",
+     "kind": "mention",
+     "note": "USDT mentioned in passing in the context of Luna trading on Binance."
+    },
+    {
+     "episode_id": "1yrQSSU4nV0",
+     "episode_title": "Anti-AI Backlash Goes Mainstream and AMC Fumbling the Trade of the Year [Stream Recap]",
+     "start_seconds": 1588.0,
+     "timestamp": "26:28",
+     "deep_link": "https://www.youtube.com/watch?v=1yrQSSU4nV0&t=1588s",
+     "kind": "mention",
+     "note": "Tether's last valuation stated as approximately $400 billion, mentioned in contrast to Meta's failed Libra stablecoin."
+    },
+    {
+     "episode_id": "26OMKKehM8A",
+     "episode_title": "LIVE: Stock Market NEW HIGHS! HIMS is RIPPING! War is over?! Trump Updates",
+     "start_seconds": 7961.0,
+     "timestamp": "2:12:41",
+     "deep_link": "https://www.youtube.com/watch?v=26OMKKehM8A&t=7961s",
+     "kind": "analysis",
+     "note": "Discussed regarding $150 million funding to Drift protocol as part of recovery support; noted as dominant stablecoin on Binance platform."
+    },
+    {
+     "episode_id": "2tMMfjBqgvo",
+     "episode_title": "Papertrade Launch, 1000x Leverage & Onchain War Stories - blurr",
+     "start_seconds": 2580.0,
+     "timestamp": "43:00",
+     "deep_link": "https://www.youtube.com/watch?v=2tMMfjBqgvo&t=2580s",
+     "kind": "analysis",
+     "note": "Speaker described using USDT on Tron as a payment method for a click farm in Bangladesh because it was cheap to transfer, and later noted it was useful for avoiding local currency inflation."
+    },
+    {
+     "episode_id": "3xP1jjSlJgo",
+     "episode_title": "LIVE: Stocks DUMPING!! GoodAlex @ 5PM EST! SpaceX IPO on FRIDAY!!!!!!! WHAT IS GOING ON!!! MYTHOS!!!",
+     "start_seconds": 8344.0,
+     "timestamp": "2:19:04",
+     "deep_link": "https://www.youtube.com/watch?v=3xP1jjSlJgo&t=8344s",
+     "kind": "analysis",
+     "note": "USDT supply growth has flatlined despite expectations to add hundreds of billions, currently stuck at 180B."
+    },
+    {
+     "episode_id": "5InXzZkSEgE",
+     "episode_title": "LIVE: Stocks Are CRASHING!!!!!! AMC Rugged.. GG. TRUMP PUMPS QUANTUM! IBM! USA vs CUBA!?!?!?! WTFFF",
+     "start_seconds": 4691.0,
+     "timestamp": "1:18:11",
+     "deep_link": "https://www.youtube.com/watch?v=5InXzZkSEgE&t=4691s",
+     "kind": "mention",
+     "note": "Speaker references Tether as a missed opportunity, noting it became worth 500 billion dollars."
+    },
+    {
+     "episode_id": "5e9dedNGgVY",
+     "episode_title": "MARKET OPEN: Robinhood BULL MARKET, I\u2019m BORED of AI Stocks, What Will WARSH DO?",
+     "start_seconds": 5686.0,
+     "timestamp": "1:34:46",
+     "deep_link": "https://www.youtube.com/watch?v=5e9dedNGgVY&t=5686s",
+     "kind": "analysis",
+     "note": "Discussed in DeFi Llama revenue dashboard showing Tether generating $16 million in fees over 24 hours as the top protocol."
+    },
+    {
+     "episode_id": "5su0qkG5ye0",
+     "episode_title": "LIVE: Jensen Is PUMPING All Over!!! Trump Wants To END The War!? Trading NBA Finals, World Cup, F1..",
+     "start_seconds": 11003.0,
+     "timestamp": "3:03:23",
+     "deep_link": "https://www.youtube.com/watch?v=5su0qkG5ye0&t=11003s",
+     "kind": "analysis",
+     "note": "Speaker discusses how USDT is backed by dollars and explains the mechanics of how private stablecoins could work similarly, noting that USDT can be frozen."
+    },
+    {
+     "episode_id": "5xdSQyvIHxo",
+     "episode_title": "EMERGENCY STREAM: BITCOIN AT $42K",
+     "start_seconds": 836.0,
+     "timestamp": "13:56",
+     "deep_link": "https://www.youtube.com/watch?v=5xdSQyvIHxo&t=836s",
+     "kind": "analysis",
+     "note": "Noted as having flipped Ethereum in market cap, described as unfathomable."
+    },
+    {
+     "episode_id": "5zD4kaipG64",
+     "episode_title": "The Iran War FAKE Headline Just Changed Everything.. [Stream Recap]",
+     "start_seconds": 2016.0,
+     "timestamp": "33:36",
+     "deep_link": "https://www.youtube.com/watch?v=5zD4kaipG64&t=2016s",
+     "kind": "analysis",
+     "note": "Speakers discuss Tether holders (UAE, Malaysia, international jurisdictions) as major stablecoin holders and investors in data centers and NVIDIA graphics chips."
+    },
+    {
+     "episode_id": "5zD4kaipG64",
+     "episode_title": "The Iran War FAKE Headline Just Changed Everything.. [Stream Recap]",
+     "start_seconds": 2121.0,
+     "timestamp": "35:21",
+     "deep_link": "https://www.youtube.com/watch?v=5zD4kaipG64&t=2121s",
+     "kind": "mention",
+     "note": "Speaker references the Tether holder base when discussing asset-backed security elements."
+    },
+    {
+     "episode_id": "6U5O6GSAPdU",
+     "episode_title": "Cobie - The Future of Crypto, Capitalism & Society",
+     "start_seconds": 400.0,
+     "timestamp": "6:40",
+     "deep_link": "https://www.youtube.com/watch?v=6U5O6GSAPdU&t=400s",
+     "kind": "analysis",
+     "note": "Speaker discusses stablecoins as real and important in the world, being used for increasingly more applications including DoorDash driver payments on Tempo."
+    },
+    {
+     "episode_id": "Ajp2ayr40F8",
+     "episode_title": "LIVE: The CAR Short Squeeze.. USA vs Iran War ESCALATES! Amazon K*LLS Hims!!",
+     "start_seconds": 3761.0,
+     "timestamp": "1:02:41",
+     "deep_link": "https://www.youtube.com/watch?v=Ajp2ayr40F8&t=3761s",
+     "kind": "mention",
+     "note": "Mentioned as the cryptocurrency used in a scam transaction involving an Indian tanker and fake IRGC forces."
+    },
+    {
+     "episode_id": "B4oxWYTiULI",
+     "episode_title": "Good Alexander - Why Hyperliquid Really Pumped",
+     "start_seconds": 3221.0,
+     "timestamp": "53:41",
+     "deep_link": "https://www.youtube.com/watch?v=B4oxWYTiULI&t=3221s",
+     "kind": "analysis",
+     "note": "Speaker discusses Tether supply stagnation post-audit, lack of inflows, and expresses concern that USDT outflows would signal trouble."
+    },
+    {
+     "episode_id": "BXXsxZdJQvY",
+     "episode_title": "Ethena: Stablecoins, Building Ethena, DATs and More | TG Podcast",
+     "start_seconds": 357.0,
+     "timestamp": "5:57",
+     "deep_link": "https://www.youtube.com/watch?v=BXXsxZdJQvY&t=357s",
+     "kind": "analysis",
+     "note": "Speaker discusses Tether's earnings growth from sub-$50 million in mid-2021 to over 100x higher, and projects stablecoin supply to grow from current 250-300 billion to three trillion in 3-5 years, valuing Tether as potentially a trillion-dollar business."
+    },
+    {
+     "episode_id": "BXXsxZdJQvY",
+     "episode_title": "Ethena: Stablecoins, Building Ethena, DATs and More | TG Podcast",
+     "start_seconds": 588.0,
+     "timestamp": "9:48",
+     "deep_link": "https://www.youtube.com/watch?v=BXXsxZdJQvY&t=588s",
+     "kind": "analysis",
+     "note": "Discussed as a major stablecoin that Athena competes with; noted that Athena is among top 10 or top 5 Tether holders and backs much of its product with Tether due to delta neutral backing."
+    },
+    {
+     "episode_id": "BXXsxZdJQvY",
+     "episode_title": "Ethena: Stablecoins, Building Ethena, DATs and More | TG Podcast",
+     "start_seconds": 1379.0,
+     "timestamp": "22:59",
+     "deep_link": "https://www.youtube.com/watch?v=BXXsxZdJQvY&t=1379s",
+     "kind": "analysis",
+     "note": "Discussed as having achieved greater success than Circle by recognizing demand for dollars outside the U.S. and capturing interest income from stablecoin holdings."
+    },
+    {
+     "episode_id": "BXXsxZdJQvY",
+     "episode_title": "Ethena: Stablecoins, Building Ethena, DATs and More | TG Podcast",
+     "start_seconds": 1467.0,
+     "timestamp": "24:27",
+     "deep_link": "https://www.youtube.com/watch?v=BXXsxZdJQvY&t=1467s",
+     "kind": "analysis",
+     "note": "Discussed in relation to supply growth and correlation with Tron price performance over the last three years; mentioned as a vehicle for betting on stablecoin growth."
+    },
+    {
+     "episode_id": "Bdr495HLGxk",
+     "episode_title": "MARKET OPEN: Anthropic S-1 TODAY, Elon KILLS Neoclouds, SOMEBODY SAVE CRYPTO",
+     "start_seconds": 2660.0,
+     "timestamp": "44:20",
+     "deep_link": "https://www.youtube.com/watch?v=Bdr495HLGxk&t=2660s",
+     "kind": "mention",
+     "note": "Described as an infinitely bigger and better business compared to Circle in the stablecoin space."
+    },
+    {
+     "episode_id": "DKHZTQUpIOQ",
+     "episode_title": "LIVE: OIL is RIPPING.. USA vs IRAN is getting WORSE - This is BAD.",
+     "start_seconds": 5311.0,
+     "timestamp": "1:28:31",
+     "deep_link": "https://www.youtube.com/watch?v=DKHZTQUpIOQ&t=5311s",
+     "kind": "mention",
+     "note": "A user attempted to buy Aave using 50 million USDT."
+    },
+    {
+     "episode_id": "DMroSwBCuEs",
+     "episode_title": "LIVE: Cerebras IPO!  Hyperliquid is INSANE!? Trump is in CHINA! Airmass at 5PM EST!!",
+     "start_seconds": 9720.0,
+     "timestamp": "2:42:00",
+     "deep_link": "https://www.youtube.com/watch?v=DMroSwBCuEs&t=9720s",
+     "kind": "analysis",
+     "note": "Circle is described as being in a tough competitive spot against Tether, who is characterized as a behemoth; the deal with Hyperliquid was made partly to win the trading venue against Tether dominance."
+    },
+    {
+     "episode_id": "DRR5T1bSAOU",
+     "episode_title": "Why The End Of Memecoins Is Near w/ KookCapitalLLC",
+     "start_seconds": 413.0,
+     "timestamp": "6:53",
+     "deep_link": "https://www.youtube.com/watch?v=DRR5T1bSAOU&t=413s",
+     "kind": "analysis",
+     "note": "Speaker discusses Tether as the best stablecoin business in human history with excellent margins and few employees, but notes it cannot be invested in directly."
+    },
+    {
+     "episode_id": "ENYJVZngi5I",
+     "episode_title": "MARKET OPEN: AI HACKING is OUT OF CONTROL, The AI Trade is in TROUBLE, What's NEXT for Crypto?",
+     "start_seconds": 4751.0,
+     "timestamp": "1:19:11",
+     "deep_link": "https://www.youtube.com/watch?v=ENYJVZngi5I&t=4751s",
+     "kind": "analysis",
+     "note": "Paulo of Tether reported they froze $1.56 billion of USDT related to the Binance hack."
+    },
+    {
+     "episode_id": "EOkDv8qm8ik",
+     "episode_title": "MARKET OPEN: Binance Suffers the BIGGEST HACK EVER, Stocks are in EVEN WORSE SHAPE, HAPPY FRIDAY",
+     "start_seconds": 1232.0,
+     "timestamp": "20:32",
+     "deep_link": "https://www.youtube.com/watch?v=EOkDv8qm8ik&t=1232s",
+     "kind": "mention",
+     "note": "Tether is mentioned as frozen during market panic."
+    },
+    {
+     "episode_id": "EOkDv8qm8ik",
+     "episode_title": "MARKET OPEN: Binance Suffers the BIGGEST HACK EVER, Stocks are in EVEN WORSE SHAPE, HAPPY FRIDAY",
+     "start_seconds": 6646.0,
+     "timestamp": "1:50:46",
+     "deep_link": "https://www.youtube.com/watch?v=EOkDv8qm8ik&t=6646s",
+     "kind": "mention",
+     "note": "Listed as one of the token assets held by Binance to cover stolen assets."
+    },
+    {
+     "episode_id": "EOkDv8qm8ik",
+     "episode_title": "MARKET OPEN: Binance Suffers the BIGGEST HACK EVER, Stocks are in EVEN WORSE SHAPE, HAPPY FRIDAY",
+     "start_seconds": 7771.0,
+     "timestamp": "2:09:31",
+     "deep_link": "https://www.youtube.com/watch?v=EOkDv8qm8ik&t=7771s",
+     "kind": "analysis",
+     "note": "Tether, which issues the USDT stablecoin, froze $1.8 billion in stablecoins within minutes in response to the Binance hack."
+    },
+    {
+     "episode_id": "HkKHhQDPqy0",
+     "episode_title": "MARKET OPEN: Hyperliquid & ICE SAVED CRYPTO, Google KILLED the AI Trade... NOW WHAT?",
+     "start_seconds": 7442.0,
+     "timestamp": "2:04:02",
+     "deep_link": "https://www.youtube.com/watch?v=HkKHhQDPqy0&t=7442s",
+     "kind": "analysis",
+     "note": "Speaker expresses concern about stablecoin supply and notes that Tether and Circle are not getting incremental volumes."
+    },
+    {
+     "episode_id": "JR4M9v9_2zE",
+     "episode_title": "How Hyperliquid Revolutionized Crypto... w/ Flood & FrankDeGods",
+     "start_seconds": 616.0,
+     "timestamp": "10:16",
+     "deep_link": "https://www.youtube.com/watch?v=JR4M9v9_2zE&t=616s",
+     "kind": "mention",
+     "note": "Mentioned as having $160 billion outstanding in tokens issued, with rumors that CZ owns 40% of the supply."
+    },
+    {
+     "episode_id": "KxF-yzzzLtQ",
+     "episode_title": "Peter Schiff: Gold vs Bitcoin, Market Crashes, US Dollar Crisis and More | TG Podcast",
+     "start_seconds": 3722.0,
+     "timestamp": "1:02:02",
+     "deep_link": "https://www.youtube.com/watch?v=KxF-yzzzLtQ&t=3722s",
+     "kind": "analysis",
+     "note": "Identified as a stablecoin attached to the dollar; speaker criticizes it as a non-interest-bearing token of a depreciating currency and notes that interest earned by creators is not shared with token owners."
+    },
+    {
+     "episode_id": "KxF-yzzzLtQ",
+     "episode_title": "Peter Schiff: Gold vs Bitcoin, Market Crashes, US Dollar Crisis and More | TG Podcast",
+     "start_seconds": 4421.0,
+     "timestamp": "1:13:41",
+     "deep_link": "https://www.youtube.com/watch?v=KxF-yzzzLtQ&t=4421s",
+     "kind": "mention",
+     "note": "Mentioned as already having Tether Gold, a tokenized gold offering on blockchain."
+    },
+    {
+     "episode_id": "L8LTj8db8qA",
+     "episode_title": "Sam Kazemian: Changing Stablecoins Forever, Government Crypto Adoption and More | TG Podcast",
+     "start_seconds": 182.0,
+     "timestamp": "3:02",
+     "deep_link": "https://www.youtube.com/watch?v=L8LTj8db8qA&t=182s",
+     "kind": "mention",
+     "note": "Speaker mentions USDT as a stablecoin traders cycle profits through."
+    },
+    {
+     "episode_id": "L8LTj8db8qA",
+     "episode_title": "Sam Kazemian: Changing Stablecoins Forever, Government Crypto Adoption and More | TG Podcast",
+     "start_seconds": 717.0,
+     "timestamp": "11:57",
+     "deep_link": "https://www.youtube.com/watch?v=L8LTj8db8qA&t=717s",
+     "kind": "analysis",
+     "note": "USDT was one of the safe stablecoins that got drained from liquidity pools when Terra collapsed in a four-pool."
+    },
+    {
+     "episode_id": "L8LTj8db8qA",
+     "episode_title": "Sam Kazemian: Changing Stablecoins Forever, Government Crypto Adoption and More | TG Podcast",
+     "start_seconds": 1223.0,
+     "timestamp": "20:23",
+     "deep_link": "https://www.youtube.com/watch?v=L8LTj8db8qA&t=1223s",
+     "kind": "analysis",
+     "note": "Discussed as a private company with an estimated valuation in the tens of billions or over 100 billion; noted that retail investors cannot buy Tether stock."
+    },
+    {
+     "episode_id": "L8LTj8db8qA",
+     "episode_title": "Sam Kazemian: Changing Stablecoins Forever, Government Crypto Adoption and More | TG Podcast",
+     "start_seconds": 1359.0,
+     "timestamp": "22:39",
+     "deep_link": "https://www.youtube.com/watch?v=L8LTj8db8qA&t=1359s",
+     "kind": "mention",
+     "note": "Tether is mentioned as an already large stablecoin, used as a comparison to Frax's potential growth."
+    },
+    {
+     "episode_id": "L8LTj8db8qA",
+     "episode_title": "Sam Kazemian: Changing Stablecoins Forever, Government Crypto Adoption and More | TG Podcast",
+     "start_seconds": 1722.0,
+     "timestamp": "28:42",
+     "deep_link": "https://www.youtube.com/watch?v=L8LTj8db8qA&t=1722s",
+     "kind": "mention",
+     "note": "Speaker mentions you cannot buy Tether stock as an example of why public markets could not invest in stablecoins before Circle's offering."
+    },
+    {
+     "episode_id": "LwSPtWC0cXM",
+     "episode_title": "STOCK MARKET OPEN: Anthropic's WORST IPO EVER?, Markets in TROUBLE, LIGHTS OUT",
+     "start_seconds": 6687.0,
+     "timestamp": "1:51:27",
+     "deep_link": "https://www.youtube.com/watch?v=LwSPtWC0cXM&t=6687s",
+     "kind": "analysis",
+     "note": "Referenced in context of potential Bitcoin selling, with speaker noting if Tether starts selling Bitcoin, it would create major problems."
+    },
+    {
+     "episode_id": "M4W6UR0l1gA",
+     "episode_title": "Anthropic BANS OpenClaw! GEOPOLITICAL TENSION! | Market Updates & News (LIVE)",
+     "start_seconds": 6302.0,
+     "timestamp": "1:45:02",
+     "deep_link": "https://www.youtube.com/watch?v=M4W6UR0l1gA&t=6302s",
+     "kind": "analysis",
+     "note": "Discussed as a cryptocurrency built by questionable figures with ties to unethical backgrounds, referenced in context of early crypto's problematic origins."
+    },
+    {
+     "episode_id": "MaYIfUYv-xY",
+     "episode_title": "Why Bitcoin Is The Best Investment Ever w/ Fred Kruger",
+     "start_seconds": 1789.0,
+     "timestamp": "29:49",
+     "deep_link": "https://www.youtube.com/watch?v=MaYIfUYv-xY&t=1789s",
+     "kind": "mention",
+     "note": "Speaker mentions Tether as an example of a stable coin and how easy it is to send large amounts."
+    },
+    {
+     "episode_id": "NR3AfMITH8w",
+     "episode_title": "GoodAlexander: AI Takeover, Doom Cycle, Crypto and More | TG Podcast",
+     "start_seconds": 1760.0,
+     "timestamp": "29:20",
+     "deep_link": "https://www.youtube.com/watch?v=NR3AfMITH8w&t=1760s",
+     "kind": "analysis",
+     "note": "Speaker discusses the current friction of off-ramping Tether to USD and mentions Trump wanting 3.7 trillion stable coins, noting banks are concerned this would come out of their deposits."
+    },
+    {
+     "episode_id": "NR3AfMITH8w",
+     "episode_title": "GoodAlexander: AI Takeover, Doom Cycle, Crypto and More | TG Podcast",
+     "start_seconds": 2061.0,
+     "timestamp": "34:21",
+     "deep_link": "https://www.youtube.com/watch?v=NR3AfMITH8w&t=2061s",
+     "kind": "mention",
+     "note": "Named as a US dollar stablecoin that makes the crypto market US-centric."
+    },
+    {
+     "episode_id": "NR3AfMITH8w",
+     "episode_title": "GoodAlexander: AI Takeover, Doom Cycle, Crypto and More | TG Podcast",
+     "start_seconds": 2745.0,
+     "timestamp": "45:45",
+     "deep_link": "https://www.youtube.com/watch?v=NR3AfMITH8w&t=2745s",
+     "kind": "analysis",
+     "note": "Described as having started the trend of doing AI data center investments, influencing Bitcoin miners to pivot infrastructure toward AI."
+    },
+    {
+     "episode_id": "NR3AfMITH8w",
+     "episode_title": "GoodAlexander: AI Takeover, Doom Cycle, Crypto and More | TG Podcast",
+     "start_seconds": 3252.0,
+     "timestamp": "54:12",
+     "deep_link": "https://www.youtube.com/watch?v=NR3AfMITH8w&t=3252s",
+     "kind": "analysis",
+     "note": "Treasury Department views Tether as a huge demand curve for U.S. stablecoins and a tool to enforce the U.S. dollar globally through payment rails, with particular use in Argentina to drive demand for dollars."
+    },
+    {
+     "episode_id": "OwGrgbAL1XQ",
+     "episode_title": "How To Make $1,000,000 If The World Is Ending",
+     "start_seconds": 1166.0,
+     "timestamp": "19:26",
+     "deep_link": "https://www.youtube.com/watch?v=OwGrgbAL1XQ&t=1166s",
+     "kind": "analysis",
+     "note": "Extensively analyzed in a scenario where it depegs and exchanges won't honor withdrawals; speaker discusses market dynamics and inability for users to exit."
+    },
+    {
+     "episode_id": "PhcKyeUVbj8",
+     "episode_title": "\ud83d\udd34THE HANS NIEMANN INTERVIEW\ud83d\udd34",
+     "start_seconds": 8300.0,
+     "timestamp": "2:18:20",
+     "deep_link": "https://www.youtube.com/watch?v=PhcKyeUVbj8&t=8300s",
+     "kind": "mention",
+     "note": "Speaker mentions putting money in USDT and disappearing as part of a casual discussion about crypto trading."
+    },
+    {
+     "episode_id": "PhcKyeUVbj8",
+     "episode_title": "\ud83d\udd34THE HANS NIEMANN INTERVIEW\ud83d\udd34",
+     "start_seconds": 8555.0,
+     "timestamp": "2:22:35",
+     "deep_link": "https://www.youtube.com/watch?v=PhcKyeUVbj8&t=8555s",
+     "kind": "analysis",
+     "note": "Speaker states they could put up five million USDT against Hikaru in a chess match on fair terms."
+    },
+    {
+     "episode_id": "QAFaJP0b4xA",
+     "episode_title": "MARKET OPEN: The FAILED AI EXPERIMENT, Meta Goes DIRECT, Crypto is ALL WE HAVE LEFT",
+     "start_seconds": 4864.0,
+     "timestamp": "1:21:04",
+     "deep_link": "https://www.youtube.com/watch?v=QAFaJP0b4xA&t=4864s",
+     "kind": "analysis",
+     "note": "Described as price-insensitive buyer of U.S. treasuries needing consistent yields monthly; characterized as the only buyer left of treasuries as central banks and pension funds have withdrawn."
+    },
+    {
+     "episode_id": "QH2d-awq0No",
+     "episode_title": "The Sweetgreen \"Chud Wrap\" Thesis... [Stream Recap]",
+     "start_seconds": 2322.0,
+     "timestamp": "38:42",
+     "deep_link": "https://www.youtube.com/watch?v=QH2d-awq0No&t=2322s",
+     "kind": "analysis",
+     "note": "Speakers propose longing Circle and avoiding crypto if Tether de-pegs to 95-85 cents and exchanges won't honor it for USD due to lack of proof of reserves."
+    },
+    {
+     "episode_id": "QNtYdSvvcz4",
+     "episode_title": "LIVE: Stocks UP, Crypto DOWN! How To Trade Every BLACK SWAN Event... Everyone Is Getting RICH?",
+     "start_seconds": 7804.0,
+     "timestamp": "2:10:04",
+     "deep_link": "https://www.youtube.com/watch?v=QNtYdSvvcz4&t=7804s",
+     "kind": "analysis",
+     "note": "Extensive discussion of a de-pegging scenario where Tether loses its $1 peg, exchanges won't honor it for cash, and holders face liquidity problems. Speakers debate whether Bitcoin would pump or dump in this scenario."
+    },
+    {
+     "episode_id": "QNtYdSvvcz4",
+     "episode_title": "LIVE: Stocks UP, Crypto DOWN! How To Trade Every BLACK SWAN Event... Everyone Is Getting RICH?",
+     "start_seconds": 7940.0,
+     "timestamp": "2:12:20",
+     "deep_link": "https://www.youtube.com/watch?v=QNtYdSvvcz4&t=7940s",
+     "kind": "mention",
+     "note": "Mentioned as an asset to swap for gold in a hypothetical scenario."
+    },
+    {
+     "episode_id": "QVuAQw_gG6A",
+     "episode_title": "BINANCE HACK: EMERGENCY STREAM",
+     "start_seconds": 187.0,
+     "timestamp": "3:07",
+     "deep_link": "https://www.youtube.com/watch?v=QVuAQw_gG6A&t=187s",
+     "kind": "analysis",
+     "note": "Tether froze 1 billion USDT in response to Binance hack."
+    },
+    {
+     "episode_id": "QVuAQw_gG6A",
+     "episode_title": "BINANCE HACK: EMERGENCY STREAM",
+     "start_seconds": 775.0,
+     "timestamp": "12:55",
+     "deep_link": "https://www.youtube.com/watch?v=QVuAQw_gG6A&t=775s",
+     "kind": "analysis",
+     "note": "Speaker discusses Tether freezing 1.567 billion USDT and later mentions Tether froze 1.5 billion in reference to potential buying exchange activity."
+    },
+    {
+     "episode_id": "QVuAQw_gG6A",
+     "episode_title": "BINANCE HACK: EMERGENCY STREAM",
+     "start_seconds": 1663.0,
+     "timestamp": "27:43",
+     "deep_link": "https://www.youtube.com/watch?v=QVuAQw_gG6A&t=1663s",
+     "kind": "mention",
+     "note": "Speaker mentions appreciating the quick freeze from Tether in response to the hack."
+    },
+    {
+     "episode_id": "QnCS6QQ-828",
+     "episode_title": "LIVE: The GoodAlexander Interview",
+     "start_seconds": 3726.0,
+     "timestamp": "1:02:06",
+     "deep_link": "https://www.youtube.com/watch?v=QnCS6QQ-828&t=3726s",
+     "kind": "analysis",
+     "note": "Speaker discusses Tether supply not going up, notes recent KPMG audit, expresses concern that inflows have not materialized since the audit, and states they would be scared if USDT outflows began."
+    },
+    {
+     "episode_id": "R0JNxCIhabk",
+     "episode_title": "Fejau: BTC All Time Highs, Rate Cuts, QE, and DeFI vs TradFI | TG Podcast",
+     "start_seconds": 1519.0,
+     "timestamp": "25:19",
+     "deep_link": "https://www.youtube.com/watch?v=R0JNxCIhabk&t=1519s",
+     "kind": "mention",
+     "note": "USDT mentioned as a non-interest-bearing stablecoin alongside USDC."
+    },
+    {
+     "episode_id": "YnTrO3p-Jkk",
+     "episode_title": "MARKET OPEN: FOMC TODAY, Crypto CLARITY FAILED, Kevin Warsh Has the WORLD AT HIS MERCY",
+     "start_seconds": 5053.0,
+     "timestamp": "1:24:13",
+     "deep_link": "https://www.youtube.com/watch?v=YnTrO3p-Jkk&t=5053s",
+     "kind": "mention",
+     "note": "USDT over peg mentioned in context of hypothetical Satoshi dump scenario."
+    },
+    {
+     "episode_id": "bUE_wihxzi4",
+     "episode_title": "The OFFICIAL 2026 Crypto Predictions... ft. Polymarket & Delphi",
+     "start_seconds": 2630.0,
+     "timestamp": "43:50",
+     "deep_link": "https://www.youtube.com/watch?v=bUE_wihxzi4&t=2630s",
+     "kind": "mention",
+     "note": "Partnered with Rumble to launch a crypto wallet supporting tipping in Bitcoin and Tether."
+    },
+    {
+     "episode_id": "bUE_wihxzi4",
+     "episode_title": "The OFFICIAL 2026 Crypto Predictions... ft. Polymarket & Delphi",
+     "start_seconds": 3171.0,
+     "timestamp": "52:51",
+     "deep_link": "https://www.youtube.com/watch?v=bUE_wihxzi4&t=3171s",
+     "kind": "analysis",
+     "note": "Discussed as the likely candidate to flip Ethereum in market cap terms, with speakers noting it currently represents about half of the stablecoin market and trades at a 3k number; analyzed as either a bear market scenario or stablecoin explosion."
+    },
+    {
+     "episode_id": "bUE_wihxzi4",
+     "episode_title": "The OFFICIAL 2026 Crypto Predictions... ft. Polymarket & Delphi",
+     "start_seconds": 4680.0,
+     "timestamp": "1:18:00",
+     "deep_link": "https://www.youtube.com/watch?v=bUE_wihxzi4&t=4680s",
+     "kind": "mention",
+     "note": "Tether was named as part of the top 10 crypto assets."
+    },
+    {
+     "episode_id": "dQhM3bgv-SI",
+     "episode_title": "LIVE: Micron x Anthropic!? Google Is Getting CRUSHED, Chinese AI Is TAKING OVER! SpaceX CRASHING!?",
+     "start_seconds": 4481.0,
+     "timestamp": "1:14:41",
+     "deep_link": "https://www.youtube.com/watch?v=dQhM3bgv-SI&t=4481s",
+     "kind": "mention",
+     "note": "Mentioned as one of the real assets that Jared's sandwich bot had to approve during the exploit."
+    },
+    {
+     "episode_id": "eciXnEh0gMQ",
+     "episode_title": "GoodAlexander - Why Anthropic Isn\u2019t Worth $1.5 Trillion",
+     "start_seconds": 2467.0,
+     "timestamp": "41:07",
+     "deep_link": "https://www.youtube.com/watch?v=eciXnEh0gMQ&t=2467s",
+     "kind": "analysis",
+     "note": "Speaker expresses concern about stablecoin supply not increasing and notes that Tether and Circle are not getting incremental volumes."
+    },
+    {
+     "episode_id": "f8en2CHQClo",
+     "episode_title": "Varrock: Turning $10k into $750k with Crypto, Trading Advice and More | TG Podcast",
+     "start_seconds": 1964.0,
+     "timestamp": "32:44",
+     "deep_link": "https://www.youtube.com/watch?v=f8en2CHQClo&t=1964s",
+     "kind": "mention",
+     "note": "Tether mentioned in passing as a reference point for stablecoin valuation comparisons."
+    },
+    {
+     "episode_id": "fmnTwBg3UbY",
+     "episode_title": "China just K*LLED Claude AI.. - GoodAlexander & David Choi",
+     "start_seconds": 392.0,
+     "timestamp": "6:32",
+     "deep_link": "https://www.youtube.com/watch?v=fmnTwBg3UbY&t=392s",
+     "kind": "mention",
+     "note": "Referenced as a stablecoin held by international jurisdictions like UAE and Malaysia that are major investors in data centers and NVIDIA chips."
+    },
+    {
+     "episode_id": "fxj33DioeJg",
+     "episode_title": "Crypto Trading is BACK! + Gold & Silver CRASHED... Explaining Everything (LIVE)",
+     "start_seconds": 3695.0,
+     "timestamp": "1:01:35",
+     "deep_link": "https://www.youtube.com/watch?v=fxj33DioeJg&t=3695s",
+     "kind": "mention",
+     "note": "Speaker suggests agents will engage in commerce using USDT rather than Venmo or cash."
+    },
+    {
+     "episode_id": "g3sOjMh2gMs",
+     "episode_title": "MARKET OPEN: Crypto RETURNS to a RAGING BULL MARKET, BITCOIN is BACK, Memory Bros BUYING OUR COINS",
+     "start_seconds": 5128.0,
+     "timestamp": "1:25:28",
+     "deep_link": "https://www.youtube.com/watch?v=g3sOjMh2gMs&t=5128s",
+     "kind": "mention",
+     "note": "Discussion about a billion tethered treasury as part of White House and CFTC meetings."
+    },
+    {
+     "episode_id": "hrtq6fbAXqM",
+     "episode_title": "LIVE: USA vs IRAN Ceasefire is FAKE! Oil is DUMPING..? Stock Market is Going INSANE",
+     "start_seconds": 7228.0,
+     "timestamp": "2:00:28",
+     "deep_link": "https://www.youtube.com/watch?v=hrtq6fbAXqM&t=7228s",
+     "kind": "analysis",
+     "note": "Mentioned as a stablecoin that will freeze payments, making it unsuitable for Iran's payment needs."
+    },
+    {
+     "episode_id": "itz_adKceIw",
+     "episode_title": "LIVE: OIL CRISIS GETS WORSE! US vs IRAN continues & Bitcoin is MOVING...",
+     "start_seconds": 9133.0,
+     "timestamp": "2:32:13",
+     "deep_link": "https://www.youtube.com/watch?v=itz_adKceIw&t=9133s",
+     "kind": "mention",
+     "note": "Speaker states Tether would be mooning if it was a public company."
+    },
+    {
+     "episode_id": "lPh0wKyISUk",
+     "episode_title": "Bawdy: ZEC vs XMR, Dark Markets, Monero's Bull Case and More | TG Podcast",
+     "start_seconds": 983.0,
+     "timestamp": "16:23",
+     "deep_link": "https://www.youtube.com/watch?v=lPh0wKyISUk&t=983s",
+     "kind": "mention",
+     "note": "Named as one of several cryptocurrencies alongside which Monero is offered."
+    },
+    {
+     "episode_id": "lPh0wKyISUk",
+     "episode_title": "Bawdy: ZEC vs XMR, Dark Markets, Monero's Bull Case and More | TG Podcast",
+     "start_seconds": 2067.0,
+     "timestamp": "34:27",
+     "deep_link": "https://www.youtube.com/watch?v=lPh0wKyISUk&t=2067s",
+     "kind": "mention",
+     "note": "Mentioned as an example of different types of money that serve different use cases, alongside Bitcoin and Monero."
+    },
+    {
+     "episode_id": "mHT1nKIdyFA",
+     "episode_title": "An Unfiltered Conversation with Hans Niemann",
+     "start_seconds": 3632.0,
+     "timestamp": "1:00:32",
+     "deep_link": "https://www.youtube.com/watch?v=mHT1nKIdyFA&t=3632s",
+     "kind": "mention",
+     "note": "Speaker mentioned putting money in USDT and disappearing."
+    },
+    {
+     "episode_id": "mHT1nKIdyFA",
+     "episode_title": "An Unfiltered Conversation with Hans Niemann",
+     "start_seconds": 3896.0,
+     "timestamp": "1:04:56",
+     "deep_link": "https://www.youtube.com/watch?v=mHT1nKIdyFA&t=3896s",
+     "kind": "mention",
+     "note": "Speaker references putting up five million USDT against another player in a chess match."
+    },
+    {
+     "episode_id": "mQVrGThKfnU",
+     "episode_title": "LIVE: USA vs Iran FAKE NEWS! New IPOs are CRAZY!! Oil is Going UP... + GPT 5.5?",
+     "start_seconds": 2733.0,
+     "timestamp": "45:33",
+     "deep_link": "https://www.youtube.com/watch?v=mQVrGThKfnU&t=2733s",
+     "kind": "mention",
+     "note": "Speaker mentioned Tether froze a billion dollars of USDT on top of Tron."
+    },
+    {
+     "episode_id": "mQVrGThKfnU",
+     "episode_title": "LIVE: USA vs Iran FAKE NEWS! New IPOs are CRAZY!! Oil is Going UP... + GPT 5.5?",
+     "start_seconds": 5344.0,
+     "timestamp": "1:29:04",
+     "deep_link": "https://www.youtube.com/watch?v=mQVrGThKfnU&t=5344s",
+     "kind": "analysis",
+     "note": "Speakers discuss Tether holders (UAE, Malaysia) as major investors in data centers and NVIDIA chips, and position Tether as financing vehicle for GPU warehouses."
+    },
+    {
+     "episode_id": "nCvi-pAtHRk",
+     "episode_title": "Toly & Ansem on Solana, Crypto Super Cycle, Perps and More | TG Podcast",
+     "start_seconds": 1285.0,
+     "timestamp": "21:25",
+     "deep_link": "https://www.youtube.com/watch?v=nCvi-pAtHRk&t=1285s",
+     "kind": "analysis",
+     "note": "Discussed in context of potentially building its own L1 and migration of activity from Tron, with speaker noting Tron users are sticking and have no price advantage to move."
+    },
+    {
+     "episode_id": "oSFVhGBs7qw",
+     "episode_title": "Crypto is in TROUBLE.. and only ONE THING can save it. (LIVE) - Interview w/ Thiccy at 4:45PM EST",
+     "start_seconds": 2413.0,
+     "timestamp": "40:13",
+     "deep_link": "https://www.youtube.com/watch?v=oSFVhGBs7qw&t=2413s",
+     "kind": "mention",
+     "note": "Described as one of the biggest businesses in the world but noted that investors didn't make money from it despite its success."
+    },
+    {
+     "episode_id": "pDUwR75CG6s",
+     "episode_title": "Why OpenAI Is The Next Amazon - GoodAlexander",
+     "start_seconds": 3011.0,
+     "timestamp": "50:11",
+     "deep_link": "https://www.youtube.com/watch?v=pDUwR75CG6s&t=3011s",
+     "kind": "analysis",
+     "note": "Speaker notes that USDT supply growth has flatlined and discusses concerns about stablecoin treatment under potential legislation."
+    },
+    {
+     "episode_id": "pDUwR75CG6s",
+     "episode_title": "Why OpenAI Is The Next Amazon - GoodAlexander",
+     "start_seconds": 3242.0,
+     "timestamp": "54:02",
+     "deep_link": "https://www.youtube.com/watch?v=pDUwR75CG6s&t=3242s",
+     "kind": "analysis",
+     "note": "Speaker discusses Tether supply as a macro indicator that should be an 'up only chart' but currently is not, and states it needs to start going up again for a material rebound in cryptocurrency."
+    },
+    {
+     "episode_id": "pXVHT_PZQgg",
+     "episode_title": "LIVE: PewDiePie BEATS OpenAI..? - SpaceX IPO!? - US Declares WAR on Anthropic - OpenAI Raises $100B",
+     "start_seconds": 8338.0,
+     "timestamp": "2:18:58",
+     "deep_link": "https://www.youtube.com/watch?v=pXVHT_PZQgg&t=8338s",
+     "kind": "analysis",
+     "note": "Speaker stated that Tether is the only stablecoin that could flip Ethereum and discussed stablecoin issues going up as ETH goes down."
+    },
+    {
+     "episode_id": "pYrJuX-yOwc",
+     "episode_title": "LIVE: Bitcoin is BACK! - America is in TROUBLE.. - US x IRAN war is NOT stopping.",
+     "start_seconds": 9634.0,
+     "timestamp": "2:40:34",
+     "deep_link": "https://www.youtube.com/watch?v=pYrJuX-yOwc&t=9634s",
+     "kind": "analysis",
+     "note": "Discussed in depth as a potential buyer of U.S. Treasury bonds; speakers explore how much Tether can spend buying bonds and analyze it as a replacement mechanism for the yen carry trade as a Treasury buyer."
+    },
+    {
+     "episode_id": "rnZ-z5d6QSs",
+     "episode_title": "Path: Best Trading Advice, Biggest Regrets, ZORA and More | TG Podcast",
+     "start_seconds": 2922.0,
+     "timestamp": "48:42",
+     "deep_link": "https://www.youtube.com/watch?v=rnZ-z5d6QSs&t=2922s",
+     "kind": "mention",
+     "note": "Mentioned as founded by Payolo; described as generating billions of dollars per year through staking."
+    },
+    {
+     "episode_id": "siFlsU1e_2M",
+     "episode_title": "China's Open-Source AI Surge and Why Keeping Money Is Harder Than Making It [Stream Recap]",
+     "start_seconds": 1800.0,
+     "timestamp": "30:00",
+     "deep_link": "https://www.youtube.com/watch?v=siFlsU1e_2M&t=1800s",
+     "kind": "mention",
+     "note": "Listed as one of the real assets that Jared's bot had to approve across fake token routes during the exploit."
+    },
+    {
+     "episode_id": "tHRy7rlm7R4",
+     "episode_title": "EMERGENCY STREAM: BITCOIN AT $42K",
+     "start_seconds": 170.0,
+     "timestamp": "2:50",
+     "deep_link": "https://www.youtube.com/watch?v=tHRy7rlm7R4&t=170s",
+     "kind": "analysis",
+     "note": "Discussed as a stablecoin on Ethereum and Tron; speakers analyzed whether it would unpeg in a scenario where cryptography breaks."
+    },
+    {
+     "episode_id": "tHRy7rlm7R4",
+     "episode_title": "EMERGENCY STREAM: BITCOIN AT $42K",
+     "start_seconds": 2630.0,
+     "timestamp": "43:50",
+     "deep_link": "https://www.youtube.com/watch?v=tHRy7rlm7R4&t=2630s",
+     "kind": "mention",
+     "note": "USDT dominance mentioned as a metric to monitor for identifying when the bottom has arrived."
+    },
+    {
+     "episode_id": "tHRy7rlm7R4",
+     "episode_title": "EMERGENCY STREAM: BITCOIN AT $42K",
+     "start_seconds": 2715.0,
+     "timestamp": "45:15",
+     "deep_link": "https://www.youtube.com/watch?v=tHRy7rlm7R4&t=2715s",
+     "kind": "analysis",
+     "note": "Discussed as a powerful entity backed by treasury bills, gold reserves, and liquid cash; debated whether it would go under."
+    },
+    {
+     "episode_id": "ulemuU9TCSI",
+     "episode_title": "Exposing the TRUTH of the $50B Roblox Economy (LIVE)",
+     "start_seconds": 3408.0,
+     "timestamp": "56:48",
+     "deep_link": "https://www.youtube.com/watch?v=ulemuU9TCSI&t=3408s",
+     "kind": "mention",
+     "note": "Central Bank of Iran purchased over $500 million in Tether to support its currency and trade."
+    },
+    {
+     "episode_id": "unYLBBrs0YM",
+     "episode_title": "The Greatest Crypto Debate You NEED To Watch... (Haseeb vs Santiago)",
+     "start_seconds": 2550.0,
+     "timestamp": "42:30",
+     "deep_link": "https://www.youtube.com/watch?v=unYLBBrs0YM&t=2550s",
+     "kind": "analysis",
+     "note": "Noted as preserving 75% market share in stablecoins; discussed as being successfully distributed by Tron, particularly across Africa and Asia."
+    },
+    {
+     "episode_id": "unYLBBrs0YM",
+     "episode_title": "The Greatest Crypto Debate You NEED To Watch... (Haseeb vs Santiago)",
+     "start_seconds": 4149.0,
+     "timestamp": "1:09:09",
+     "deep_link": "https://www.youtube.com/watch?v=unYLBBrs0YM&t=4149s",
+     "kind": "analysis",
+     "note": "Speaker discusses USDT dominating stablecoins, attributes its success to Justin Sun's onboarding efforts in Hong Kong and Africa, and describes it as having brand power that USDC lacks."
+    },
+    {
+     "episode_id": "vpITmZbWWFI",
+     "episode_title": "The Bear Market is OVER. Stocks are about to go CRAZY? - Market Updates & News (LIVE)",
+     "start_seconds": 3269.0,
+     "timestamp": "54:29",
+     "deep_link": "https://www.youtube.com/watch?v=vpITmZbWWFI&t=3269s",
+     "kind": "analysis",
+     "note": "Speaker discusses Stable, a tether-backed L1, as an example of many tether-backed L1s launched recently, and critiques a posted article arguing for investing in the rails built for tether distribution."
+    },
+    {
+     "episode_id": "w5EwYztAWY8",
+     "episode_title": "How He Raised $650M During Crypto\u2019s Biggest Crash (ft. Haseeb)",
+     "start_seconds": 60.0,
+     "timestamp": "1:00",
+     "deep_link": "https://www.youtube.com/watch?v=w5EwYztAWY8&t=60s",
+     "kind": "mention",
+     "note": "Bybit is mentioned as one of Dragonfly's investments."
+    },
+    {
+     "episode_id": "w5EwYztAWY8",
+     "episode_title": "How He Raised $650M During Crypto\u2019s Biggest Crash (ft. Haseeb)",
+     "start_seconds": 1406.0,
+     "timestamp": "23:26",
+     "deep_link": "https://www.youtube.com/watch?v=w5EwYztAWY8&t=1406s",
+     "kind": "mention",
+     "note": "Tether is mentioned in context of early crypto figures and potential Ponzi schemes."
+    },
+    {
+     "episode_id": "wt-lcfVdLDc",
+     "episode_title": "Qwerty: The PUMP Bull Case, Winning Trades, Buybacks and More | TG Podcast",
+     "start_seconds": 1143.0,
+     "timestamp": "19:03",
+     "deep_link": "https://www.youtube.com/watch?v=wt-lcfVdLDc&t=1143s",
+     "kind": "mention",
+     "note": "Tether mentioned in context of seven-day fees on DeFi Llama at 150 million."
+    },
+    {
+     "episode_id": "yNeYiDI9C5w",
+     "episode_title": "MARKET OPEN: CLARITY ACT TODAY, Dario vs TRUMP vs the NEW COLD WAR, FOMC TOMORROW",
+     "start_seconds": 5511.0,
+     "timestamp": "1:31:51",
+     "deep_link": "https://www.youtube.com/watch?v=yNeYiDI9C5w&t=5511s",
+     "kind": "analysis",
+     "note": "Tether and Circle discussed as stablecoin companies that must back stablecoins one-to-one with dollars and would become major purchasers of long-end U.S. Treasury bonds."
+    },
+    {
+     "episode_id": "zJfP45Uag1E",
+     "episode_title": "LIVE: Saylor Is In TROUBLE.. Leopold Buying MICROCAPS!? Stablecoins Are Back.. Trenches Are INSANE!!",
+     "start_seconds": 4681.0,
+     "timestamp": "1:18:01",
+     "deep_link": "https://www.youtube.com/watch?v=zJfP45Uag1E&t=4681s",
+     "kind": "mention",
+     "note": "Speaker mentioned Tether equity as untradeable compared to Circle."
+    }
+   ],
+   "episode_count": 66,
+   "single_reference": false
+  },
+  {
    "symbol": "NEAR",
    "name": "Near",
    "asset_class": "crypto",
@@ -132266,872 +133213,6 @@
     }
    ],
    "episode_count": 70,
-   "single_reference": false
-  },
-  {
-   "symbol": "USDT",
-   "name": "Tether",
-   "asset_class": "crypto",
-   "mentions": 95,
-   "analysis": 50,
-   "moments": [
-    {
-     "episode_id": "-A0rmPYG0s0",
-     "episode_title": "I Taught Adin Ross How To Trade Memecoins",
-     "start_seconds": 644.0,
-     "timestamp": "10:44",
-     "deep_link": "https://www.youtube.com/watch?v=-A0rmPYG0s0&t=644s",
-     "kind": "analysis",
-     "note": "Speaker moved $10 million that was held in Tether into Ethereum when ETH dropped to $2,500."
-    },
-    {
-     "episode_id": "-A0rmPYG0s0",
-     "episode_title": "I Taught Adin Ross How To Trade Memecoins",
-     "start_seconds": 860.0,
-     "timestamp": "14:20",
-     "deep_link": "https://www.youtube.com/watch?v=-A0rmPYG0s0&t=860s",
-     "kind": "mention",
-     "note": "Speaker referenced a Tether ETH buy made yesterday as a successful 'chat play'."
-    },
-    {
-     "episode_id": "-A0rmPYG0s0",
-     "episode_title": "I Taught Adin Ross How To Trade Memecoins",
-     "start_seconds": 1293.0,
-     "timestamp": "21:33",
-     "deep_link": "https://www.youtube.com/watch?v=-A0rmPYG0s0&t=1293s",
-     "kind": "mention",
-     "note": "Speaker mentions wanting to swap into Tether as a stablecoin position while waiting for Bitcoin price drops."
-    },
-    {
-     "episode_id": "-gN0jjE2AMk",
-     "episode_title": "The EVIL TRUTH Behind The Bitcoin Crash..",
-     "start_seconds": 1255.0,
-     "timestamp": "20:55",
-     "deep_link": "https://www.youtube.com/watch?v=-gN0jjE2AMk&t=1255s",
-     "kind": "analysis",
-     "note": "Speaker describes Tether as one of the biggest businesses in the world but notes that stablecoin holders did not make money from it."
-    },
-    {
-     "episode_id": "0MfIFr_-Vwc",
-     "episode_title": "The Leopold Aftermath, Ken Griffin's Playbook for Success, and Narrative Violations",
-     "start_seconds": 285.0,
-     "timestamp": "4:45",
-     "deep_link": "https://www.youtube.com/watch?v=0MfIFr_-Vwc&t=285s",
-     "kind": "mention",
-     "note": "USDT mentioned in passing in the context of Luna trading on Binance."
-    },
-    {
-     "episode_id": "1yrQSSU4nV0",
-     "episode_title": "Anti-AI Backlash Goes Mainstream and AMC Fumbling the Trade of the Year [Stream Recap]",
-     "start_seconds": 1588.0,
-     "timestamp": "26:28",
-     "deep_link": "https://www.youtube.com/watch?v=1yrQSSU4nV0&t=1588s",
-     "kind": "mention",
-     "note": "Tether's last valuation stated as approximately $400 billion, mentioned in contrast to Meta's failed Libra stablecoin."
-    },
-    {
-     "episode_id": "26OMKKehM8A",
-     "episode_title": "LIVE: Stock Market NEW HIGHS! HIMS is RIPPING! War is over?! Trump Updates",
-     "start_seconds": 7961.0,
-     "timestamp": "2:12:41",
-     "deep_link": "https://www.youtube.com/watch?v=26OMKKehM8A&t=7961s",
-     "kind": "analysis",
-     "note": "Discussed regarding $150 million funding to Drift protocol as part of recovery support; noted as dominant stablecoin on Binance platform."
-    },
-    {
-     "episode_id": "2tMMfjBqgvo",
-     "episode_title": "Papertrade Launch, 1000x Leverage & Onchain War Stories - blurr",
-     "start_seconds": 2580.0,
-     "timestamp": "43:00",
-     "deep_link": "https://www.youtube.com/watch?v=2tMMfjBqgvo&t=2580s",
-     "kind": "analysis",
-     "note": "Speaker described using USDT on Tron as a payment method for a click farm in Bangladesh because it was cheap to transfer, and later noted it was useful for avoiding local currency inflation."
-    },
-    {
-     "episode_id": "3xP1jjSlJgo",
-     "episode_title": "LIVE: Stocks DUMPING!! GoodAlex @ 5PM EST! SpaceX IPO on FRIDAY!!!!!!! WHAT IS GOING ON!!! MYTHOS!!!",
-     "start_seconds": 8344.0,
-     "timestamp": "2:19:04",
-     "deep_link": "https://www.youtube.com/watch?v=3xP1jjSlJgo&t=8344s",
-     "kind": "analysis",
-     "note": "USDT supply growth has flatlined despite expectations to add hundreds of billions, currently stuck at 180B."
-    },
-    {
-     "episode_id": "5InXzZkSEgE",
-     "episode_title": "LIVE: Stocks Are CRASHING!!!!!! AMC Rugged.. GG. TRUMP PUMPS QUANTUM! IBM! USA vs CUBA!?!?!?! WTFFF",
-     "start_seconds": 4691.0,
-     "timestamp": "1:18:11",
-     "deep_link": "https://www.youtube.com/watch?v=5InXzZkSEgE&t=4691s",
-     "kind": "mention",
-     "note": "Speaker references Tether as a missed opportunity, noting it became worth 500 billion dollars."
-    },
-    {
-     "episode_id": "5e9dedNGgVY",
-     "episode_title": "MARKET OPEN: Robinhood BULL MARKET, I\u2019m BORED of AI Stocks, What Will WARSH DO?",
-     "start_seconds": 5686.0,
-     "timestamp": "1:34:46",
-     "deep_link": "https://www.youtube.com/watch?v=5e9dedNGgVY&t=5686s",
-     "kind": "analysis",
-     "note": "Discussed in DeFi Llama revenue dashboard showing Tether generating $16 million in fees over 24 hours as the top protocol."
-    },
-    {
-     "episode_id": "5su0qkG5ye0",
-     "episode_title": "LIVE: Jensen Is PUMPING All Over!!! Trump Wants To END The War!? Trading NBA Finals, World Cup, F1..",
-     "start_seconds": 11003.0,
-     "timestamp": "3:03:23",
-     "deep_link": "https://www.youtube.com/watch?v=5su0qkG5ye0&t=11003s",
-     "kind": "analysis",
-     "note": "Speaker discusses how USDT is backed by dollars and explains the mechanics of how private stablecoins could work similarly, noting that USDT can be frozen."
-    },
-    {
-     "episode_id": "5zD4kaipG64",
-     "episode_title": "The Iran War FAKE Headline Just Changed Everything.. [Stream Recap]",
-     "start_seconds": 2016.0,
-     "timestamp": "33:36",
-     "deep_link": "https://www.youtube.com/watch?v=5zD4kaipG64&t=2016s",
-     "kind": "analysis",
-     "note": "Speakers discuss Tether holders (UAE, Malaysia, international jurisdictions) as major stablecoin holders and investors in data centers and NVIDIA graphics chips."
-    },
-    {
-     "episode_id": "5zD4kaipG64",
-     "episode_title": "The Iran War FAKE Headline Just Changed Everything.. [Stream Recap]",
-     "start_seconds": 2121.0,
-     "timestamp": "35:21",
-     "deep_link": "https://www.youtube.com/watch?v=5zD4kaipG64&t=2121s",
-     "kind": "mention",
-     "note": "Speaker references the Tether holder base when discussing asset-backed security elements."
-    },
-    {
-     "episode_id": "6U5O6GSAPdU",
-     "episode_title": "Cobie - The Future of Crypto, Capitalism & Society",
-     "start_seconds": 400.0,
-     "timestamp": "6:40",
-     "deep_link": "https://www.youtube.com/watch?v=6U5O6GSAPdU&t=400s",
-     "kind": "analysis",
-     "note": "Speaker discusses stablecoins as real and important in the world, being used for increasingly more applications including DoorDash driver payments on Tempo."
-    },
-    {
-     "episode_id": "Ajp2ayr40F8",
-     "episode_title": "LIVE: The CAR Short Squeeze.. USA vs Iran War ESCALATES! Amazon K*LLS Hims!!",
-     "start_seconds": 3761.0,
-     "timestamp": "1:02:41",
-     "deep_link": "https://www.youtube.com/watch?v=Ajp2ayr40F8&t=3761s",
-     "kind": "mention",
-     "note": "Mentioned as the cryptocurrency used in a scam transaction involving an Indian tanker and fake IRGC forces."
-    },
-    {
-     "episode_id": "B4oxWYTiULI",
-     "episode_title": "Good Alexander - Why Hyperliquid Really Pumped",
-     "start_seconds": 3221.0,
-     "timestamp": "53:41",
-     "deep_link": "https://www.youtube.com/watch?v=B4oxWYTiULI&t=3221s",
-     "kind": "analysis",
-     "note": "Speaker discusses Tether supply stagnation post-audit, lack of inflows, and expresses concern that USDT outflows would signal trouble."
-    },
-    {
-     "episode_id": "BXXsxZdJQvY",
-     "episode_title": "Ethena: Stablecoins, Building Ethena, DATs and More | TG Podcast",
-     "start_seconds": 357.0,
-     "timestamp": "5:57",
-     "deep_link": "https://www.youtube.com/watch?v=BXXsxZdJQvY&t=357s",
-     "kind": "analysis",
-     "note": "Speaker discusses Tether's earnings growth from sub-$50 million in mid-2021 to over 100x higher, and projects stablecoin supply to grow from current 250-300 billion to three trillion in 3-5 years, valuing Tether as potentially a trillion-dollar business."
-    },
-    {
-     "episode_id": "BXXsxZdJQvY",
-     "episode_title": "Ethena: Stablecoins, Building Ethena, DATs and More | TG Podcast",
-     "start_seconds": 588.0,
-     "timestamp": "9:48",
-     "deep_link": "https://www.youtube.com/watch?v=BXXsxZdJQvY&t=588s",
-     "kind": "analysis",
-     "note": "Discussed as a major stablecoin that Athena competes with; noted that Athena is among top 10 or top 5 Tether holders and backs much of its product with Tether due to delta neutral backing."
-    },
-    {
-     "episode_id": "BXXsxZdJQvY",
-     "episode_title": "Ethena: Stablecoins, Building Ethena, DATs and More | TG Podcast",
-     "start_seconds": 1379.0,
-     "timestamp": "22:59",
-     "deep_link": "https://www.youtube.com/watch?v=BXXsxZdJQvY&t=1379s",
-     "kind": "analysis",
-     "note": "Discussed as having achieved greater success than Circle by recognizing demand for dollars outside the U.S. and capturing interest income from stablecoin holdings."
-    },
-    {
-     "episode_id": "BXXsxZdJQvY",
-     "episode_title": "Ethena: Stablecoins, Building Ethena, DATs and More | TG Podcast",
-     "start_seconds": 1467.0,
-     "timestamp": "24:27",
-     "deep_link": "https://www.youtube.com/watch?v=BXXsxZdJQvY&t=1467s",
-     "kind": "analysis",
-     "note": "Discussed in relation to supply growth and correlation with Tron price performance over the last three years; mentioned as a vehicle for betting on stablecoin growth."
-    },
-    {
-     "episode_id": "Bdr495HLGxk",
-     "episode_title": "MARKET OPEN: Anthropic S-1 TODAY, Elon KILLS Neoclouds, SOMEBODY SAVE CRYPTO",
-     "start_seconds": 2660.0,
-     "timestamp": "44:20",
-     "deep_link": "https://www.youtube.com/watch?v=Bdr495HLGxk&t=2660s",
-     "kind": "mention",
-     "note": "Described as an infinitely bigger and better business compared to Circle in the stablecoin space."
-    },
-    {
-     "episode_id": "DKHZTQUpIOQ",
-     "episode_title": "LIVE: OIL is RIPPING.. USA vs IRAN is getting WORSE - This is BAD.",
-     "start_seconds": 5311.0,
-     "timestamp": "1:28:31",
-     "deep_link": "https://www.youtube.com/watch?v=DKHZTQUpIOQ&t=5311s",
-     "kind": "mention",
-     "note": "A user attempted to buy Aave using 50 million USDT."
-    },
-    {
-     "episode_id": "DMroSwBCuEs",
-     "episode_title": "LIVE: Cerebras IPO!  Hyperliquid is INSANE!? Trump is in CHINA! Airmass at 5PM EST!!",
-     "start_seconds": 9720.0,
-     "timestamp": "2:42:00",
-     "deep_link": "https://www.youtube.com/watch?v=DMroSwBCuEs&t=9720s",
-     "kind": "analysis",
-     "note": "Circle is described as being in a tough competitive spot against Tether, who is characterized as a behemoth; the deal with Hyperliquid was made partly to win the trading venue against Tether dominance."
-    },
-    {
-     "episode_id": "DRR5T1bSAOU",
-     "episode_title": "Why The End Of Memecoins Is Near w/ KookCapitalLLC",
-     "start_seconds": 413.0,
-     "timestamp": "6:53",
-     "deep_link": "https://www.youtube.com/watch?v=DRR5T1bSAOU&t=413s",
-     "kind": "analysis",
-     "note": "Speaker discusses Tether as the best stablecoin business in human history with excellent margins and few employees, but notes it cannot be invested in directly."
-    },
-    {
-     "episode_id": "ENYJVZngi5I",
-     "episode_title": "MARKET OPEN: AI HACKING is OUT OF CONTROL, The AI Trade is in TROUBLE, What's NEXT for Crypto?",
-     "start_seconds": 4751.0,
-     "timestamp": "1:19:11",
-     "deep_link": "https://www.youtube.com/watch?v=ENYJVZngi5I&t=4751s",
-     "kind": "analysis",
-     "note": "Paulo of Tether reported they froze $1.56 billion of USDT related to the Binance hack."
-    },
-    {
-     "episode_id": "EOkDv8qm8ik",
-     "episode_title": "MARKET OPEN: Binance Suffers the BIGGEST HACK EVER, Stocks are in EVEN WORSE SHAPE, HAPPY FRIDAY",
-     "start_seconds": 1232.0,
-     "timestamp": "20:32",
-     "deep_link": "https://www.youtube.com/watch?v=EOkDv8qm8ik&t=1232s",
-     "kind": "mention",
-     "note": "Tether is mentioned as frozen during market panic."
-    },
-    {
-     "episode_id": "EOkDv8qm8ik",
-     "episode_title": "MARKET OPEN: Binance Suffers the BIGGEST HACK EVER, Stocks are in EVEN WORSE SHAPE, HAPPY FRIDAY",
-     "start_seconds": 6646.0,
-     "timestamp": "1:50:46",
-     "deep_link": "https://www.youtube.com/watch?v=EOkDv8qm8ik&t=6646s",
-     "kind": "mention",
-     "note": "Listed as one of the token assets held by Binance to cover stolen assets."
-    },
-    {
-     "episode_id": "EOkDv8qm8ik",
-     "episode_title": "MARKET OPEN: Binance Suffers the BIGGEST HACK EVER, Stocks are in EVEN WORSE SHAPE, HAPPY FRIDAY",
-     "start_seconds": 7771.0,
-     "timestamp": "2:09:31",
-     "deep_link": "https://www.youtube.com/watch?v=EOkDv8qm8ik&t=7771s",
-     "kind": "analysis",
-     "note": "Tether, which issues the USDT stablecoin, froze $1.8 billion in stablecoins within minutes in response to the Binance hack."
-    },
-    {
-     "episode_id": "HkKHhQDPqy0",
-     "episode_title": "MARKET OPEN: Hyperliquid & ICE SAVED CRYPTO, Google KILLED the AI Trade... NOW WHAT?",
-     "start_seconds": 7442.0,
-     "timestamp": "2:04:02",
-     "deep_link": "https://www.youtube.com/watch?v=HkKHhQDPqy0&t=7442s",
-     "kind": "analysis",
-     "note": "Speaker expresses concern about stablecoin supply and notes that Tether and Circle are not getting incremental volumes."
-    },
-    {
-     "episode_id": "JR4M9v9_2zE",
-     "episode_title": "How Hyperliquid Revolutionized Crypto... w/ Flood & FrankDeGods",
-     "start_seconds": 616.0,
-     "timestamp": "10:16",
-     "deep_link": "https://www.youtube.com/watch?v=JR4M9v9_2zE&t=616s",
-     "kind": "mention",
-     "note": "Mentioned as having $160 billion outstanding in tokens issued, with rumors that CZ owns 40% of the supply."
-    },
-    {
-     "episode_id": "KxF-yzzzLtQ",
-     "episode_title": "Peter Schiff: Gold vs Bitcoin, Market Crashes, US Dollar Crisis and More | TG Podcast",
-     "start_seconds": 3722.0,
-     "timestamp": "1:02:02",
-     "deep_link": "https://www.youtube.com/watch?v=KxF-yzzzLtQ&t=3722s",
-     "kind": "analysis",
-     "note": "Identified as a stablecoin attached to the dollar; speaker criticizes it as a non-interest-bearing token of a depreciating currency and notes that interest earned by creators is not shared with token owners."
-    },
-    {
-     "episode_id": "KxF-yzzzLtQ",
-     "episode_title": "Peter Schiff: Gold vs Bitcoin, Market Crashes, US Dollar Crisis and More | TG Podcast",
-     "start_seconds": 4421.0,
-     "timestamp": "1:13:41",
-     "deep_link": "https://www.youtube.com/watch?v=KxF-yzzzLtQ&t=4421s",
-     "kind": "mention",
-     "note": "Mentioned as already having Tether Gold, a tokenized gold offering on blockchain."
-    },
-    {
-     "episode_id": "L8LTj8db8qA",
-     "episode_title": "Sam Kazemian: Changing Stablecoins Forever, Government Crypto Adoption and More | TG Podcast",
-     "start_seconds": 182.0,
-     "timestamp": "3:02",
-     "deep_link": "https://www.youtube.com/watch?v=L8LTj8db8qA&t=182s",
-     "kind": "mention",
-     "note": "Speaker mentions USDT as a stablecoin traders cycle profits through."
-    },
-    {
-     "episode_id": "L8LTj8db8qA",
-     "episode_title": "Sam Kazemian: Changing Stablecoins Forever, Government Crypto Adoption and More | TG Podcast",
-     "start_seconds": 717.0,
-     "timestamp": "11:57",
-     "deep_link": "https://www.youtube.com/watch?v=L8LTj8db8qA&t=717s",
-     "kind": "analysis",
-     "note": "USDT was one of the safe stablecoins that got drained from liquidity pools when Terra collapsed in a four-pool."
-    },
-    {
-     "episode_id": "L8LTj8db8qA",
-     "episode_title": "Sam Kazemian: Changing Stablecoins Forever, Government Crypto Adoption and More | TG Podcast",
-     "start_seconds": 1223.0,
-     "timestamp": "20:23",
-     "deep_link": "https://www.youtube.com/watch?v=L8LTj8db8qA&t=1223s",
-     "kind": "analysis",
-     "note": "Discussed as a private company with an estimated valuation in the tens of billions or over 100 billion; noted that retail investors cannot buy Tether stock."
-    },
-    {
-     "episode_id": "L8LTj8db8qA",
-     "episode_title": "Sam Kazemian: Changing Stablecoins Forever, Government Crypto Adoption and More | TG Podcast",
-     "start_seconds": 1359.0,
-     "timestamp": "22:39",
-     "deep_link": "https://www.youtube.com/watch?v=L8LTj8db8qA&t=1359s",
-     "kind": "mention",
-     "note": "Tether is mentioned as an already large stablecoin, used as a comparison to Frax's potential growth."
-    },
-    {
-     "episode_id": "L8LTj8db8qA",
-     "episode_title": "Sam Kazemian: Changing Stablecoins Forever, Government Crypto Adoption and More | TG Podcast",
-     "start_seconds": 1722.0,
-     "timestamp": "28:42",
-     "deep_link": "https://www.youtube.com/watch?v=L8LTj8db8qA&t=1722s",
-     "kind": "mention",
-     "note": "Speaker mentions you cannot buy Tether stock as an example of why public markets could not invest in stablecoins before Circle's offering."
-    },
-    {
-     "episode_id": "LwSPtWC0cXM",
-     "episode_title": "STOCK MARKET OPEN: Anthropic's WORST IPO EVER?, Markets in TROUBLE, LIGHTS OUT",
-     "start_seconds": 6687.0,
-     "timestamp": "1:51:27",
-     "deep_link": "https://www.youtube.com/watch?v=LwSPtWC0cXM&t=6687s",
-     "kind": "analysis",
-     "note": "Referenced in context of potential Bitcoin selling, with speaker noting if Tether starts selling Bitcoin, it would create major problems."
-    },
-    {
-     "episode_id": "M4W6UR0l1gA",
-     "episode_title": "Anthropic BANS OpenClaw! GEOPOLITICAL TENSION! | Market Updates & News (LIVE)",
-     "start_seconds": 6302.0,
-     "timestamp": "1:45:02",
-     "deep_link": "https://www.youtube.com/watch?v=M4W6UR0l1gA&t=6302s",
-     "kind": "analysis",
-     "note": "Discussed as a cryptocurrency built by questionable figures with ties to unethical backgrounds, referenced in context of early crypto's problematic origins."
-    },
-    {
-     "episode_id": "MaYIfUYv-xY",
-     "episode_title": "Why Bitcoin Is The Best Investment Ever w/ Fred Kruger",
-     "start_seconds": 1789.0,
-     "timestamp": "29:49",
-     "deep_link": "https://www.youtube.com/watch?v=MaYIfUYv-xY&t=1789s",
-     "kind": "mention",
-     "note": "Speaker mentions Tether as an example of a stable coin and how easy it is to send large amounts."
-    },
-    {
-     "episode_id": "NR3AfMITH8w",
-     "episode_title": "GoodAlexander: AI Takeover, Doom Cycle, Crypto and More | TG Podcast",
-     "start_seconds": 1760.0,
-     "timestamp": "29:20",
-     "deep_link": "https://www.youtube.com/watch?v=NR3AfMITH8w&t=1760s",
-     "kind": "analysis",
-     "note": "Speaker discusses the current friction of off-ramping Tether to USD and mentions Trump wanting 3.7 trillion stable coins, noting banks are concerned this would come out of their deposits."
-    },
-    {
-     "episode_id": "NR3AfMITH8w",
-     "episode_title": "GoodAlexander: AI Takeover, Doom Cycle, Crypto and More | TG Podcast",
-     "start_seconds": 2061.0,
-     "timestamp": "34:21",
-     "deep_link": "https://www.youtube.com/watch?v=NR3AfMITH8w&t=2061s",
-     "kind": "mention",
-     "note": "Named as a US dollar stablecoin that makes the crypto market US-centric."
-    },
-    {
-     "episode_id": "NR3AfMITH8w",
-     "episode_title": "GoodAlexander: AI Takeover, Doom Cycle, Crypto and More | TG Podcast",
-     "start_seconds": 2745.0,
-     "timestamp": "45:45",
-     "deep_link": "https://www.youtube.com/watch?v=NR3AfMITH8w&t=2745s",
-     "kind": "analysis",
-     "note": "Described as having started the trend of doing AI data center investments, influencing Bitcoin miners to pivot infrastructure toward AI."
-    },
-    {
-     "episode_id": "NR3AfMITH8w",
-     "episode_title": "GoodAlexander: AI Takeover, Doom Cycle, Crypto and More | TG Podcast",
-     "start_seconds": 3252.0,
-     "timestamp": "54:12",
-     "deep_link": "https://www.youtube.com/watch?v=NR3AfMITH8w&t=3252s",
-     "kind": "analysis",
-     "note": "Treasury Department views Tether as a huge demand curve for U.S. stablecoins and a tool to enforce the U.S. dollar globally through payment rails, with particular use in Argentina to drive demand for dollars."
-    },
-    {
-     "episode_id": "OwGrgbAL1XQ",
-     "episode_title": "How To Make $1,000,000 If The World Is Ending",
-     "start_seconds": 1166.0,
-     "timestamp": "19:26",
-     "deep_link": "https://www.youtube.com/watch?v=OwGrgbAL1XQ&t=1166s",
-     "kind": "analysis",
-     "note": "Extensively analyzed in a scenario where it depegs and exchanges won't honor withdrawals; speaker discusses market dynamics and inability for users to exit."
-    },
-    {
-     "episode_id": "PhcKyeUVbj8",
-     "episode_title": "\ud83d\udd34THE HANS NIEMANN INTERVIEW\ud83d\udd34",
-     "start_seconds": 8300.0,
-     "timestamp": "2:18:20",
-     "deep_link": "https://www.youtube.com/watch?v=PhcKyeUVbj8&t=8300s",
-     "kind": "mention",
-     "note": "Speaker mentions putting money in USDT and disappearing as part of a casual discussion about crypto trading."
-    },
-    {
-     "episode_id": "PhcKyeUVbj8",
-     "episode_title": "\ud83d\udd34THE HANS NIEMANN INTERVIEW\ud83d\udd34",
-     "start_seconds": 8555.0,
-     "timestamp": "2:22:35",
-     "deep_link": "https://www.youtube.com/watch?v=PhcKyeUVbj8&t=8555s",
-     "kind": "analysis",
-     "note": "Speaker states they could put up five million USDT against Hikaru in a chess match on fair terms."
-    },
-    {
-     "episode_id": "QAFaJP0b4xA",
-     "episode_title": "MARKET OPEN: The FAILED AI EXPERIMENT, Meta Goes DIRECT, Crypto is ALL WE HAVE LEFT",
-     "start_seconds": 4864.0,
-     "timestamp": "1:21:04",
-     "deep_link": "https://www.youtube.com/watch?v=QAFaJP0b4xA&t=4864s",
-     "kind": "analysis",
-     "note": "Described as price-insensitive buyer of U.S. treasuries needing consistent yields monthly; characterized as the only buyer left of treasuries as central banks and pension funds have withdrawn."
-    },
-    {
-     "episode_id": "QH2d-awq0No",
-     "episode_title": "The Sweetgreen \"Chud Wrap\" Thesis... [Stream Recap]",
-     "start_seconds": 2322.0,
-     "timestamp": "38:42",
-     "deep_link": "https://www.youtube.com/watch?v=QH2d-awq0No&t=2322s",
-     "kind": "analysis",
-     "note": "Speakers propose longing Circle and avoiding crypto if Tether de-pegs to 95-85 cents and exchanges won't honor it for USD due to lack of proof of reserves."
-    },
-    {
-     "episode_id": "QNtYdSvvcz4",
-     "episode_title": "LIVE: Stocks UP, Crypto DOWN! How To Trade Every BLACK SWAN Event... Everyone Is Getting RICH?",
-     "start_seconds": 7804.0,
-     "timestamp": "2:10:04",
-     "deep_link": "https://www.youtube.com/watch?v=QNtYdSvvcz4&t=7804s",
-     "kind": "analysis",
-     "note": "Extensive discussion of a de-pegging scenario where Tether loses its $1 peg, exchanges won't honor it for cash, and holders face liquidity problems. Speakers debate whether Bitcoin would pump or dump in this scenario."
-    },
-    {
-     "episode_id": "QNtYdSvvcz4",
-     "episode_title": "LIVE: Stocks UP, Crypto DOWN! How To Trade Every BLACK SWAN Event... Everyone Is Getting RICH?",
-     "start_seconds": 7940.0,
-     "timestamp": "2:12:20",
-     "deep_link": "https://www.youtube.com/watch?v=QNtYdSvvcz4&t=7940s",
-     "kind": "mention",
-     "note": "Mentioned as an asset to swap for gold in a hypothetical scenario."
-    },
-    {
-     "episode_id": "QVuAQw_gG6A",
-     "episode_title": "BINANCE HACK: EMERGENCY STREAM",
-     "start_seconds": 187.0,
-     "timestamp": "3:07",
-     "deep_link": "https://www.youtube.com/watch?v=QVuAQw_gG6A&t=187s",
-     "kind": "analysis",
-     "note": "Tether froze 1 billion USDT in response to Binance hack."
-    },
-    {
-     "episode_id": "QVuAQw_gG6A",
-     "episode_title": "BINANCE HACK: EMERGENCY STREAM",
-     "start_seconds": 775.0,
-     "timestamp": "12:55",
-     "deep_link": "https://www.youtube.com/watch?v=QVuAQw_gG6A&t=775s",
-     "kind": "analysis",
-     "note": "Speaker discusses Tether freezing 1.567 billion USDT and later mentions Tether froze 1.5 billion in reference to potential buying exchange activity."
-    },
-    {
-     "episode_id": "QVuAQw_gG6A",
-     "episode_title": "BINANCE HACK: EMERGENCY STREAM",
-     "start_seconds": 1663.0,
-     "timestamp": "27:43",
-     "deep_link": "https://www.youtube.com/watch?v=QVuAQw_gG6A&t=1663s",
-     "kind": "mention",
-     "note": "Speaker mentions appreciating the quick freeze from Tether in response to the hack."
-    },
-    {
-     "episode_id": "QnCS6QQ-828",
-     "episode_title": "LIVE: The GoodAlexander Interview",
-     "start_seconds": 3726.0,
-     "timestamp": "1:02:06",
-     "deep_link": "https://www.youtube.com/watch?v=QnCS6QQ-828&t=3726s",
-     "kind": "analysis",
-     "note": "Speaker discusses Tether supply not going up, notes recent KPMG audit, expresses concern that inflows have not materialized since the audit, and states they would be scared if USDT outflows began."
-    },
-    {
-     "episode_id": "R0JNxCIhabk",
-     "episode_title": "Fejau: BTC All Time Highs, Rate Cuts, QE, and DeFI vs TradFI | TG Podcast",
-     "start_seconds": 1519.0,
-     "timestamp": "25:19",
-     "deep_link": "https://www.youtube.com/watch?v=R0JNxCIhabk&t=1519s",
-     "kind": "mention",
-     "note": "USDT mentioned as a non-interest-bearing stablecoin alongside USDC."
-    },
-    {
-     "episode_id": "YnTrO3p-Jkk",
-     "episode_title": "MARKET OPEN: FOMC TODAY, Crypto CLARITY FAILED, Kevin Warsh Has the WORLD AT HIS MERCY",
-     "start_seconds": 5053.0,
-     "timestamp": "1:24:13",
-     "deep_link": "https://www.youtube.com/watch?v=YnTrO3p-Jkk&t=5053s",
-     "kind": "mention",
-     "note": "USDT over peg mentioned in context of hypothetical Satoshi dump scenario."
-    },
-    {
-     "episode_id": "bUE_wihxzi4",
-     "episode_title": "The OFFICIAL 2026 Crypto Predictions... ft. Polymarket & Delphi",
-     "start_seconds": 2630.0,
-     "timestamp": "43:50",
-     "deep_link": "https://www.youtube.com/watch?v=bUE_wihxzi4&t=2630s",
-     "kind": "mention",
-     "note": "Partnered with Rumble to launch a crypto wallet supporting tipping in Bitcoin and Tether."
-    },
-    {
-     "episode_id": "bUE_wihxzi4",
-     "episode_title": "The OFFICIAL 2026 Crypto Predictions... ft. Polymarket & Delphi",
-     "start_seconds": 3171.0,
-     "timestamp": "52:51",
-     "deep_link": "https://www.youtube.com/watch?v=bUE_wihxzi4&t=3171s",
-     "kind": "analysis",
-     "note": "Discussed as the likely candidate to flip Ethereum in market cap terms, with speakers noting it currently represents about half of the stablecoin market and trades at a 3k number; analyzed as either a bear market scenario or stablecoin explosion."
-    },
-    {
-     "episode_id": "bUE_wihxzi4",
-     "episode_title": "The OFFICIAL 2026 Crypto Predictions... ft. Polymarket & Delphi",
-     "start_seconds": 4680.0,
-     "timestamp": "1:18:00",
-     "deep_link": "https://www.youtube.com/watch?v=bUE_wihxzi4&t=4680s",
-     "kind": "mention",
-     "note": "Tether was named as part of the top 10 crypto assets."
-    },
-    {
-     "episode_id": "dQhM3bgv-SI",
-     "episode_title": "LIVE: Micron x Anthropic!? Google Is Getting CRUSHED, Chinese AI Is TAKING OVER! SpaceX CRASHING!?",
-     "start_seconds": 4481.0,
-     "timestamp": "1:14:41",
-     "deep_link": "https://www.youtube.com/watch?v=dQhM3bgv-SI&t=4481s",
-     "kind": "mention",
-     "note": "Mentioned as one of the real assets that Jared's sandwich bot had to approve during the exploit."
-    },
-    {
-     "episode_id": "eciXnEh0gMQ",
-     "episode_title": "GoodAlexander - Why Anthropic Isn\u2019t Worth $1.5 Trillion",
-     "start_seconds": 2467.0,
-     "timestamp": "41:07",
-     "deep_link": "https://www.youtube.com/watch?v=eciXnEh0gMQ&t=2467s",
-     "kind": "analysis",
-     "note": "Speaker expresses concern about stablecoin supply not increasing and notes that Tether and Circle are not getting incremental volumes."
-    },
-    {
-     "episode_id": "f8en2CHQClo",
-     "episode_title": "Varrock: Turning $10k into $750k with Crypto, Trading Advice and More | TG Podcast",
-     "start_seconds": 1964.0,
-     "timestamp": "32:44",
-     "deep_link": "https://www.youtube.com/watch?v=f8en2CHQClo&t=1964s",
-     "kind": "mention",
-     "note": "Tether mentioned in passing as a reference point for stablecoin valuation comparisons."
-    },
-    {
-     "episode_id": "fmnTwBg3UbY",
-     "episode_title": "China just K*LLED Claude AI.. - GoodAlexander & David Choi",
-     "start_seconds": 392.0,
-     "timestamp": "6:32",
-     "deep_link": "https://www.youtube.com/watch?v=fmnTwBg3UbY&t=392s",
-     "kind": "mention",
-     "note": "Referenced as a stablecoin held by international jurisdictions like UAE and Malaysia that are major investors in data centers and NVIDIA chips."
-    },
-    {
-     "episode_id": "fxj33DioeJg",
-     "episode_title": "Crypto Trading is BACK! + Gold & Silver CRASHED... Explaining Everything (LIVE)",
-     "start_seconds": 3695.0,
-     "timestamp": "1:01:35",
-     "deep_link": "https://www.youtube.com/watch?v=fxj33DioeJg&t=3695s",
-     "kind": "mention",
-     "note": "Speaker suggests agents will engage in commerce using USDT rather than Venmo or cash."
-    },
-    {
-     "episode_id": "g3sOjMh2gMs",
-     "episode_title": "MARKET OPEN: Crypto RETURNS to a RAGING BULL MARKET, BITCOIN is BACK, Memory Bros BUYING OUR COINS",
-     "start_seconds": 5128.0,
-     "timestamp": "1:25:28",
-     "deep_link": "https://www.youtube.com/watch?v=g3sOjMh2gMs&t=5128s",
-     "kind": "mention",
-     "note": "Discussion about a billion tethered treasury as part of White House and CFTC meetings."
-    },
-    {
-     "episode_id": "hrtq6fbAXqM",
-     "episode_title": "LIVE: USA vs IRAN Ceasefire is FAKE! Oil is DUMPING..? Stock Market is Going INSANE",
-     "start_seconds": 7228.0,
-     "timestamp": "2:00:28",
-     "deep_link": "https://www.youtube.com/watch?v=hrtq6fbAXqM&t=7228s",
-     "kind": "analysis",
-     "note": "Mentioned as a stablecoin that will freeze payments, making it unsuitable for Iran's payment needs."
-    },
-    {
-     "episode_id": "itz_adKceIw",
-     "episode_title": "LIVE: OIL CRISIS GETS WORSE! US vs IRAN continues & Bitcoin is MOVING...",
-     "start_seconds": 9133.0,
-     "timestamp": "2:32:13",
-     "deep_link": "https://www.youtube.com/watch?v=itz_adKceIw&t=9133s",
-     "kind": "mention",
-     "note": "Speaker states Tether would be mooning if it was a public company."
-    },
-    {
-     "episode_id": "lPh0wKyISUk",
-     "episode_title": "Bawdy: ZEC vs XMR, Dark Markets, Monero's Bull Case and More | TG Podcast",
-     "start_seconds": 983.0,
-     "timestamp": "16:23",
-     "deep_link": "https://www.youtube.com/watch?v=lPh0wKyISUk&t=983s",
-     "kind": "mention",
-     "note": "Named as one of several cryptocurrencies alongside which Monero is offered."
-    },
-    {
-     "episode_id": "lPh0wKyISUk",
-     "episode_title": "Bawdy: ZEC vs XMR, Dark Markets, Monero's Bull Case and More | TG Podcast",
-     "start_seconds": 2067.0,
-     "timestamp": "34:27",
-     "deep_link": "https://www.youtube.com/watch?v=lPh0wKyISUk&t=2067s",
-     "kind": "mention",
-     "note": "Mentioned as an example of different types of money that serve different use cases, alongside Bitcoin and Monero."
-    },
-    {
-     "episode_id": "mHT1nKIdyFA",
-     "episode_title": "An Unfiltered Conversation with Hans Niemann",
-     "start_seconds": 3632.0,
-     "timestamp": "1:00:32",
-     "deep_link": "https://www.youtube.com/watch?v=mHT1nKIdyFA&t=3632s",
-     "kind": "mention",
-     "note": "Speaker mentioned putting money in USDT and disappearing."
-    },
-    {
-     "episode_id": "mHT1nKIdyFA",
-     "episode_title": "An Unfiltered Conversation with Hans Niemann",
-     "start_seconds": 3896.0,
-     "timestamp": "1:04:56",
-     "deep_link": "https://www.youtube.com/watch?v=mHT1nKIdyFA&t=3896s",
-     "kind": "mention",
-     "note": "Speaker references putting up five million USDT against another player in a chess match."
-    },
-    {
-     "episode_id": "mQVrGThKfnU",
-     "episode_title": "LIVE: USA vs Iran FAKE NEWS! New IPOs are CRAZY!! Oil is Going UP... + GPT 5.5?",
-     "start_seconds": 2733.0,
-     "timestamp": "45:33",
-     "deep_link": "https://www.youtube.com/watch?v=mQVrGThKfnU&t=2733s",
-     "kind": "mention",
-     "note": "Speaker mentioned Tether froze a billion dollars of USDT on top of Tron."
-    },
-    {
-     "episode_id": "mQVrGThKfnU",
-     "episode_title": "LIVE: USA vs Iran FAKE NEWS! New IPOs are CRAZY!! Oil is Going UP... + GPT 5.5?",
-     "start_seconds": 5344.0,
-     "timestamp": "1:29:04",
-     "deep_link": "https://www.youtube.com/watch?v=mQVrGThKfnU&t=5344s",
-     "kind": "analysis",
-     "note": "Speakers discuss Tether holders (UAE, Malaysia) as major investors in data centers and NVIDIA chips, and position Tether as financing vehicle for GPU warehouses."
-    },
-    {
-     "episode_id": "nCvi-pAtHRk",
-     "episode_title": "Toly & Ansem on Solana, Crypto Super Cycle, Perps and More | TG Podcast",
-     "start_seconds": 1285.0,
-     "timestamp": "21:25",
-     "deep_link": "https://www.youtube.com/watch?v=nCvi-pAtHRk&t=1285s",
-     "kind": "analysis",
-     "note": "Discussed in context of potentially building its own L1 and migration of activity from Tron, with speaker noting Tron users are sticking and have no price advantage to move."
-    },
-    {
-     "episode_id": "oSFVhGBs7qw",
-     "episode_title": "Crypto is in TROUBLE.. and only ONE THING can save it. (LIVE) - Interview w/ Thiccy at 4:45PM EST",
-     "start_seconds": 2413.0,
-     "timestamp": "40:13",
-     "deep_link": "https://www.youtube.com/watch?v=oSFVhGBs7qw&t=2413s",
-     "kind": "mention",
-     "note": "Described as one of the biggest businesses in the world but noted that investors didn't make money from it despite its success."
-    },
-    {
-     "episode_id": "pDUwR75CG6s",
-     "episode_title": "Why OpenAI Is The Next Amazon - GoodAlexander",
-     "start_seconds": 3011.0,
-     "timestamp": "50:11",
-     "deep_link": "https://www.youtube.com/watch?v=pDUwR75CG6s&t=3011s",
-     "kind": "analysis",
-     "note": "Speaker notes that USDT supply growth has flatlined and discusses concerns about stablecoin treatment under potential legislation."
-    },
-    {
-     "episode_id": "pDUwR75CG6s",
-     "episode_title": "Why OpenAI Is The Next Amazon - GoodAlexander",
-     "start_seconds": 3242.0,
-     "timestamp": "54:02",
-     "deep_link": "https://www.youtube.com/watch?v=pDUwR75CG6s&t=3242s",
-     "kind": "analysis",
-     "note": "Speaker discusses Tether supply as a macro indicator that should be an 'up only chart' but currently is not, and states it needs to start going up again for a material rebound in cryptocurrency."
-    },
-    {
-     "episode_id": "pXVHT_PZQgg",
-     "episode_title": "LIVE: PewDiePie BEATS OpenAI..? - SpaceX IPO!? - US Declares WAR on Anthropic - OpenAI Raises $100B",
-     "start_seconds": 8338.0,
-     "timestamp": "2:18:58",
-     "deep_link": "https://www.youtube.com/watch?v=pXVHT_PZQgg&t=8338s",
-     "kind": "analysis",
-     "note": "Speaker stated that Tether is the only stablecoin that could flip Ethereum and discussed stablecoin issues going up as ETH goes down."
-    },
-    {
-     "episode_id": "pYrJuX-yOwc",
-     "episode_title": "LIVE: Bitcoin is BACK! - America is in TROUBLE.. - US x IRAN war is NOT stopping.",
-     "start_seconds": 9634.0,
-     "timestamp": "2:40:34",
-     "deep_link": "https://www.youtube.com/watch?v=pYrJuX-yOwc&t=9634s",
-     "kind": "analysis",
-     "note": "Discussed in depth as a potential buyer of U.S. Treasury bonds; speakers explore how much Tether can spend buying bonds and analyze it as a replacement mechanism for the yen carry trade as a Treasury buyer."
-    },
-    {
-     "episode_id": "rnZ-z5d6QSs",
-     "episode_title": "Path: Best Trading Advice, Biggest Regrets, ZORA and More | TG Podcast",
-     "start_seconds": 2922.0,
-     "timestamp": "48:42",
-     "deep_link": "https://www.youtube.com/watch?v=rnZ-z5d6QSs&t=2922s",
-     "kind": "mention",
-     "note": "Mentioned as founded by Payolo; described as generating billions of dollars per year through staking."
-    },
-    {
-     "episode_id": "siFlsU1e_2M",
-     "episode_title": "China's Open-Source AI Surge and Why Keeping Money Is Harder Than Making It [Stream Recap]",
-     "start_seconds": 1800.0,
-     "timestamp": "30:00",
-     "deep_link": "https://www.youtube.com/watch?v=siFlsU1e_2M&t=1800s",
-     "kind": "mention",
-     "note": "Listed as one of the real assets that Jared's bot had to approve across fake token routes during the exploit."
-    },
-    {
-     "episode_id": "tHRy7rlm7R4",
-     "episode_title": "EMERGENCY STREAM: BITCOIN AT $42K",
-     "start_seconds": 170.0,
-     "timestamp": "2:50",
-     "deep_link": "https://www.youtube.com/watch?v=tHRy7rlm7R4&t=170s",
-     "kind": "analysis",
-     "note": "Discussed as a stablecoin on Ethereum and Tron; speakers analyzed whether it would unpeg in a scenario where cryptography breaks."
-    },
-    {
-     "episode_id": "tHRy7rlm7R4",
-     "episode_title": "EMERGENCY STREAM: BITCOIN AT $42K",
-     "start_seconds": 2630.0,
-     "timestamp": "43:50",
-     "deep_link": "https://www.youtube.com/watch?v=tHRy7rlm7R4&t=2630s",
-     "kind": "mention",
-     "note": "USDT dominance mentioned as a metric to monitor for identifying when the bottom has arrived."
-    },
-    {
-     "episode_id": "tHRy7rlm7R4",
-     "episode_title": "EMERGENCY STREAM: BITCOIN AT $42K",
-     "start_seconds": 2715.0,
-     "timestamp": "45:15",
-     "deep_link": "https://www.youtube.com/watch?v=tHRy7rlm7R4&t=2715s",
-     "kind": "analysis",
-     "note": "Discussed as a powerful entity backed by treasury bills, gold reserves, and liquid cash; debated whether it would go under."
-    },
-    {
-     "episode_id": "ulemuU9TCSI",
-     "episode_title": "Exposing the TRUTH of the $50B Roblox Economy (LIVE)",
-     "start_seconds": 3408.0,
-     "timestamp": "56:48",
-     "deep_link": "https://www.youtube.com/watch?v=ulemuU9TCSI&t=3408s",
-     "kind": "mention",
-     "note": "Central Bank of Iran purchased over $500 million in Tether to support its currency and trade."
-    },
-    {
-     "episode_id": "unYLBBrs0YM",
-     "episode_title": "The Greatest Crypto Debate You NEED To Watch... (Haseeb vs Santiago)",
-     "start_seconds": 2550.0,
-     "timestamp": "42:30",
-     "deep_link": "https://www.youtube.com/watch?v=unYLBBrs0YM&t=2550s",
-     "kind": "analysis",
-     "note": "Noted as preserving 75% market share in stablecoins; discussed as being successfully distributed by Tron, particularly across Africa and Asia."
-    },
-    {
-     "episode_id": "unYLBBrs0YM",
-     "episode_title": "The Greatest Crypto Debate You NEED To Watch... (Haseeb vs Santiago)",
-     "start_seconds": 4149.0,
-     "timestamp": "1:09:09",
-     "deep_link": "https://www.youtube.com/watch?v=unYLBBrs0YM&t=4149s",
-     "kind": "analysis",
-     "note": "Speaker discusses USDT dominating stablecoins, attributes its success to Justin Sun's onboarding efforts in Hong Kong and Africa, and describes it as having brand power that USDC lacks."
-    },
-    {
-     "episode_id": "vpITmZbWWFI",
-     "episode_title": "The Bear Market is OVER. Stocks are about to go CRAZY? - Market Updates & News (LIVE)",
-     "start_seconds": 3269.0,
-     "timestamp": "54:29",
-     "deep_link": "https://www.youtube.com/watch?v=vpITmZbWWFI&t=3269s",
-     "kind": "analysis",
-     "note": "Speaker discusses Stable, a tether-backed L1, as an example of many tether-backed L1s launched recently, and critiques a posted article arguing for investing in the rails built for tether distribution."
-    },
-    {
-     "episode_id": "w5EwYztAWY8",
-     "episode_title": "How He Raised $650M During Crypto\u2019s Biggest Crash (ft. Haseeb)",
-     "start_seconds": 60.0,
-     "timestamp": "1:00",
-     "deep_link": "https://www.youtube.com/watch?v=w5EwYztAWY8&t=60s",
-     "kind": "mention",
-     "note": "Bybit is mentioned as one of Dragonfly's investments."
-    },
-    {
-     "episode_id": "w5EwYztAWY8",
-     "episode_title": "How He Raised $650M During Crypto\u2019s Biggest Crash (ft. Haseeb)",
-     "start_seconds": 1406.0,
-     "timestamp": "23:26",
-     "deep_link": "https://www.youtube.com/watch?v=w5EwYztAWY8&t=1406s",
-     "kind": "mention",
-     "note": "Tether is mentioned in context of early crypto figures and potential Ponzi schemes."
-    },
-    {
-     "episode_id": "wt-lcfVdLDc",
-     "episode_title": "Qwerty: The PUMP Bull Case, Winning Trades, Buybacks and More | TG Podcast",
-     "start_seconds": 1143.0,
-     "timestamp": "19:03",
-     "deep_link": "https://www.youtube.com/watch?v=wt-lcfVdLDc&t=1143s",
-     "kind": "mention",
-     "note": "Tether mentioned in context of seven-day fees on DeFi Llama at 150 million."
-    },
-    {
-     "episode_id": "yNeYiDI9C5w",
-     "episode_title": "MARKET OPEN: CLARITY ACT TODAY, Dario vs TRUMP vs the NEW COLD WAR, FOMC TOMORROW",
-     "start_seconds": 5511.0,
-     "timestamp": "1:31:51",
-     "deep_link": "https://www.youtube.com/watch?v=yNeYiDI9C5w&t=5511s",
-     "kind": "analysis",
-     "note": "Tether and Circle discussed as stablecoin companies that must back stablecoins one-to-one with dollars and would become major purchasers of long-end U.S. Treasury bonds."
-    },
-    {
-     "episode_id": "zJfP45Uag1E",
-     "episode_title": "LIVE: Saylor Is In TROUBLE.. Leopold Buying MICROCAPS!? Stablecoins Are Back.. Trenches Are INSANE!!",
-     "start_seconds": 4681.0,
-     "timestamp": "1:18:01",
-     "deep_link": "https://www.youtube.com/watch?v=zJfP45Uag1E&t=4681s",
-     "kind": "mention",
-     "note": "Speaker mentioned Tether equity as untradeable compared to Circle."
-    }
-   ],
-   "episode_count": 65,
    "single_reference": false
   },
   {
@@ -242527,10 +242608,10 @@
    "single_reference": true
   }
  ],
- "total_hits": 24597,
+ "total_hits": 24606,
  "dropped_low_confidence": 1900,
  "dropped_not_an_asset": 1467,
- "episodes_processed": 680,
+ "episodes_processed": 681,
  "episode_ids": [
   "-A0rmPYG0s0",
   "-CYcuGbAnpI",
@@ -242621,6 +242702,7 @@
   "5sabK3N9zg0",
   "5su0qkG5ye0",
   "5th9NXKEnW0",
+  "5xdSQyvIHxo",
   "5y1bWYcLljc",
   "5zD4kaipG64",
   "6-igMd6Bzyw",

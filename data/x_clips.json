@@ -6665,5 +6665,35 @@
   "copies": 1,
   "heard_from": "audio",
   "placed": "2026-12-05"
+ },
+ "2129285244763463802": {
+  "account": "MCGlive",
+  "archive": "mcg",
+  "episode_id": "LW68UF8qOFc",
+  "start": 1704,
+  "end": 1823,
+  "before": "And we have seen in the past few weeks that basically one open source software, which is called Artex, is able to destroy lots of different banks in America. So for me, I feel like crypto is going to be safe and that the first thing that will really fall are banks and are mainstream institutions. So I'm pretty bullish about that. Yeah, actually,",
+  "after": "quantum tech that is changing. right so just so we understand everything here is they're essentially maybe not breaking cryptography itself they're just brute forcing by guessing kind of the the answers to some of these math problems which is essentially cryptography am i understanding that correctly and they're doing it through parallel thousands of parallel agents for so for quantum there is nothing right now. Like, Entropic posted something that's basically, like, if you have a quantum computer, you can do that, but no one has the computer and the capacities to do that. So for quantum, we are safe, at least right now. But the biggest risk is really about, like, mainstream security. It's about penetration testing. And for smart contracts, it's about trying thousands of different configurations at once and, for example, finding that Ape token, for example, has a way to meet new tokens and they get exploited that way. Got it. Okay. So what do, like, what is Anthropic telling people to do? What is Cloudflare",
+  "after_at": 1823,
+  "duration": 137.8,
+  "matches": 236,
+  "copies": 2,
+  "heard_from": "captions",
+  "placed": "2026-12-06"
+ },
+ "2129363236969742381": {
+  "account": "MCGlive",
+  "archive": "mcg",
+  "episode_id": "SuB8fg9Xg6g",
+  "start": 5370,
+  "end": 5584,
+  "before": "So there is a chance that like at least in projects, they do better than just buying those memes. Right. And holding them. So that's my view. Yeah, I kind of I kind of agree with your with your take here. I actually wrote wrote about this in the MCG discord. I believe it was like yesterday or the day before. I'm just leaning for some reason. Like",
+  "after": "people are playing. Is there any teams that stand out to you? I mean, we talked to the Liquid V guys, uh they seem pretty sharp again kind of anonymous though you know we have the tessera guy on which ended up being a rugger but like how are you doing dd on these teams because when i'm reaching out to them they're all basically an on on elysium at this point it's hard to kind of pick like who's who's building real stuff like any teams stand out to you in terms of ones you've talked to So I not going to call out projects but I just use my advice of how I do DD I think for the trenches and on what I talk to my Discord about is like you cannot expect yourself to have a high win rate This is just basically the name of the game. You're basically trading on-chain is like you're a small venture firm. Like you're trying to find opportunities in a sea of trash. And out of 10 that you potentially like, maybe one or two would be the ones that actually do really good. your job is to try to pick as many as you can with the amount of dd that you do to help find at one or two so you cannot expect to have like a",
+  "after_at": 5584,
+  "duration": 220.7,
+  "matches": 478,
+  "copies": 2,
+  "heard_from": "captions",
+  "placed": "2026-12-06"
  }
 }
