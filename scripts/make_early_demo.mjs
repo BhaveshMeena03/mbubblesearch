@@ -3,6 +3,7 @@
 //   node scripts/make_early_demo.mjs            ~/Desktop/who-was-early-demo.mp4 (2560x1440, 60 fps)
 //                                               and a 1080p copy beside it
 //   node scripts/make_early_demo.mjs --draft    small and quick, to check the timing
+//   node scripts/make_early_demo.mjs --loose    print where the pointer rests on words or darts, do not stop for it
 //   EARLY_SITE=http://localhost:8765 node scripts/make_early_demo.mjs
 //
 // Nothing is filmed in real time. Every frame is a lossless screenshot of a
@@ -29,6 +30,9 @@ const FPS = DRAFT ? 20 : 60, SCALE = DRAFT ? 1 : 2;
 const WORK = join(tmpdir(), DRAFT ? "early_demo_draft" : "early_demo");
 const OUT = join(homedir(), "Desktop", DRAFT ? "who-was-early-draft.mp4" : "who-was-early-demo.mp4");
 const READ_SPEED = 17;   // a caption stays up at least this many characters a second
+const REST = 0.6;        // a pointer still for this many seconds is at rest,
+const REST_COVER = 0.015; // and at rest no more than this share of it may lie over words
+const SWIFT = 2700;      // the pointer glides no faster than this, in pixels a second
 
 // ---------------------------------------------------------------- pointers
 
@@ -86,7 +90,7 @@ async function stage(o) {
     .cap{text-align:center;font:500 20.5px/1.36 DemoInter,sans-serif;
       letter-spacing:-.006em;color:#f1ecdf;text-wrap:balance}
     .cap b{font-weight:600;color:#c6f432}
-    .status{position:fixed;left:0;bottom:${o.bar}px;max-width:760px;padding:5px 10px 5px 9px;
+    .status{position:fixed;left:0;bottom:${o.bar}px;max-width:940px;padding:5px 10px 5px 9px;
       background:#1b1915;border:1px solid #2b2822;border-left:0;border-bottom:0;border-radius:0 6px 0 0;
       font:400 12.5px/1.3 DemoInter,sans-serif;color:#cfc8b6;white-space:nowrap;overflow:hidden;
       text-overflow:ellipsis;display:none}
@@ -120,6 +124,56 @@ async function stage(o) {
   await Promise.all(Object.values(kinds).map(k => { const i = new Image(); i.src = k.src; return i.decode(); }));
   let shown = "", capText = null;
 
+  // each pointer's own outline, as points measured from its tip
+  const outline = {};
+  for (const [name, k] of Object.entries(kinds)) {
+    const side = Math.round(k.size * o.grow), sheet = document.createElement("canvas"), img = new Image();
+    img.src = k.src;
+    await img.decode();
+    sheet.width = sheet.height = side;
+    const pen = sheet.getContext("2d");
+    pen.drawImage(img, 0, 0, side, side);
+    const px = pen.getImageData(0, 0, side, side).data;
+    outline[name] = [];
+    for (let y = 0; y < side; y++) for (let x = 0; x < side; x++) {
+      if (px[(y * side + x) * 4 + 3] > 128) outline[name].push([x + 0.5 - k.x * o.grow, y + 0.5 - k.y * o.grow]);
+    }
+  }
+  // The letters a resting pointer is drawn over, and how much of the pointer
+  // that is. A letter's ink is taken as the middle of the box it is set in.
+  function covers(s, kind) {
+    const pts = outline[kind].map(([dx, dy]) => [s.x + dx, s.y + dy]), on = new Set();
+    const l = Math.min(...pts.map(q => q[0])), r = Math.max(...pts.map(q => q[0]));
+    const t = Math.min(...pts.map(q => q[1])), b = Math.max(...pts.map(q => q[1]));
+    const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), one = document.createRange();
+    let text = "";
+    for (let node; (node = walk.nextNode());) {
+      const el = node.parentElement, room = el && node.data.trim() ? el.getBoundingClientRect() : null;
+      if (!room || room.right < l || room.left > r || room.bottom < t || room.top > b) continue;
+      if (!el.checkVisibility({ opacityProperty: true, visibilityProperty: true })) continue;
+      for (let i = 0; i < node.data.length; i++) {
+        if (!node.data[i].trim()) continue;
+        one.setStart(node, i);
+        one.setEnd(node, i + 1);
+        const c = one.getBoundingClientRect(), h = c.height;
+        if (!c.width || c.right < l || c.left > r || c.bottom < t || c.top > b) continue;
+        const top = document.elementFromPoint((c.left + c.right) / 2, (c.top + c.bottom) / 2);
+        if (!top || !(el.contains(top) || top.contains(el))) continue;   // something else is drawn over it
+        let hit = false;
+        pts.forEach(([x, y], n) => {
+          if (x > c.left + 0.5 && x < c.right - 0.5 && y > c.top + h * 0.2 && y < c.bottom - h * 0.16) { on.add(n); hit = true; }
+        });
+        if (hit) text += node.data[i];
+      }
+    }
+    return { share: on.size / pts.length, text };
+  }
+
+  // a link's address as the corner of a browser shows it, with %20 and the like spelled out
+  const spelled = href => {
+    const bare = href.replace(/^https?:\/\//, "");
+    try { return decodeURIComponent(bare).replace(/\s+/g, " "); } catch { return bare; }
+  };
   const born = new WeakMap();   // animation -> the frame time it was first seen at
   const ready = new WeakSet();  // pictures already decoded
 
@@ -142,7 +196,7 @@ async function stage(o) {
     cur.style.transform = `translate(${s.x - k.x * o.grow}px,${s.y - k.y * o.grow}px) scale(${s.press})`;
     cur.style.opacity = s.veil > 0.5 ? 0 : 1;
     status.style.display = link && s.veil === 0 ? "block" : "none";
-    if (link) status.textContent = link.href.replace(/^https?:\/\//, "");
+    if (link) status.textContent = spelled(link.href);
 
     ring.style.opacity = s.ring ? 0.9 * (1 - s.ring.p) : 0;
     if (s.ring) ring.style.transform = `translate(${s.ring.x}px,${s.ring.y}px) scale(${0.25 + 0.75 * s.ring.p})`;
@@ -174,7 +228,7 @@ async function stage(o) {
     if (cap.scrollHeight > o.bar - 16) wrong.push("the caption does not fit its bar: " + s.cap);
     for (const w of document.querySelectorAll(".chart .wait, .list > .empty")) wrong.push(w.textContent.trim());
     await new Promise(r => requestAnimationFrame(r));
-    return { scroll: window.scrollY, wrong };
+    return { scroll: window.scrollY, wrong, rest: s.look && s.veil < 0.5 ? covers(s, kind) : null };
   };
 }
 
@@ -202,6 +256,10 @@ const st = { x: 1010, y: 236, scroll: 0, cap: "", capOpacity: 0, where: "", pres
 const order = [];        // for each frame of the video, which picture it shows
 const path = [];         // and where the page and the pointer were, to check the motion afterwards
 const captions = [];     // [text, first frame fully shown, last frame fully shown]
+const rests = [];        // [frame, share of the pointer drawn over words, those letters, the share allowed]
+let still = 0;           // frames since the pointer or the page last moved
+let most = REST_COVER;   // how much of a resting pointer may lie over words just now
+const cuts = [];         // frames that open on another page, where the pointer starts afresh
 let pictures = 0, last = "", wanted = null, pulse = null;
 
 const END = `<span class="k">Who was early</span>
@@ -230,10 +288,14 @@ async function tick() {
   if (pulse) { pulse.i++; st.ring = pulse.i > RING ? null : { x: pulse.x, y: pulse.y, p: pulse.i / RING }; if (!st.ring) pulse = null; }
 
   st.ms = order.length * 1000 / FPS;
+  const was = path[path.length - 1];
+  still = was && was[1] === +st.x.toFixed(2) && was[2] === +st.y.toFixed(2) && Math.abs(was[0] - st.scroll) < 0.01 ? still + 1 : 0;
+  st.look = still === Math.round(REST * FPS);
   await page.mouse.move(st.x, st.y);
   const got = await page.evaluate(s => window.__demo(s), st);
   if (got.wrong.length) throw new Error(`frame ${order.length}: ${got.wrong.join("; ")}`);
   st.scroll = got.scroll;
+  if (got.rest) rests.push([order.length, got.rest.share, got.rest.text, most]);
   const { data } = await cdp.send("Page.captureScreenshot", {
     format: "png", optimizeForSpeed: true, clip: { x: 0, y: got.scroll, width: W, height: H, scale: SCALE } });
   if (order.length === 0 && pngSize(data).join("x") !== `${W * SCALE}x${H * SCALE}`) throw new Error(`frames are ${pngSize(data).join("x")}`);
@@ -268,21 +330,62 @@ function scrolling(to) {
 }
 
 // where something is on screen: a selector, or [selector, text it holds]
+const find = (what, nth) => (Array.isArray(what) ? page.locator(what[0], { hasText: what[1] }) : page.locator(what)).nth(nth);
 async function box(what, nth = 0) {
-  const found = Array.isArray(what) ? page.locator(what[0], { hasText: what[1] }) : page.locator(what);
-  const b = await found.nth(nth).boundingBox();
+  const b = await find(what, nth).boundingBox();
   if (!b) throw new Error(`not on the page: ${what}`);
   return b;
 }
-async function point(what, fx = 0.5, fy = 0.5, nth = 0) {
-  const b = await box(what, nth), x = b.x + b.width * fx, y = b.y + b.height * fy;
+// the box around its words alone, which is often much smaller than the room they are given
+async function words(what, nth = 0) {
+  const b = await find(what, nth).evaluate(el => {
+    const r = document.createRange();
+    r.selectNodeContents(el);
+    const q = r.getBoundingClientRect();
+    return q.width ? { x: q.x, y: q.y, width: q.width, height: q.height } : null;
+  });
+  if (!b) throw new Error(`no words on the page: ${what}`);
+  return b;
+}
+function onScreen(what, x, y) {
   if (x < 4 || x > W - 4 || y < 4 || y > VIEW - 6) throw new Error(`${what} is off screen at ${Math.round(x)},${Math.round(y)}`);
   return [x, y];
 }
-async function to(what, fx = 0.5, fy = 0.5, nth = 0, seconds = null) {
-  const [x, y] = await point(what, fx, fy, nth);
+async function point(what, fx = 0.5, fy = 0.5, nth = 0) {
+  const b = await box(what, nth);
+  return onScreen(what, b.x + b.width * fx, b.y + b.height * fy);
+}
+async function go([x, y], seconds = null) {
   const far = Math.hypot(x - st.x, y - st.y);
   await play(seconds ?? Math.min(1.15, Math.max(0.5, 0.38 + far / 1300)), glide(x, y));
+}
+const to = async (what, fx = 0.5, fy = 0.5, nth = 0, seconds = null) => go(await point(what, fx, fy, nth), seconds);
+// The pointer points at words from beside them or from under them. It does
+// not rest on them: the pointer is drawn down and to the right of its tip.
+async function beside(what, nth = 0, seconds = null, fy = 0.5, gap = 9) {
+  const b = await words(what, nth);
+  await go(onScreen(what, b.x + b.width + gap, b.y + b.height * fy), seconds);
+}
+async function below(what, fx = 0.5, nth = 0, seconds = null, gap = 2) {
+  const b = await words(what, nth);
+  await go(onScreen(what, b.x + b.width * fx, b.y + b.height + gap), seconds);
+}
+// the space before a word in a link, where a fingertip hides no letter
+async function gapBefore(what, word, nth = 0, seconds = null, fy = 0.4) {
+  const at = await find(what, nth).evaluate((el, [word, fy]) => {
+    const walk = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), r = document.createRange();
+    for (let node; (node = walk.nextNode());) {
+      const i = node.data.indexOf(" " + word);
+      if (i < 0) continue;
+      r.setStart(node, i);
+      r.setEnd(node, i + 1);
+      const q = r.getBoundingClientRect();
+      return [q.x + q.width / 2, q.y + q.height * fy];
+    }
+    return null;
+  }, [word, fy]);
+  if (!at) throw new Error(`"${word}" is not in ${what}`);
+  await go(onScreen(what, at[0], at[1]), seconds);
 }
 // scroll until this sits `gap` pixels under the top of the screen
 async function bring(what, gap = 20, seconds = 1.1, nth = 0) {
@@ -307,6 +410,7 @@ async function fade(key, to, seconds) {
   const from = st[key];
   await play(seconds, p => { st[key] = +(from + (to - from) * p).toFixed(4); });
 }
+const PRESS = 0.76;   // how far down a button the fingertip goes: under its label, inside its edge
 const scene = name => console.log(`${(order.length / FPS).toFixed(1).padStart(6)}s  ${name}`);
 
 // ------------------------------------------------------------- the film
@@ -330,38 +434,38 @@ scene("the headline numbers");
 st.cap = `Four crypto shows named <b>${n.tokens} Solana tokens</b> on air.`;
 st.capOpacity = 1;
 await hold(1.3);
-await to(".tally div:nth-child(1) b", 0.3, 0.6);
+await beside(".tally div:nth-child(1) b");
 await hold(2.5);
 say(`<b>${n.below} of the ${n.priced}</b> that still trade are below the price they were first named at.`);
 await hold(2.6);
-await to(".tally div:nth-child(2) b", 0.5, 0.6);
+await beside(".tally div:nth-child(2) b");
 await hold(2.4);
 
 scene("the three finds");
 say(`The middle one is down <b>${n.middle}%</b>. A few went the other way.`);
 await bring("#finds", 250, 1.1);
-await to(".find-card", 0.42, 0.45);
+await beside(".find-card .big", 0, null, 0.5, 12);
 await hold(2.2);
-await to(".find-card", 0.42, 0.45, 1, 0.7);
+await beside(".find-card .big", 1, 0.7, 0.5, 12);
 await hold(1.3);
 
 scene("the board");
 say("Every row is the first time a show said a token's name, priced from then with the <b>Coingecko API</b>.");
 await bring(".tools", 22, 1.25);
-await to(".head", 0.42, 0.5, 1);
+await beside(".head .first", 1);
 await hold(2.1);
-await to(".head", 0.47, 0.5, 3, 0.8);
+await beside(".head .n-then", 3, 0.8, 0.62);
 await hold(2.6);
 
 scene("sort and filter");
 say("Sort by peak, best or worst. Filter by show.");
-await to(".chip[data-sort=peak]");
+await to(".chip[data-sort=peak]", 0.5, PRESS);
 await click();
 await hold(1.9);
-await to(".chip[data-pick=threadguy]");
+await to(".chip[data-pick=threadguy]", 0.5, PRESS);
 await click();
 await hold(2.1);
-await to('.chip[data-pick=""]');
+await to('.chip[data-pick=""]', 0.5, PRESS);
 await click();
 await hold(0.5);
 
@@ -372,7 +476,7 @@ await click();
 await hold(0.3);
 await type(OPENED.toLowerCase());
 await hold(0.9);
-await to(`#t-${OPENED} .head`, 0.4, 0.5);
+await beside(`#t-${OPENED} .head .first`);
 await click();
 await hold(0.5);
 
@@ -387,32 +491,42 @@ await hold(1.1);
 scene("what each show said");
 say("Under it: each show's exact words, and the price then, 7 and 30 days later, at the peak and now.");
 await bring(`#t-${OPENED} .mentions`, 40, 1.1);
-await to(`#t-${OPENED} .m .said`, 0.3, 0.5);
+await beside(`#t-${OPENED} .m .said`, 0, null, 0.5, 24);   // past the closing quote mark
 await hold(2.4);
-await to(`#t-${OPENED} .m .mnums`, 0.5, 0.55, 2, 0.9);
+await to(`#t-${OPENED} .m .mnums`, 0.5, 1.12, 2, 0.9);
 await hold(2.9);
 
 scene("to the minute");
 say("Shows that also aired on X are priced to the minute it was said.");
-await to(`#t-${OPENED} .m .t-minute`, 0.5, 0.6);
+await beside(`#t-${OPENED} .m .t-minute`, 0, null, 0, 15);   // clear of the tag's own edge
 await hold(4.0);
 
 scene("the link to the second");
 say("The link opens the recording at the second it was said.");
-await to(`#t-${OPENED} .m a.watch`, 0.5, 0.5, 3, 0.6);
+// a hand is taller than the room between two lines: on a link it may brush the line under it
+most = 0.06;
+await gapBefore(`#t-${OPENED} .m a.watch`, "at", 3, 0.6);
 await hold(4.0);
+most = REST_COVER;
+
+scene("ready to share");
+say("Every token has its own link and a post ready to send.");
+await to(`#t-${OPENED} .acts .act`, 0.5, PRESS, 0);
+await hold(2.1);
+await to(`#t-${OPENED} .acts .act`, 0.5, PRESS, 1, 0.5);
+await hold(1.9);
 
 scene("the onchain facts");
 say("Mint, first pool, liquidity and holders come from Coingecko's <b>Solana onchain data</b>.");
 await bring(`#t-${OPENED}`, 10, 1.0);
-await to([`#t-${OPENED} .facts span`, "first pool"], 0.5, 0.55);
+await below([`#t-${OPENED} .facts span`, "first pool"]);
 await hold(1.7);
-await to([`#t-${OPENED} .facts span`, "holders"], 0.5, 0.55, 0, 0.9);
+await below([`#t-${OPENED} .facts span`, "holders"], 0.5, 0, 0.9);
 await hold(2.6);
 
 scene("the second price");
 say(`Each change is worked out a second time from Coingecko's own coin price. <b>${n.agree} of ${n.compared}</b> agree.`);
-await to([`#t-${OPENED} .facts span`, "by Coingecko"], 0.5, 0.55);
+await below([`#t-${OPENED} .facts span`, "by Coingecko"]);
 await hold(6.2);
 
 scene("the one that differs");
@@ -424,10 +538,10 @@ await page.keyboard.press("Meta+A");
 await hold(0.45);
 await type(DIFFERS.toLowerCase());
 await hold(0.8);
-await to(`#t-${DIFFERS} .head`, 0.4, 0.5);
+await beside(`#t-${DIFFERS} .head .first`);
 await click();
 await hold(0.4);
-await to(`#t-${DIFFERS} .facts .differs`, 0.55, 0.55);
+await below(`#t-${DIFFERS} .facts .differs`);
 await hold(3.6);
 
 scene("show by show");
@@ -441,10 +555,10 @@ await hold(2.6);
 scene("how a row gets here");
 say("A ticker alone decides nothing, because copies share it.");
 await bring(["h2", "How a row gets here"], 26, 1.1);
-await to(".how div", 0.5, 0.5, 1);
+await to(".how div", 0.8, 0.84, 1);   // the room after its last line
 await hold(3.2);
 say(`<b>${n.read}</b> first mentions were read against the transcript. <b>${n.out}</b> were thrown out.`);
-await to(".how div", 0.5, 0.55, 2, 0.8);
+await below("#readcount");
 await hold(5.0);
 
 scene("the readme");
@@ -453,7 +567,8 @@ await fade("veil", 1, 0.3);
 await page.goto(`https://${REPO}/blob/main/README.md`, { waitUntil: "load" });
 const uses = ["article h3", "How Coingecko API is used"];
 await page.locator(uses[0], { hasText: uses[1] }).waitFor();
-st.scroll = 0; st.x = 880; st.y = 300;
+st.scroll = 0; st.x = 1204; st.y = 330;   // in the margin beside the readme
+cuts.push(order.length);
 // the file list beside the readme is folded away, the readme is what is on show
 const tree = page.locator('[data-testid="collapse-file-tree-button"]');
 if (await tree.count()) { await tree.first().click(); await page.waitForTimeout(400); }
@@ -482,6 +597,7 @@ await browser.close();
 
 // ------------------------------------------------------------ the checks
 
+writeFileSync(join(WORK, "order.json"), JSON.stringify({ fps: FPS, scale: SCALE, order, path }));
 const seconds = order.length / FPS;
 let slow = 0;
 console.log("\ncaptions, seconds on screen and characters a second:");
@@ -490,10 +606,24 @@ for (const [text, from, until] of captions) {
   if (speed > READ_SPEED) slow++;
   console.log(`  ${up.toFixed(1).padStart(5)}s ${speed.toFixed(1).padStart(5)}  ${speed > READ_SPEED ? "TOO FAST  " : ""}${plain}`);
 }
+console.log("\nwhere the pointer rests, and how much of it lies over words:");
+let onWords = 0;
+for (const [frame, share, text, limit] of rests) {
+  if (share > limit) onWords++;
+  console.log(`  ${(frame / FPS).toFixed(1).padStart(6)}s ${(share * 100).toFixed(1).padStart(5)}%  ${share > limit ? "ON WORDS  " : ""}${text.slice(0, 48)}`);
+}
+let darts = 0;
+for (let i = 1; i < path.length; i++) {
+  const speed = Math.hypot(path[i][1] - path[i - 1][1], path[i][2] - path[i - 1][2]) * FPS;
+  if (speed <= SWIFT || cuts.includes(i)) continue;
+  if (!darts++) console.log("");
+  console.log(`  the pointer darts at ${(i / FPS).toFixed(2)}s: ${Math.round(speed)} pixels a second`);
+}
 console.log(`\n${order.length} frames, ${pictures} different pictures, ${seconds.toFixed(1)}s`);
 if (slow) throw new Error(`${slow} captions go by too fast to read`);
+if (darts && !process.argv.includes("--loose")) throw new Error("the pointer moves too fast to follow");
+if (onWords && !process.argv.includes("--loose")) throw new Error(`the pointer rests on words ${onWords} times`);
 if (seconds > 175) throw new Error("the film runs past 2:55, the limit is three minutes");
-writeFileSync(join(WORK, "order.json"), JSON.stringify({ fps: FPS, scale: SCALE, order, path }));
 
 // ------------------------------------------------------------- the print
 
