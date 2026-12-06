@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-02T07:06:41+00:00",
+ "built_at": "2026-12-06T20:01:09+00:00",
  "source": "Coingecko API: /coins/list, /coins/markets, /onchain/search/pools, /onchain/networks/solana/tokens/{address}/pools and /info",
  "tokens": [
   {
@@ -189,18 +189,6 @@
    "image": "https://coin-images.coingecko.com/coins/images/102174035/large/IMG_9497.jpeg?1782005339"
   },
   {
-   "symbol": "BNB",
-   "status": "listed",
-   "why": "the one top 100 coin with this ticker, named differently",
-   "coingecko_id": "binancecoin",
-   "name": "BNB",
-   "rank": 4,
-   "solana": "",
-   "platforms": {
-    "ethereum": "0xb8c77482e45f1f44de1745f52c74426c631bdd52"
-   }
-  },
-  {
    "symbol": "NEAR",
    "status": "listed",
    "why": "the one top 300 coin with this ticker",
@@ -223,12 +211,24 @@
    }
   },
   {
-   "symbol": "XRP",
+   "symbol": "BNB",
    "status": "listed",
-   "why": "the one top 300 coin with this ticker",
-   "coingecko_id": "ripple",
-   "name": "XRP",
-   "rank": 6,
+   "why": "the one top 100 coin with this ticker, named differently",
+   "coingecko_id": "binancecoin",
+   "name": "BNB",
+   "rank": 4,
+   "solana": "",
+   "platforms": {
+    "ethereum": "0xb8c77482e45f1f44de1745f52c74426c631bdd52"
+   }
+  },
+  {
+   "symbol": "XMR",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "monero",
+   "name": "Monero",
+   "rank": 14,
    "solana": "",
    "platforms": {}
   },
@@ -261,6 +261,16 @@
    "image": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661"
   },
   {
+   "symbol": "XRP",
+   "status": "listed",
+   "why": "the one top 300 coin with this ticker",
+   "coingecko_id": "ripple",
+   "name": "XRP",
+   "rank": 6,
+   "solana": "",
+   "platforms": {}
+  },
+  {
    "symbol": "PEPE",
    "status": "listed",
    "why": "the one top 300 coin with this ticker",
@@ -276,14 +286,18 @@
    }
   },
   {
-   "symbol": "XMR",
+   "symbol": "ARB",
    "status": "listed",
    "why": "name said on air matches",
-   "coingecko_id": "monero",
-   "name": "Monero",
-   "rank": 14,
+   "coingecko_id": "arbitrum",
+   "name": "Arbitrum",
+   "rank": 75,
    "solana": "",
-   "platforms": {}
+   "platforms": {
+    "arbitrum-one": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+    "ethereum": "0xb50721bcf8d664c30412cfbc6cf7a15145234ad1",
+    "arbitrum-nova": "0xf823c3cd3cebe0a1fa952ba88dc9eef8e0bf46ad"
+   }
   },
   {
    "symbol": "JUP",
@@ -340,10 +354,19 @@
   },
   {
    "symbol": "MARS",
-   "status": "unresolved",
-   "why": "2 listings match the name",
-   "onchain": "name said on air matches no solana token",
-   "solana_candidates": 13
+   "status": "likely",
+   "why": "name matches, but the token is neither listed nor verified by coingecko",
+   "onchain": "name said on air matches, and it was trading when named",
+   "solana_candidates": 13,
+   "name": "Marscoin",
+   "solana": "83Z8evhLjgx4vkQGR6YkuKkSVauUDt6LvT5PEWYFpump",
+   "first_pool": "2026-04-13T19:59:51Z",
+   "liquidity_usd": 3322.85,
+   "verified": false,
+   "holders": 44,
+   "twitter": "i/communities/2013030755065094367",
+   "graduated_at": "2026-04-14T04:52:32.000Z",
+   "image": "https://assets.geckoterminal.com/byzdk7h3oufux14zpai6i4yhe6uu"
   },
   {
    "symbol": "WIF",
@@ -390,24 +413,6 @@
    "image": "https://coin-images.coingecko.com/coins/images/52622/large/PUDGY_PENGUINS_PENGU_PFP.png?1733809110"
   },
   {
-   "symbol": "KLED",
-   "status": "listed",
-   "why": "only listing for the ticker, named after it, trading when named",
-   "coingecko_id": "kled-ai",
-   "name": "Kled AI",
-   "rank": null,
-   "solana": "1zJX5gRnjLgmTpq5sVwkq69mNDQkCemqoasyjaPW6jm",
-   "platforms": {
-    "solana": "1zJX5gRnjLgmTpq5sVwkq69mNDQkCemqoasyjaPW6jm"
-   },
-   "first_pool": "2025-05-22T00:42:06Z",
-   "liquidity_usd": 1142465.43,
-   "verified": true,
-   "holders": 14768,
-   "twitter": "useKled",
-   "image": "https://coin-images.coingecko.com/coins/images/56007/large/kled-logo.jpg?1748002176"
-  },
-  {
    "symbol": "AVAX",
    "status": "listed",
    "why": "name said on air matches",
@@ -451,6 +456,24 @@
    "image": "https://coin-images.coingecko.com/coins/images/12645/large/aave-token-round.png?1720472354"
   },
   {
+   "symbol": "KLED",
+   "status": "listed",
+   "why": "only listing for the ticker, named after it, trading when named",
+   "coingecko_id": "kled-ai",
+   "name": "Kled AI",
+   "rank": null,
+   "solana": "1zJX5gRnjLgmTpq5sVwkq69mNDQkCemqoasyjaPW6jm",
+   "platforms": {
+    "solana": "1zJX5gRnjLgmTpq5sVwkq69mNDQkCemqoasyjaPW6jm"
+   },
+   "first_pool": "2025-05-22T00:42:06Z",
+   "liquidity_usd": 980122.01,
+   "verified": true,
+   "holders": 14768,
+   "twitter": "useKled",
+   "image": "https://coin-images.coingecko.com/coins/images/56007/large/kled-logo.jpg?1748002176"
+  },
+  {
    "symbol": "CASH",
    "status": "listed",
    "why": "the one top 300 coin with this ticker",
@@ -487,6 +510,18 @@
    "image": "https://coin-images.coingecko.com/coins/images/68728/large/cards-logo.jpeg?1756534539"
   },
   {
+   "symbol": "TAU",
+   "status": "likely",
+   "why": "only listing for the ticker",
+   "coingecko_id": "opentau",
+   "name": "OpenTau",
+   "rank": null,
+   "solana": "",
+   "platforms": {
+    "base": "0xfe5a65a7f272c5343297601f995c9133b9973812"
+   }
+  },
+  {
    "symbol": "LTC",
    "status": "listed",
    "why": "name said on air matches",
@@ -495,6 +530,20 @@
    "rank": 24,
    "solana": "",
    "platforms": {}
+  },
+  {
+   "symbol": "MONAD",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
+  },
+  {
+   "symbol": "TON",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 6
   },
   {
    "symbol": "LINK",
@@ -604,6 +653,19 @@
    "image": "https://coin-images.coingecko.com/coins/images/877/large/Chainlink_Logo_500.png?1760023405"
   },
   {
+   "symbol": "LUNA",
+   "status": "listed",
+   "why": "name said on air is part of the listing",
+   "coingecko_id": "terra-luna-2",
+   "name": "Terra",
+   "rank": 694,
+   "solana": "",
+   "platforms": {
+    "terra-2": "uluna",
+    "osmosis": "ibc/785AFEC6B3741100D15E7AF01374E3C4C36F24888E96479B1C33F5C71F364EF9"
+   }
+  },
+  {
    "symbol": "USDG",
    "status": "listed",
    "why": "the one top 300 coin with this ticker",
@@ -626,33 +688,6 @@
    "holders": 30521,
    "twitter": "global_dollar",
    "image": "https://coin-images.coingecko.com/coins/images/51281/large/GDN_USDG_Token_200x200.png?1730484111"
-  },
-  {
-   "symbol": "LUNA",
-   "status": "listed",
-   "why": "name said on air is part of the listing",
-   "coingecko_id": "terra-luna-2",
-   "name": "Terra",
-   "rank": 694,
-   "solana": "",
-   "platforms": {
-    "terra-2": "uluna",
-    "osmosis": "ibc/785AFEC6B3741100D15E7AF01374E3C4C36F24888E96479B1C33F5C71F364EF9"
-   }
-  },
-  {
-   "symbol": "TON",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 6
-  },
-  {
-   "symbol": "MONAD",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
   },
   {
    "symbol": "PEARL",
@@ -687,31 +722,12 @@
     "zksync": "0x3a287a06c66f9e95a56327185ca2bdf5f031cecd"
    },
    "first_pool": "2025-07-08T14:15:26Z",
-   "liquidity_usd": 3802678.79,
+   "liquidity_usd": 204094.33,
    "named_before_trading": true,
    "verified": true,
    "holders": 4327,
    "twitter": "pancakeswap",
    "image": "https://coin-images.coingecko.com/coins/images/12632/large/pancakeswap-cake-logo_%281%29.png?1696512440"
-  },
-  {
-   "symbol": "TAU",
-   "status": "likely",
-   "why": "only listing for the ticker",
-   "coingecko_id": "opentau",
-   "name": "OpenTau",
-   "rank": null,
-   "solana": "",
-   "platforms": {
-    "base": "0xfe5a65a7f272c5343297601f995c9133b9973812"
-   }
-  },
-  {
-   "symbol": "PONDS",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 1
   },
   {
    "symbol": "ADA",
@@ -724,13 +740,6 @@
    "platforms": {}
   },
   {
-   "symbol": "KATE",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "name said on air matches no solana token",
-   "solana_candidates": 14
-  },
-  {
    "symbol": "SUI",
    "status": "listed",
    "why": "the one top 300 coin with this ticker",
@@ -741,6 +750,20 @@
    "platforms": {
     "sui": "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
    }
+  },
+  {
+   "symbol": "PONDS",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 1
+  },
+  {
+   "symbol": "KATE",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "name said on air matches no solana token",
+   "solana_candidates": 14
   },
   {
    "symbol": "POPCAT",
@@ -768,13 +791,6 @@
    "solana_candidates": 11
   },
   {
-   "symbol": "RAD",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
-  },
-  {
    "symbol": "DRIFT",
    "status": "listed",
    "why": "only listing for the ticker, named after it, trading when named",
@@ -786,11 +802,18 @@
     "solana": "DriFtupJYLTosbwoN8koMbEYSx54aFAVLddWsbksjwg7"
    },
    "first_pool": "2024-05-14T19:49:50Z",
-   "liquidity_usd": 215169.81,
+   "liquidity_usd": 36793.0,
    "verified": true,
    "holders": 27360,
    "twitter": "DriftProtocol",
    "image": "https://coin-images.coingecko.com/coins/images/37509/large/DRIFT.png?1715842607"
+  },
+  {
+   "symbol": "RAD",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
   },
   {
    "symbol": "ONDO",
@@ -818,11 +841,18 @@
     "solana": "14zP2ToQ79XWvc7FQpm4bRnp9d6Mp1rFfsUW3gpLcRX"
    },
    "first_pool": "2024-11-18T04:34:48Z",
-   "liquidity_usd": 455237.08,
+   "liquidity_usd": 82918.57,
    "verified": true,
    "holders": 9634,
    "twitter": "aixbt_agent",
    "image": "https://coin-images.coingecko.com/coins/images/51784/large/3.png?1731981138"
+  },
+  {
+   "symbol": "JITO",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
   },
   {
    "symbol": "UNIBOT",
@@ -848,18 +878,11 @@
     "solana": "7XJiwLDrjzxDYdZipnJXzpr1iDTmK55XixSFAa7JgNEL"
    },
    "first_pool": "2024-04-20T23:12:41Z",
-   "liquidity_usd": 1000480.54,
+   "liquidity_usd": 163923.51,
    "verified": true,
    "holders": 22738,
    "twitter": "mlgsolana420",
    "image": "https://coin-images.coingecko.com/coins/images/51079/large/MLGTICKERIMAGE2_%283%29.png?1732899940"
-  },
-  {
-   "symbol": "JITO",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
   },
   {
    "symbol": "POND",
@@ -873,6 +896,13 @@
     "ethereum": "0x57b946008913b82e4df85f501cbaed910e58d26c",
     "arbitrum-one": "0xda0a57b710768ae17941a9fa33f8b720c8bd9ddd"
    }
+  },
+  {
+   "symbol": "BLAST",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 10
   },
   {
    "symbol": "PERL",
@@ -909,6 +939,13 @@
    }
   },
   {
+   "symbol": "PER",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
+  },
+  {
    "symbol": "PNUT",
    "status": "listed",
    "why": "name said on air matches, and it was trading when named",
@@ -917,26 +954,12 @@
    "name": "Peanut the Squirrel",
    "solana": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
    "first_pool": "2024-10-31T15:06:47Z",
-   "liquidity_usd": 3741637.59,
+   "liquidity_usd": 2091575.1,
    "coingecko_id": "peanut-the-squirrel",
    "verified": true,
    "holders": 83421,
    "twitter": "pnutsolana",
    "image": "https://coin-images.coingecko.com/coins/images/51301/large/Peanut_the_Squirrel.png?1734941241"
-  },
-  {
-   "symbol": "BLAST",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 10
-  },
-  {
-   "symbol": "PER",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
   },
   {
    "symbol": "TRON",
@@ -999,13 +1022,6 @@
    }
   },
   {
-   "symbol": "NIER",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 1
-  },
-  {
    "symbol": "ATOM",
    "status": "listed",
    "why": "name said on air is part of the listing",
@@ -1046,25 +1062,28 @@
    "image": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376"
   },
   {
-   "symbol": "ARB",
+   "symbol": "TAO",
    "status": "listed",
    "why": "name said on air matches",
-   "coingecko_id": "arbitrum",
-   "name": "Arbitrum",
-   "rank": 75,
+   "coingecko_id": "bittensor",
+   "name": "Bittensor",
+   "rank": 39,
    "solana": "",
-   "platforms": {
-    "arbitrum-one": "0x912ce59144191c1204e64559fe8253a0e49e6548",
-    "ethereum": "0xb50721bcf8d664c30412cfbc6cf7a15145234ad1",
-    "arbitrum-nova": "0xf823c3cd3cebe0a1fa952ba88dc9eef8e0bf46ad"
-   }
+   "platforms": {}
   },
   {
-   "symbol": "STONK",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "name said on air matches no solana token",
-   "solana_candidates": 3
+   "symbol": "WLD",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "worldcoin-wld",
+   "name": "Worldcoin",
+   "rank": 70,
+   "solana": "",
+   "platforms": {
+    "ethereum": "0x163f8c2467924be0ae7b5347228cabf260318753",
+    "world-chain": "0x2cfc85d8e48f8eab294be644d9e25c3030863003",
+    "optimistic-ethereum": "0xdc6ff44d5d932cbd77b52e5612ba0529dc6226f1"
+   }
   },
   {
    "symbol": "GRASS",
@@ -1085,35 +1104,11 @@
    "image": "https://coin-images.coingecko.com/coins/images/40094/large/Grass.jpg?1725697048"
   },
   {
-   "symbol": "WLD",
-   "status": "listed",
-   "why": "name said on air matches",
-   "coingecko_id": "worldcoin-wld",
-   "name": "Worldcoin",
-   "rank": 70,
-   "solana": "",
-   "platforms": {
-    "ethereum": "0x163f8c2467924be0ae7b5347228cabf260318753",
-    "world-chain": "0x2cfc85d8e48f8eab294be644d9e25c3030863003",
-    "optimistic-ethereum": "0xdc6ff44d5d932cbd77b52e5612ba0529dc6226f1"
-   }
-  },
-  {
-   "symbol": "TAO",
-   "status": "listed",
-   "why": "name said on air matches",
-   "coingecko_id": "bittensor",
-   "name": "Bittensor",
-   "rank": 39,
-   "solana": "",
-   "platforms": {}
-  },
-  {
-   "symbol": "NET",
+   "symbol": "STONK",
    "status": "unresolved",
-   "why": "only the ticker was said",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
+   "why": "name said on air matches no listing",
+   "onchain": "name said on air matches no solana token",
+   "solana_candidates": 3
   },
   {
    "symbol": "PAWNS",
@@ -1141,6 +1136,18 @@
    "image": "https://coin-images.coingecko.com/coins/images/33228/large/jto.png?1701137022"
   },
   {
+   "symbol": "SHIB",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "shiba-inu",
+   "name": "Shiba Inu",
+   "rank": 40,
+   "solana": "",
+   "platforms": {
+    "ethereum": "0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce"
+   }
+  },
+  {
    "symbol": "BANKER",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -1163,18 +1170,6 @@
    }
   },
   {
-   "symbol": "SHIB",
-   "status": "listed",
-   "why": "name said on air matches",
-   "coingecko_id": "shiba-inu",
-   "name": "Shiba Inu",
-   "rank": 40,
-   "solana": "",
-   "platforms": {
-    "ethereum": "0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce"
-   }
-  },
-  {
    "symbol": "AI16Z",
    "status": "listed",
    "why": "only listing for the ticker, named after it, trading when named",
@@ -1186,7 +1181,7 @@
     "solana": "HeLp6NuQkmYB4pYWo2zYs22mESHXPQYzXbB8n4V98jwC"
    },
    "first_pool": "2024-10-25T02:29:53Z",
-   "liquidity_usd": 3832533.22,
+   "liquidity_usd": 43562.34,
    "verified": true,
    "holders": 95894,
    "twitter": "pmairca",
@@ -1198,13 +1193,6 @@
    "why": "only the ticker was said",
    "onchain": "no solana token with this ticker was trading when it was named",
    "solana_candidates": 5
-  },
-  {
-   "symbol": "LAUNCH",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "name said on air matches no solana token",
-   "solana_candidates": 2
   },
   {
    "symbol": "APE",
@@ -1233,6 +1221,23 @@
    "image": "https://coin-images.coingecko.com/coins/images/24383/large/APECOIN.png?1756551529"
   },
   {
+   "symbol": "XPL",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "plasma",
+   "name": "Plasma",
+   "rank": 143,
+   "solana": "",
+   "platforms": {}
+  },
+  {
+   "symbol": "LAUNCH",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "name said on air matches no solana token",
+   "solana_candidates": 2
+  },
+  {
    "symbol": "FART",
    "status": "listed",
    "why": "name said on air matches",
@@ -1243,16 +1248,6 @@
    "platforms": {
     "ethereum": "0x1e8e148055cbd5a02ea75eed79da7ce4b91108b9"
    }
-  },
-  {
-   "symbol": "XPL",
-   "status": "listed",
-   "why": "name said on air matches",
-   "coingecko_id": "plasma",
-   "name": "Plasma",
-   "rank": 143,
-   "solana": "",
-   "platforms": {}
   },
   {
    "symbol": "RAY",
@@ -1306,27 +1301,11 @@
    "solana_candidates": 13
   },
   {
-   "symbol": "OHM",
-   "status": "listed",
-   "why": "name said on air matches",
-   "coingecko_id": "olympus",
-   "name": "Olympus",
-   "rank": 147,
-   "solana": "2Xva1NeLRuBFdK41gEuXqgeWtnKKDve9PKeCnMEpNG6K",
-   "platforms": {
-    "ethereum": "0x64aa3364f17a4d01c6f1751fd97c2bd3d7e7f1d5",
-    "base": "0x060cb087a9730e13aa191f31a6d86bff8dfcdcc0",
-    "optimistic-ethereum": "0x060cb087a9730e13aa191f31a6d86bff8dfcdcc0",
-    "solana": "2Xva1NeLRuBFdK41gEuXqgeWtnKKDve9PKeCnMEpNG6K",
-    "arbitrum-one": "0xf0cb2dc0db5e6c66b9a70ac27b06b878da017028",
-    "berachain": "0x18878df23e2a36f81e820e4b47b4a40576d3159c"
-   },
-   "first_pool": "",
-   "liquidity_usd": 0,
-   "verified": true,
-   "holders": 3,
-   "twitter": "OlympusDAO",
-   "image": "https://coin-images.coingecko.com/coins/images/14483/large/token_OHM_%281%29.png?1696514169"
+   "symbol": "FTX",
+   "status": "unresolved",
+   "why": "only the ticker was said",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 3
   },
   {
    "symbol": "CRED",
@@ -1348,11 +1327,27 @@
    "image": "https://coin-images.coingecko.com/coins/images/102174637/large/credible-finance.png?1784316427"
   },
   {
-   "symbol": "MOO",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "name said on air matches no solana token",
-   "solana_candidates": 1
+   "symbol": "OHM",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "olympus",
+   "name": "Olympus",
+   "rank": 147,
+   "solana": "2Xva1NeLRuBFdK41gEuXqgeWtnKKDve9PKeCnMEpNG6K",
+   "platforms": {
+    "ethereum": "0x64aa3364f17a4d01c6f1751fd97c2bd3d7e7f1d5",
+    "base": "0x060cb087a9730e13aa191f31a6d86bff8dfcdcc0",
+    "optimistic-ethereum": "0x060cb087a9730e13aa191f31a6d86bff8dfcdcc0",
+    "solana": "2Xva1NeLRuBFdK41gEuXqgeWtnKKDve9PKeCnMEpNG6K",
+    "arbitrum-one": "0xf0cb2dc0db5e6c66b9a70ac27b06b878da017028",
+    "berachain": "0x18878df23e2a36f81e820e4b47b4a40576d3159c"
+   },
+   "first_pool": "",
+   "liquidity_usd": 0.0,
+   "verified": true,
+   "holders": 3,
+   "twitter": "OlympusDAO",
+   "image": "https://coin-images.coingecko.com/coins/images/14483/large/token_OHM_%281%29.png?1696514169"
   },
   {
    "symbol": "AXS",
@@ -1371,14 +1366,11 @@
    }
   },
   {
-   "symbol": "TRX",
-   "status": "listed",
-   "why": "name said on air matches",
-   "coingecko_id": "tron",
-   "name": "TRON",
-   "rank": 9,
-   "solana": "",
-   "platforms": {}
+   "symbol": "MOO",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "name said on air matches no solana token",
+   "solana_candidates": 1
   },
   {
    "symbol": "HNT",
@@ -1415,11 +1407,14 @@
    "image": "https://coin-images.coingecko.com/coins/images/55282/large/Untitled_design.png?1777015928"
   },
   {
-   "symbol": "FTX",
-   "status": "unresolved",
-   "why": "only the ticker was said",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 3
+   "symbol": "TRX",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "tron",
+   "name": "TRON",
+   "rank": 9,
+   "solana": "",
+   "platforms": {}
   },
   {
    "symbol": "MASK",
@@ -1427,6 +1422,19 @@
    "why": "only the ticker was said",
    "onchain": "one listed solana token, but it is not named after the ticker",
    "solana_candidates": 4
+  },
+  {
+   "symbol": "OM",
+   "status": "likely",
+   "why": "name matches, but the token is neither listed nor verified by coingecko",
+   "onchain": "name said on air matches, and it was trading when named",
+   "solana_candidates": 16,
+   "name": "MANTRA DAO",
+   "solana": "EB23EQaKuAjqQEzBPvrCgvmrS4dGNFV2D441BUo3FW6n",
+   "first_pool": "2026-09-07T11:23:25Z",
+   "liquidity_usd": 0.06,
+   "verified": false,
+   "twitter": "Elsharnoub4370/status/2096920415088378039"
   },
   {
    "symbol": "ATHENA",
@@ -1439,13 +1447,6 @@
    "platforms": {
     "base": "0x1a43287cbfcc5f35082e6e2aa98e5b474fe7bd4e"
    }
-  },
-  {
-   "symbol": "IMD",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 2
   },
   {
    "symbol": "COMP",
@@ -1469,17 +1470,11 @@
    }
   },
   {
-   "symbol": "RAM",
-   "status": "listed",
-   "why": "name said on air matches",
-   "coingecko_id": "ramses",
-   "name": "Ramses",
-   "rank": null,
-   "solana": "",
-   "platforms": {
-    "hyperevm": "0x555570a286f15ebdfe42b66ede2f724aa1ab5555",
-    "robinhood": "0x5173d45a1191ee33cbb7d8c7e65f21b04ed54802"
-   }
+   "symbol": "IMD",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 2
   },
   {
    "symbol": "RENDER",
@@ -1501,20 +1496,6 @@
    "image": "https://coin-images.coingecko.com/coins/images/11636/large/rndr.png?1696511529"
   },
   {
-   "symbol": "SWARMS",
-   "status": "unresolved",
-   "why": "its only listing had no solana pool when it was named",
-   "coingecko_id": "swarms",
-   "name": "Swarms",
-   "rank": null,
-   "solana": "74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump",
-   "platforms": {
-    "solana": "74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump"
-   },
-   "first_pool": "2024-12-20T04:47:36Z",
-   "liquidity_usd": 1762839.94
-  },
-  {
    "symbol": "ZCAT",
    "status": "likely",
    "why": "only listing for the ticker, but it is not named after it",
@@ -1532,6 +1513,51 @@
    "image": "https://coin-images.coingecko.com/coins/images/102176753/large/zcat.webp?1788637007"
   },
   {
+   "symbol": "ZRO",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "layerzero",
+   "name": "LayerZero",
+   "rank": 101,
+   "solana": "",
+   "platforms": {
+    "ethereum": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
+    "binance-smart-chain": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
+    "polygon-pos": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
+    "arbitrum-one": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
+    "base": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
+    "optimistic-ethereum": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
+    "avalanche": "0x6985884c4392d348587b19cb9eaaf157f13271cd"
+   }
+  },
+  {
+   "symbol": "RAM",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "ramses",
+   "name": "Ramses",
+   "rank": null,
+   "solana": "",
+   "platforms": {
+    "hyperevm": "0x555570a286f15ebdfe42b66ede2f724aa1ab5555",
+    "robinhood": "0x5173d45a1191ee33cbb7d8c7e65f21b04ed54802"
+   }
+  },
+  {
+   "symbol": "SWARMS",
+   "status": "unresolved",
+   "why": "its only listing had no solana pool when it was named",
+   "coingecko_id": "swarms",
+   "name": "Swarms",
+   "rank": null,
+   "solana": "74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump",
+   "platforms": {
+    "solana": "74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump"
+   },
+   "first_pool": "2024-12-20T04:47:36Z",
+   "liquidity_usd": 1569887.16
+  },
+  {
    "symbol": "FTT",
    "status": "listed",
    "why": "name said on air matches",
@@ -1547,7 +1573,7 @@
     "energi": "0xda79dcf81c948dfb85cbda738bc898195a2ba861"
    },
    "first_pool": "2022-04-28T09:49:04Z",
-   "liquidity_usd": 105940.1,
+   "liquidity_usd": 4340.66,
    "verified": true,
    "holders": 7150,
    "twitter": "FTX_official",
@@ -1568,11 +1594,28 @@
    "solana_candidates": 4
   },
   {
-   "symbol": "OM",
+   "symbol": "BCH",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "bitcoin-cash",
+   "name": "Bitcoin Cash",
+   "rank": 21,
+   "solana": "",
+   "platforms": {}
+  },
+  {
+   "symbol": "LIBRA",
    "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "2 solana tokens match the name",
-   "solana_candidates": 16
+   "why": "only the ticker was said",
+   "onchain": "2 listed solana tokens share the ticker",
+   "solana_candidates": 9
+  },
+  {
+   "symbol": "PLASMA",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 9
   },
   {
    "symbol": "AGI",
@@ -1584,6 +1627,18 @@
    "solana": "",
    "platforms": {
     "elysium-kinetiq": "0x74f811f35134d73221e5491135e4c8f963316953"
+   }
+  },
+  {
+   "symbol": "BLUR",
+   "status": "likely",
+   "why": "only listing for the ticker",
+   "coingecko_id": "blur",
+   "name": "Blur",
+   "rank": 991,
+   "solana": "",
+   "platforms": {
+    "ethereum": "0x5283d291dbcf85356a21ba090e6db59121208b44"
    }
   },
   {
@@ -1626,18 +1681,6 @@
    "image": "https://coin-images.coingecko.com/coins/images/102178845/large/paid.jpg?1790453410"
   },
   {
-   "symbol": "BLUR",
-   "status": "likely",
-   "why": "only listing for the ticker",
-   "coingecko_id": "blur",
-   "name": "Blur",
-   "rank": 991,
-   "solana": "",
-   "platforms": {
-    "ethereum": "0x5283d291dbcf85356a21ba090e6db59121208b44"
-   }
-  },
-  {
    "symbol": "MANLET",
    "status": "listed",
    "why": "the one coingecko listed solana token with this ticker trading when named",
@@ -1646,20 +1689,13 @@
    "name": "manlet",
    "solana": "DdPrHYqM8Ueovnk9kAnAgoGhswkuaTqmxcoZzU3Zpump",
    "first_pool": "2026-06-29T22:31:22Z",
-   "liquidity_usd": 56929.97,
+   "liquidity_usd": 24379.74,
    "coingecko_id": "manlet",
    "verified": true,
    "holders": 26571,
    "twitter": "manletonpf",
    "graduated_at": "2026-06-29T22:31:28.000Z",
    "image": "https://coin-images.coingecko.com/coins/images/102174309/large/j9p54pcsj8y59rluo2frybncj41n.?1783072832"
-  },
-  {
-   "symbol": "PLASMA",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 9
   },
   {
    "symbol": "RAIL",
@@ -1675,13 +1711,6 @@
   },
   {
    "symbol": "ELON",
-   "status": "unresolved",
-   "why": "only the ticker was said",
-   "onchain": "2 listed solana tokens share the ticker",
-   "solana_candidates": 9
-  },
-  {
-   "symbol": "LIBRA",
    "status": "unresolved",
    "why": "only the ticker was said",
    "onchain": "2 listed solana tokens share the ticker",
@@ -1711,24 +1740,6 @@
    "solana_candidates": 0
   },
   {
-   "symbol": "ZRO",
-   "status": "listed",
-   "why": "name said on air matches",
-   "coingecko_id": "layerzero",
-   "name": "LayerZero",
-   "rank": 101,
-   "solana": "",
-   "platforms": {
-    "ethereum": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
-    "binance-smart-chain": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
-    "polygon-pos": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
-    "arbitrum-one": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
-    "base": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
-    "optimistic-ethereum": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
-    "avalanche": "0x6985884c4392d348587b19cb9eaaf157f13271cd"
-   }
-  },
-  {
    "symbol": "CHILL",
    "status": "unresolved",
    "why": "its only listing had no solana pool when it was named",
@@ -1740,14 +1751,27 @@
     "solana": "9RZeokzHNXoRyJkWDFdvcQTAzUhKpXm7RrqkUM3Fpump"
    },
    "first_pool": "2026-11-06T17:19:31Z",
-   "liquidity_usd": 3209.92
+   "liquidity_usd": 3183.01
   },
   {
-   "symbol": "DAI",
+   "symbol": "QNT",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "quant-network",
+   "name": "Quant",
+   "rank": 42,
+   "solana": "",
+   "platforms": {
+    "ethereum": "0x4a220e6096b25eadb88358cb44068a3248254675",
+    "energi": "0x462b35452e552a66b519ecf70aedb1835d434965"
+   }
+  },
+  {
+   "symbol": "CORE",
    "status": "unresolved",
-   "why": "only the ticker was said",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
+   "why": "name said on air matches no listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 2
   },
   {
    "symbol": "DERIVE",
@@ -1755,6 +1779,18 @@
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker",
    "solana_candidates": 0
+  },
+  {
+   "symbol": "OP",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "optimism",
+   "name": "Optimism",
+   "rank": 171,
+   "solana": "",
+   "platforms": {
+    "optimistic-ethereum": "0x4200000000000000000000000000000000000042"
+   }
   },
   {
    "symbol": "STRK",
@@ -1770,11 +1806,37 @@
     "starknet": "0x04718f5a0fc34cc1af16a1cdee98ffb20c31f5cd61d6ab07201858f4287c938d"
    },
    "first_pool": "2026-01-15T10:47:57Z",
-   "liquidity_usd": 160357.48,
+   "liquidity_usd": 137658.98,
    "verified": true,
    "holders": 8731,
    "twitter": "Starknet",
    "image": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507"
+  },
+  {
+   "symbol": "XLM",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "stellar",
+   "name": "Stellar",
+   "rank": 20,
+   "solana": "",
+   "platforms": {
+    "stellar": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA"
+   }
+  },
+  {
+   "symbol": "DAI",
+   "status": "unresolved",
+   "why": "only the ticker was said",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
+  },
+  {
+   "symbol": "LITE",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
   },
   {
    "symbol": "PEANUT",
@@ -1791,18 +1853,6 @@
    "solana_candidates": 0
   },
   {
-   "symbol": "XLM",
-   "status": "listed",
-   "why": "name said on air matches",
-   "coingecko_id": "stellar",
-   "name": "Stellar",
-   "rank": 20,
-   "solana": "",
-   "platforms": {
-    "stellar": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA"
-   }
-  },
-  {
    "symbol": "BULLY",
    "status": "likely",
    "why": "only listing for the ticker, but it is not named after it",
@@ -1814,73 +1864,11 @@
     "solana": "79yTpy8uwmAkrdgZdq6ZSBTvxKsgPrNqTLvYQBh1pump"
    },
    "first_pool": "2024-10-16T22:38:20Z",
-   "liquidity_usd": 365776.47,
+   "liquidity_usd": 80008.06,
    "verified": true,
    "holders": 27296,
    "twitter": "dolos_diary",
    "image": "https://coin-images.coingecko.com/coins/images/51622/large/dolos_200.jpg?1731659298"
-  },
-  {
-   "symbol": "CORE",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 2
-  },
-  {
-   "symbol": "JTX",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 4
-  },
-  {
-   "symbol": "LITE",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
-  },
-  {
-   "symbol": "GIGA",
-   "status": "listed",
-   "why": "the one coingecko listed solana token with this ticker trading when named",
-   "onchain": "the one coingecko listed solana token with this ticker trading when named",
-   "solana_candidates": 5,
-   "name": "GIGACHAD",
-   "solana": "63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9",
-   "first_pool": "2024-05-03T16:24:00Z",
-   "liquidity_usd": 1358820.26,
-   "coingecko_id": "gigachad-2",
-   "verified": true,
-   "holders": 82486,
-   "image": "https://coin-images.coingecko.com/coins/images/34755/large/IMG_0015.png?1705957165"
-  },
-  {
-   "symbol": "PURR",
-   "status": "unresolved",
-   "why": "only the ticker was said",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 7
-  },
-  {
-   "symbol": "APT",
-   "status": "listed",
-   "why": "name said on air matches",
-   "coingecko_id": "aptos",
-   "name": "Aptos",
-   "rank": 113,
-   "solana": "",
-   "platforms": {
-    "aptos": "0x1::aptos_coin::AptosCoin"
-   }
-  },
-  {
-   "symbol": "BRETT",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "name said on air matches no solana token",
-   "solana_candidates": 4
   },
   {
    "symbol": "GORK",
@@ -1888,6 +1876,13 @@
    "why": "only the ticker was said",
    "onchain": "3 listed solana tokens share the ticker",
    "solana_candidates": 7
+  },
+  {
+   "symbol": "JTX",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 4
   },
   {
    "symbol": "USDE",
@@ -1930,46 +1925,40 @@
     "aptos": "0xf37a8864fe737eb8ec2c2931047047cbaed1beed3fb0e5b7c5526dafd3b9c2e9"
    },
    "first_pool": "2024-07-31T18:30:00Z",
-   "liquidity_usd": 17992302.88,
+   "liquidity_usd": 17977098.15,
    "verified": true,
    "holders": 10416,
    "twitter": "ethena_labs",
    "image": "https://coin-images.coingecko.com/coins/images/33613/large/usde.png?1733810059"
   },
   {
-   "symbol": "BILLY",
+   "symbol": "BRETT",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "name said on air matches no solana token",
+   "solana_candidates": 4
+  },
+  {
+   "symbol": "GIGA",
    "status": "listed",
    "why": "the one coingecko listed solana token with this ticker trading when named",
    "onchain": "the one coingecko listed solana token with this ticker trading when named",
-   "solana_candidates": 8,
-   "name": "BILLY",
-   "solana": "3B5wuUrMEi5yATD7on46hKfej3pfmd7t1RKgrsN3pump",
-   "first_pool": "2024-06-17T01:39:24Z",
-   "liquidity_usd": 982812.25,
-   "coingecko_id": "billy",
+   "solana_candidates": 5,
+   "name": "GIGACHAD",
+   "solana": "63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9",
+   "first_pool": "2024-05-03T16:24:00Z",
+   "liquidity_usd": 1358820.26,
+   "coingecko_id": "gigachad-2",
    "verified": true,
-   "holders": 32864,
-   "twitter": "billycoin4ever",
-   "image": "https://coin-images.coingecko.com/coins/images/38745/large/BILLY.jpg?1718680214"
+   "holders": 82486,
+   "image": "https://coin-images.coingecko.com/coins/images/34755/large/IMG_0015.png?1705957165"
   },
   {
-   "symbol": "EOS",
+   "symbol": "PURR",
    "status": "unresolved",
    "why": "only the ticker was said",
    "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 5
-  },
-  {
-   "symbol": "RADIUM",
-   "status": "likely",
-   "why": "only listing for the ticker",
-   "coingecko_id": "radium-2",
-   "name": "Radium",
-   "rank": null,
-   "solana": "",
-   "platforms": {
-    "robinhood": "0xfa087a84362fb5c5088d5cd4ae01fbe88269b175"
-   }
+   "solana_candidates": 7
   },
   {
    "symbol": "USDAI",
@@ -1985,6 +1974,80 @@
     "ethereum": "0x0a1a1a107e45b7ced86833863f482bc5f4ed82ef",
     "plasma": "0x0a1a1a107e45b7ced86833863f482bc5f4ed82ef"
    }
+  },
+  {
+   "symbol": "MANA",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "decentraland",
+   "name": "Decentraland",
+   "rank": 224,
+   "solana": "",
+   "platforms": {
+    "ethereum": "0x0f5d2fb29fb7d3cfee444a200298f468908cc942",
+    "polygon-pos": "0xa1c57f48f0deb89f569dfbe6e2b7f46d33606fd4"
+   }
+  },
+  {
+   "symbol": "BILLY",
+   "status": "listed",
+   "why": "the one coingecko listed solana token with this ticker trading when named",
+   "onchain": "the one coingecko listed solana token with this ticker trading when named",
+   "solana_candidates": 8,
+   "name": "BILLY",
+   "solana": "3B5wuUrMEi5yATD7on46hKfej3pfmd7t1RKgrsN3pump",
+   "first_pool": "2024-06-17T01:39:24Z",
+   "liquidity_usd": 248013.02,
+   "coingecko_id": "billy",
+   "verified": true,
+   "holders": 32864,
+   "twitter": "billycoin4ever",
+   "image": "https://coin-images.coingecko.com/coins/images/38745/large/BILLY.jpg?1718680214"
+  },
+  {
+   "symbol": "EOS",
+   "status": "unresolved",
+   "why": "only the ticker was said",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 5
+  },
+  {
+   "symbol": "ETC",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "ethereum-classic",
+   "name": "Ethereum Classic",
+   "rank": 71,
+   "solana": "",
+   "platforms": {}
+  },
+  {
+   "symbol": "RADIUM",
+   "status": "likely",
+   "why": "only listing for the ticker",
+   "coingecko_id": "radium-2",
+   "name": "Radium",
+   "rank": null,
+   "solana": "",
+   "platforms": {
+    "robinhood": "0xfa087a84362fb5c5088d5cd4ae01fbe88269b175"
+   }
+  },
+  {
+   "symbol": "WETH",
+   "status": "listed",
+   "why": "name said on air matches, and it was trading when named",
+   "onchain": "name said on air matches, and it was trading when named",
+   "solana_candidates": 1,
+   "name": "Wrapped Ether (Wormhole)",
+   "solana": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+   "first_pool": "2023-11-02T01:53:02Z",
+   "liquidity_usd": 5120357.28,
+   "coingecko_id": "ethereum-wormhole",
+   "verified": true,
+   "holders": 107520,
+   "twitter": "wormholecrypto",
+   "image": "https://coin-images.coingecko.com/coins/images/22990/large/ETH_wh_small.png?1696522286"
   },
   {
    "symbol": "ACT",
@@ -2021,33 +2084,11 @@
    "solana_candidates": 3
   },
   {
-   "symbol": "MANA",
-   "status": "listed",
-   "why": "name said on air matches",
-   "coingecko_id": "decentraland",
-   "name": "Decentraland",
-   "rank": 224,
-   "solana": "",
-   "platforms": {
-    "ethereum": "0x0f5d2fb29fb7d3cfee444a200298f468908cc942",
-    "polygon-pos": "0xa1c57f48f0deb89f569dfbe6e2b7f46d33606fd4"
-   }
-  },
-  {
-   "symbol": "WETH",
-   "status": "listed",
-   "why": "name said on air matches, and it was trading when named",
-   "onchain": "name said on air matches, and it was trading when named",
-   "solana_candidates": 1,
-   "name": "Wrapped Ether (Wormhole)",
-   "solana": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
-   "first_pool": "2023-11-02T01:53:02Z",
-   "liquidity_usd": 5120357.28,
-   "coingecko_id": "ethereum-wormhole",
-   "verified": true,
-   "holders": 107520,
-   "twitter": "wormholecrypto",
-   "image": "https://coin-images.coingecko.com/coins/images/22990/large/ETH_wh_small.png?1696522286"
+   "symbol": "MCO",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
   },
   {
    "symbol": "YEARN",
@@ -2073,7 +2114,7 @@
     "solana": "7VertkgF9KLhxxJXHX6uaWuoYZTP9LdGj2bWmVXVpump"
    },
    "first_pool": "2026-10-01T22:42:35Z",
-   "liquidity_usd": 98770.36
+   "liquidity_usd": 37338.68
   },
   {
    "symbol": "COPE",
@@ -2133,13 +2174,6 @@
    "image": "https://coin-images.coingecko.com/coins/images/102176833/large/Untitled_Artwork_213.PNG?1788862086"
   },
   {
-   "symbol": "MCO",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
-  },
-  {
    "symbol": "PUPS",
    "status": "listed",
    "why": "only listing for the ticker, named after it, trading when named",
@@ -2152,7 +2186,7 @@
     "solana": "2oGLxYuNBJRcepT1mEV6KnETaLD7Bf6qq3CM6skasBfe"
    },
    "first_pool": "2024-08-28T15:54:01Z",
-   "liquidity_usd": 473532.08,
+   "liquidity_usd": 72274.68,
    "verified": true,
    "holders": 7598,
    "twitter": "PupsToken",
@@ -2171,6 +2205,13 @@
    }
   },
   {
+   "symbol": "USDA",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "name said on air matches no solana token",
+   "solana_candidates": 15
+  },
+  {
    "symbol": "WW",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -2179,10 +2220,19 @@
   },
   {
    "symbol": "ANON",
-   "status": "unresolved",
-   "why": "2 listings match the name",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 6
+   "status": "listed",
+   "why": "name said on air matches, and it was trading when named",
+   "onchain": "name said on air matches, and it was trading when named",
+   "solana_candidates": 6,
+   "name": "Anonymous Coin",
+   "solana": "FhvBDEr46meW6NHWHNeShDzvbXWabNzyT6uGinEgBAGS",
+   "first_pool": "2025-08-15T00:44:49Z",
+   "liquidity_usd": 7627.85,
+   "coingecko_id": "anonymous-coin-2",
+   "verified": true,
+   "holders": 1459,
+   "twitter": "YourAnonBags",
+   "image": "https://coin-images.coingecko.com/coins/images/68863/large/H_NjEv35_200x200.png?1756813465"
   },
   {
    "symbol": "ECO",
@@ -2251,13 +2301,6 @@
    "solana_candidates": 13
   },
   {
-   "symbol": "USDA",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "name said on air matches no solana token",
-   "solana_candidates": 15
-  },
-  {
    "symbol": "WAP",
    "status": "listed",
    "why": "only listing for the ticker, named after it, trading when named",
@@ -2276,6 +2319,13 @@
    "image": "https://coin-images.coingecko.com/coins/images/50680/large/IMG_2851.png?1728742884"
   },
   {
+   "symbol": "CANTON",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "4 unlisted solana tokens share the ticker",
+   "solana_candidates": 6
+  },
+  {
    "symbol": "CBBTC",
    "status": "unresolved",
    "why": "name said on air matches no listing",
@@ -2288,6 +2338,48 @@
    "why": "name said on air matches no listing",
    "onchain": "no solana token with this ticker",
    "solana_candidates": 0
+  },
+  {
+   "symbol": "GEO",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
+  },
+  {
+   "symbol": "GRAM",
+   "status": "listed",
+   "why": "the one top 300 coin with this ticker",
+   "coingecko_id": "the-open-network",
+   "name": "Gram (prev. Toncoin)",
+   "rank": 29,
+   "solana": "",
+   "platforms": {
+    "the-open-network": "EQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAM9c",
+    "ethereum": "0x582d872a1b094fc48f5de31d3b73f2d9be47def1",
+    "binance-smart-chain": "0x76a797a59ba2c17726896976b7b3747bfd1d220f"
+   }
+  },
+  {
+   "symbol": "HEX",
+   "status": "unresolved",
+   "why": "only the ticker was said",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 1
+  },
+  {
+   "symbol": "INU",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 4
+  },
+  {
+   "symbol": "USDH",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "name said on air matches no solana token",
+   "solana_candidates": 2
   },
   {
    "symbol": "USDS",
@@ -2304,7 +2396,7 @@
     "arbitrum-one": "0x6491c05a82219b8d1479057361ff1654749b876b"
    },
    "first_pool": "2024-11-18T19:30:00Z",
-   "liquidity_usd": 31536003.56,
+   "liquidity_usd": 756350.76,
    "verified": true,
    "holders": 11736,
    "twitter": "SkyEcosystem",
@@ -2326,7 +2418,7 @@
    "name": "XMONEY",
    "solana": "5csfa95Xf8ebiCwP9joQ7mtC8KwFvnnejnYx5FbYpump",
    "first_pool": "2024-12-14T06:12:18Z",
-   "liquidity_usd": 38029.14,
+   "liquidity_usd": 24319.91,
    "coingecko_id": "xmoney",
    "verified": true,
    "holders": 3518,
@@ -2339,20 +2431,6 @@
    "why": "only the ticker was said",
    "onchain": "no solana token with this ticker was trading when it was named",
    "solana_candidates": 6
-  },
-  {
-   "symbol": "GRAM",
-   "status": "listed",
-   "why": "the one top 300 coin with this ticker",
-   "coingecko_id": "the-open-network",
-   "name": "Gram (prev. Toncoin)",
-   "rank": 29,
-   "solana": "",
-   "platforms": {
-    "the-open-network": "EQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAM9c",
-    "ethereum": "0x582d872a1b094fc48f5de31d3b73f2d9be47def1",
-    "binance-smart-chain": "0x76a797a59ba2c17726896976b7b3747bfd1d220f"
-   }
   },
   {
    "symbol": "GRT",
@@ -2374,13 +2452,6 @@
    }
   },
   {
-   "symbol": "HEX",
-   "status": "unresolved",
-   "why": "only the ticker was said",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 1
-  },
-  {
    "symbol": "HYPER",
    "status": "unresolved",
    "why": "name said on air matches no listing",
@@ -2399,11 +2470,18 @@
     "solana": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5"
    },
    "first_pool": "2024-03-26T05:26:00Z",
-   "liquidity_usd": 11829803.67,
+   "liquidity_usd": 6361146.96,
    "verified": true,
    "holders": 156530,
    "twitter": "mew",
    "image": "https://coin-images.coingecko.com/coins/images/36440/large/MEW.png?1711442286"
+  },
+  {
+   "symbol": "NIER",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 1
   },
   {
    "symbol": "SPARK",
@@ -2411,13 +2489,6 @@
    "why": "only the ticker was said",
    "onchain": "one listed solana token, but it is not named after the ticker",
    "solana_candidates": 3
-  },
-  {
-   "symbol": "USDH",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "name said on air matches no solana token",
-   "solana_candidates": 2
   },
   {
    "symbol": "VTC",
@@ -2435,13 +2506,6 @@
    "why": "only the ticker was said",
    "onchain": "one unlisted solana token, nothing to confirm it",
    "solana_candidates": 1
-  },
-  {
-   "symbol": "FOMO",
-   "status": "unresolved",
-   "why": "only the ticker was said",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 18
   },
   {
    "symbol": "ICM",
@@ -2471,12 +2535,19 @@
    "name": "Umbra",
    "solana": "PRVT6TB7uss3FrUd2D9xs2zqDBsa3GbMJMwCQsgmeta",
    "first_pool": "2025-10-10T13:22:00Z",
-   "liquidity_usd": 1453058.45,
+   "liquidity_usd": 1231822.22,
    "coingecko_id": "umbra",
    "verified": true,
    "holders": 6487,
    "twitter": "UmbraPrivacy",
    "image": "https://coin-images.coingecko.com/coins/images/69818/large/UMBRA-200.png?1791900539"
+  },
+  {
+   "symbol": "NET",
+   "status": "unresolved",
+   "why": "only the ticker was said",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
   },
   {
    "symbol": "DUPE",
@@ -2490,7 +2561,7 @@
     "solana": "fRfKGCriduzDwSudCwpL7ySCEiboNuryhZDVJtr1a1C"
    },
    "first_pool": "2025-04-29T00:48:41Z",
-   "liquidity_usd": 1249889.69,
+   "liquidity_usd": 382968.8,
    "verified": true,
    "holders": 7063,
    "twitter": "dupe_solana",
@@ -2539,7 +2610,7 @@
     "solana": "nxPqZ4F7ux8Vph5NFu25rEP6Kx9Gr1U6Fmj36Rjpump"
    },
    "first_pool": "2026-10-11T11:16:59Z",
-   "liquidity_usd": 179671.82,
+   "liquidity_usd": 54348.24,
    "verified": true,
    "holders": 21479,
    "image": "https://coin-images.coingecko.com/coins/images/102179596/large/dac.png?1792311847"
@@ -2553,7 +2624,7 @@
    "name": "Opal",
    "solana": "2PzS5SYYWjUFvzXNFaMmRkpjkxGX6R5v8DnKYtdcpump",
    "first_pool": "2026-01-24T20:15:22Z",
-   "liquidity_usd": 87205.55,
+   "liquidity_usd": 50390.56,
    "coingecko_id": "opal-4",
    "verified": true,
    "holders": 2598,
@@ -2645,7 +2716,7 @@
   {
    "symbol": "INDEX",
    "status": "unresolved",
-   "why": "name said on air matches no listing",
+   "why": "only the ticker was said",
    "onchain": "no solana token with this ticker was trading when it was named",
    "solana_candidates": 1
   },
@@ -2661,7 +2732,7 @@
     "solana": "CARSsxWPkpQWvfyRBwfGMGvysJBHdHGfE46X5MNgmeta"
    },
    "first_pool": "2026-07-25T17:10:37Z",
-   "liquidity_usd": 563489.51,
+   "liquidity_usd": 552045.83,
    "named_before_trading": true,
    "verified": true,
    "holders": 1255,
@@ -2689,12 +2760,26 @@
    "name": "Starpower Network Token",
    "solana": "STARqri3xhy6Pyv1EpgdjkPDVcs9FncKcaEP6527krs",
    "first_pool": "2025-09-05T13:44:34Z",
-   "liquidity_usd": 3356.62,
+   "liquidity_usd": 180.67,
    "coingecko_id": "starpower",
    "verified": true,
    "holders": 2246,
    "twitter": "starpowerworld",
    "image": "https://coin-images.coingecko.com/coins/images/102173394/large/starpower.png?1779343117"
+  },
+  {
+   "symbol": "ZEK",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
+  },
+  {
+   "symbol": "CIRCLE",
+   "status": "unresolved",
+   "why": "only the ticker was said",
+   "onchain": "one listed solana token, but it is not named after the ticker",
+   "solana_candidates": 1
   },
   {
    "symbol": "USD1",
@@ -2736,20 +2821,6 @@
    }
   },
   {
-   "symbol": "ZEK",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
-  },
-  {
-   "symbol": "CIRCLE",
-   "status": "unresolved",
-   "why": "only the ticker was said",
-   "onchain": "one listed solana token, but it is not named after the ticker",
-   "solana_candidates": 1
-  },
-  {
    "symbol": "ELIZA",
    "status": "unresolved",
    "why": "only the ticker was said",
@@ -2769,6 +2840,31 @@
    }
   },
   {
+   "symbol": "ELY",
+   "status": "likely",
+   "why": "name matches, but the token is neither listed nor verified by coingecko",
+   "onchain": "name said on air matches, and it was trading when named",
+   "solana_candidates": 2,
+   "name": "Elysium",
+   "solana": "CF7yAtqN6Tx1eKctTtEXiHZhWnj6WG4ePKctcfYFpump",
+   "first_pool": "2026-12-01T16:20:57Z",
+   "liquidity_usd": 3141.45,
+   "verified": false,
+   "holders": 1,
+   "twitter": "Pumpfun/status/2127793137364213863",
+   "image": "https://assets.geckoterminal.com/8nt6nir7onjrdeoediim9u6x6og2"
+  },
+  {
+   "symbol": "MON",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "monad",
+   "name": "Monad",
+   "rank": 141,
+   "solana": "",
+   "platforms": {}
+  },
+  {
    "symbol": "RAYCAT",
    "status": "likely",
    "why": "only listing for the ticker, but it is not named after it",
@@ -2780,7 +2876,7 @@
     "solana": "CFNRDaxFcvRwRSNnA5cHrCCr6AHhk9dNkHWpRUjNupFL"
    },
    "first_pool": "2026-08-13T12:29:41Z",
-   "liquidity_usd": 89022.01,
+   "liquidity_usd": 78753.85,
    "verified": true,
    "holders": 6765,
    "twitter": "RayCat_Solana",
@@ -2808,6 +2904,13 @@
    }
   },
   {
+   "symbol": "MATIC",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "name said on air matches no solana token",
+   "solana_candidates": 1
+  },
+  {
    "symbol": "SI",
    "status": "listed",
    "why": "name said on air matches, biggest of 3",
@@ -2826,30 +2929,6 @@
    "image": "https://coin-images.coingecko.com/coins/images/102178943/large/q628w8jis4oj4kojo982rwo68rje.?1790746669"
   },
   {
-   "symbol": "MATIC",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "name said on air matches no solana token",
-   "solana_candidates": 1
-  },
-  {
-   "symbol": "MON",
-   "status": "listed",
-   "why": "name said on air matches",
-   "coingecko_id": "monad",
-   "name": "Monad",
-   "rank": 141,
-   "solana": "",
-   "platforms": {}
-  },
-  {
-   "symbol": "NOXA",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "5 unlisted solana tokens share the ticker",
-   "solana_candidates": 18
-  },
-  {
    "symbol": "AERO",
    "status": "listed",
    "why": "name said on air matches",
@@ -2862,23 +2941,26 @@
    }
   },
   {
-   "symbol": "FROG",
-   "status": "listed",
-   "why": "name said on air is part of the listing",
-   "coingecko_id": "frog-on-eth",
-   "name": "Frog on ETH",
-   "rank": null,
-   "solana": "",
-   "platforms": {
-    "ethereum": "0x0a2c375553e6965b42c135bb8b15a8914b08de0c"
-   }
-  },
-  {
-   "symbol": "GTA",
+   "symbol": "NOXA",
    "status": "unresolved",
    "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 6
+   "onchain": "5 unlisted solana tokens share the ticker",
+   "solana_candidates": 18
+  },
+  {
+   "symbol": "KNTQ",
+   "status": "listed",
+   "why": "the one top 300 coin with this ticker",
+   "coingecko_id": "kinetiq",
+   "name": "Kinetiq",
+   "rank": 238,
+   "solana": "",
+   "platforms": {
+    "hyperevm": "0x000000000000780555bd0bca3791f89f9542c2d6",
+    "elysium-kinetiq": "0xe45a355d9e9cad2ad85f2d03e3ee3102a036acf0",
+    "hyperliquid": "0xbd31bd605c0a1b82c72aae3587f9061f",
+    "base": "0xb80194e3868511b8f43e1d5d6e255cd9e7c3e7dd"
+   }
   },
   {
    "symbol": "OKX",
@@ -2886,13 +2968,6 @@
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker",
    "solana_candidates": 0
-  },
-  {
-   "symbol": "SHROOM",
-   "status": "unresolved",
-   "why": "only the ticker was said",
-   "onchain": "5 unlisted solana tokens share the ticker",
-   "solana_candidates": 5
   },
   {
    "symbol": "SUSHI",
@@ -2920,11 +2995,64 @@
     "solana": "ChVzxWRmrTeSgwd3Ui3UumcN8KX7VK3WaD4KGeSKpypj"
    },
    "first_pool": "2022-04-28T09:49:03Z",
-   "liquidity_usd": 5266504.97,
+   "liquidity_usd": 1437.59,
    "verified": true,
    "holders": 816,
    "twitter": "sushiswap",
    "image": "https://coin-images.coingecko.com/coins/images/12271/large/512x512_Logo_no_chop.png?1696512101"
+  },
+  {
+   "symbol": "TRUTH",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 5
+  },
+  {
+   "symbol": "ZEKE",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 1
+  },
+  {
+   "symbol": "FROG",
+   "status": "listed",
+   "why": "name said on air is part of the listing",
+   "coingecko_id": "frog-on-eth",
+   "name": "Frog on ETH",
+   "rank": null,
+   "solana": "",
+   "platforms": {
+    "ethereum": "0x0a2c375553e6965b42c135bb8b15a8914b08de0c"
+   }
+  },
+  {
+   "symbol": "GTA",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 6
+  },
+  {
+   "symbol": "SHROOM",
+   "status": "unresolved",
+   "why": "only the ticker was said",
+   "onchain": "5 unlisted solana tokens share the ticker",
+   "solana_candidates": 5
+  },
+  {
+   "symbol": "ZK",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "zksync",
+   "name": "ZKsync",
+   "rank": 322,
+   "solana": "",
+   "platforms": {
+    "zksync": "0x5a7d6b2f92c77fad6ccabd7ee0624e64907eaf3e",
+    "ethereum": "0x66a5cfb2e9c529f14fe6364ad1075df3a649c0a5"
+   }
   },
   {
    "symbol": "KIN",
@@ -2945,11 +3073,11 @@
    "image": "https://coin-images.coingecko.com/coins/images/959/large/image.png?1721122241"
   },
   {
-   "symbol": "TRUTH",
+   "symbol": "ROBOT",
    "status": "unresolved",
    "why": "name said on air matches no listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 5
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
   },
   {
    "symbol": "CLAD",
@@ -2984,17 +3112,37 @@
    "solana_candidates": 8
   },
   {
-   "symbol": "ZK",
+   "symbol": "UST",
+   "status": "listed",
+   "why": "name said on air is part of the listing",
+   "coingecko_id": "terrausd-wormhole",
+   "name": "TerraUSD (Wormhole)",
+   "rank": null,
+   "solana": "9vMJfxuKxXBoEa7rM12mYLMwTacLMLDJqHozw96WQL8i",
+   "platforms": {
+    "solana": "9vMJfxuKxXBoEa7rM12mYLMwTacLMLDJqHozw96WQL8i",
+    "ethereum": "0xa693b19d2931d498c5b318df961919bb4aee87a5",
+    "avalanche": "0xb599c3590f42f8f995ecfa0f85d2980b76862fc1",
+    "polygon-pos": "0xe6469ba6d2fd6130788e0ea9c0a0515900563b59",
+    "binance-smart-chain": "0x3d4350cd54aef9f9b2c29435e0fa809957b3f30a",
+    "fantom": "0x846e4d51d7e2043c1a87e0ab7490b93fb940357b"
+   },
+   "first_pool": "2022-04-28T12:25:26Z",
+   "liquidity_usd": 4014.11,
+   "verified": true,
+   "holders": 7595,
+   "twitter": "wormholecrypto",
+   "image": "https://coin-images.coingecko.com/coins/images/21150/large/UST_wh_small.png?1696520528"
+  },
+  {
+   "symbol": "FIL",
    "status": "listed",
    "why": "name said on air matches",
-   "coingecko_id": "zksync",
-   "name": "ZKsync",
-   "rank": 322,
+   "coingecko_id": "filecoin",
+   "name": "Filecoin",
+   "rank": 103,
    "solana": "",
-   "platforms": {
-    "zksync": "0x5a7d6b2f92c77fad6ccabd7ee0624e64907eaf3e",
-    "ethereum": "0x66a5cfb2e9c529f14fe6364ad1075df3a649c0a5"
-   }
+   "platforms": {}
   },
   {
    "symbol": "TIA",
@@ -3008,6 +3156,26 @@
     "osmosis": "ibc/D79E7D83AB399BFFF93433E54FAA480C191248FC556924A2A8351AE2638B3877",
     "cosmos": "ibc/D79E7D83AB399BFFF93433E54FAA480C191248FC556924A2A8351AE2638B3877"
    }
+  },
+  {
+   "symbol": "WLFI",
+   "status": "listed",
+   "why": "name said on air is part of the listing, biggest of 2",
+   "coingecko_id": "world-liberty-financial",
+   "name": "World Liberty Financial",
+   "rank": 107,
+   "solana": "WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g",
+   "platforms": {
+    "ethereum": "0xda5e1988097297dcdc1f90d4dfe7909e847cbef6",
+    "solana": "WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g",
+    "binance-smart-chain": "0x47474747477b199288bf72a1d702f7fe0fb1deea"
+   },
+   "first_pool": "2025-09-01T09:39:17Z",
+   "liquidity_usd": 89691.92,
+   "verified": true,
+   "holders": 31320,
+   "twitter": "worldlibertyfi",
+   "image": "https://coin-images.coingecko.com/coins/images/50767/large/wlfi.png?1756438915"
   },
   {
    "symbol": "CRIME",
@@ -3067,19 +3235,19 @@
     "solana": "Cy1GS2FqefgaMbi45UunrUzin1rfEmTUYnomddzBpump"
    },
    "first_pool": "2025-01-13T18:07:24Z",
-   "liquidity_usd": 1271356.03,
+   "liquidity_usd": 268364.0,
    "verified": true,
    "holders": 21957,
    "twitter": "mobyagent",
    "image": "https://coin-images.coingecko.com/coins/images/53613/large/PFP_V3.png?1736888476"
   },
   {
-   "symbol": "BCH",
+   "symbol": "ALGO",
    "status": "listed",
    "why": "name said on air matches",
-   "coingecko_id": "bitcoin-cash",
-   "name": "Bitcoin Cash",
-   "rank": 21,
+   "coingecko_id": "algorand",
+   "name": "Algorand",
+   "rank": 81,
    "solana": "",
    "platforms": {}
   },
@@ -3126,26 +3294,11 @@
    "image": "https://assets.geckoterminal.com/0afp1v13c6hpk05xixjteiaq3vf4"
   },
   {
-   "symbol": "OP",
-   "status": "listed",
-   "why": "name said on air matches",
-   "coingecko_id": "optimism",
-   "name": "Optimism",
-   "rank": 171,
-   "solana": "",
-   "platforms": {
-    "optimistic-ethereum": "0x4200000000000000000000000000000000000042"
-   }
-  },
-  {
-   "symbol": "ALGO",
-   "status": "listed",
-   "why": "name said on air matches",
-   "coingecko_id": "algorand",
-   "name": "Algorand",
-   "rank": 81,
-   "solana": "",
-   "platforms": {}
+   "symbol": "ABYSS",
+   "status": "unresolved",
+   "why": "only the ticker was said",
+   "onchain": "3 unlisted solana tokens share the ticker",
+   "solana_candidates": 20
   },
   {
    "symbol": "BASS",
@@ -3153,6 +3306,13 @@
    "why": "no coingecko listing",
    "onchain": "2 unlisted solana tokens share the ticker",
    "solana_candidates": 6
+  },
+  {
+   "symbol": "LIDO",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
   },
   {
    "symbol": "LIGHT",
@@ -3167,62 +3327,6 @@
    "why": "only the ticker was said",
    "onchain": "one listed solana token, but it is not named after the ticker",
    "solana_candidates": 4
-  },
-  {
-   "symbol": "QNT",
-   "status": "listed",
-   "why": "name said on air matches",
-   "coingecko_id": "quant-network",
-   "name": "Quant",
-   "rank": 42,
-   "solana": "",
-   "platforms": {
-    "ethereum": "0x4a220e6096b25eadb88358cb44068a3248254675",
-    "energi": "0x462b35452e552a66b519ecf70aedb1835d434965"
-   }
-  },
-  {
-   "symbol": "UST",
-   "status": "listed",
-   "why": "name said on air is part of the listing",
-   "coingecko_id": "terrausd-wormhole",
-   "name": "TerraUSD (Wormhole)",
-   "rank": null,
-   "solana": "9vMJfxuKxXBoEa7rM12mYLMwTacLMLDJqHozw96WQL8i",
-   "platforms": {
-    "solana": "9vMJfxuKxXBoEa7rM12mYLMwTacLMLDJqHozw96WQL8i",
-    "ethereum": "0xa693b19d2931d498c5b318df961919bb4aee87a5",
-    "avalanche": "0xb599c3590f42f8f995ecfa0f85d2980b76862fc1",
-    "polygon-pos": "0xe6469ba6d2fd6130788e0ea9c0a0515900563b59",
-    "binance-smart-chain": "0x3d4350cd54aef9f9b2c29435e0fa809957b3f30a",
-    "fantom": "0x846e4d51d7e2043c1a87e0ab7490b93fb940357b"
-   },
-   "first_pool": "2022-04-28T12:25:26Z",
-   "liquidity_usd": 4173.41,
-   "verified": true,
-   "holders": 7595,
-   "twitter": "wormholecrypto",
-   "image": "https://coin-images.coingecko.com/coins/images/21150/large/UST_wh_small.png?1696520528"
-  },
-  {
-   "symbol": "WLFI",
-   "status": "listed",
-   "why": "name said on air is part of the listing, biggest of 2",
-   "coingecko_id": "world-liberty-financial",
-   "name": "World Liberty Financial",
-   "rank": 107,
-   "solana": "WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g",
-   "platforms": {
-    "ethereum": "0xda5e1988097297dcdc1f90d4dfe7909e847cbef6",
-    "solana": "WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g",
-    "binance-smart-chain": "0x47474747477b199288bf72a1d702f7fe0fb1deea"
-   },
-   "first_pool": "2025-09-01T09:39:17Z",
-   "liquidity_usd": 89691.92,
-   "verified": true,
-   "holders": 31320,
-   "twitter": "worldlibertyfi",
-   "image": "https://coin-images.coingecko.com/coins/images/50767/large/wlfi.png?1756438915"
   },
   {
    "symbol": "ZOE",
@@ -3296,12 +3400,19 @@
     "solana": "3KHMZhpthXuiCcgfTv7vVu9PpEz64KAEURFwi6Lopump"
    },
    "first_pool": "2026-04-25T15:37:06Z",
-   "liquidity_usd": 9104908.85,
+   "liquidity_usd": 36906.75,
    "verified": true,
    "holders": 7716,
    "twitter": "goblinpump",
    "graduated_at": "2026-04-25T15:37:06.000Z",
    "image": "https://coin-images.coingecko.com/coins/images/102173092/large/178497B8-7F60-4346-8BF3-DD35B14DCDE5.png?1785394373"
+  },
+  {
+   "symbol": "JELLY",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 1
   },
   {
    "symbol": "LDO",
@@ -3317,13 +3428,6 @@
     "polygon-pos": "0xc3c7d422809852031b44ab29eec9f1eff2a58756",
     "arbitrum-one": "0x13ad51ed4f1b7e9dc168d8a00cb3f4ddd85efa60"
    }
-  },
-  {
-   "symbol": "LIDO",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
   },
   {
    "symbol": "ORB",
@@ -3386,11 +3490,32 @@
    "solana_candidates": 2
   },
   {
-   "symbol": "JELLY",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 1
+   "symbol": "ICP",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "internet-computer",
+   "name": "Internet Computer",
+   "rank": 65,
+   "solana": "",
+   "platforms": {
+    "internet-computer": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+    "ethereum": "0x00f3c42833c3170159af4e92dbb451fb3f708917",
+    "base": "0x00f3c42833c3170159af4e92dbb451fb3f708917"
+   }
+  },
+  {
+   "symbol": "JEWEL",
+   "status": "listed",
+   "why": "name said on air is part of the listing",
+   "coingecko_id": "defi-kingdoms",
+   "name": "DeFi Kingdoms",
+   "rank": null,
+   "solana": "",
+   "platforms": {
+    "avalanche": "0x997ddaa07d716995de90577c123db411584e5e46",
+    "metis-andromeda": "0x17c09cfc96c865cf546d73365cedb6dc66986963",
+    "harmony-shard-0": "0x72cb10c6bfa5624dd07ef608027e366bd690048f"
+   }
   },
   {
    "symbol": "OTC",
@@ -3405,6 +3530,16 @@
    "why": "no coingecko listing",
    "onchain": "one unlisted solana token, nothing to confirm it",
    "solana_candidates": 2
+  },
+  {
+   "symbol": "RUNE",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "thorchain",
+   "name": "THORChain",
+   "rank": 156,
+   "solana": "",
+   "platforms": {}
   },
   {
    "symbol": "STARK",
@@ -3427,6 +3562,13 @@
    }
   },
   {
+   "symbol": "AVE",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
+  },
+  {
    "symbol": "CLUED",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -3445,11 +3587,18 @@
     "solana": "C7heQqfNzdMbUFQwcHkL9FvdwsFsDRBnfwZDDyWYCLTZ"
    },
    "first_pool": "2025-01-30T20:45:40Z",
-   "liquidity_usd": 273868.7,
+   "liquidity_usd": 183643.88,
    "verified": true,
    "holders": 12020,
    "twitter": "Collaterize",
    "image": "https://coin-images.coingecko.com/coins/images/54178/large/collaterize-logo.png?1761788970"
+  },
+  {
+   "symbol": "DEUS",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "name said on air matches no solana token",
+   "solana_candidates": 15
   },
   {
    "symbol": "EIGEN",
@@ -3462,20 +3611,6 @@
    "platforms": {
     "ethereum": "0xec53bf9167f50cdeb3ae105f56099aaab9061f83",
     "base": "0x2081ab0d9ec9e4303234ab26d86b20b3367946ee"
-   }
-  },
-  {
-   "symbol": "JEWEL",
-   "status": "listed",
-   "why": "name said on air is part of the listing",
-   "coingecko_id": "defi-kingdoms",
-   "name": "DeFi Kingdoms",
-   "rank": null,
-   "solana": "",
-   "platforms": {
-    "avalanche": "0x997ddaa07d716995de90577c123db411584e5e46",
-    "metis-andromeda": "0x17c09cfc96c865cf546d73365cedb6dc66986963",
-    "harmony-shard-0": "0x72cb10c6bfa5624dd07ef608027e366bd690048f"
    }
   },
   {
@@ -3503,16 +3638,6 @@
    "platforms": {
     "robinhood": "0xcd45e9d812f2052df1f320e442c2336489e167b9"
    }
-  },
-  {
-   "symbol": "RUNE",
-   "status": "listed",
-   "why": "name said on air matches",
-   "coingecko_id": "thorchain",
-   "name": "THORChain",
-   "rank": 156,
-   "solana": "",
-   "platforms": {}
   },
   {
    "symbol": "STG",
@@ -3565,6 +3690,13 @@
    "solana_candidates": 1
   },
   {
+   "symbol": "ZACH",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "2 unlisted solana tokens share the ticker",
+   "solana_candidates": 2
+  },
+  {
    "symbol": "ANI",
    "status": "listed",
    "why": "the one coingecko listed solana token with this ticker trading when named",
@@ -3573,7 +3705,7 @@
    "name": "Ani Grok Companion",
    "solana": "9tqjeRS1swj36Ee5C1iGiwAxjQJNGAVCzaTLwFY8bonk",
    "first_pool": "2025-07-14T10:34:39Z",
-   "liquidity_usd": 563470.67,
+   "liquidity_usd": 83454.47,
    "coingecko_id": "ani-grok-companion",
    "verified": true,
    "holders": 16742,
@@ -3601,14 +3733,11 @@
    "solana_candidates": 7
   },
   {
-   "symbol": "ETC",
-   "status": "listed",
-   "why": "name said on air matches",
-   "coingecko_id": "ethereum-classic",
-   "name": "Ethereum Classic",
-   "rank": 71,
-   "solana": "",
-   "platforms": {}
+   "symbol": "DFK",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
   },
   {
    "symbol": "HBAR",
@@ -3632,7 +3761,7 @@
     "solana": "C1mBfBoDkwWfd6uTFZp62ARHLjeVp3bDpCDMfMZtPngE"
    },
    "first_pool": "2026-09-28T20:05:16Z",
-   "liquidity_usd": 71240.23,
+   "liquidity_usd": 46922.66,
    "verified": true,
    "holders": 10766,
    "twitter": "Hoookedpad",
@@ -3645,6 +3774,13 @@
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker",
    "solana_candidates": 0
+  },
+  {
+   "symbol": "LIQ",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "name said on air matches no solana token",
+   "solana_candidates": 2
   },
   {
    "symbol": "MOON",
@@ -3721,17 +3857,17 @@
     "solana": "SRMuApVNdxXokk5GT7XD5cUUgXMBCoAz2LHeuAoKWRt"
    },
    "first_pool": "2022-04-28T09:46:12Z",
-   "liquidity_usd": 85815.51,
+   "liquidity_usd": 84839.51,
    "verified": true,
    "holders": 30937,
    "twitter": "projectserum",
    "image": "https://coin-images.coingecko.com/coins/images/11970/large/serum-logo.png?1696511829"
   },
   {
-   "symbol": "ZACH",
+   "symbol": "USDI",
    "status": "unresolved",
    "why": "no coingecko listing",
-   "onchain": "2 unlisted solana tokens share the ticker",
+   "onchain": "name said on air matches no solana token",
    "solana_candidates": 2
   },
   {
@@ -3742,11 +3878,30 @@
    "solana_candidates": 6
   },
   {
-   "symbol": "AVE",
+   "symbol": "AEON",
    "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
+   "why": "only the ticker was said",
+   "onchain": "one listed solana token, but it is not named after the ticker",
+   "solana_candidates": 13
+  },
+  {
+   "symbol": "APT",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "aptos",
+   "name": "Aptos",
+   "rank": 113,
+   "solana": "",
+   "platforms": {
+    "aptos": "0x1::aptos_coin::AptosCoin"
+   }
+  },
+  {
+   "symbol": "ASTRO",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 4
   },
   {
    "symbol": "AXIE",
@@ -3792,6 +3947,23 @@
    "solana_candidates": 10
   },
   {
+   "symbol": "CC",
+   "status": "listed",
+   "why": "name said on air matches, and it was trading when named",
+   "onchain": "name said on air matches, and it was trading when named",
+   "solana_candidates": 18,
+   "name": "creator capital",
+   "solana": "E3i7sTY5QYEBh3itepnomZQt7Eh5kzmHFk1vkm2pump",
+   "first_pool": "2026-08-12T01:06:12Z",
+   "liquidity_usd": 17436.0,
+   "coingecko_id": "creator-capital",
+   "verified": true,
+   "holders": 4712,
+   "twitter": "creatorcapitalx",
+   "graduated_at": "2026-08-12T01:26:35.000Z",
+   "image": "https://coin-images.coingecko.com/coins/images/102175542/large/3up28uin2k5ixizbg2p73uykq7co.?1786694305"
+  },
+  {
    "symbol": "CLOUT",
    "status": "unresolved",
    "why": "only the ticker was said",
@@ -3800,13 +3972,6 @@
   },
   {
    "symbol": "DEEM",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
-  },
-  {
-   "symbol": "DFK",
    "status": "unresolved",
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker",
@@ -3849,7 +4014,7 @@
    "name": "FWOG",
    "solana": "A8C3xuqscfmyLrte3VmTqrAq8kgMASius9AFNANwpump",
    "first_pool": "2024-07-30T01:34:18Z",
-   "liquidity_usd": 5355862.64,
+   "liquidity_usd": 989619.86,
    "coingecko_id": "fwog",
    "verified": true,
    "holders": 67244,
@@ -3876,6 +4041,13 @@
    "verified": false,
    "twitter": "KabutoKing_",
    "image": "https://assets.geckoterminal.com/uxoker7u2sf5qzwbyulrkfodx06f"
+  },
+  {
+   "symbol": "KHYPE",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
   },
   {
    "symbol": "LIGER",
@@ -3951,6 +4123,13 @@
    }
   },
   {
+   "symbol": "QI",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 12
+  },
+  {
    "symbol": "SHIFU",
    "status": "likely",
    "why": "only listing for the ticker",
@@ -3971,12 +4150,19 @@
    "name": "Streamflow",
    "solana": "STREAMribRwybYpMmSYoCsQUdr6MZNXEqHgm7p1gu9M",
    "first_pool": "2024-12-17T12:51:53Z",
-   "liquidity_usd": 823266.43,
+   "liquidity_usd": 173770.26,
    "coingecko_id": "streamflow",
    "verified": true,
    "holders": 22863,
    "twitter": "streamflow_fi",
    "image": "https://coin-images.coingecko.com/coins/images/51424/large/05sf-logo-200x200.png?1731185130"
+  },
+  {
+   "symbol": "STRIKE",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "name said on air matches no solana token",
+   "solana_candidates": 2
   },
   {
    "symbol": "SUPER",
@@ -4037,7 +4223,7 @@
     "tron": "TYhWwKpw43ENFWBTGpzLHn3882f2au7SMi"
    },
    "first_pool": "2025-06-04T16:19:57Z",
-   "liquidity_usd": 36091917.42,
+   "liquidity_usd": 14734959.21,
    "named_before_trading": true,
    "verified": true,
    "holders": 7462,
@@ -4055,13 +4241,6 @@
    "platforms": {
     "robinhood": "0x7dbf38976f6d3b9c529e7d9484a71898b409ee6a"
    }
-  },
-  {
-   "symbol": "AEON",
-   "status": "unresolved",
-   "why": "only the ticker was said",
-   "onchain": "one listed solana token, but it is not named after the ticker",
-   "solana_candidates": 13
   },
   {
    "symbol": "ASTR",
@@ -4092,21 +4271,18 @@
    "solana_candidates": 1
   },
   {
-   "symbol": "CC",
-   "status": "listed",
-   "why": "name said on air matches, and it was trading when named",
-   "onchain": "name said on air matches, and it was trading when named",
-   "solana_candidates": 18,
-   "name": "creator capital",
-   "solana": "E3i7sTY5QYEBh3itepnomZQt7Eh5kzmHFk1vkm2pump",
-   "first_pool": "2026-08-12T01:06:12Z",
-   "liquidity_usd": 20561.41,
-   "coingecko_id": "creator-capital",
-   "verified": true,
-   "holders": 4712,
-   "twitter": "creatorcapitalx",
-   "graduated_at": "2026-08-12T01:26:35.000Z",
-   "image": "https://coin-images.coingecko.com/coins/images/102175542/large/3up28uin2k5ixizbg2p73uykq7co.?1786694305"
+   "symbol": "CANTO",
+   "status": "likely",
+   "why": "only listing for the ticker",
+   "coingecko_id": "canto",
+   "name": "CANTO",
+   "rank": null,
+   "solana": "",
+   "platforms": {
+    "canto": "0x826551890dc65655a0aceca109ab11abdbd7a07b",
+    "ethereum": "0x56c03b8c4fa80ba37f5a7b60caaaef749bb5b220",
+    "osmosis": "ibc/47CAF2DB8C016FAC960F33BC492FD8E454593B65CC59D70FA9D9F30424F9C32F"
+   }
   },
   {
    "symbol": "DADDY",
@@ -4120,7 +4296,7 @@
     "solana": "4Cnk9EPnW5ixfLZatCPJjDB1PUtcRpVVgTQukm9epump"
    },
    "first_pool": "2024-06-09T20:18:21Z",
-   "liquidity_usd": 1239582.35,
+   "liquidity_usd": 519934.06,
    "verified": true,
    "holders": 63813,
    "image": "https://coin-images.coingecko.com/coins/images/38684/large/DADDY_TATE.png?1718336003"
@@ -4201,6 +4377,24 @@
    }
   },
   {
+   "symbol": "IO",
+   "status": "listed",
+   "why": "only listing for the ticker, named after it, trading when named",
+   "coingecko_id": "io",
+   "name": "io.net",
+   "rank": 433,
+   "solana": "BZLbGTNCSFfoth2GYDtwr7e4imWzpR5jqcUuGEwr646K",
+   "platforms": {
+    "solana": "BZLbGTNCSFfoth2GYDtwr7e4imWzpR5jqcUuGEwr646K"
+   },
+   "first_pool": "2024-06-11T08:34:00Z",
+   "liquidity_usd": 93621.12,
+   "verified": true,
+   "holders": 86564,
+   "twitter": "ionet",
+   "image": "https://coin-images.coingecko.com/coins/images/37754/large/io_blackbg.png?1715446363"
+  },
+  {
    "symbol": "MICHI",
    "status": "unresolved",
    "why": "its only listing had no solana pool when it was named",
@@ -4278,7 +4472,7 @@
    "name": "PAWS",
    "solana": "PAWSxhjTyNJELywYiYTxCN857utnYmWXu7Q59Vgn6ZQ",
    "first_pool": "2025-03-13T20:55:28Z",
-   "liquidity_usd": 68699.37,
+   "liquidity_usd": 815.2,
    "coingecko_id": "paws",
    "verified": true,
    "holders": 94332,
@@ -4321,19 +4515,12 @@
    "name": "Sonic SVM",
    "solana": "SonicxvLud67EceaEzCLRnMTBqzYUUYNr93DBkBdDES",
    "first_pool": "2025-01-05T20:58:00Z",
-   "liquidity_usd": 640350.88,
+   "liquidity_usd": 59255.57,
    "coingecko_id": "sonic-svm",
    "verified": true,
    "holders": 43360,
    "twitter": "SonicSVM",
    "image": "https://coin-images.coingecko.com/coins/images/53061/large/Token.png?1735169618"
-  },
-  {
-   "symbol": "STRIKE",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "name said on air matches no solana token",
-   "solana_candidates": 2
   },
   {
    "symbol": "SWOLF",
@@ -4360,7 +4547,7 @@
     "solana": "ACtfUWtgvaXrQGNMiohTusi5jcx5RJf5zwu9aAxkpump"
    },
    "first_pool": "2026-04-11T08:01:55Z",
-   "liquidity_usd": 124696.96,
+   "liquidity_usd": 93068.62,
    "verified": true,
    "holders": 11896,
    "twitter": "officialuncx",
@@ -4373,13 +4560,6 @@
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker",
    "solana_candidates": 0
-  },
-  {
-   "symbol": "USDI",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "name said on air matches no solana token",
-   "solana_candidates": 2
   },
   {
    "symbol": "VAR",
@@ -4439,11 +4619,16 @@
    }
   },
   {
-   "symbol": "ASTRO",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 4
+   "symbol": "ASTRA",
+   "status": "likely",
+   "why": "only listing for the ticker",
+   "coingecko_id": "astraai",
+   "name": "ASTRA",
+   "rank": null,
+   "solana": "",
+   "platforms": {
+    "ethereum": "0xf06ad17b0db75dbf71dbddfcde93e85c660f916c"
+   }
   },
   {
    "symbol": "AVAC",
@@ -4495,6 +4680,13 @@
    "solana_candidates": 5
   },
   {
+   "symbol": "BT",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 19
+  },
+  {
    "symbol": "BULL",
    "status": "unresolved",
    "why": "name said on air matches no listing",
@@ -4507,27 +4699,6 @@
    "why": "name said on air matches no listing",
    "onchain": "name said on air matches no solana token",
    "solana_candidates": 8
-  },
-  {
-   "symbol": "CANTO",
-   "status": "likely",
-   "why": "only listing for the ticker",
-   "coingecko_id": "canto",
-   "name": "CANTO",
-   "rank": null,
-   "solana": "",
-   "platforms": {
-    "canto": "0x826551890dc65655a0aceca109ab11abdbd7a07b",
-    "ethereum": "0x56c03b8c4fa80ba37f5a7b60caaaef749bb5b220",
-    "osmosis": "ibc/47CAF2DB8C016FAC960F33BC492FD8E454593B65CC59D70FA9D9F30424F9C32F"
-   }
-  },
-  {
-   "symbol": "CANTON",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "4 unlisted solana tokens share the ticker",
-   "solana_candidates": 6
   },
   {
    "symbol": "CCM",
@@ -4556,7 +4727,7 @@
     "solana": "BXoHJddsWJLHtAopeiSbKUSELsu8hSFMs8baGMDkpump"
    },
    "first_pool": "2026-10-03T22:08:10Z",
-   "liquidity_usd": 40359.58,
+   "liquidity_usd": 16605.7,
    "verified": true,
    "holders": 7769,
    "twitter": "crawlnetwork",
@@ -4590,6 +4761,21 @@
    "solana_candidates": 0
   },
   {
+   "symbol": "FET",
+   "status": "listed",
+   "why": "the one top 300 coin with this ticker",
+   "coingecko_id": "fetch-ai",
+   "name": "Artificial Superintelligence Alliance",
+   "rank": 124,
+   "solana": "",
+   "platforms": {
+    "ethereum": "0xaea46a60368a7bd060eec7df8cba43b7ef41ad85",
+    "osmosis": "ibc/5D1F516200EE8C6B2354102143B78A2DEDA25EDE771AC0F8DC3C1837C8FD4447",
+    "binance-smart-chain": "0x031b41e504677879370e9dbcf937283a8691fa7f",
+    "cardano": "e824c0011176f0926ad51f492bcc63ac6a03a589653520839dc7e3d9464554"
+   }
+  },
+  {
    "symbol": "FOG",
    "status": "unresolved",
    "why": "only the ticker was said",
@@ -4610,7 +4796,7 @@
     "solana": "eEUiUs4JWYZrp72djAGF1A8PhpR6rHphGeGN7GbVLp6"
    },
    "first_pool": "2025-04-04T09:14:53Z",
-   "liquidity_usd": 93469.25,
+   "liquidity_usd": 93297.99,
    "verified": true,
    "holders": 676,
    "twitter": "GoGalaGames",
@@ -4634,31 +4820,6 @@
    "platforms": {
     "ethereum": "0x6c3fe25a4de7fa243c653cfe1f165bf11d99704e"
    }
-  },
-  {
-   "symbol": "INU",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 4
-  },
-  {
-   "symbol": "IO",
-   "status": "listed",
-   "why": "only listing for the ticker, named after it, trading when named",
-   "coingecko_id": "io",
-   "name": "io.net",
-   "rank": 433,
-   "solana": "BZLbGTNCSFfoth2GYDtwr7e4imWzpR5jqcUuGEwr646K",
-   "platforms": {
-    "solana": "BZLbGTNCSFfoth2GYDtwr7e4imWzpR5jqcUuGEwr646K"
-   },
-   "first_pool": "2024-06-11T08:34:00Z",
-   "liquidity_usd": 441975.03,
-   "verified": true,
-   "holders": 86564,
-   "twitter": "ionet",
-   "image": "https://coin-images.coingecko.com/coins/images/37754/large/io_blackbg.png?1715446363"
   },
   {
    "symbol": "LEVER",
@@ -4701,11 +4862,18 @@
     "energi": "0x0702bf2abbb53f8feb101a71199965b891dbae97"
    },
    "first_pool": "2022-04-28T09:49:03Z",
-   "liquidity_usd": 4752.41,
+   "liquidity_usd": 4751.54,
    "verified": true,
    "holders": 1651,
    "twitter": "MAPS_ME",
    "image": "https://coin-images.coingecko.com/coins/images/13556/large/Copy_of_image_%28139%29.png?1696513311"
+  },
+  {
+   "symbol": "MEM",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
   },
   {
    "symbol": "MOMO",
@@ -4754,7 +4922,7 @@
    "name": "PairPunk",
    "solana": "6z9XSmYTZffoPUrpuManU7rxjfn7naEbWnDacdAXbonk",
    "first_pool": "2025-10-02T10:31:11Z",
-   "liquidity_usd": 10468.8,
+   "liquidity_usd": 8109.42,
    "coingecko_id": "pairpunk",
    "verified": true,
    "holders": 324,
@@ -4778,18 +4946,11 @@
     "robinhood": "0x30de7ae4c9578d110a97367ede9f7765cdce06ea"
    },
    "first_pool": "2026-10-21T16:34:23Z",
-   "liquidity_usd": 45281.35,
+   "liquidity_usd": 29618.33,
    "verified": true,
    "holders": 1998,
    "twitter": "launchonpangea",
    "image": "https://coin-images.coingecko.com/coins/images/102179697/large/pangea.jpg?1792650662"
-  },
-  {
-   "symbol": "QI",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 12
   },
   {
    "symbol": "RAR",
@@ -4895,18 +5056,6 @@
    }
   },
   {
-   "symbol": "STRAT",
-   "status": "listed",
-   "why": "name said on air matches",
-   "coingecko_id": "eth-strategy",
-   "name": "ETH Strategy",
-   "rank": null,
-   "solana": "",
-   "platforms": {
-    "ethereum": "0x14cf922aa1512adfc34409b63e18d391e4a86a2f"
-   }
-  },
-  {
    "symbol": "SYRUP",
    "status": "listed",
    "why": "the one top 300 coin with this ticker",
@@ -4941,11 +5090,25 @@
    "solana_candidates": 2
   },
   {
+   "symbol": "UTIA",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "name said on air matches no solana token",
+   "solana_candidates": 2
+  },
+  {
    "symbol": "VEN",
    "status": "unresolved",
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker",
    "solana_candidates": 0
+  },
+  {
+   "symbol": "YAMS",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 11
   },
   {
    "symbol": "ZEX",
@@ -4959,7 +5122,7 @@
     "solana": "ZEXy1pqteRu3n13kdyh4LwPQknkFk3GzmMYMuNadWPo"
    },
    "first_pool": "2024-06-25T23:22:00Z",
-   "liquidity_usd": 257717.09,
+   "liquidity_usd": 1402.16,
    "verified": true,
    "holders": 27212,
    "twitter": "ZetaMarkets",
@@ -4984,7 +5147,7 @@
     "solana": "8XtRWb4uAAJFMP4QQhoYYCWR6XXb7ybcCdiqPwz9s5WS"
    },
    "first_pool": "2024-03-26T02:26:00Z",
-   "liquidity_usd": 641061.06,
+   "liquidity_usd": 474081.85,
    "verified": true,
    "holders": 19523,
    "twitter": "a1lon9",
@@ -5002,7 +5165,7 @@
     "solana": "Cdq1WR1d4i2hMrqKUWgZeUbRpkhamGHSvm1f6ATpuray"
    },
    "first_pool": "2025-07-07T09:08:00Z",
-   "liquidity_usd": 139901.15,
+   "liquidity_usd": 29328.84,
    "verified": true,
    "holders": 90254,
    "twitter": "altcoinofsol",
@@ -5053,13 +5216,6 @@
    "solana_candidates": 8
   },
   {
-   "symbol": "BT",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 19
-  },
-  {
    "symbol": "BUCK",
    "status": "likely",
    "why": "only listing for the ticker",
@@ -5091,6 +5247,25 @@
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker",
    "solana_candidates": 0
+  },
+  {
+   "symbol": "CCAT",
+   "status": "likely",
+   "why": "only listing for the ticker",
+   "coingecko_id": "communist-cat",
+   "name": "Communist Cat",
+   "rank": null,
+   "solana": "",
+   "platforms": {
+    "the-open-network": "EQBpfD5q4aFgHU17KvNPN_P0QOy41MOIj2TwGX0bbAz44DNs"
+   }
+  },
+  {
+   "symbol": "CLAWS",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 12
   },
   {
    "symbol": "CLUB",
@@ -5128,13 +5303,6 @@
    "solana_candidates": 6
   },
   {
-   "symbol": "FET",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 10
-  },
-  {
    "symbol": "FIONA",
    "status": "listed",
    "why": "the one coingecko listed solana token with this ticker trading when named",
@@ -5143,20 +5311,13 @@
    "name": "Fiona the Hippo",
    "solana": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
    "first_pool": "2026-11-19T20:53:29Z",
-   "liquidity_usd": 121374.95,
+   "liquidity_usd": 101118.48,
    "coingecko_id": "fiona-the-hippo",
    "verified": true,
    "holders": 8719,
    "twitter": "FionaHippoOG",
    "graduated_at": "2026-11-19T20:53:29.000Z",
    "image": "https://coin-images.coingecko.com/coins/images/102180381/large/1sopyh9vztlbskjzbj7zl8gr35sw.?1795304487"
-  },
-  {
-   "symbol": "GEO",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
   },
   {
    "symbol": "GM",
@@ -5188,7 +5349,7 @@
    "name": "Official Hunter Biden Coin",
    "solana": "46ZgvYYM2b8t8bFJXntu7JAZG5sJ8uxUTcSCUT19pump",
    "first_pool": "2026-05-22T01:14:11Z",
-   "liquidity_usd": 3010.87,
+   "liquidity_usd": 2889.46,
    "verified": false,
    "holders": 45,
    "twitter": "Armin15532535/status/2057631057659207928",
@@ -5221,7 +5382,7 @@
     "solana": "AsyfR3e5JcPqWot4H5MMhQUm7DZ4zwQrcp2zbB7vpump"
    },
    "first_pool": "2024-10-21T02:44:49Z",
-   "liquidity_usd": 161957.51,
+   "liquidity_usd": 26986.17,
    "verified": true,
    "holders": 7231,
    "twitter": "IQ6900_",
@@ -5260,6 +5421,13 @@
    "image": "https://coin-images.coingecko.com/coins/images/52426/large/ttPwZzdp_400x400.jpg?1733330836"
   },
   {
+   "symbol": "LZO",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
+  },
+  {
    "symbol": "MAGA",
    "status": "listed",
    "why": "name said on air matches",
@@ -5271,7 +5439,7 @@
     "solana": "Hon2rHAiqkcDtUzL5gA2vjXPr7T1MPCK2UT2AHKCpump"
    },
    "first_pool": "2026-02-20T22:02:46Z",
-   "liquidity_usd": 126418.15,
+   "liquidity_usd": 79745.06,
    "named_before_trading": true,
    "verified": true,
    "holders": 10622,
@@ -5280,11 +5448,16 @@
    "image": "https://coin-images.coingecko.com/coins/images/102172900/large/fnvekkfw3gzqdqmbmjvmxsvbolv3.?1776494845"
   },
   {
-   "symbol": "MEM",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
+   "symbol": "MEGA",
+   "status": "listed",
+   "why": "name said on air is part of the listing",
+   "coingecko_id": "megaeth",
+   "name": "MegaETH",
+   "rank": 435,
+   "solana": "",
+   "platforms": {
+    "megaeth": "0x28b7e77f82b25b95953825f1e3ea0e36c1c29861"
+   }
   },
   {
    "symbol": "MEMORY",
@@ -5326,7 +5499,7 @@
     "solana": "3oY5NnNAbnRK4eNzPWZFmtAWVW4RNumpni4XtGarpump"
    },
    "first_pool": "2026-09-01T09:24:13Z",
-   "liquidity_usd": 6139.03
+   "liquidity_usd": 5923.95
   },
   {
    "symbol": "MOOD",
@@ -5351,7 +5524,7 @@
    "name": "Neon EVM Token",
    "solana": "NeonTjSjsuo3rexg9o6vHuMXw62f9V7zvmu8M8Zut44",
    "first_pool": "2023-11-15T19:43:02Z",
-   "liquidity_usd": 163190.62,
+   "liquidity_usd": 11357.76,
    "coingecko_id": "neon",
    "verified": true,
    "holders": 16847,
@@ -5539,7 +5712,7 @@
    "name": "Swarmed",
    "solana": "5g9PWcRUHpmqm5uKycpShKXJB18sGLeCEzgB3qrRpump",
    "first_pool": "2026-09-25T08:43:25Z",
-   "liquidity_usd": 18807.88,
+   "liquidity_usd": 3838.16,
    "coingecko_id": "swarmed",
    "verified": true,
    "holders": 1692,
@@ -5553,6 +5726,23 @@
    "why": "only the ticker was said",
    "onchain": "one unlisted solana token, nothing to confirm it",
    "solana_candidates": 9
+  },
+  {
+   "symbol": "TARGON",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
+  },
+  {
+   "symbol": "THETA",
+   "status": "listed",
+   "why": "the one top 300 coin with this ticker",
+   "coingecko_id": "theta-token",
+   "name": "Theta Network",
+   "rank": 197,
+   "solana": "",
+   "platforms": {}
   },
   {
    "symbol": "TORN",
@@ -5607,19 +5797,12 @@
    "name": "Uranus",
    "solana": "BFgdzMkTPdKKJeTipv2njtDEwhKxkgFueJQfJGt1jups",
    "first_pool": "2025-07-03T04:20:21Z",
-   "liquidity_usd": 542767.75,
+   "liquidity_usd": 85537.35,
    "coingecko_id": "uranus-4",
    "verified": true,
    "holders": 12077,
    "twitter": "Enter_Uranus",
    "image": "https://coin-images.coingecko.com/coins/images/67464/large/Logotype_%284%29.png?1756100209"
-  },
-  {
-   "symbol": "UTIA",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "name said on air matches no solana token",
-   "solana_candidates": 2
   },
   {
    "symbol": "VECTOR",
@@ -5678,13 +5861,6 @@
    "solana_candidates": 7
   },
   {
-   "symbol": "YAMS",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 11
-  },
-  {
    "symbol": "ZACK",
    "status": "listed",
    "why": "only listing for the ticker, named after it, trading when named",
@@ -5696,7 +5872,7 @@
     "solana": "8vCAUbxejdtaxn6jnX5uaQTyTZLmXALg9u1bvFCAjtx7"
    },
    "first_pool": "2024-05-15T21:26:49Z",
-   "liquidity_usd": 501538.33,
+   "liquidity_usd": 34956.01,
    "verified": true,
    "holders": 18066,
    "twitter": "ZackMorrisSOL",
@@ -5717,7 +5893,7 @@
     "solana": "4Zp52aF4hZi9fzH19xpbWKYKQvgLyCN67KFbrQDqeTKh"
    },
    "first_pool": "2026-02-02T01:49:35Z",
-   "liquidity_usd": 546294.25,
+   "liquidity_usd": 542852.89,
    "verified": true,
    "holders": 2364,
    "twitter": "zama",
@@ -5735,7 +5911,7 @@
     "solana": "G85CQEBqwsoe3qkb5oXXpdZFh7uhYXhDRsQAM4aJuBLV"
    },
    "first_pool": "2025-07-21T17:36:14Z",
-   "liquidity_usd": 390044.91,
+   "liquidity_usd": 57001.99,
    "verified": true,
    "holders": 2613,
    "twitter": "spncrk",
@@ -5786,7 +5962,7 @@
     "solana": "HaCUz8NfR9LqWVQvXqYxR2ast9BHsEScdgS941LKeBLV"
    },
    "first_pool": "2025-07-15T19:11:00Z",
-   "liquidity_usd": 104707.09,
+   "liquidity_usd": 36946.21,
    "verified": true,
    "holders": 11335,
    "twitter": "vivabo",
@@ -5847,7 +6023,7 @@
    "name": "PRISM",
    "solana": "PRSMNsEPqhGVCH1TtWiJqPjJyh2cKrLostPZTNy1o5x",
    "first_pool": "2022-04-28T09:49:04Z",
-   "liquidity_usd": 223182.9,
+   "liquidity_usd": 17883.9,
    "coingecko_id": "prism",
    "verified": true,
    "holders": 5463,
@@ -5936,7 +6112,7 @@
     "solana": "qi2bq4ACHHk2d77XaNx1xUNC3axcQSCDYcpeZxZpump"
    },
    "first_pool": "2025-07-22T17:24:12Z",
-   "liquidity_usd": 12197.68,
+   "liquidity_usd": 11746.2,
    "verified": true,
    "holders": 335,
    "twitter": "microcapgemSOL",
@@ -5962,7 +6138,7 @@
     "solana": "zinc155BS4mSPk8GXQj4R5hkVDQXcW253pTYq5SGyfi"
    },
    "first_pool": "2026-05-26T14:52:58Z",
-   "liquidity_usd": 116870.38,
+   "liquidity_usd": 12659.23,
    "verified": true,
    "holders": 2863,
    "twitter": "zinc_cash",
@@ -5994,7 +6170,7 @@
     "solana": "omfgRBnxHsNJh6YeGbGAmWenNkenzsXyBXm3WDhmeta"
    },
    "first_pool": "2025-07-28T16:03:12Z",
-   "liquidity_usd": 620968.21,
+   "liquidity_usd": 557746.56,
    "verified": true,
    "holders": 1725,
    "twitter": "omnipair",
@@ -6064,18 +6240,11 @@
     "solana": "9VY2rDbtsBmTsBxoRF8hWSEUKGqnoQoe9V6W3JnjNgfm"
    },
    "first_pool": "2025-06-01T17:57:36Z",
-   "liquidity_usd": 230488.07,
+   "liquidity_usd": 211778.12,
    "verified": true,
    "holders": 3770,
    "twitter": "JatevoId",
    "image": "https://coin-images.coingecko.com/coins/images/66606/large/index.jpg?1749889504"
-  },
-  {
-   "symbol": "BAYC",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 19
   },
   {
    "symbol": "SERVE",
@@ -6096,7 +6265,7 @@
     "solana": "LYLikzBQtpa9ZgVrJsqYGQpR3cC1WMJrBHaXGrQmeta"
    },
    "first_pool": "2025-10-22T15:06:20Z",
-   "liquidity_usd": 535628.23,
+   "liquidity_usd": 248747.27,
    "verified": true,
    "holders": 1323,
    "twitter": "loyal_hq",
@@ -6165,7 +6334,7 @@
     "glue": "0x461da3759fdb8f0b7b0aca8a0a48a91daaaddf27"
    },
    "first_pool": "2025-07-17T01:36:06Z",
-   "liquidity_usd": 540513.34,
+   "liquidity_usd": 62503.02,
    "verified": true,
    "holders": 4448,
    "twitter": "americadotfun",
@@ -6197,7 +6366,7 @@
     "solana": "AWGCDT2gd8JadbYbYyZy1iKxfWokPNgrEQoU24zUpump"
    },
    "first_pool": "2026-02-24T03:12:30Z",
-   "liquidity_usd": 63309.8,
+   "liquidity_usd": 58469.95,
    "verified": true,
    "holders": 3471,
    "twitter": "cludebot",
@@ -6210,6 +6379,20 @@
    "why": "name said on air matches no listing",
    "onchain": "no solana token with this ticker",
    "solana_candidates": 0
+  },
+  {
+   "symbol": "AON",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 3
+  },
+  {
+   "symbol": "FOMO",
+   "status": "unresolved",
+   "why": "only the ticker was said",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 18
   },
   {
    "symbol": "ORO",
@@ -6237,19 +6420,12 @@
     "solana": "EfPoo4wWgxKVToit7yX5VtXXBrhao4G8L7vrbKy6pump"
    },
    "first_pool": "2025-10-16T23:48:11Z",
-   "liquidity_usd": 84748.53,
+   "liquidity_usd": 66464.06,
    "verified": true,
    "holders": 2460,
    "twitter": "dexteraisol",
    "graduated_at": "2025-10-16T23:48:11.000Z",
    "image": "https://coin-images.coingecko.com/coins/images/70313/large/logo1.png?1761530544"
-  },
-  {
-   "symbol": "ELY",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 2
   },
   {
    "symbol": "FIRE",
@@ -6274,7 +6450,7 @@
    "name": "Ace Data Cloud",
    "solana": "GEuuznWpn6iuQAJxLKQDVGXPtrqXHNWTk3gZqqvJpump",
    "first_pool": "2025-02-15T02:31:03Z",
-   "liquidity_usd": 148934.9,
+   "liquidity_usd": 21420.54,
    "coingecko_id": "ace-data-cloud",
    "verified": true,
    "holders": 3836,
@@ -6287,6 +6463,13 @@
    "why": "name said on air matches no listing",
    "onchain": "name said on air matches no solana token",
    "solana_candidates": 18
+  },
+  {
+   "symbol": "PAI",
+   "status": "unresolved",
+   "why": "only the ticker was said",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 1
   },
   {
    "symbol": "PITH",
@@ -6339,13 +6522,6 @@
    "solana_candidates": 2
   },
   {
-   "symbol": "PAI",
-   "status": "unresolved",
-   "why": "only the ticker was said",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 1
-  },
-  {
    "symbol": "SURF",
    "status": "unresolved",
    "why": "name said on air matches no listing",
@@ -6364,7 +6540,7 @@
     "solana": "DdcvRiEs4k2fXbHqeJBS5jgGD93rj1wu6u8WTL4vmBLV"
    },
    "first_pool": "2025-07-23T19:06:44Z",
-   "liquidity_usd": 122397.58,
+   "liquidity_usd": 96086.61,
    "verified": true,
    "holders": 3837,
    "twitter": "pndmdotorg",
@@ -6423,13 +6599,6 @@
    "solana_candidates": 4
   },
   {
-   "symbol": "AON",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 3
-  },
-  {
    "symbol": "DCTY",
    "status": "unresolved",
    "why": "name said on air matches no listing",
@@ -6442,13 +6611,6 @@
    "why": "only the ticker was said",
    "onchain": "one unlisted solana token, nothing to confirm it",
    "solana_candidates": 10
-  },
-  {
-   "symbol": "ROBOT",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
   },
   {
    "symbol": "STON",
@@ -6471,12 +6633,29 @@
    "name": "SURGE",
    "solana": "3z2tRjNuQjoq6UDcw4zyEPD1Eb5KXMPYb4GWFzVT1DPg",
    "first_pool": "2025-11-02T17:40:17Z",
-   "liquidity_usd": 166816.29,
+   "liquidity_usd": 66483.31,
    "coingecko_id": "surge-4",
    "verified": true,
    "holders": 8114,
    "twitter": "Surgexyz_",
    "image": "https://coin-images.coingecko.com/coins/images/70506/large/Surge.png?1762263132"
+  },
+  {
+   "symbol": "BLOB",
+   "status": "listed",
+   "why": "the one coingecko listed solana token with this ticker trading when named",
+   "onchain": "the one coingecko listed solana token with this ticker trading when named",
+   "solana_candidates": 15,
+   "name": "BLOB",
+   "solana": "8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump",
+   "first_pool": "2026-10-31T15:36:11Z",
+   "liquidity_usd": 4487.63,
+   "coingecko_id": "blob-4",
+   "verified": true,
+   "holders": 412,
+   "twitter": "BL0B0nS0L",
+   "graduated_at": "2026-10-31T15:36:11.000Z",
+   "image": "https://coin-images.coingecko.com/coins/images/102180387/large/m97tds0nj36y4n6fmc7j8wjihxad.?1795335687"
   },
   {
    "symbol": "HEDGE",
@@ -6521,23 +6700,6 @@
    "solana_candidates": 6
   },
   {
-   "symbol": "BLOB",
-   "status": "listed",
-   "why": "the one coingecko listed solana token with this ticker trading when named",
-   "onchain": "the one coingecko listed solana token with this ticker trading when named",
-   "solana_candidates": 15,
-   "name": "BLOB",
-   "solana": "8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump",
-   "first_pool": "2026-10-31T15:36:11Z",
-   "liquidity_usd": 8573.48,
-   "coingecko_id": "blob-4",
-   "verified": true,
-   "holders": 412,
-   "twitter": "BL0B0nS0L",
-   "graduated_at": "2026-10-31T15:36:11.000Z",
-   "image": "https://coin-images.coingecko.com/coins/images/102180387/large/m97tds0nj36y4n6fmc7j8wjihxad.?1795335687"
-  },
-  {
    "symbol": "CVT",
    "status": "likely",
    "why": "only listing for the ticker, but it is not named after it",
@@ -6562,21 +6724,6 @@
    "why": "no coingecko listing",
    "onchain": "2 unlisted solana tokens share the ticker",
    "solana_candidates": 2
-  },
-  {
-   "symbol": "KNTQ",
-   "status": "listed",
-   "why": "the one top 300 coin with this ticker",
-   "coingecko_id": "kinetiq",
-   "name": "Kinetiq",
-   "rank": 238,
-   "solana": "",
-   "platforms": {
-    "hyperevm": "0x000000000000780555bd0bca3791f89f9542c2d6",
-    "elysium-kinetiq": "0xe45a355d9e9cad2ad85f2d03e3ee3102a036acf0",
-    "hyperliquid": "0xbd31bd605c0a1b82c72aae3587f9061f",
-    "base": "0xb80194e3868511b8f43e1d5d6e255cd9e7c3e7dd"
-   }
   },
   {
    "symbol": "LFI",
@@ -6655,7 +6802,7 @@
     "solana": "GdZ9rwHyKcriLdbSzhtEFLe5MLs7Vk6AY1aE5ei7nsmP"
    },
    "first_pool": "2025-05-29T00:16:47Z",
-   "liquidity_usd": 138253.01,
+   "liquidity_usd": 102204.89,
    "verified": true,
    "holders": 6381,
    "twitter": "avodotso",
@@ -6680,7 +6827,7 @@
     "solana": "6nR8wBnfsmXfcdDr1hovJKjvFQxNSidN6XFyfAFZpump"
    },
    "first_pool": "2025-09-16T00:36:53Z",
-   "liquidity_usd": 390009.86,
+   "liquidity_usd": 221894.76,
    "verified": true,
    "holders": 10840,
    "twitter": "GeorgePlayClash",
@@ -6693,6 +6840,13 @@
    "why": "no coingecko listing",
    "onchain": "name said on air matches no solana token",
    "solana_candidates": 7
+  },
+  {
+   "symbol": "GROK",
+   "status": "unresolved",
+   "why": "only the ticker was said",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 3
   },
   {
    "symbol": "LUMEN",
@@ -6715,7 +6869,7 @@
     "base": "0xccd6ee493ce30ba25291f563f8b6892af4ba202a"
    },
    "first_pool": "",
-   "liquidity_usd": 0
+   "liquidity_usd": 0.0
   },
   {
    "symbol": "OPUS",
@@ -6740,7 +6894,7 @@
    "name": "Z Combinator",
    "solana": "GVvPZpC6ymCoiHzYJ7CWZ8LhVn9tL2AUpRjSAsLh6jZC",
    "first_pool": "2025-09-24T18:10:24Z",
-   "liquidity_usd": 497533.77,
+   "liquidity_usd": 11783.48,
    "coingecko_id": "z-combinator",
    "verified": true,
    "holders": 561,
@@ -6789,21 +6943,16 @@
    "solana_candidates": 1
   },
   {
-   "symbol": "FIL",
+   "symbol": "POCKET",
    "status": "listed",
    "why": "name said on air matches",
-   "coingecko_id": "filecoin",
-   "name": "Filecoin",
-   "rank": 103,
+   "coingecko_id": "pocket-perps",
+   "name": "Pocket Perps",
+   "rank": null,
    "solana": "",
-   "platforms": {}
-  },
-  {
-   "symbol": "GROK",
-   "status": "unresolved",
-   "why": "only the ticker was said",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 3
+   "platforms": {
+    "elysium-kinetiq": "0xf0394d1e25be152c9746791f5da3b287743f0e52"
+   }
   },
   {
    "symbol": "RAXL",
@@ -6838,25 +6987,11 @@
     "solana": "XSTuo1fV7HHMhs4BYiwtrWSLsMCJNrooH2AssWTYZqP"
    },
    "first_pool": "2026-07-23T22:08:18Z",
-   "liquidity_usd": 94029.34,
+   "liquidity_usd": 90591.37,
    "verified": true,
    "holders": 67477,
    "twitter": "XSolutAI",
    "image": "https://coin-images.coingecko.com/coins/images/102175240/large/d1fdlf92ith3sd0hn5yetjc0r9fa.?1785896378"
-  },
-  {
-   "symbol": "ZEKE",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 1
-  },
-  {
-   "symbol": "ABYSS",
-   "status": "unresolved",
-   "why": "only the ticker was said",
-   "onchain": "3 unlisted solana tokens share the ticker",
-   "solana_candidates": 20
   },
   {
    "symbol": "CIPHER",
@@ -6870,7 +7005,7 @@
     "solana": "Ciphern9cCXtms66s8Mm6wCFC27b2JProRQLYmiLMH3N"
    },
    "first_pool": "2025-09-05T08:15:25Z",
-   "liquidity_usd": 113227.67
+   "liquidity_usd": 83912.25
   },
   {
    "symbol": "CM",
@@ -6915,7 +7050,7 @@
     "solana": "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr"
    },
    "first_pool": "2026-10-28T22:15:43Z",
-   "liquidity_usd": 637856.96,
+   "liquidity_usd": 555925.26,
    "verified": true,
    "holders": 12465,
    "twitter": "floatdotxyz",
@@ -6931,7 +7066,7 @@
    "name": "GST",
    "solana": "AFbX8oGjGpmVFywbVouvhQSRmiW2aR1mohfahi4Y2AdB",
    "first_pool": "2022-04-28T09:51:02Z",
-   "liquidity_usd": 70919.01,
+   "liquidity_usd": 43323.9,
    "coingecko_id": "green-satoshi-token",
    "verified": true,
    "holders": 778981,
@@ -6988,6 +7123,13 @@
    }
   },
   {
+   "symbol": "XYZ",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "name said on air matches no solana token",
+   "solana_candidates": 16
+  },
+  {
    "symbol": "AI6Z",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -7000,6 +7142,16 @@
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker",
    "solana_candidates": 0
+  },
+  {
+   "symbol": "DOT",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "polkadot",
+   "name": "Polkadot",
+   "rank": 63,
+   "solana": "",
+   "platforms": {}
   },
   {
    "symbol": "ELA",
@@ -7035,7 +7187,7 @@
    "name": "Gas Town",
    "solana": "7pskt3A1Zsjhngazam7vHWjWHnfgiRump916Xj7ABAGS",
    "first_pool": "2026-01-06T04:44:20Z",
-   "liquidity_usd": 391394.12,
+   "liquidity_usd": 33194.89,
    "coingecko_id": "gas-town",
    "verified": true,
    "holders": 7125,
@@ -7072,16 +7224,11 @@
    "solana_candidates": 0
   },
   {
-   "symbol": "POCKET",
-   "status": "listed",
-   "why": "name said on air matches",
-   "coingecko_id": "pocket-perps",
-   "name": "Pocket Perps",
-   "rank": null,
-   "solana": "",
-   "platforms": {
-    "elysium-kinetiq": "0xf0394d1e25be152c9746791f5da3b287743f0e52"
-   }
+   "symbol": "MORI",
+   "status": "unresolved",
+   "why": "only the ticker was said",
+   "onchain": "2 listed solana tokens share the ticker",
+   "solana_candidates": 10
   },
   {
    "symbol": "PRM",
@@ -7113,7 +7260,7 @@
    "name": "Rekt",
    "solana": "vQoYWru2pbUdcVkUrRH74ktQDJgVjRcDvsoDbUzM5n9",
    "first_pool": "2025-06-12T15:17:53Z",
-   "liquidity_usd": 74587.3,
+   "liquidity_usd": 50889.8,
    "coingecko_id": "rekt-4",
    "verified": true,
    "holders": 3158,
@@ -7138,6 +7285,13 @@
    "why": "name said on air matches no listing",
    "onchain": "no solana token with this ticker",
    "solana_candidates": 0
+  },
+  {
+   "symbol": "ARK",
+   "status": "unresolved",
+   "why": "only the ticker was said",
+   "onchain": "2 unlisted solana tokens share the ticker",
+   "solana_candidates": 2
   },
   {
    "symbol": "BLV",
@@ -7243,13 +7397,6 @@
    "solana_candidates": 0
   },
   {
-   "symbol": "MORI",
-   "status": "unresolved",
-   "why": "only the ticker was said",
-   "onchain": "2 listed solana tokens share the ticker",
-   "solana_candidates": 10
-  },
-  {
    "symbol": "ODAI",
    "status": "likely",
    "why": "only listing for the ticker",
@@ -7260,6 +7407,22 @@
    "platforms": {
     "base": "0x0086cff0c1e5d17b19f5bcd4c8840a5b4251d959"
    }
+  },
+  {
+   "symbol": "ORBIO",
+   "status": "listed",
+   "why": "the one coingecko listed solana token with this ticker trading when named",
+   "onchain": "the one coingecko listed solana token with this ticker trading when named",
+   "solana_candidates": 2,
+   "name": "ORBIO",
+   "solana": "A18GrBLPSWUGg1pp3tg9oJU2KBQrkkKiyykL21b4u22i",
+   "first_pool": "2025-10-27T10:31:34Z",
+   "liquidity_usd": 14974.92,
+   "coingecko_id": "pikamoon",
+   "verified": true,
+   "holders": 2558,
+   "twitter": "pikamoongame",
+   "image": "https://coin-images.coingecko.com/coins/images/36366/large/Orbio_logo.jpg?1760947644"
   },
   {
    "symbol": "PERCH",
@@ -7338,7 +7501,7 @@
     "solana": "quantoL84tL1HvygKcz3TJtWRU6dFPW8imMzCa4qxGW"
    },
    "first_pool": "2025-07-12T17:32:07Z",
-   "liquidity_usd": 472956.76,
+   "liquidity_usd": 32631.0,
    "verified": true,
    "holders": 3786,
    "twitter": "quanto",
@@ -7353,7 +7516,7 @@
    "name": "SIMD",
    "solana": "EMeugag3yfyvKqNKknGDWAudNALafZjbv9ByzCE8pump",
    "first_pool": "2025-11-22T01:07:52Z",
-   "liquidity_usd": 39098.2,
+   "liquidity_usd": 38409.57,
    "coingecko_id": "simd",
    "verified": true,
    "holders": 526,
@@ -7398,7 +7561,7 @@
    "name": "WOOFENOMICS",
    "solana": "9nEqaUcb16sQ3Tn1psbkWqyhPdLmfHWjKGymREjsAgTE",
    "first_pool": "2023-07-05T14:37:01Z",
-   "liquidity_usd": 48867.24,
+   "liquidity_usd": 34269.24,
    "coingecko_id": "woof-token",
    "verified": true,
    "holders": 18292,
@@ -7417,7 +7580,7 @@
     "solana": "7fDdLy2rmQKsPCkqUXEd1mN7yDfEzArc4VrctWmfkJBK"
    },
    "first_pool": "2026-08-17T16:00:03Z",
-   "liquidity_usd": 14621.13,
+   "liquidity_usd": 13197.63,
    "verified": true,
    "holders": 4509,
    "twitter": "Z500_Ansemio",
@@ -7446,7 +7609,7 @@
     "solana": "6pKDTUavWbdHH27nUBeZNGDSmg3gw5XMGq6gAPUf264F"
    },
    "first_pool": "2025-11-05T20:53:27Z",
-   "liquidity_usd": 11267.59,
+   "liquidity_usd": 7132.85,
    "verified": true,
    "holders": 1276,
    "twitter": "ZKForge_io",
@@ -7480,18 +7643,18 @@
    }
   },
   {
-   "symbol": "ARK",
-   "status": "unresolved",
-   "why": "only the ticker was said",
-   "onchain": "2 unlisted solana tokens share the ticker",
-   "solana_candidates": 2
-  },
-  {
    "symbol": "BERNIE",
    "status": "unresolved",
    "why": "no coingecko listing",
    "onchain": "name said on air matches no solana token",
    "solana_candidates": 19
+  },
+  {
+   "symbol": "BIT",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
   },
   {
    "symbol": "BOOP",
@@ -7502,7 +7665,7 @@
    "name": "BOOP",
    "solana": "boopkpWqe68MSxLqBGogs8ZbUDN4GXaLhFwNP7mpP1i",
    "first_pool": "2025-05-01T13:07:39Z",
-   "liquidity_usd": 456876.47,
+   "liquidity_usd": 292885.01,
    "coingecko_id": "boop-4",
    "verified": true,
    "holders": 5525,
@@ -7544,28 +7707,12 @@
    "name": "DERP",
    "solana": "4DBgRWs63QzBwj71Qxiiz49DUZJi2QgUha7cbadepump",
    "first_pool": "2024-07-23T15:20:00Z",
-   "liquidity_usd": 19292.54,
+   "liquidity_usd": 13552.29,
    "coingecko_id": "derp-4",
    "verified": true,
    "holders": 1071,
    "twitter": "Sol_Derp",
    "image": "https://coin-images.coingecko.com/coins/images/68870/large/derp-coin-gecko.png?1756844534"
-  },
-  {
-   "symbol": "DEUS",
-   "status": "listed",
-   "why": "the one coingecko listed solana token with this ticker trading when named",
-   "onchain": "the one coingecko listed solana token with this ticker trading when named",
-   "solana_candidates": 15,
-   "name": "DEUS Token",
-   "solana": "7JoGUTeaXkjcMGa6xJP2idYNYiLreto1WnsACHnpw3Gd",
-   "first_pool": "2026-05-27T12:51:27Z",
-   "liquidity_usd": 81958.61,
-   "coingecko_id": "xmaquina",
-   "verified": true,
-   "holders": 650,
-   "twitter": "xmaquina",
-   "image": "https://coin-images.coingecko.com/coins/images/68133/large/Screenshot_2025-08-07_at_8.52.11%E2%80%AFPM.png?1754901254"
   },
   {
    "symbol": "DKNG",
@@ -7592,16 +7739,6 @@
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker",
    "solana_candidates": 0
-  },
-  {
-   "symbol": "DOT",
-   "status": "listed",
-   "why": "name said on air matches",
-   "coingecko_id": "polkadot",
-   "name": "Polkadot",
-   "rank": 63,
-   "solana": "",
-   "platforms": {}
   },
   {
    "symbol": "DREGG",
@@ -7663,20 +7800,6 @@
    }
   },
   {
-   "symbol": "ICP",
-   "status": "listed",
-   "why": "name said on air matches",
-   "coingecko_id": "internet-computer",
-   "name": "Internet Computer",
-   "rank": 65,
-   "solana": "",
-   "platforms": {
-    "internet-computer": "ryjl3-tyaaa-aaaaa-aaaba-cai",
-    "ethereum": "0x00f3c42833c3170159af4e92dbb451fb3f708917",
-    "base": "0x00f3c42833c3170159af4e92dbb451fb3f708917"
-   }
-  },
-  {
    "symbol": "KINS",
    "status": "likely",
    "why": "only listing for the ticker, but it is not named after it",
@@ -7688,7 +7811,7 @@
     "solana": "Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump"
    },
    "first_pool": "2026-05-22T17:47:24Z",
-   "liquidity_usd": 192830.49,
+   "liquidity_usd": 92188.43,
    "verified": true,
    "holders": 20176,
    "twitter": "PlayKintara",
@@ -7727,22 +7850,6 @@
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker",
    "solana_candidates": 0
-  },
-  {
-   "symbol": "ORBIO",
-   "status": "listed",
-   "why": "the one coingecko listed solana token with this ticker trading when named",
-   "onchain": "the one coingecko listed solana token with this ticker trading when named",
-   "solana_candidates": 2,
-   "name": "ORBIO",
-   "solana": "A18GrBLPSWUGg1pp3tg9oJU2KBQrkkKiyykL21b4u22i",
-   "first_pool": "2025-10-27T10:31:34Z",
-   "liquidity_usd": 15465.79,
-   "coingecko_id": "pikamoon",
-   "verified": true,
-   "holders": 2558,
-   "twitter": "pikamoongame",
-   "image": "https://coin-images.coingecko.com/coins/images/36366/large/Orbio_logo.jpg?1760947644"
   },
   {
    "symbol": "PIPPIN",
@@ -7874,7 +7981,7 @@
     "solana": "GEKjZKJZgQTCbi9evTW2GmhyamH3sq6Lid9dQMWqEcCY"
    },
    "first_pool": "2025-05-14T11:24:51Z",
-   "liquidity_usd": 77426.18,
+   "liquidity_usd": 10292.01,
    "verified": true,
    "holders": 1191,
    "twitter": "absurdfounder",
@@ -7968,18 +8075,18 @@
    "solana_candidates": 5
   },
   {
-   "symbol": "BIT",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
-  },
-  {
    "symbol": "BOOM",
    "status": "unresolved",
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker was trading when it was named",
    "solana_candidates": 7
+  },
+  {
+   "symbol": "CLAUDE",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 5
   },
   {
    "symbol": "DBC",
@@ -8012,7 +8119,7 @@
    "name": "Dreamsync",
    "solana": "B9zze29or7CJs1nBrigSCWSibfxvkmieFXcGg5cxbonk",
    "first_pool": "2025-08-01T02:57:58Z",
-   "liquidity_usd": 6343.88,
+   "liquidity_usd": 6290.21,
    "verified": false,
    "holders": 3508,
    "twitter": "Dreamsync_live",
@@ -8031,7 +8138,7 @@
     "solana": "HmBdm8vbisABUjkxms6ZUnoaXbfwFM6ymxShWfAENaoi"
    },
    "first_pool": "2026-03-24T15:23:01Z",
-   "liquidity_usd": 302882.78,
+   "liquidity_usd": 8059.56,
    "verified": true,
    "holders": 5180,
    "twitter": "eitherwayai",
@@ -8097,7 +8204,7 @@
     "solana": "8nnaeWCw8mUypcGAgbmSuzAT85uWx4UN12adDrMhXrGF"
    },
    "first_pool": "2026-10-02T05:47:10Z",
-   "liquidity_usd": 119365.04,
+   "liquidity_usd": 79842.62,
    "verified": true,
    "holders": 4834,
    "twitter": "usehotbot",
@@ -8124,6 +8231,16 @@
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker",
    "solana_candidates": 0
+  },
+  {
+   "symbol": "MANTRA",
+   "status": "likely",
+   "why": "only listing for the ticker",
+   "coingecko_id": "mantra",
+   "name": "MANTRA",
+   "rank": 901,
+   "solana": "",
+   "platforms": {}
   },
   {
    "symbol": "P2P",
@@ -8166,6 +8283,13 @@
    "why": "only the ticker was said",
    "onchain": "one listed solana token, but it is not named after the ticker",
    "solana_candidates": 11
+  },
+  {
+   "symbol": "QST",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "name said on air matches no solana token",
+   "solana_candidates": 1
   },
   {
    "symbol": "RUNNER",
@@ -8236,13 +8360,6 @@
    "why": "no coingecko listing",
    "onchain": "2 unlisted solana tokens share the ticker",
    "solana_candidates": 5
-  },
-  {
-   "symbol": "XYZ",
-   "status": "unresolved",
-   "why": "only the ticker was said",
-   "onchain": "4 unlisted solana tokens share the ticker",
-   "solana_candidates": 16
   },
   {
    "symbol": "ZEAL",
@@ -8323,7 +8440,7 @@
     "polygon-pos": "0x3cef98bb43d732e2f285ee605a8158cde967d219"
    },
    "first_pool": "2023-07-05T14:33:04Z",
-   "liquidity_usd": 49655.88,
+   "liquidity_usd": 33317.42,
    "verified": true,
    "holders": 99910,
    "twitter": "AttentionToken",
@@ -8343,18 +8460,11 @@
     "base": "0x70c8392de9b39a1e48d12a70af6ff4be25d6d0a2"
    },
    "first_pool": "2026-04-27T20:27:25Z",
-   "liquidity_usd": 65874.24,
+   "liquidity_usd": 57470.95,
    "verified": true,
    "holders": 515,
    "twitter": "chiliz",
    "image": "https://coin-images.coingecko.com/coins/images/8834/large/CHZ_Token_updated.png?1696508986"
-  },
-  {
-   "symbol": "CLAUDE",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 5
   },
   {
    "symbol": "CODEC",
@@ -8369,7 +8479,7 @@
     "peaq": "0xee311e67825c22e5c7238546431651686ce91421"
    },
    "first_pool": "2025-04-24T21:58:20Z",
-   "liquidity_usd": 475105.65,
+   "liquidity_usd": 342646.45,
    "verified": true,
    "holders": 5893,
    "twitter": "Codecopenflow",
@@ -8395,13 +8505,6 @@
    "why": "only the ticker was said",
    "onchain": "5 unlisted solana tokens share the ticker",
    "solana_candidates": 12
-  },
-  {
-   "symbol": "ECAT",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "6 unlisted solana tokens share the ticker",
-   "solana_candidates": 14
   },
   {
    "symbol": "ELK",
@@ -8435,7 +8538,7 @@
    "name": "FLORK",
    "solana": "CnGb7hJsGdsFyQP2uXNWrUgT5K1tovBA3mNnUZcTpump",
    "first_pool": "2024-12-22T20:01:49Z",
-   "liquidity_usd": 32923.43,
+   "liquidity_usd": 27475.12,
    "coingecko_id": "flork-cto",
    "verified": true,
    "holders": 10384,
@@ -8509,25 +8612,11 @@
    "solana_candidates": 0
   },
   {
-   "symbol": "KHYPE",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
-  },
-  {
    "symbol": "KLD",
    "status": "unresolved",
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker was trading when it was named",
    "solana_candidates": 1
-  },
-  {
-   "symbol": "KO",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "name said on air matches no solana token",
-   "solana_candidates": 8
   },
   {
    "symbol": "LEANFI",
@@ -8537,11 +8626,11 @@
    "solana_candidates": 0
   },
   {
-   "symbol": "LIQ",
+   "symbol": "LZ",
    "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "name said on air matches no solana token",
-   "solana_candidates": 2
+   "why": "no coingecko listing",
+   "onchain": "3 solana tokens match the name",
+   "solana_candidates": 4
   },
   {
    "symbol": "MADY",
@@ -8583,7 +8672,7 @@
     "solana": "3S8qX1MsMqRbiwKg2cQyx7nis1oHMgaCuc9c4VfvVdPN"
    },
    "first_pool": "2024-05-28T21:04:37Z",
-   "liquidity_usd": 50379655.28,
+   "liquidity_usd": 155912.35,
    "verified": true,
    "holders": 24275,
    "twitter": "MOTHERprovides",
@@ -8639,7 +8728,7 @@
     "solana": "HmTi3CQfKfXWbn1tNoiAxH7GzMV7L3tDAmPWabZEBAGS"
    },
    "first_pool": "2026-03-06T16:25:37Z",
-   "liquidity_usd": 25972.23
+   "liquidity_usd": 5173.01
   },
   {
    "symbol": "PAY",
@@ -8684,18 +8773,18 @@
    "solana_candidates": 3
   },
   {
-   "symbol": "QST",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "name said on air matches no solana token",
-   "solana_candidates": 1
-  },
-  {
    "symbol": "RACER",
    "status": "unresolved",
    "why": "no coingecko listing",
    "onchain": "3 unlisted solana tokens share the ticker",
    "solana_candidates": 8
+  },
+  {
+   "symbol": "RADO",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
   },
   {
    "symbol": "RAORA",
@@ -8772,7 +8861,7 @@
    "name": "STONKS",
    "solana": "6NcdiK8B5KK2DzKvzvCfqi8EHaEqu48fyEzC8Mm9pump",
    "first_pool": "2025-01-23T00:17:37Z",
-   "liquidity_usd": 1020273.8,
+   "liquidity_usd": 70652.35,
    "coingecko_id": "stonks-5",
    "verified": true,
    "holders": 14807,
@@ -8812,7 +8901,7 @@
     "solana": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump"
    },
    "first_pool": "2026-04-29T05:41:49Z",
-   "liquidity_usd": 149690.38,
+   "liquidity_usd": 121454.12,
    "verified": true,
    "holders": 15075,
    "twitter": "trythreews",
@@ -8838,7 +8927,7 @@
     "solana": "H8xQ6poBjB9DTPMDTKWzWPrnxu4bDEhybxiouF8Ppump"
    },
    "first_pool": "2025-06-07T00:30:20Z",
-   "liquidity_usd": 563605.79,
+   "liquidity_usd": 326195.99,
    "verified": true,
    "holders": 10856,
    "twitter": "TokabuTheSpirit",
@@ -8856,6 +8945,16 @@
     "ethereum": "0xaa7a9ca87d3694b5755f213b5d04094b8d0f0a6f",
     "base": "0xa81a52b4dda010896cdd386c7fbdc5cdc835ba23"
    }
+  },
+  {
+   "symbol": "TROY",
+   "status": "likely",
+   "why": "only listing for the ticker",
+   "coingecko_id": "troy-2",
+   "name": "TROY",
+   "rank": null,
+   "solana": "",
+   "platforms": {}
   },
   {
    "symbol": "UBI",
@@ -8880,7 +8979,7 @@
    "name": "USDu",
    "solana": "9ckR7pPPvyPadACDTzLwK2ZAEeUJ3qGSnzPs8bVaHrSy",
    "first_pool": "2025-06-09T15:10:02Z",
-   "liquidity_usd": 2713509.27,
+   "liquidity_usd": 2713492.59,
    "coingecko_id": "usdu",
    "verified": true,
    "holders": 789,
@@ -8927,7 +9026,7 @@
    "name": "Wizard Gang",
    "solana": "8oosbx7jJrZxm5m4ThKhBpvwwG4QpoAe6i4GiG19pump",
    "first_pool": "2025-04-09T16:11:33Z",
-   "liquidity_usd": 215950.31,
+   "liquidity_usd": 66711.83,
    "coingecko_id": "wizard-gang",
    "verified": true,
    "holders": 6499,
@@ -8968,6 +9067,13 @@
    "platforms": {
     "binance-smart-chain": "0xd270d4e1ec6e6e0d28c0ecb8be966ec75997ffff"
    }
+  },
+  {
+   "symbol": "ALK",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
   },
   {
    "symbol": "ANT",
@@ -9043,7 +9149,7 @@
     "monad": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a"
    },
    "first_pool": "2025-01-28T10:47:28Z",
-   "liquidity_usd": 76344.0,
+   "liquidity_usd": 137.86,
    "verified": true,
    "holders": 1999,
    "image": "https://coin-images.coingecko.com/coins/images/39284/large/AUSD_1024px.png?1764684132"
@@ -9090,6 +9196,18 @@
    "why": "only the ticker was said",
    "onchain": "no solana token with this ticker was trading when it was named",
    "solana_candidates": 1
+  },
+  {
+   "symbol": "BRIAN",
+   "status": "likely",
+   "why": "only listing for the ticker",
+   "coingecko_id": "brian",
+   "name": "Brian",
+   "rank": null,
+   "solana": "",
+   "platforms": {
+    "base": "0x3ecced5b416e58664f04a39dd18935eb71d33b15"
+   }
   },
   {
    "symbol": "BRIDGE",
@@ -9284,6 +9402,13 @@
    "image": "https://assets.geckoterminal.com/g23l75wv419ehoppj1bcphogimv5"
   },
   {
+   "symbol": "EPIC",
+   "status": "unresolved",
+   "why": "only the ticker was said",
+   "onchain": "3 unlisted solana tokens share the ticker",
+   "solana_candidates": 5
+  },
+  {
    "symbol": "ETHBTC",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -9384,7 +9509,7 @@
     "solana": "DoVAVzViX8Bjy3r15nwikSaSbzE6dV4ovd28aWpJpump"
    },
    "first_pool": "2026-10-04T12:36:16Z",
-   "liquidity_usd": 41653.93,
+   "liquidity_usd": 17596.44,
    "verified": true,
    "holders": 7638,
    "twitter": "higgspad",
@@ -9496,16 +9621,6 @@
    "why": "no coingecko listing",
    "onchain": "4 unlisted solana tokens share the ticker",
    "solana_candidates": 20
-  },
-  {
-   "symbol": "MANTRA",
-   "status": "likely",
-   "why": "only listing for the ticker",
-   "coingecko_id": "mantra",
-   "name": "MANTRA",
-   "rank": 901,
-   "solana": "",
-   "platforms": {}
   },
   {
    "symbol": "MAYC",
@@ -9631,7 +9746,7 @@
     "solana": "FWAr6oWa6CHg6WUcXu8CqkmsdbhtEqL8t31QTonppump"
    },
    "first_pool": "2025-03-13T04:47:52Z",
-   "liquidity_usd": 197742.05,
+   "liquidity_usd": 71830.28,
    "verified": true,
    "holders": 6129,
    "twitter": "PVT_Paraverse",
@@ -9639,13 +9754,6 @@
   },
   {
    "symbol": "QLP",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
-  },
-  {
-   "symbol": "RADO",
    "status": "unresolved",
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker",
@@ -9741,6 +9849,13 @@
    "solana_candidates": 8
   },
   {
+   "symbol": "TOKOS",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "5 unlisted solana tokens share the ticker",
+   "solana_candidates": 5
+  },
+  {
    "symbol": "TRAIL",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -9792,7 +9907,7 @@
     "solana": "GMcThHFBnN6zjB2Mvbgdi19A2m35g81y7B1AKhgGbonk"
    },
    "first_pool": "2025-07-09T18:31:37Z",
-   "liquidity_usd": 17635.03,
+   "liquidity_usd": 8579.14,
    "verified": true,
    "holders": 1103,
    "twitter": "tradevala",
@@ -9837,6 +9952,13 @@
    "twitter": "wastedrespawned",
    "graduated_at": "2026-10-30T18:09:35.000Z",
    "image": "https://coin-images.coingecko.com/coins/images/102179982/large/wasted.jpg?1793587811"
+  },
+  {
+   "symbol": "WHALE",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "name said on air matches no solana token",
+   "solana_candidates": 4
   },
   {
    "symbol": "WHEN",
@@ -9947,7 +10069,7 @@
     "solana": "8avjtjHAHFqp4g2RR9ALAGBpSTqKPZR8nRbzSTwZERA"
    },
    "first_pool": "2025-10-02T17:43:14Z",
-   "liquidity_usd": 70774.46,
+   "liquidity_usd": 40751.17,
    "verified": true,
    "holders": 5039,
    "twitter": "ZeraLabs",
@@ -10035,7 +10157,7 @@
     "solana": "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump"
    },
    "first_pool": "2024-11-27T21:41:18Z",
-   "liquidity_usd": 2628909.27,
+   "liquidity_usd": 2438233.5,
    "verified": true,
    "holders": 26870,
    "twitter": "alchemistAIapp",
@@ -10047,13 +10169,6 @@
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker was trading when it was named",
    "solana_candidates": 11
-  },
-  {
-   "symbol": "ALK",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
   },
   {
    "symbol": "AMPL",
@@ -10110,25 +10225,13 @@
    "name": "ARMY",
    "solana": "3Gdx9LmKZJyciSz3mbge3YKLqskiMG71m1iDMPAwpump",
    "first_pool": "2025-09-02T17:10:03Z",
-   "liquidity_usd": 18512.55,
+   "liquidity_usd": 8356.91,
    "coingecko_id": "army-4",
    "verified": true,
    "holders": 1802,
    "twitter": "armycoinsol",
    "graduated_at": "2025-09-02T17:10:04.000Z",
    "image": "https://coin-images.coingecko.com/coins/images/68918/large/Army.jpg?1756973005"
-  },
-  {
-   "symbol": "ASTRA",
-   "status": "likely",
-   "why": "only listing for the ticker",
-   "coingecko_id": "astraai",
-   "name": "ASTRA",
-   "rank": null,
-   "solana": "",
-   "platforms": {
-    "ethereum": "0xf06ad17b0db75dbf71dbddfcde93e85c660f916c"
-   }
   },
   {
    "symbol": "ATOR",
@@ -10212,6 +10315,13 @@
    }
   },
   {
+   "symbol": "BIRD",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 1
+  },
+  {
    "symbol": "BIT10",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -10287,6 +10397,22 @@
    "solana_candidates": 0
   },
   {
+   "symbol": "BTT",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "bittorrent",
+   "name": "BitTorrent",
+   "rank": 122,
+   "solana": "",
+   "platforms": {
+    "tron": "TAFjULxiVgT4qWk6UZwjqwZXTSaGaqnVp4",
+    "energi": "0xf1bdcf2d4163adf9554111439dabdd6f18ff9ba7",
+    "ethereum": "0xc669928185dbce49d2230cc9b0979be6dc797957",
+    "bittorrent": "0x0000000000000000000000000000000000001010",
+    "binance-smart-chain": "0x352cb5e19b12fc216548a2677bd0fce83bae434b"
+   }
+  },
+  {
    "symbol": "BUSD",
    "status": "unresolved",
    "why": "only the ticker was said",
@@ -10328,7 +10454,7 @@
    "name": "Cats",
    "solana": "DyidQqHQvWv9r76bWY7H11uB5qnDE7GyDT7Hq1QCpump",
    "first_pool": "2026-08-24T17:33:17Z",
-   "liquidity_usd": 21376.67,
+   "liquidity_usd": 19773.3,
    "coingecko_id": "cats-3",
    "verified": true,
    "holders": 378,
@@ -10359,7 +10485,7 @@
    "name": "Chibification",
    "solana": "2TpMjYXnrgxoeVCq2i6EAR8vNWqe5MNvHCz3bENNpump",
    "first_pool": "2026-03-19T09:42:39Z",
-   "liquidity_usd": 32215.31,
+   "liquidity_usd": 15369.01,
    "coingecko_id": "chibification",
    "verified": true,
    "holders": 5186,
@@ -10478,6 +10604,13 @@
    "solana_candidates": 4
   },
   {
+   "symbol": "DOW",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
+  },
+  {
    "symbol": "DUAL",
    "status": "unresolved",
    "why": "name said on air matches no listing",
@@ -10518,13 +10651,6 @@
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker",
    "solana_candidates": 0
-  },
-  {
-   "symbol": "EPIC",
-   "status": "unresolved",
-   "why": "only the ticker was said",
-   "onchain": "3 unlisted solana tokens share the ticker",
-   "solana_candidates": 5
   },
   {
    "symbol": "ERRAND",
@@ -10580,7 +10706,7 @@
     "solana": "BCXpjsHYmgVpRKdv4EQv1RARhYagnnwPkJjYbvM6bonk"
    },
    "first_pool": "2025-11-25T11:03:19Z",
-   "liquidity_usd": 45394.15,
+   "liquidity_usd": 24664.88,
    "verified": true,
    "holders": 4169,
    "twitter": "flyingkethorse",
@@ -10630,6 +10756,13 @@
    "solana_candidates": 3
   },
   {
+   "symbol": "GALAXY",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 2
+  },
+  {
    "symbol": "GBOY",
    "status": "listed",
    "why": "the one coingecko listed solana token with this ticker trading when named",
@@ -10638,7 +10771,7 @@
    "name": "G*BOY",
    "solana": "svy5ErijNYy9hEVzxknCdwWdZ3NeXJTdpb9Ndnso17f",
    "first_pool": "2025-12-13T12:55:59Z",
-   "liquidity_usd": 185278.17,
+   "liquidity_usd": 94586.42,
    "coingecko_id": "gboy",
    "verified": true,
    "holders": 1095,
@@ -10664,13 +10797,6 @@
    "platforms": {
     "robinhood": "0xdcd885f5c60b3ad49f6d58718696417314e8724d"
    }
-  },
-  {
-   "symbol": "GMCG",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
   },
   {
    "symbol": "GNS",
@@ -11031,7 +11157,7 @@
     "solana": "8Ki8DpuWNxu9VsS3kQbarsCWMcFGWkzzA8pUPto9zBd5"
    },
    "first_pool": "2024-03-16T00:50:00Z",
-   "liquidity_usd": 812240.25,
+   "liquidity_usd": 187784.74,
    "verified": true,
    "holders": 19085,
    "image": "https://coin-images.coingecko.com/coins/images/38646/large/lockin.png?1718212159"
@@ -11055,7 +11181,7 @@
     "solana": "EpXtn6xGoZ4Y45vRjiDUHSCGbBoJD5FaEqZbF98YswH1"
    },
    "first_pool": "2026-08-20T01:31:14Z",
-   "liquidity_usd": 71638.95,
+   "liquidity_usd": 67963.43,
    "verified": true,
    "holders": 3647,
    "twitter": "SP3NDdotshop",
@@ -11074,7 +11200,7 @@
     "solana": "8iWsK2WH3AGviQwAnt43zvc8yLy6QMUSuv8PK2A7pump"
    },
    "first_pool": "2024-10-11T21:24:29Z",
-   "liquidity_usd": 290026.38,
+   "liquidity_usd": 28904.22,
    "verified": true,
    "holders": 4904,
    "image": "https://coin-images.coingecko.com/coins/images/50718/large/magnet.jpg?1728802765"
@@ -11148,7 +11274,7 @@
     "solana": "FprQaYuyA4CN1f7UtLd7Vd1NR9vyACBy91cE8tiGpump"
    },
    "first_pool": "2025-01-25T19:08:34Z",
-   "liquidity_usd": 55671.26,
+   "liquidity_usd": 30889.14,
    "verified": true,
    "holders": 6206,
    "image": "https://coin-images.coingecko.com/coins/images/53991/large/mario-logo.webp?1737883975"
@@ -11240,7 +11366,7 @@
    "name": "Mumu the Bull",
    "solana": "5LafQUrVco6o7KMz42eqVEJ9LW31StPyGjeeu5sKoMtA",
    "first_pool": "2024-03-11T01:34:39Z",
-   "liquidity_usd": 618711.02,
+   "liquidity_usd": 103036.08,
    "coingecko_id": "mumu-the-bull-3",
    "verified": true,
    "holders": 75381,
@@ -11302,6 +11428,25 @@
    "platforms": {
     "robinhood": "0x0000000005aca17e8bd5779fc87e13cb433aed24"
    }
+  },
+  {
+   "symbol": "NUM",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "numpay",
+   "name": "Numpay",
+   "rank": null,
+   "solana": "",
+   "platforms": {
+    "elysium-kinetiq": "0xe9c952cd198ff412113a465d34ff2c233f6f4ca1"
+   }
+  },
+  {
+   "symbol": "NUMPAY",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
   },
   {
    "symbol": "OEX",
@@ -11415,7 +11560,7 @@
     "solana": "z3dn17yLaGMKffVogeFHQ9zWVcXgqgf3PQnDsNs2g6M"
    },
    "first_pool": "2022-04-28T09:49:02Z",
-   "liquidity_usd": 4686.26,
+   "liquidity_usd": 4666.56,
    "verified": true,
    "holders": 2783,
    "twitter": "Oxygen_protocol",
@@ -11441,13 +11586,6 @@
    "why": "no coingecko listing",
    "onchain": "name said on air matches no solana token",
    "solana_candidates": 3
-  },
-  {
-   "symbol": "PENG",
-   "status": "unresolved",
-   "why": "only the ticker was said",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
   },
   {
    "symbol": "PEP",
@@ -11484,7 +11622,7 @@
    "name": "PickleVault",
    "solana": "DAfKg6exaeMMUQeqwRq3UP5KYPJjFNyVuVzFfr4kpump",
    "first_pool": "2025-09-05T02:02:04Z",
-   "liquidity_usd": 78817.69,
+   "liquidity_usd": 54126.37,
    "coingecko_id": "picklevault",
    "verified": true,
    "holders": 870,
@@ -11501,7 +11639,7 @@
    "name": "Protest Pikachu",
    "solana": "6NUHnmB1vvM6byB2sCYAty6f9GGtvn1Yin6QoQimpump",
    "first_pool": "2025-03-27T17:39:07Z",
-   "liquidity_usd": 22365.93,
+   "liquidity_usd": 9628.97,
    "verified": false,
    "holders": 2992,
    "twitter": "Jake_Hanrahan",
@@ -11535,7 +11673,7 @@
    "name": "Play Solana",
    "solana": "PLAYs3GSSadH2q2JLS7djp7yzeT75NK78XgrE5YLrfq",
    "first_pool": "2025-10-26T23:16:03Z",
-   "liquidity_usd": 50463.02,
+   "liquidity_usd": 36263.37,
    "coingecko_id": "play-solana-token",
    "verified": true,
    "holders": 7635,
@@ -11631,7 +11769,7 @@
     "solana": "CreiuhfwdWCN5mJbMJtA9bBpYQrQF2tCBuZwSPWfpump"
    },
    "first_pool": "2024-12-26T14:31:57Z",
-   "liquidity_usd": 2568994.84,
+   "liquidity_usd": 80252.69,
    "verified": true,
    "holders": 40062,
    "twitter": "neirylab",
@@ -11693,6 +11831,13 @@
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker was trading when it was named",
    "solana_candidates": 3
+  },
+  {
+   "symbol": "RATO",
+   "status": "unresolved",
+   "why": "only the ticker was said",
+   "onchain": "6 unlisted solana tokens share the ticker",
+   "solana_candidates": 15
   },
   {
    "symbol": "RAX",
@@ -11856,7 +12001,7 @@
     "solana": "5dpN5wMH8j8au29Rp91qn4WfNq6t6xJfcjQNcFeDJ8Ct"
    },
    "first_pool": "2025-05-30T09:51:20Z",
-   "liquidity_usd": 92107.64,
+   "liquidity_usd": 33237.77,
    "verified": true,
    "holders": 2550,
    "twitter": "sanafionchain",
@@ -11878,7 +12023,7 @@
    "name": "Scoutly AI",
    "solana": "GLPdQwGtjcynj3RLraenPeR9v1REnpdyuciPBpVipump",
    "first_pool": "2024-12-20T23:27:58Z",
-   "liquidity_usd": 69676.68,
+   "liquidity_usd": 37573.63,
    "coingecko_id": "scoutly-ai",
    "verified": true,
    "holders": 12100,
@@ -11922,7 +12067,7 @@
    "name": "SIGMA",
    "solana": "5SVG3T9CNQsm2kEwzbRq6hASqh1oGfjqTtLXYUibpump",
    "first_pool": "2024-07-11T20:07:42Z",
-   "liquidity_usd": 680608.74,
+   "liquidity_usd": 245686.84,
    "coingecko_id": "sigma",
    "verified": true,
    "holders": 25603,
@@ -12005,12 +12150,19 @@
    "name": "Step",
    "solana": "StepAscQoEioFxxWGnh2sLBDFp9d8rvKz2Yp39iDpyT",
    "first_pool": "2022-04-28T09:49:04Z",
-   "liquidity_usd": 469183.52,
+   "liquidity_usd": 27160.37,
    "coingecko_id": "step-finance",
    "verified": true,
    "holders": 21951,
    "twitter": "stepfinance_",
    "image": "https://coin-images.coingecko.com/coins/images/14988/large/step.png?1696514652"
+  },
+  {
+   "symbol": "STRAT",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
   },
   {
    "symbol": "STX",
@@ -12058,6 +12210,13 @@
    "solana_candidates": 0
   },
   {
+   "symbol": "TEMPO",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 20
+  },
+  {
    "symbol": "TIBBER",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -12077,13 +12236,6 @@
    "why": "no coingecko listing",
    "onchain": "name said on air matches no solana token",
    "solana_candidates": 9
-  },
-  {
-   "symbol": "TOKOS",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "5 unlisted solana tokens share the ticker",
-   "solana_candidates": 5
   },
   {
    "symbol": "TOMATO",
@@ -12120,16 +12272,6 @@
    "platforms": {
     "arbitrum-one": "0x982239d38af50b0168da33346d85fb12929c4c07"
    }
-  },
-  {
-   "symbol": "TROY",
-   "status": "likely",
-   "why": "only listing for the ticker",
-   "coingecko_id": "troy-2",
-   "name": "TROY",
-   "rank": null,
-   "solana": "",
-   "platforms": {}
   },
   {
    "symbol": "TUNA",
@@ -12205,7 +12347,7 @@
     "robinhood": "0xbbb8ef3181661512ceab66e0b213c29211b24b6c"
    },
    "first_pool": "2025-05-18T22:24:23Z",
-   "liquidity_usd": 839847.48,
+   "liquidity_usd": 331274.57,
    "verified": true,
    "holders": 14858,
    "twitter": "usduc_official",
@@ -12236,7 +12378,7 @@
     "osmosis": "ibc/23104D411A6EB6031FA92FB75F227422B84989969E91DCAD56A535DD7FF0A373"
    },
    "first_pool": "2023-12-18T23:03:11Z",
-   "liquidity_usd": 3047973.92,
+   "liquidity_usd": 3031310.37,
    "verified": true,
    "holders": 8834,
    "twitter": "ondo",
@@ -12261,7 +12403,7 @@
     "solana": "3wPQhXYqy861Nhoc4bahtpf7G3e89XCLfZ67ptEfZUSA"
    },
    "first_pool": "2025-10-21T22:17:09Z",
-   "liquidity_usd": 151605.0,
+   "liquidity_usd": 0.0,
    "verified": true,
    "holders": 8130,
    "twitter": "valoramerica",
@@ -12329,7 +12471,7 @@
    "name": "Vibe Cat",
    "solana": "8tSeXYSXzFvaDX1nbWrEFFaFuPHuWqpzksKYxQPvpump",
    "first_pool": "2024-11-15T17:41:41Z",
-   "liquidity_usd": 41852.29,
+   "liquidity_usd": 34621.95,
    "coingecko_id": "vibe-cat-2",
    "verified": true,
    "holders": 6251,
@@ -12424,20 +12566,13 @@
    "name": "Weft Finance",
    "solana": "HqmFi85adLD8BQA7en1HfajdAfzVFps5REgQaYuw6Ax8",
    "first_pool": "2026-10-17T17:58:15Z",
-   "liquidity_usd": 8881.78,
+   "liquidity_usd": 6218.26,
    "coingecko_id": "weft-finance-2",
    "verified": true,
    "holders": 1631,
    "twitter": "weftfinance",
    "graduated_at": "2026-10-17T17:59:37.000Z",
    "image": "https://coin-images.coingecko.com/coins/images/102179641/large/ddjopbgu1wkt7ajxtzjruo31r8na.?1792417814"
-  },
-  {
-   "symbol": "WHALE",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "name said on air matches no solana token",
-   "solana_candidates": 4
   },
   {
    "symbol": "WHAT",
@@ -12484,7 +12619,7 @@
     "solana": "woonTsvfVDLMB5xXvtR446AwCgsRzBDDtya6USaNWUG"
    },
    "first_pool": "",
-   "liquidity_usd": 0
+   "liquidity_usd": 0.0
   },
   {
    "symbol": "WRL",
@@ -12534,6 +12669,13 @@
    "solana_candidates": 0
   },
   {
+   "symbol": "XXI",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
+  },
+  {
    "symbol": "YARA",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -12553,7 +12695,7 @@
     "base": "0xe2f9db0186b13668aec9fe0e15dbd13004ed8d6f"
    },
    "first_pool": "2024-12-19T22:04:01Z",
-   "liquidity_usd": 374515.92,
+   "liquidity_usd": 84260.65,
    "verified": true,
    "holders": 11549,
    "twitter": "yesnoerror",
@@ -12578,7 +12720,7 @@
     "solana": "73UdJevxaNKXARgkvPHQGKuv8HCZARszuKW2LTL3pump"
    },
    "first_pool": "2024-11-12T05:53:25Z",
-   "liquidity_usd": 257660.15,
+   "liquidity_usd": 76889.39,
    "verified": true,
    "holders": 7285,
    "twitter": "zaara_ai",
@@ -12596,7 +12738,7 @@
     "solana": "DNhQZ1CE9qZ2FNrVhsCXwQJ2vZG8ufZkcYakTS5Jpump"
    },
    "first_pool": "2025-12-09T17:05:09Z",
-   "liquidity_usd": 231495.25,
+   "liquidity_usd": 191517.53,
    "verified": true,
    "holders": 2746,
    "twitter": "zauthinc",
@@ -12704,7 +12846,7 @@
     "solana": "Aih3sbAbu39Yn7jB2Qf4btZ5eWtDGQJH2gMfC4qdBAGS"
    },
    "first_pool": "2026-02-01T21:08:53Z",
-   "liquidity_usd": 4132.52,
+   "liquidity_usd": 3031.37,
    "verified": true,
    "holders": 1287,
    "twitter": "1ly_store",
@@ -12901,7 +13043,7 @@
     "solana": "Goatm5cqggssKRUwbMnPhHXKtN5SDGEP57qjwTSHD1Xf"
    },
    "first_pool": "2025-01-16T15:37:54Z",
-   "liquidity_usd": 42376.15,
+   "liquidity_usd": 24524.46,
    "verified": true,
    "holders": 6709,
    "twitter": "GoatIndexAI",
@@ -12951,7 +13093,7 @@
     "solana": "2wzVMXhLypmP92mXNCq4fuFcd9TCC972AbMfuiH3pump"
    },
    "first_pool": "2025-03-30T02:49:45Z",
-   "liquidity_usd": 91394.15,
+   "liquidity_usd": 85704.13,
    "verified": true,
    "holders": 2072,
    "twitter": "AIslop_",
@@ -13164,7 +13306,7 @@
     "solana": "GfkfESc5A4EkxCGWsymNY4ZfkCDdvtB7ajCybLfYL1Qq"
    },
    "first_pool": "2024-04-08T00:33:52Z",
-   "liquidity_usd": 40540.77,
+   "liquidity_usd": 35811.15,
    "verified": true,
    "holders": 835,
    "twitter": "AOCSol",
@@ -13193,7 +13335,7 @@
    "name": "APES",
    "solana": "984GBL7PhceChtN64NWLdBb49rSQXX7ozpdkEbR1pump",
    "first_pool": "2024-08-15T16:29:36Z",
-   "liquidity_usd": 14684.69,
+   "liquidity_usd": 6.51,
    "coingecko_id": "apes-2",
    "verified": true,
    "holders": 20745,
@@ -13209,7 +13351,7 @@
    "name": "Apex AI",
    "solana": "6rE8kJHDuskmwj1MmehvwL2i4QXdLmPTYnrxJm6Cpump",
    "first_pool": "2025-05-21T14:48:48Z",
-   "liquidity_usd": 24122.08,
+   "liquidity_usd": 20767.33,
    "coingecko_id": "apex-ai",
    "verified": true,
    "holders": 3412,
@@ -13228,7 +13370,7 @@
     "solana": "apiANKWvjcSFhavFEXvuE5wX8n312sVFtRpLQpX1api"
    },
    "first_pool": "2026-10-09T22:01:07Z",
-   "liquidity_usd": 91861.34,
+   "liquidity_usd": 4271.91,
    "verified": true,
    "holders": 1807,
    "twitter": "holdapi",
@@ -13284,7 +13426,7 @@
    "name": "Aria",
    "solana": "GhBPHgnNF99EThYxt4bxUfPX1hCPyAS72RCBgLjLpump",
    "first_pool": "2025-01-11T18:27:53Z",
-   "liquidity_usd": 29573.37,
+   "liquidity_usd": 26071.23,
    "coingecko_id": "aria",
    "verified": true,
    "holders": 2193,
@@ -13300,7 +13442,7 @@
    "name": "Aries",
    "solana": "GhFiFrExPY3proVF96oth1gESWA5QPQzdtb8cy8b1YZv",
    "first_pool": "2024-07-05T19:06:00Z",
-   "liquidity_usd": 42478.69,
+   "liquidity_usd": 10077.21,
    "coingecko_id": "aries",
    "verified": true,
    "holders": 2385,
@@ -13344,7 +13486,7 @@
    "name": "ARROW",
    "solana": "G6cHLEwYHyZJXBhKpSWMU6RUtcq9HM9UTn2cTEdKpump",
    "first_pool": "2026-07-09T03:55:59Z",
-   "liquidity_usd": 13765.77,
+   "liquidity_usd": 13727.44,
    "coingecko_id": "arrow-3",
    "verified": true,
    "holders": 1603,
@@ -13433,6 +13575,19 @@
    "solana_candidates": 1
   },
   {
+   "symbol": "ATH",
+   "status": "listed",
+   "why": "name said on air is part of the listing",
+   "coingecko_id": "athenadao-token",
+   "name": "AthenaDAO",
+   "rank": null,
+   "solana": "",
+   "platforms": {
+    "ethereum": "0xa4ffdf3208f46898ce063e25c1c43056fa754739",
+    "base": "0x58d75a1c4477914f9a98a8708feaed1dbe40b8a3"
+   }
+  },
+  {
    "symbol": "ATP",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -13476,7 +13631,7 @@
    "name": "aura",
    "solana": "DtR4D9FtVoTX2569gaL837ZgrB6wNjj6tkmnX9Rdk9B2",
    "first_pool": "2024-05-30T20:01:08Z",
-   "liquidity_usd": 1523609.53,
+   "liquidity_usd": 1218434.13,
    "coingecko_id": "aura-on-sol",
    "verified": true,
    "holders": 37474,
@@ -13515,7 +13670,7 @@
    "name": "autism",
    "solana": "BkVeSP2GsXV3AYoRJBSZTpFE8sXmcuGnRQcFgoWspump",
    "first_pool": "2024-07-16T08:53:41Z",
-   "liquidity_usd": 243599.17,
+   "liquidity_usd": 33100.07,
    "coingecko_id": "autism-2",
    "verified": true,
    "holders": 4993,
@@ -13562,7 +13717,7 @@
     "solana": "6d5zHW5B8RkGKd51Lpb9RqFQSqDudr9GJgZ1SgQZpump"
    },
    "first_pool": "2024-10-27T17:57:12Z",
-   "liquidity_usd": 263831.17,
+   "liquidity_usd": 111967.39,
    "verified": true,
    "holders": 8543,
    "twitter": "AVbeingsCTO",
@@ -13762,6 +13917,21 @@
    "solana_candidates": 19
   },
   {
+   "symbol": "BCC",
+   "status": "likely",
+   "why": "name matches, but the token is neither listed nor verified by coingecko",
+   "onchain": "name said on air matches, and it was trading when named",
+   "solana_candidates": 4,
+   "name": "Bitconnect 2026",
+   "solana": "4ijnHeHgNnXmg45rhUV6aETFSbTwvjJG2Zmd1MePMevW",
+   "first_pool": "2026-09-19T01:54:51Z",
+   "liquidity_usd": 3188.59,
+   "verified": false,
+   "holders": 97,
+   "graduated_at": "2026-09-19T01:56:56.000Z",
+   "image": "https://assets.geckoterminal.com/ah7oek290hx457enlmjia8r72yu1"
+  },
+  {
    "symbol": "BEEFY",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -13876,13 +14046,6 @@
    "solana_candidates": 0
   },
   {
-   "symbol": "BIRD",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 1
-  },
-  {
    "symbol": "BITE",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -13923,7 +14086,7 @@
     "fluent": "0x1385b8f55a84f2bda13eed4099d29eae03d553b2"
    },
    "first_pool": "2026-04-24T08:57:09Z",
-   "liquidity_usd": 17264.96
+   "liquidity_usd": 16203.49
   },
   {
    "symbol": "BLINK",
@@ -13994,6 +14157,13 @@
    "solana_candidates": 4
   },
   {
+   "symbol": "BNK",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
+  },
+  {
    "symbol": "BO",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -14019,7 +14189,7 @@
     "solana": "3psH1Mj1f7yUfaD5gh6Zj7epE8hhrMkMETgv5TshQA4o"
    },
    "first_pool": "2024-03-03T18:33:54Z",
-   "liquidity_usd": 609412.85,
+   "liquidity_usd": 247567.49,
    "verified": true,
    "holders": 25381,
    "twitter": "boden4pres",
@@ -14055,7 +14225,7 @@
    "name": "Boomers on Sol",
    "solana": "7jmaTFBooHkaSrBJDftu3LcK85KPtqWTCaFZCDxQV7ZW",
    "first_pool": "2024-04-09T04:48:00Z",
-   "liquidity_usd": 177656.31,
+   "liquidity_usd": 6434.63,
    "coingecko_id": "boomers-on-sol",
    "verified": true,
    "holders": 1215,
@@ -14149,13 +14319,6 @@
    "solana_candidates": 10
   },
   {
-   "symbol": "BRIAN",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 17
-  },
-  {
    "symbol": "BRIM",
    "status": "listed",
    "why": "only listing for the ticker, named after it, trading when named",
@@ -14167,7 +14330,7 @@
     "solana": "9smMJxtru37j29w7pfcQZfpKXdsUohuDXqHFaLJcpump"
    },
    "first_pool": "2026-06-09T23:43:41Z",
-   "liquidity_usd": 13141.0,
+   "liquidity_usd": 6710.25,
    "verified": true,
    "holders": 825,
    "twitter": "Brimfable",
@@ -14208,6 +14371,30 @@
    }
   },
   {
+   "symbol": "BSV",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "bitcoin-cash-sv",
+   "name": "Bitcoin SV",
+   "rank": 123,
+   "solana": "",
+   "platforms": {}
+  },
+  {
+   "symbol": "BTG",
+   "status": "likely",
+   "why": "name matches, but the token is neither listed nor verified by coingecko",
+   "onchain": "name said on air matches, and it was trading when named",
+   "solana_candidates": 3,
+   "name": "Bitcoin Gold On Sol",
+   "solana": "AFWiRT7KyYLgxt845nbXufX6UW5Fa1RMVZvTSrdEM1p6",
+   "first_pool": "2025-10-31T03:49:18Z",
+   "liquidity_usd": 3.33,
+   "verified": false,
+   "holders": 27,
+   "image": "https://assets.geckoterminal.com/2c0u4rfirdfl1ve9vg922pjore5l"
+  },
+  {
    "symbol": "BTO",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -14215,20 +14402,11 @@
    "solana_candidates": 0
   },
   {
-   "symbol": "BTT",
-   "status": "listed",
-   "why": "name said on air matches",
-   "coingecko_id": "bittorrent",
-   "name": "BitTorrent",
-   "rank": 122,
-   "solana": "",
-   "platforms": {
-    "tron": "TAFjULxiVgT4qWk6UZwjqwZXTSaGaqnVp4",
-    "energi": "0xf1bdcf2d4163adf9554111439dabdd6f18ff9ba7",
-    "ethereum": "0xc669928185dbce49d2230cc9b0979be6dc797957",
-    "bittorrent": "0x0000000000000000000000000000000000001010",
-    "binance-smart-chain": "0x352cb5e19b12fc216548a2677bd0fce83bae434b"
-   }
+   "symbol": "BTS",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 4
   },
   {
    "symbol": "BULLX",
@@ -14333,7 +14511,7 @@
     "solana": "JD3S1oqnjG5trRTZXpLmKnS7LsKsppyFa51rPBBMWogv"
    },
    "first_pool": "2024-05-10T22:40:30Z",
-   "liquidity_usd": 25744.01,
+   "liquidity_usd": 14341.24,
    "verified": true,
    "holders": 1892,
    "twitter": "capricoinsol",
@@ -14358,7 +14536,7 @@
     "solana": "DBPTU2oKLDHXQjAEJ3rZi8bUGmt2uxUbipgg6xmXoMqr"
    },
    "first_pool": "2026-11-02T19:00:27Z",
-   "liquidity_usd": 21492.19,
+   "liquidity_usd": 20257.47,
    "verified": true,
    "holders": 1616,
    "twitter": "capycoinx",
@@ -14464,18 +14642,6 @@
    "solana_candidates": 1
   },
   {
-   "symbol": "CCAT",
-   "status": "likely",
-   "why": "only listing for the ticker",
-   "coingecko_id": "communist-cat",
-   "name": "Communist Cat",
-   "rank": null,
-   "solana": "",
-   "platforms": {
-    "the-open-network": "EQBpfD5q4aFgHU17KvNPN_P0QOy41MOIj2TwGX0bbAz44DNs"
-   }
-  },
-  {
    "symbol": "CCC",
    "status": "unresolved",
    "why": "only the ticker was said",
@@ -14550,7 +14716,7 @@
     "solana": "D9cCcaA7ByHST1zj4KMLCXM4iZJgKfvYhsbYCvBfpump"
    },
    "first_pool": "2026-07-23T15:21:31Z",
-   "liquidity_usd": 4286.36,
+   "liquidity_usd": 3059.61,
    "verified": true,
    "holders": 558,
    "graduated_at": "2026-07-24T07:49:41.000Z",
@@ -14599,7 +14765,7 @@
     "base": "0xc43f3ae305a92043bd9b62ebd2fe14f7547ee485"
    },
    "first_pool": "2024-03-06T20:44:14Z",
-   "liquidity_usd": 475302.0,
+   "liquidity_usd": 53211.75,
    "verified": true,
    "holders": 9147,
    "twitter": "ChintaiNexus",
@@ -14664,7 +14830,7 @@
     "solana": "EJAxERvKU4kEVXn3NarjvRtgaMaJyP9ZuMeKA7JJpump"
    },
    "first_pool": "2026-10-21T18:49:45Z",
-   "liquidity_usd": 110024.81,
+   "liquidity_usd": 79253.21,
    "verified": true,
    "holders": 5617,
    "twitter": "ChooTheRescue",
@@ -14684,6 +14850,18 @@
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker",
    "solana_candidates": 0
+  },
+  {
+   "symbol": "CIA",
+   "status": "likely",
+   "why": "only listing for the ticker",
+   "coingecko_id": "chain-insights",
+   "name": "Chain Insights",
+   "rank": null,
+   "solana": "",
+   "platforms": {
+    "robinhood": "0x766bd6598182586beda76414dc5f8deb1530a213"
+   }
   },
   {
    "symbol": "CIAO",
@@ -14754,13 +14932,6 @@
    "solana_candidates": 0
   },
   {
-   "symbol": "CLAWS",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 12
-  },
-  {
    "symbol": "CLAWX",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -14820,13 +14991,6 @@
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker was trading when it was named",
    "solana_candidates": 6
-  },
-  {
-   "symbol": "CLONEX",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
   },
   {
    "symbol": "CLOPAY",
@@ -14903,7 +15067,7 @@
     "solana": "AMUgSjmdFsS8Y3JeL32u7A45Fpt8YF9xKaiwW5uGHdXk"
    },
    "first_pool": "2026-08-24T15:41:28Z",
-   "liquidity_usd": 120562.29,
+   "liquidity_usd": 12848.01,
    "verified": true,
    "holders": 846,
    "twitter": "commonsmade",
@@ -15096,7 +15260,7 @@
     "solana": "AeXrLftu8chuY4ctc6oDeG4dUx6Yr4aqeakUMFNvACdg"
    },
    "first_pool": "2025-05-09T09:56:10Z",
-   "liquidity_usd": 356500.05,
+   "liquidity_usd": 7614.83,
    "verified": true,
    "holders": 1339,
    "twitter": "ClearpoolFin",
@@ -15302,7 +15466,7 @@
    "name": "DATA HEDGE",
    "solana": "AyLn7YdHqh3pGSNC1YrdEtEdSCVjG7BxQedxBvkTpump",
    "first_pool": "2026-06-01T03:19:16Z",
-   "liquidity_usd": 14099.85,
+   "liquidity_usd": 13833.89,
    "coingecko_id": "data-hedge",
    "verified": true,
    "holders": 767,
@@ -15495,7 +15659,7 @@
    "name": "DNA",
    "solana": "DiSetnR7k57wmfvywJhUVjPwWfg54SdQKxQdJEBYW23B",
    "first_pool": "2024-11-18T16:48:10Z",
-   "liquidity_usd": 72413.93,
+   "liquidity_usd": 65366.23,
    "coingecko_id": "dna",
    "verified": true,
    "holders": 77976,
@@ -15557,6 +15721,13 @@
    "solana_candidates": 3
   },
   {
+   "symbol": "DOMA",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
+  },
+  {
    "symbol": "DOME",
    "status": "likely",
    "why": "only listing for the ticker",
@@ -15590,13 +15761,6 @@
    "solana_candidates": 8
   },
   {
-   "symbol": "DOW",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
-  },
-  {
    "symbol": "DPLAY",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -15625,6 +15789,20 @@
    "solana_candidates": 0
   },
   {
+   "symbol": "DSO",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
+  },
+  {
+   "symbol": "DTR",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
+  },
+  {
    "symbol": "DTV",
    "status": "likely",
    "why": "name matches, but the token is neither listed nor verified by coingecko",
@@ -15633,7 +15811,7 @@
    "name": "DraperTV",
    "solana": "CPLTbYbtDMKZtHBaPqdDmHjxNwESCEB14gm6VuoDpump",
    "first_pool": "2025-10-15T19:56:06Z",
-   "liquidity_usd": 80364.8,
+   "liquidity_usd": 49865.57,
    "verified": false,
    "holders": 3836,
    "twitter": "meetthedrapers",
@@ -15787,7 +15965,7 @@
     "binance-smart-chain": "0xbf59dbc154421a7b37f4f2841e11f4ed2a1dee7c"
    },
    "first_pool": "2026-03-23T02:04:25Z",
-   "liquidity_usd": 694929.1
+   "liquidity_usd": 514872.28
   },
   {
    "symbol": "EDGE",
@@ -16048,7 +16226,7 @@
     "solana": "BP8RUdhLKBL2vgVXc3n7oTSZKWaQVbD8S6QcPaMVBAPo"
    },
    "first_pool": "2025-01-26T19:53:10Z",
-   "liquidity_usd": 205456.98,
+   "liquidity_usd": 112088.87,
    "verified": true,
    "holders": 28666,
    "twitter": "fafowatch",
@@ -16109,6 +16287,13 @@
    "why": "name said on air matches no listing",
    "onchain": "name said on air matches no solana token",
    "solana_candidates": 7
+  },
+  {
+   "symbol": "FILE",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
   },
   {
    "symbol": "FINA",
@@ -16242,7 +16427,7 @@
     "solana": "CTPoyCwkjMvoJwU4xvZZqoD8tiYk6yDchySiN5gGpump"
    },
    "first_pool": "2026-08-27T00:03:44Z",
-   "liquidity_usd": 293446.37,
+   "liquidity_usd": 213073.66,
    "verified": true,
    "holders": 24591,
    "twitter": "apeonfone",
@@ -16396,7 +16581,7 @@
    "name": "FXN",
    "solana": "92cRC6kV5D7TiHX1j56AbkPbffo9jwcXxSDQZ8Mopump",
    "first_pool": "2024-11-22T21:29:31Z",
-   "liquidity_usd": 243485.97,
+   "liquidity_usd": 58266.96,
    "coingecko_id": "fxn",
    "verified": true,
    "holders": 6922,
@@ -16448,18 +16633,11 @@
     "solana": "96ugdN1zEe1RShH1xWsMLBbopDvS96WXfvxwRELqUwqk"
    },
    "first_pool": "2025-04-12T23:22:29Z",
-   "liquidity_usd": 15888.02,
+   "liquidity_usd": 15578.53,
    "verified": true,
    "holders": 581,
    "twitter": "gakstercat",
    "image": "https://coin-images.coingecko.com/coins/images/55358/large/gaksterlogo.png?1745609072"
-  },
-  {
-   "symbol": "GALAXY",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 2
   },
   {
    "symbol": "GANG",
@@ -16605,13 +16783,6 @@
    "solana_candidates": 0
   },
   {
-   "symbol": "GITO",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
-  },
-  {
    "symbol": "GLAB",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -16675,7 +16846,7 @@
     "binance-smart-chain": "0x3019bf2a2ef8040c242c9a4c5c4bd4c81678b2a1"
    },
    "first_pool": "2022-04-28T09:51:36Z",
-   "liquidity_usd": 247733.68,
+   "liquidity_usd": 13249.28,
    "verified": true,
    "holders": 417893,
    "twitter": "stepnofficial",
@@ -16715,6 +16886,13 @@
    "holders": 3492,
    "twitter": "TickerGoatse",
    "image": "https://coin-images.coingecko.com/coins/images/51084/large/VkQc15nT_400x400.jpg?1730018500"
+  },
+  {
+   "symbol": "GOLEM",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "one unlisted solana token, nothing to confirm it",
+   "solana_candidates": 6
   },
   {
    "symbol": "GOOTLE",
@@ -16875,7 +17053,7 @@
     "solana": "2tXpgu2DLTsPUf9zFmuZmA4xrYxXKBTpVq9wAM7hzs9y"
    },
    "first_pool": "2026-05-03T21:27:40Z",
-   "liquidity_usd": 44026.66,
+   "liquidity_usd": 22411.13,
    "verified": true,
    "holders": 13005,
    "twitter": "HantaVirusol",
@@ -17021,12 +17199,19 @@
    "name": "higher.fun",
    "solana": "7ymF66Z6VhgNiwadtVhjTtT6U7iQRpSxeiRrhfufhigh",
    "first_pool": "2026-11-03T17:08:56Z",
-   "liquidity_usd": 73518.39,
+   "liquidity_usd": 35491.29,
    "coingecko_id": "higher-fun",
    "verified": true,
    "holders": 3431,
    "graduated_at": "2026-11-03T17:14:22.000Z",
    "image": "https://coin-images.coingecko.com/coins/images/102180095/large/z5ffn14hov2tdegtx4nkfx5523i6.?1793854243"
+  },
+  {
+   "symbol": "HIPPIA",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
   },
   {
    "symbol": "HIPPO",
@@ -17047,7 +17232,7 @@
     "solana": "98AG3zJUawbvDnpgbDhmxpMKva43vtgPLLPSXqo1pump"
    },
    "first_pool": "2026-10-12T13:45:58Z",
-   "liquidity_usd": 81876.37
+   "liquidity_usd": 7521.14
   },
   {
    "symbol": "HIVE",
@@ -17124,7 +17309,7 @@
     "solana": "BSXFKLVsyrYckSF4SGXu9DRfMb3Fos7tRF9zMXgRCUsP"
    },
    "first_pool": "2025-07-07T13:11:30Z",
-   "liquidity_usd": 16147.8,
+   "liquidity_usd": 13072.45,
    "verified": true,
    "holders": 14620,
    "twitter": "holysinfo",
@@ -17142,7 +17327,7 @@
     "solana": "E7vTVLLaxV3y68cpnDx2Q7ExeznhWgJKwPziKDsrpump"
    },
    "first_pool": "2026-07-16T05:10:21Z",
-   "liquidity_usd": 5349.29
+   "liquidity_usd": 5346.67
   },
   {
    "symbol": "HOODI",
@@ -17369,7 +17554,7 @@
     "solana": "AtortPA9SVbkKmdzu5zg4jxgkR4howvPshorA9jYbonk"
    },
    "first_pool": "2025-05-12T06:21:57Z",
-   "liquidity_usd": 225595.73,
+   "liquidity_usd": 46031.18,
    "verified": true,
    "holders": 6587,
    "image": "https://coin-images.coingecko.com/coins/images/55753/large/ikun-logo.jpg?1747295100"
@@ -17570,6 +17755,13 @@
    "solana_candidates": 0
   },
   {
+   "symbol": "JUPE",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
+  },
+  {
    "symbol": "JW",
    "status": "unresolved",
    "why": "name said on air matches no listing",
@@ -17585,7 +17777,7 @@
    "name": "Kabosu",
    "solana": "FJup6BbEBoCeFJZtqW4qcaqABLco5SkV8683do38P9tu",
    "first_pool": "2024-05-24T05:56:50Z",
-   "liquidity_usd": 20433.85,
+   "liquidity_usd": 13849.85,
    "coingecko_id": "kabosu-on-sol",
    "verified": true,
    "holders": 2055,
@@ -17860,7 +18052,7 @@
     "solana": "9voQQTTdfbqfXwc9rZAdJEeXXjUWjHnB4wkShMT8pump"
    },
    "first_pool": "2026-02-27T18:13:57Z",
-   "liquidity_usd": 78072.58,
+   "liquidity_usd": 33469.7,
    "verified": true,
    "holders": 1921,
    "twitter": "LayoffAI",
@@ -17913,7 +18105,7 @@
     "solana": "Fnmq5udTPPkxGjw8nDtnRsjJWfHfdNmsfKGLhUerBAGS"
    },
    "first_pool": "2026-01-13T16:52:21Z",
-   "liquidity_usd": 12055.37,
+   "liquidity_usd": 8335.73,
    "verified": true,
    "holders": 913,
    "twitter": "grenlouis",
@@ -17974,7 +18166,7 @@
     "solana": "HhUVkZ1qz8vfMqZDemLyxBFxrHFKVSYAk7a6227Lpump"
    },
    "first_pool": "2024-12-18T15:58:16Z",
-   "liquidity_usd": 161530.4,
+   "liquidity_usd": 71307.7,
    "verified": true,
    "holders": 5913,
    "twitter": "Li_memecoin",
@@ -18102,7 +18294,7 @@
     "solana": "4MeqZ8v3XbNVVX6B69XxXaymoTX6DbK8iZgaGngCbonk"
    },
    "first_pool": "2025-04-28T17:33:01Z",
-   "liquidity_usd": 112239.23
+   "liquidity_usd": 20397.49
   },
   {
    "symbol": "LONG",
@@ -18289,21 +18481,14 @@
    "solana_candidates": 0
   },
   {
-   "symbol": "LZ",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "3 solana tokens match the name",
-   "solana_candidates": 4
-  },
-  {
-   "symbol": "LZERO",
+   "symbol": "LVT",
    "status": "unresolved",
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker",
    "solana_candidates": 0
   },
   {
-   "symbol": "LZO",
+   "symbol": "LZERO",
    "status": "unresolved",
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker",
@@ -18328,7 +18513,7 @@
     "solana": "8H1qfZSZjmfCeRvh1AdUX5LqXw6Wuem1KCWUf8t4wivu"
    },
    "first_pool": "2024-03-12T22:42:46Z",
-   "liquidity_usd": 29854.04,
+   "liquidity_usd": 9908.09,
    "verified": true,
    "holders": 1709,
    "twitter": "madladonsol",
@@ -18577,18 +18762,6 @@
    "solana_candidates": 0
   },
   {
-   "symbol": "MEGA",
-   "status": "listed",
-   "why": "name said on air is part of the listing",
-   "coingecko_id": "megaeth",
-   "name": "MegaETH",
-   "rank": 435,
-   "solana": "",
-   "platforms": {
-    "megaeth": "0x28b7e77f82b25b95953825f1e3ea0e36c1c29861"
-   }
-  },
-  {
    "symbol": "MEGITH",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -18611,7 +18784,7 @@
    "name": "memefi",
    "solana": "86JF1S58ZNT7rHhpgjzDuNxcC1PMYkECDuoRQoj5Scy5",
    "first_pool": "2026-08-21T08:36:35Z",
-   "liquidity_usd": 6448.82,
+   "liquidity_usd": 6029.87,
    "coingecko_id": "memefi-3",
    "verified": true,
    "holders": 822,
@@ -18646,6 +18819,13 @@
    "why": "no coingecko listing",
    "onchain": "4 unlisted solana tokens share the ticker",
    "solana_candidates": 14
+  },
+  {
+   "symbol": "MERLIN",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "name said on air matches no solana token",
+   "solana_candidates": 4
   },
   {
    "symbol": "METALL",
@@ -18727,7 +18907,7 @@
     "solana": "89BZ5RU212yKr3iFdJHyn3ZsR37bS4s8TbmVb2yApump"
    },
    "first_pool": "2026-04-20T15:12:38Z",
-   "liquidity_usd": 26410.83,
+   "liquidity_usd": 17569.12,
    "named_before_trading": true,
    "verified": true,
    "holders": 1029,
@@ -18903,7 +19083,7 @@
    "name": "Monkey",
    "solana": "921MoB1U7VprQfWw5D37a38LCBgB3nareT7rNffk66BG",
    "first_pool": "2024-03-13T15:00:00Z",
-   "liquidity_usd": 29812.4,
+   "liquidity_usd": 26238.46,
    "coingecko_id": "monkey-2",
    "verified": true,
    "holders": 23855,
@@ -19077,7 +19257,7 @@
     "solana": "EiH6bmhNPBzqaCCx5sawA4aRB9Mz5e3bW4FHo2aKwiYG"
    },
    "first_pool": "2026-05-05T20:11:27Z",
-   "liquidity_usd": 32484.47,
+   "liquidity_usd": 32329.1,
    "verified": true,
    "holders": 1855,
    "twitter": "tmm_eth",
@@ -19112,6 +19292,13 @@
    "solana_candidates": 7
   },
   {
+   "symbol": "MYIELD",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
+  },
+  {
    "symbol": "MYX",
    "status": "likely",
    "why": "only listing for the ticker",
@@ -19132,7 +19319,7 @@
    "name": "Naitzsche",
    "solana": "Fxm6tJ2khHbLVcSgnYUqg9FiBduVRLEvdQR67dvQ3eGp",
    "first_pool": "2024-11-26T22:38:22Z",
-   "liquidity_usd": 58414.86,
+   "liquidity_usd": 18709.2,
    "coingecko_id": "naitzsche",
    "verified": true,
    "holders": 5032,
@@ -19157,6 +19344,13 @@
    "why": "no coingecko listing",
    "onchain": "one unlisted solana token, nothing to confirm it",
    "solana_candidates": 1
+  },
+  {
+   "symbol": "NAUT",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "name said on air matches no solana token",
+   "solana_candidates": 2
   },
   {
    "symbol": "NCAP",
@@ -19413,7 +19607,7 @@
    "name": "Normie",
    "solana": "4MrsXQzaosYNyFd4wKDvgnC5xRtRqgXRrijFTGj9pump",
    "first_pool": "2026-07-02T12:49:57Z",
-   "liquidity_usd": 14723.15,
+   "liquidity_usd": 12966.77,
    "coingecko_id": "normie-6",
    "verified": true,
    "holders": 7199,
@@ -19439,7 +19633,7 @@
     "solana": "FPfi9q1AixdUeWQVPFHJMJQ7a43S78dm6UZ4fzN4pump"
    },
    "first_pool": "2026-08-09T07:35:38Z",
-   "liquidity_usd": 16681.31,
+   "liquidity_usd": 10709.54,
    "verified": true,
    "holders": 1821,
    "twitter": "plan9nosis",
@@ -19476,11 +19670,18 @@
     "robinhood": "0x241f3caad03db31137f641bef005a32176530024"
    },
    "first_pool": "2024-03-21T20:56:00Z",
-   "liquidity_usd": 522881.28,
+   "liquidity_usd": 522233.99,
    "verified": true,
    "holders": 3534,
    "twitter": "NonPlayableCoin",
    "image": "https://coin-images.coingecko.com/coins/images/31193/large/NPC_200x200.png?1696530021"
+  },
+  {
+   "symbol": "NTIH",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "4 unlisted solana tokens share the ticker",
+   "solana_candidates": 9
   },
   {
    "symbol": "NUBCAT",
@@ -19523,13 +19724,6 @@
    "solana_candidates": 6
   },
   {
-   "symbol": "NUMPAY",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
-  },
-  {
    "symbol": "NURERO",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -19568,6 +19762,13 @@
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker",
    "solana_candidates": 0
+  },
+  {
+   "symbol": "OAK",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "name said on air matches no solana token",
+   "solana_candidates": 7
   },
   {
    "symbol": "OBS",
@@ -19816,6 +20017,13 @@
    "solana_candidates": 0
   },
   {
+   "symbol": "ORIB",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
+  },
+  {
    "symbol": "ORIGIN",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -19878,7 +20086,7 @@
    "name": "OX",
    "solana": "3E2z4KX7y457xJqK9RQeJhA29oPdoUvAAD3Ea3zQyuG3",
    "first_pool": "2024-11-19T12:42:22Z",
-   "liquidity_usd": 114206.15,
+   "liquidity_usd": 129.62,
    "coingecko_id": "ox-fun",
    "verified": true,
    "holders": 727,
@@ -19976,7 +20184,7 @@
    "name": "Panda Coin",
    "solana": "Aw8qLRHGhMcKq7rxs5XBNCd9oe3BvoAhpNMVz7AdGmty",
    "first_pool": "2022-04-28T11:47:24Z",
-   "liquidity_usd": 9420.06,
+   "liquidity_usd": 6023.15,
    "coingecko_id": "panda-coin",
    "verified": true,
    "holders": 3646,
@@ -20038,6 +20246,13 @@
    "solana_candidates": 4
   },
   {
+   "symbol": "PDOT",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 2
+  },
+  {
    "symbol": "PEACE",
    "status": "unresolved",
    "why": "only the ticker was said",
@@ -20052,6 +20267,13 @@
    "solana_candidates": 5
   },
   {
+   "symbol": "PERI",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 1
+  },
+  {
    "symbol": "PERINA",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -20064,6 +20286,25 @@
    "why": "name said on air matches no listing",
    "onchain": "no solana token with this ticker was trading when it was named",
    "solana_candidates": 2
+  },
+  {
+   "symbol": "PFP",
+   "status": "listed",
+   "why": "name said on air is part of the listing",
+   "coingecko_id": "pumpfun-pepe",
+   "name": "Pumpfun Pepe",
+   "rank": null,
+   "solana": "5TfqNKZbn9AnNtzq8bbkyhKgcPGTfNDc9wNzFrTBpump",
+   "platforms": {
+    "solana": "5TfqNKZbn9AnNtzq8bbkyhKgcPGTfNDc9wNzFrTBpump"
+   },
+   "first_pool": "2025-10-02T18:07:07Z",
+   "liquidity_usd": 42127.0,
+   "verified": true,
+   "holders": 6817,
+   "twitter": "pumpfun_pepe",
+   "graduated_at": "2025-10-02T18:07:07.000Z",
+   "image": "https://coin-images.coingecko.com/coins/images/69775/large/8uwkyzqcas6zkxd9crm9fmzrudh6.?1759561896"
   },
   {
    "symbol": "PG",
@@ -20098,7 +20339,7 @@
     "solana": "5XqzzdodsNtAM8TtQyiqGVbD7GwLBBN7oVnRA3hLpump"
    },
    "first_pool": "2025-01-22T10:04:00Z",
-   "liquidity_usd": 111900.83,
+   "liquidity_usd": 47927.17,
    "verified": true,
    "holders": 6973,
    "twitter": "pillievers",
@@ -20162,6 +20403,13 @@
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker",
    "solana_candidates": 0
+  },
+  {
+   "symbol": "PLSM",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 2
   },
   {
    "symbol": "PLU",
@@ -20314,11 +20562,18 @@
     "base": "0x4a0c64af541439898448659aedcec8e8e819fc53"
    },
    "first_pool": "2023-12-24T04:10:28Z",
-   "liquidity_usd": 1154173.64,
+   "liquidity_usd": 991905.95,
    "verified": true,
    "holders": 68444,
    "twitter": "ponkehq",
    "image": "https://coin-images.coingecko.com/coins/images/33929/large/ponke-logo.png?1747200908"
+  },
+  {
+   "symbol": "PONM",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
   },
   {
    "symbol": "PONZI",
@@ -20340,7 +20595,7 @@
     "solana": "J8XFfJgS1cs5WVGxGwZb9Rt5rJZizdyzaLhidtvDnYjC"
    },
    "first_pool": "2024-10-24T08:43:03Z",
-   "liquidity_usd": 12915.95,
+   "liquidity_usd": 252.33,
    "verified": true,
    "holders": 115,
    "twitter": "poohmoneyHQ",
@@ -20503,7 +20758,7 @@
     "base": "0xdd15623d107c639af0c5127affa26d3f20327ec8"
    },
    "first_pool": "2026-05-21T08:41:32Z",
-   "liquidity_usd": 266727.54,
+   "liquidity_usd": 223473.31,
    "verified": true,
    "holders": 861,
    "twitter": "PSG_inside",
@@ -20715,7 +20970,7 @@
     "solana": "9HGziACBczM3VorD3B6ZYtj6BA595jq8erzsSVtUNo6N"
    },
    "first_pool": "",
-   "liquidity_usd": 0
+   "liquidity_usd": 0.0
   },
   {
    "symbol": "QUAD",
@@ -20755,6 +21010,20 @@
    }
   },
   {
+   "symbol": "QUINU",
+   "status": "likely",
+   "why": "name matches, but the token is neither listed nor verified by coingecko",
+   "onchain": "name said on air matches, and it was trading when named",
+   "solana_candidates": 5,
+   "name": "Quantum Inu",
+   "solana": "2PqerCDu82JijfbXRem5ESdfji6g4eZmJ1G7VP2H77gN",
+   "first_pool": "2026-09-28T11:23:48Z",
+   "liquidity_usd": 3136.72,
+   "verified": false,
+   "twitter": "BitcoinNewsCom/status/2104532181078991000",
+   "image": "https://assets.geckoterminal.com/nzm88kw70u3zhkyhfvsudpga83mf"
+  },
+  {
    "symbol": "QUOTED",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -20780,7 +21049,7 @@
     "solana": "D7yP4ycfsRWUGYionGpi64sLF2ddZ2JXxuRAti2M7uck"
    },
    "first_pool": "2024-12-29T14:32:41Z",
-   "liquidity_usd": 110747.98,
+   "liquidity_usd": 6983.9,
    "verified": true,
    "holders": 2410,
    "twitter": "blackrack_ai",
@@ -20836,7 +21105,7 @@
    "name": "RARE",
    "solana": "HmLspvjpQtQEnArUyJoBSFGS38gNJwBuxAeqSV9SZ66K",
    "first_pool": "2024-01-14T18:00:25Z",
-   "liquidity_usd": 5014.37,
+   "liquidity_usd": 2545.19,
    "coingecko_id": "superrarebears-rare",
    "verified": true,
    "holders": 1701,
@@ -20849,13 +21118,6 @@
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker was trading when it was named",
    "solana_candidates": 1
-  },
-  {
-   "symbol": "RATO",
-   "status": "unresolved",
-   "why": "only the ticker was said",
-   "onchain": "6 unlisted solana tokens share the ticker",
-   "solana_candidates": 15
   },
   {
    "symbol": "RAW",
@@ -21033,6 +21295,13 @@
    "solana_candidates": 0
   },
   {
+   "symbol": "RIDGIS",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
+  },
+  {
    "symbol": "RING",
    "status": "unresolved",
    "why": "name said on air matches no listing",
@@ -21179,6 +21448,39 @@
    }
   },
   {
+   "symbol": "RSETH",
+   "status": "listed",
+   "why": "name said on air is part of the listing",
+   "coingecko_id": "kelp-dao-restaked-eth",
+   "name": "Kelp DAO Restaked ETH",
+   "rank": null,
+   "solana": "",
+   "platforms": {
+    "ethereum": "0xa1290d69c65a6fe4df752f95823fae25cb99e5a7",
+    "scroll": "0x65421ba909200b81640d98b979d07487c9781b66",
+    "optimistic-ethereum": "0x4186bfc76e2e237523cbc30fd220fe055156b41f",
+    "hemi": "0xc3eacf0612346366db554c991d7858716db09f58",
+    "arbitrum-one": "0x4186bfc76e2e237523cbc30fd220fe055156b41f",
+    "zircuit": "0x4186bfc76e2e237523cbc30fd220fe055156b41f",
+    "manta-pacific": "0x4186bfc76e2e237523cbc30fd220fe055156b41f",
+    "movement": "0x51ffc9885233adf3dd411078cad57535ed1982013dc82d9d6c433a55f2e0035d",
+    "sonic": "0xd75787ba9aba324420d522bda84c08c87e5099b1",
+    "plasma": "0x9ecaf80c1303cca8791afbc0ad405c8a35e8d9f1",
+    "avalanche": "0xc430c78da6e4af49bd115f0329d154bb135f1363",
+    "blast": "0x4186bfc76e2e237523cbc30fd220fe055156b41f",
+    "mode": "0x4186bfc76e2e237523cbc30fd220fe055156b41f",
+    "ink": "0xc3eacf0612346366db554c991d7858716db09f58",
+    "linea": "0x4186bfc76e2e237523cbc30fd220fe055156b41f",
+    "berachain": "0x4186bfc76e2e237523cbc30fd220fe055156b41f",
+    "base": "0x1bc71130a0e39942a7658878169764bbd8a45993",
+    "mantle": "0x4186bfc76e2e237523cbc30fd220fe055156b41f",
+    "swellchain": "0xc3eacf0612346366db554c991d7858716db09f58",
+    "x-layer": "0x1b3a9a689ba7555f9d7984d7ad4025574ed5a0f9",
+    "tac": "0x9ecaf80c1303cca8791afbc0ad405c8a35e8d9f1",
+    "unichain": "0xc3eacf0612346366db554c991d7858716db09f58"
+   }
+  },
+  {
    "symbol": "RSTR",
    "status": "likely",
    "why": "only listing for the ticker",
@@ -21222,7 +21524,7 @@
     "base": "0x09d4214c03d01f49544c0448dbe3a27f768f2b34"
    },
    "first_pool": "",
-   "liquidity_usd": 0
+   "liquidity_usd": 0.0
   },
   {
    "symbol": "RVH",
@@ -21314,7 +21616,7 @@
     "solana": "4rWuWZei2iFNHYpnz5wjMeSvimsJcj5EgpSNvNS1pump"
    },
    "first_pool": "2026-02-17T03:08:57Z",
-   "liquidity_usd": 26015.12,
+   "liquidity_usd": 21212.13,
    "verified": true,
    "holders": 994,
    "twitter": "saidinfra",
@@ -21368,7 +21670,7 @@
     "solana": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
    },
    "first_pool": "2023-07-05T14:33:05Z",
-   "liquidity_usd": 235697.87,
+   "liquidity_usd": 165499.89,
    "verified": true,
    "holders": 70293,
    "twitter": "samoyedcoin",
@@ -21442,7 +21744,7 @@
     "solana": "6AVAUKa9uxQpruHZUinFECpXEh1usRVtzQWK8N2wpump"
    },
    "first_pool": "2026-04-27T16:22:11Z",
-   "liquidity_usd": 88219.94,
+   "liquidity_usd": 60940.74,
    "verified": true,
    "holders": 7561,
    "graduated_at": "2026-04-27T16:30:38.000Z",
@@ -21510,6 +21812,13 @@
    }
   },
   {
+   "symbol": "SHADE",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker was trading when it was named",
+   "solana_candidates": 7
+  },
+  {
    "symbol": "SHAFT",
    "status": "listed",
    "why": "name matches, the one of them listed on coingecko",
@@ -21548,7 +21857,7 @@
    "name": "Sheepcoin",
    "solana": "Dz2iVSLXFp7dXowD1nybWyCXuUcpV7cBZu68YPV5pump",
    "first_pool": "2026-08-09T04:54:13Z",
-   "liquidity_usd": 19612.95,
+   "liquidity_usd": 12797.92,
    "coingecko_id": "sheepcoin",
    "verified": true,
    "holders": 1328,
@@ -21807,7 +22116,7 @@
     "solana": "HPePUpxriuXvUYkm9qUn1CaQeN5Z7yNL46XUTytWthvm"
    },
    "first_pool": "2025-05-30T23:22:26Z",
-   "liquidity_usd": 20330.96,
+   "liquidity_usd": 10078.58,
    "verified": true,
    "holders": 714,
    "twitter": "SmartPracticeAI",
@@ -21872,7 +22181,7 @@
     "solana": "sonarX4VtVkQemriJeLm6CKeW3GDMyiBnnAEMw1MRAE"
    },
    "first_pool": "2022-04-28T09:49:02Z",
-   "liquidity_usd": 15894.73,
+   "liquidity_usd": 15759.91,
    "verified": true,
    "holders": 4320,
    "twitter": "Sonarwatch",
@@ -21988,7 +22297,7 @@
     "solana": "HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump"
    },
    "first_pool": "2026-11-27T16:57:23Z",
-   "liquidity_usd": 23793.2
+   "liquidity_usd": 16923.88
   },
   {
    "symbol": "SPOUT",
@@ -22340,7 +22649,7 @@
     "solana": "6gnvghh8LKoM59p1WZSuTgYmdJrnZnhU7BzCcEaEASY"
    },
    "first_pool": "2026-06-24T19:46:31Z",
-   "liquidity_usd": 13558.12,
+   "liquidity_usd": 8949.53,
    "verified": true,
    "holders": 410,
    "twitter": "SwitchesBoard",
@@ -22360,6 +22669,13 @@
    "why": "name said on air matches no listing",
    "onchain": "name said on air matches no solana token",
    "solana_candidates": 9
+  },
+  {
+   "symbol": "TACO",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "name said on air matches no solana token",
+   "solana_candidates": 8
   },
   {
    "symbol": "TAKA",
@@ -22384,13 +22700,6 @@
   },
   {
    "symbol": "TANA",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker",
-   "solana_candidates": 0
-  },
-  {
-   "symbol": "TARGON",
    "status": "unresolved",
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker",
@@ -22485,13 +22794,6 @@
    "solana_candidates": 0
   },
   {
-   "symbol": "TEMPO",
-   "status": "unresolved",
-   "why": "no coingecko listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 20
-  },
-  {
    "symbol": "TENDY",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -22510,7 +22812,7 @@
     "solana": "BBSAW49Sru7jiSajWVKTSWs39psrjjHbMMtWGWTJBAGS"
    },
    "first_pool": "2026-01-16T07:38:21Z",
-   "liquidity_usd": 99166.23
+   "liquidity_usd": 5396.64
   },
   {
    "symbol": "TEXEL",
@@ -22565,16 +22867,6 @@
    }
   },
   {
-   "symbol": "THETA",
-   "status": "listed",
-   "why": "the one top 300 coin with this ticker",
-   "coingecko_id": "theta-token",
-   "name": "Theta Network",
-   "rank": 197,
-   "solana": "",
-   "platforms": {}
-  },
-  {
    "symbol": "THRUST",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -22615,6 +22907,25 @@
    "solana_candidates": 19
   },
   {
+   "symbol": "TOES",
+   "status": "listed",
+   "why": "name said on air matches",
+   "coingecko_id": "toescoin",
+   "name": "TOESCOIN",
+   "rank": null,
+   "solana": "6ehEcTMCc85aNF4x9CWx8HuvWGhxQtvKdhKVf2HDpump",
+   "platforms": {
+    "solana": "6ehEcTMCc85aNF4x9CWx8HuvWGhxQtvKdhKVf2HDpump"
+   },
+   "first_pool": "2026-05-19T09:23:44Z",
+   "liquidity_usd": 25000.3,
+   "verified": true,
+   "holders": 20337,
+   "twitter": "ToesCoinSOL",
+   "graduated_at": "2026-05-19T09:23:44.000Z",
+   "image": "https://coin-images.coingecko.com/coins/images/102173370/large/111111.png?1779223810"
+  },
+  {
    "symbol": "TOGE",
    "status": "unresolved",
    "why": "name said on air matches no listing",
@@ -22627,6 +22938,13 @@
    "why": "no coingecko listing",
    "onchain": "5 unlisted solana tokens share the ticker",
    "solana_candidates": 5
+  },
+  {
+   "symbol": "TOKO",
+   "status": "unresolved",
+   "why": "name said on air matches no listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
   },
   {
    "symbol": "TONGUE",
@@ -22647,7 +22965,7 @@
     "solana": "8NH3AfwkizHmbVd83SSxc2YbsFmFL4m2BeepvL6upump"
    },
    "first_pool": "2024-06-07T13:50:19Z",
-   "liquidity_usd": 144075.99,
+   "liquidity_usd": 66514.33,
    "verified": true,
    "holders": 7746,
    "twitter": "topgsolanacto",
@@ -22696,6 +23014,13 @@
     "base": "0x00000000a22c618fd6b4d7e9a335c4b96b189a38",
     "binance-smart-chain": "0x00000000bca93b25a6694ca3d2109d545988b13b"
    }
+  },
+  {
+   "symbol": "TPPN",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
   },
   {
    "symbol": "TRA",
@@ -22805,7 +23130,7 @@
     "solana": "TuLipcqtGVXP9XR62wM8WWCm6a9vhLs7T1uoWBk6FDs"
    },
    "first_pool": "2022-04-28T09:49:03Z",
-   "liquidity_usd": 13354.99,
+   "liquidity_usd": 5618.02,
    "verified": true,
    "holders": 4244,
    "image": "https://coin-images.coingecko.com/coins/images/15764/large/TqrUdBG.png?1696515389"
@@ -22819,7 +23144,7 @@
    "name": "Turbo (Wormhole)",
    "solana": "2Dyzu65QA9zdX1UeE7Gx71k7fiwyUK6sZdrvJ7auq5wm",
    "first_pool": "2024-03-16T04:26:00Z",
-   "liquidity_usd": 34202.04,
+   "liquidity_usd": 16069.8,
    "coingecko_id": "turbo",
    "verified": true,
    "holders": 9287,
@@ -22863,6 +23188,13 @@
    "why": "no coingecko listing",
    "onchain": "no solana token with this ticker",
    "solana_candidates": 0
+  },
+  {
+   "symbol": "TYPEAI",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "one unlisted solana token, nothing to confirm it",
+   "solana_candidates": 1
   },
   {
    "symbol": "TYPO",
@@ -23227,13 +23559,6 @@
    "solana_candidates": 0
   },
   {
-   "symbol": "VRTX",
-   "status": "unresolved",
-   "why": "name said on air matches no listing",
-   "onchain": "no solana token with this ticker was trading when it was named",
-   "solana_candidates": 4
-  },
-  {
    "symbol": "VTD",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -23302,7 +23627,7 @@
    "name": "Warrior Coin",
    "solana": "3fP61JWqLxxrvBv5NSxJdAz4GtCB7UpfU3UFxZTgj1yG",
    "first_pool": "2025-01-27T17:32:29Z",
-   "liquidity_usd": 64914.27,
+   "liquidity_usd": 38036.9,
    "coingecko_id": "warrior-coin",
    "verified": true,
    "holders": 5937,
@@ -23392,6 +23717,13 @@
    "solana_candidates": 1
   },
   {
+   "symbol": "WEETH",
+   "status": "unresolved",
+   "why": "only the ticker was said",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
+  },
+  {
    "symbol": "WEF",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -23410,7 +23742,7 @@
     "solana": "WETZjtprkDMCcUxPi9PfWnowMRZkiGGHDb9rABuRZ2U"
    },
    "first_pool": "2025-12-08T16:13:17Z",
-   "liquidity_usd": 357721.32
+   "liquidity_usd": 193192.81
   },
   {
    "symbol": "WHEAT",
@@ -23438,7 +23770,7 @@
     "solana": "4j2gUEmfbSAacvSSd6yXo8yEzXCAUVeoXrqLVV3apump"
    },
    "first_pool": "2024-09-29T18:29:37Z",
-   "liquidity_usd": 47807.29,
+   "liquidity_usd": 43051.45,
    "verified": true,
    "holders": 25029,
    "twitter": "winterarcsolana",
@@ -23658,6 +23990,20 @@
    "solana_candidates": 1
   },
   {
+   "symbol": "XCR",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
+  },
+  {
+   "symbol": "XCURVE",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
+  },
+  {
    "symbol": "XDC",
    "status": "listed",
    "why": "the one top 100 coin with this ticker, named differently",
@@ -23707,7 +24053,7 @@
     "solana": "9ezFthWrDUpSSeMdpLW6SDD9TJigHdc4AuQ5QN5bpump"
    },
    "first_pool": "2025-10-17T18:53:56Z",
-   "liquidity_usd": 169032.79,
+   "liquidity_usd": 168894.97,
    "verified": true,
    "holders": 2282,
    "twitter": "xeriscoin",
@@ -23981,6 +24327,24 @@
    "solana_candidates": 2
   },
   {
+   "symbol": "ZBTC",
+   "status": "likely",
+   "why": "only listing for the ticker, but it is not named after it",
+   "coingecko_id": "zeus-netwok-zbtc",
+   "name": "Zeus Network zBTC",
+   "rank": null,
+   "solana": "zBTCug3er3tLyffELcvDNrKkCymbPWysGcWihESYfLg",
+   "platforms": {
+    "solana": "zBTCug3er3tLyffELcvDNrKkCymbPWysGcWihESYfLg"
+   },
+   "first_pool": "2025-03-27T12:01:39Z",
+   "liquidity_usd": 725181.58,
+   "verified": true,
+   "holders": 6147,
+   "twitter": "ApolloByZeus",
+   "image": "https://coin-images.coingecko.com/coins/images/55011/large/zBTC.png?1743161954"
+  },
+  {
    "symbol": "ZCAP",
    "status": "unresolved",
    "why": "no coingecko listing",
@@ -24000,6 +24364,13 @@
    "why": "name said on air matches no listing",
    "onchain": "name said on air matches no solana token",
    "solana_candidates": 4
+  },
+  {
+   "symbol": "ZEKA",
+   "status": "unresolved",
+   "why": "no coingecko listing",
+   "onchain": "no solana token with this ticker",
+   "solana_candidates": 0
   },
   {
    "symbol": "ZENDEX",

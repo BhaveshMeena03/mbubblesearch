@@ -5122,5 +5122,65 @@
   "why": "zzzz described as GMX crew project at 90M on protocol.link, not 2024 SleeperBot",
   "quote": "",
   "at": ""
+ },
+ "ANSEM|threadguy|67rkaWvWGpE|2067": {
+  "keep": true,
+  "why": "Shows the chart of Ansem's coin at 98 mil and asks chat who bought or held it.",
+  "quote": "Ansem is running meme coins on Solana right now with a chart that looks like this.",
+  "at": "34:27"
+ },
+ "CARDS|threadguy|E-ab4x9fBpU|2269": {
+  "keep": true,
+  "why": "Names cards as one of two coins that look wild, and says a double to 100 mil would bring people back.",
+  "quote": "And then last but not least is cards, which is nuts.",
+  "at": "37:49"
+ },
+ "GRASS|threadguy|Ajp2ayr40F8|2644": {
+  "keep": true,
+  "why": "Grass named first in the altcoin check with its move on the day.",
+  "quote": "Grass up 10%.",
+  "at": "44:04"
+ },
+ "JTO|threadguy|tBnm4WwZn_Y|1844": {
+  "keep": true,
+  "why": "Reads a chat line about a full port into Jito, asks why it is being pushed and calls for its chart.",
+  "quote": "full port jito interesting",
+  "at": "30:44"
+ },
+ "STAR|threadguy|HreeTDG4pbE|9940": {
+  "keep": false,
+  "why": "Star here is a person tied to CZ and Binance, not Starpower Network.",
+  "quote": "",
+  "at": "165:40"
+ },
+ "IO|threadguy|peSJY0if3vc|2594": {
+  "keep": true,
+  "why": "Guest names io.net next to Filecoin as a crypto network that pays miners for GPUs.",
+  "quote": "io net they're all basically the same idea right like let's build mining for gpus",
+  "at": "43:14"
+ },
+ "PFP|threadguy|aoZ7cUvsncE|324": {
+  "keep": false,
+  "why": "The words are PumpFun, the launchpad and its own coin, not Pumpfun Pepe.",
+  "quote": "",
+  "at": "5:24"
+ },
+ "TOES|threadguy|5su0qkG5ye0|4879": {
+  "keep": true,
+  "why": "Reads a Pump Fun bounty that names ToesCoin: get iShowSpeed to talk about it for 6k.",
+  "quote": "Get iShowSpeed to talk about ToesCoin.",
+  "at": "81:19"
+ },
+ "ZBTC|rasmr|hWC3L6JVuJ0|4645": {
+  "keep": false,
+  "why": "He is charting Zcash and opens its chart against Bitcoin on TradingView. Not Zeus Network's zBTC.",
+  "quote": "",
+  "at": "77:25"
+ },
+ "ANON|mcg|ZSBmoD9oLw8|11671": {
+  "keep": false,
+  "why": "Host says Anonymous Cat, a coin near 100 million in another ecosystem. Anonymous Coin on Solana is not named.",
+  "quote": "",
+  "at": "194:31"
  }
 }

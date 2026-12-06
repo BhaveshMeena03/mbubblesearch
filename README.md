@@ -84,6 +84,8 @@ board. Nothing is priced from anywhere else.
 | `/onchain/networks/solana/tokens/{address}/ohlcv/day` | The price that day, 7 and 30 days later, at the peak and now. |
 | `/onchain/networks/solana/tokens/{address}/ohlcv/minute` | The price in the minute it was said, for shows that also aired on X. |
 | `/onchain/networks/solana/pools/{address}/ohlcv/day` and `/minute` | An older pool's history, when the token's busiest pool is younger than the mention. |
+| `/coins/{id}/market_chart/range` | Coingecko's own price for the coin on the day it was named, as a second source. |
+| `/simple/price` | Coingecko's own price for every listed coin today, in one call. |
 
 ### How Solana is used
 
@@ -94,6 +96,11 @@ meant), its DEX pool prices by the day and by the minute, its liquidity
 today and its holders. Coins native to other chains, wrapped copies and
 stablecoins are left off.
 
+Liquidity is what sits in a token's pools today, counting only pools
+priced within three times of its busiest one. A pool nobody trades keeps
+the price of its last trade and values what it holds at that price: one
+dead pool showed 2.2 billion dollars for a token worth 1.5 million.
+
 ### How a row is checked
 
 1. The name the host said has to match the token. A ticker alone decides
@@ -102,10 +109,15 @@ stablecoins are left off.
 3. A token that is neither listed nor verified by Coingecko is not taken
    on its name alone.
 4. Every first mention is read against the transcript, with the minute
-   around it. 854 were read and 286 thrown out: lines about a
+   around it. 864 were read and 290 thrown out: lines about a
    person, a company, an app, or another coin with the same name.
+5. The change since each token was first named is worked out a second
+   time from Coingecko's own price for the coin, which is drawn from every
+   market it trades on, and shown beside the pool's. A token where the two
+   differ says so on its row. On 7 December 2026, 151 of the 152 listed
+   tokens agreed.
 
-That leaves 168 tokens and 249 first mentions on the board.
+That leaves 172 tokens and 255 first mentions on the board.
 
 ### Run it
 
@@ -125,12 +137,27 @@ To rebuild the board you need a Coingecko API key in `.env`
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements-dev.txt
 python scripts/build_longtail.py --write --identify --onchain --min-shows 1
-python scripts/build_longtail.py --price
+python scripts/build_longtail.py --review
+python scripts/build_longtail.py --price --crosscheck
 ```
 
 The first command lines up the tokens and matches each to a coin. The
-second prices every mention that was read and kept. Answers from the API
-are kept in `data/.longtail_cache/`, so a second run asks for very little.
+second lays out every first mention nobody has read yet, with the minute
+around it, to be kept or thrown out in `data/early_verdicts.json`. It
+needs the transcripts, which are too big for this repo, and every mention
+on the board has already been read. The third prices every mention that was read and kept, and checks each
+against the second price. Answers from the API are kept in
+`data/.longtail_cache/`, so a second run asks for very little.
+
+The prices are refreshed every morning by `scripts/daily_channels_check.sh`:
+
+```bash
+python scripts/build_longtail.py --price --hold --crosscheck
+```
+
+With `--hold` a run nobody is watching may only move prices. If a row
+would appear or vanish, or several tokens lose today's price at once,
+nothing is written and the board on file stays.
 
 ## What else is on the site
 
