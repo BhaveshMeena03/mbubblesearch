@@ -256,6 +256,23 @@ if [[ $mode == all ]]; then
       --archive "$archive" --episodes 10 --store --workers 2 || status=1
   done
 
+  # The who-was-early board: today's prices, liquidity and holders for the
+  # rows already on it. --hold writes nothing if a row would come or go, so
+  # this only ever moves prices; a new mention waits for a person to read
+  # it. Only with a Coingecko key in .env (the hackathon one ends 31 Dec
+  # 2026). A morning it fails is said in the log and fails nothing else.
+  if grep -q '^COINGECKO_API_KEY=.' .env 2>/dev/null; then
+    echo "-- who was early"
+    if .venv/bin/python -u scripts/build_longtail.py --price --hold --crosscheck | tail -4; then
+      if ! git diff --quiet -- data/early.json data/early_charts.json; then
+        git commit -q -m "Update the who was early prices" \
+          -- data/early.json data/early_charts.json || status=1
+      fi
+    else
+      echo "  not refreshed this morning, the board on file stays"
+    fi
+  fi
+
   # Sundays: the exact-word indexes, read back off Pinecone. Weekly, not
   # daily, because each rebuild commits a few megabytes and a daily one would
   # add a gigabyte a year to the repo. Until then a new episode is still
@@ -297,6 +314,10 @@ if git ls-files --error-unmatch data/summaries.json.gz >/dev/null 2>&1; then
 fi
 if git diff --quiet -- "${shelves[@]}"; then
   echo "  no new episodes"
+  # the board's prices are committed on their own and still have to go up
+  if [ -n "$(git log origin/main..HEAD --oneline 2>/dev/null)" ]; then
+    git push -q origin main && echo "  pushed: $(git log --oneline -1)" || status=1
+  fi
   exit $status
 fi
 message="Add the episodes indexed this morning"

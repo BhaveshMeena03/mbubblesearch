@@ -189,7 +189,7 @@ def lock_held(path):
         yield
 
 
-def run_job(root, flag, real_lockf=False):
+def run_job(root, flag, real_lockf=False, swapped=None):
     """Run the job with every command stubbed; returns (exit, output, python calls)."""
     (root / "scripts").mkdir(exist_ok=True)
     assert PATH_LINE in SCRIPT
@@ -198,7 +198,7 @@ def run_job(root, flag, real_lockf=False):
     venv, stubs = root / ".venv" / "bin", root / "stubs"
     venv.mkdir(parents=True, exist_ok=True)
     stubs.mkdir(exist_ok=True)
-    files = {**STUBS, "python": '#!/bin/bash\necho "python $*" >> "$CALLS"\n'}
+    files = {**STUBS, "python": '#!/bin/bash\necho "python $*" >> "$CALLS"\n', **(swapped or {})}
     if not real_lockf:
         files["lockf"] = LOCKF
     for name, body in files.items():
@@ -270,3 +270,77 @@ def test_install_adds_the_evening_agent():
 
 def test_the_script_parses():
     assert subprocess.run(["bash", "-n", str(ROOT / "scripts" / "daily_channels_check.sh")]).returncode == 0
+
+
+# --- the who-was-early board ------------------------------------------------
+
+BOARD_STEP = "scripts/build_longtail.py --price --hold --crosscheck"
+# the board's two files changed this morning, the shelves did not
+GIT_BOARD_MOVED = """#!/bin/bash
+echo "git $*" >> "$CALLS"
+case "$1" in
+  diff) [[ "$*" == *early.json* ]] && exit 1; exit 0 ;;
+  log) echo "abc1234 Update the who was early prices"; exit 0 ;;
+  commit|push) exit 0 ;;
+esac
+exit 1
+"""
+PYTHON_BOARD_FAILS = """#!/bin/bash
+echo "python $*" >> "$CALLS"
+[[ "$*" == *build_longtail.py* ]] && { echo "the board on file stays, nothing written: 1 rows gone"; exit 1; }
+exit 0
+"""
+
+
+def git_calls(root):
+    return [ln for ln in (root / "calls.log").read_text().splitlines() if ln.startswith("git ")]
+
+
+def test_the_board_is_left_alone_without_a_coingecko_key(tmp_path):
+    code, out, calls = run_job(tmp_path, "--run")
+    assert code == 0, out
+    assert BOARD_STEP not in calls and "-- who was early" not in out
+    (tmp_path / ".env").write_text("COINGECKO_API_KEY=\nGROQ_API_KEY=abc\n")
+    code, out, calls = run_job(tmp_path, "--run")
+    assert code == 0 and BOARD_STEP not in calls
+
+
+def test_the_morning_run_moves_the_boards_prices_and_commits_only_the_board(tmp_path):
+    (tmp_path / ".env").write_text("COINGECKO_API_KEY=test-key\n")
+    code, out, calls = run_job(tmp_path, "--run", swapped={"git": GIT_BOARD_MOVED})
+    assert code == 0, out
+    # --hold: an unattended run may move prices, never which rows are there
+    assert BOARD_STEP in calls
+    assert calls.index(BOARD_STEP) > max(i for i, c in enumerate(calls) if "extract_mcg_assets.py" in c)
+    git = git_calls(tmp_path)
+    commit = "git commit -q -m Update the who was early prices -- data/early.json data/early_charts.json"
+    assert commit in git
+    # no shelf moved, so nothing else is committed, and the board still goes up, once
+    assert [g for g in git if g.startswith("git commit")] == [commit]
+    assert [g for g in git if g.startswith("git push")] == ["git push -q origin main"]
+    assert git.index(commit) < git.index("git push -q origin main")
+
+
+def test_the_evening_run_never_touches_the_board(tmp_path):
+    (tmp_path / ".env").write_text("COINGECKO_API_KEY=test-key\n")
+    code, out, calls = run_job(tmp_path, "--run-x", swapped={"git": GIT_BOARD_MOVED})
+    assert code == 0, out
+    assert calls == X_STEPS
+
+
+def test_a_board_that_will_not_refresh_fails_nothing_else(tmp_path):
+    (tmp_path / ".env").write_text("COINGECKO_API_KEY=test-key\n")
+    code, out, calls = run_job(tmp_path, "--run", swapped={"git": GIT_BOARD_MOVED, "python": PYTHON_BOARD_FAILS})
+    assert code == 0, out
+    assert "not refreshed this morning, the board on file stays" in out
+    # what Coingecko half answered is not committed
+    assert not [g for g in git_calls(tmp_path) if g.startswith("git commit")]
+    # the job did not stop there: it reached its last step
+    assert "no new episodes" in out
+
+
+def test_the_key_never_reaches_the_log(tmp_path):
+    (tmp_path / ".env").write_text("COINGECKO_API_KEY=CG-do-not-print\n")
+    code, out, calls = run_job(tmp_path, "--run", swapped={"git": GIT_BOARD_MOVED})
+    assert "CG-do-not-print" not in out
+    assert "CG-do-not-print" not in (tmp_path / "calls.log").read_text()
