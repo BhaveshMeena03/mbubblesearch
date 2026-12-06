@@ -13,11 +13,12 @@ from __future__ import annotations
 
 import argparse
 import gzip
+import hashlib
 import json
 import sys
 import time
 from collections import Counter
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -48,6 +49,9 @@ DAY_PAGES = 8    # each page of day candles reaches back about six months
 STALE = 6 * 3600  # a minute price older than this is not "when it was said"
 OLD_POOLS = 4     # older pools tried when the token's own history is too young
 THIN = 5          # fewer day candles than this after the mention is not a history
+KEEP_DAYS = 3     # answers stamped with a day are asked again daily, old ones go
+SIMPLE_BATCH = 100  # coin ids per /simple/price call
+LOST_NOW = 3      # an unattended run may lose today's price on this many tokens
 
 # show -> the file pairing its YouTube ids with X broadcasts
 LINKS = {
@@ -147,7 +151,7 @@ def onchain(tokens: list[dict], rows: list[dict], refresh: bool, min_shows: int)
                 pools = pools_of(cand["address"])
                 cand["first_pool"] = longtail_onchain.first_pool(pools) or cand["first_pool"]
                 cand["liquidity_usd"] = longtail_onchain.liquidity(pools) or cand["liquidity_usd"]
-            pick, why = longtail_onchain.pick_onchain(token["symbol"], token["names"], said, cands[:REFINE])
+            pick, why = longtail_onchain.pick_by_show(token, cands[:REFINE])
             row["onchain"] = why
             row["solana_candidates"] = len(cands)
             if pick is None:
@@ -344,6 +348,17 @@ def price(rows: list[dict], refresh: bool) -> tuple[list[dict], dict, dict]:
         pools = ask(f"onchain/pools_{mint}.json", f"{base}/{mint}/pools")
         return longtail_onchain.pools_before(pools, day)[:OLD_POOLS]
 
+    def facts_today(mint: str) -> dict:
+        """Liquidity and holders as of this run. The ones on the matched
+        row are from the day the token was matched."""
+        pools = ask(f"today/pools_{mint}_{today}.json", f"{base}/{mint}/pools")
+        info = ask(f"today/info_{mint}_{today}.json", f"{base}/{mint}/info")
+        held = longtail_onchain.liquidity(pools)
+        # pools that all fail the check leave no figure, which is not zero
+        known = held or not pools.get("data")
+        return {"liquidity_usd": round(held, 2) if known else None,
+                "holders": longtail_onchain.facts(info)["holders"]}
+
     def page_back(name: str, path: str, back_to: int, before: int | None, **params) -> list[list]:
         """Day candles, newest page first, until they reach back_to.
         Each page is kept under the moment it ends at, and the newest one
@@ -365,22 +380,10 @@ def price(rows: list[dict], refresh: bool) -> tuple[list[dict], dict, dict]:
         """Day candles from today back to the day it was first named."""
         own = page_back(f"days_{mint}", f"{base}/{mint}/ohlcv/day", back_to, None,
                         include_inactive_source="true")
-        oldest = min((c[0] for c in own), default=None)
-        since = sum(1 for c in own if c[0] >= back_to)
-        # The token's own history follows its busiest pool today, which can be
-        # younger than the mention or barely traded. Older pools fill it in,
-        # deepest first. Where both have a day, the token's own candle wins.
-        filler: list[list] = []
-        if oldest is None or oldest > back_to or since < THIN:
-            day = datetime.fromtimestamp(back_to, UTC).date().isoformat()
-            for pool in older_pools(mint, day):
-                got = page_back(f"pooldays_{pool}", f"{pools_at}/{pool}/ohlcv/day", back_to, None, token=mint)
-                filler.extend(got)
-                if sum(1 for c in got if c[0] >= back_to) >= THIN:
-                    break
-        merged = {c[0]: c for c in filler}
-        merged.update({c[0]: c for c in own})
-        return sorted(merged.values())
+        day = datetime.fromtimestamp(back_to, UTC).date().isoformat()
+        return longtail_prices.with_older_pools(
+            own, back_to, THIN, lambda: older_pools(mint, day),
+            lambda pool: page_back(f"pooldays_{pool}", f"{pools_at}/{pool}/ohlcv/day", back_to, None, token=mint))
 
     def minute_of(mint: str, when: float, day: str) -> float | None:
         """The price in the minute it was said, from the token or an older pool."""
@@ -462,6 +465,7 @@ def price(rows: list[dict], refresh: bool) -> tuple[list[dict], dict, dict]:
             left_out["traded for less than two days"] += 1
             continue
         charts[row["symbol"]] = points
+        fresh = facts_today(mint)
         board.append({
             "symbol": row["symbol"],
             "name": row.get("name") or "",
@@ -469,10 +473,10 @@ def price(rows: list[dict], refresh: bool) -> tuple[list[dict], dict, dict]:
             "coingecko_id": row.get("coingecko_id") or "",
             "first_pool": born,
             "verified": bool(row.get("verified")),
-            "holders": row.get("holders"),
+            "holders": fresh["holders"] if fresh["holders"] is not None else row.get("holders"),
             "twitter": row.get("twitter") or "",
             "image": row.get("image") or "",
-            "liquidity_usd": row.get("liquidity_usd"),
+            "liquidity_usd": fresh["liquidity_usd"],
             "price_now": now,
             "shows": named,
             "order": order,
@@ -493,6 +497,110 @@ def price(rows: list[dict], refresh: bool) -> tuple[list[dict], dict, dict]:
         "tokens_left_off": dict(left_out.most_common()),
     }
     return board, charts, checked
+
+
+def save(path: Path, text: str) -> None:
+    """Write a file whole or not at all. The morning job commits the board
+    it finds, so a run cut short must not leave half of one."""
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_text(text)
+    tmp.replace(path)
+
+
+def prune(today: str) -> int:
+    """Clear answers stamped with a day more than KEEP_DAYS back. Each run
+    asks again for whatever ends at today, so yesterday's copies pile up."""
+    cutoff = (datetime.strptime(today, "%Y%m%d") - timedelta(days=KEEP_DAYS)).strftime("%Y%m%d")
+    stale = [f for f in [*(CACHE / "onchain").glob("*_now-????????.json"), *(CACHE / "today").glob("*_????????.json")]
+             if f.stem[-8:].isdigit() and f.stem[-8:] < cutoff]
+    for f in stale:
+        f.unlink()
+    return len(stale)
+
+
+def held(before: list[dict], board: list[dict]) -> list[str]:
+    """Why an unattended run must not replace the board on file, [] if it may.
+
+    The morning job only moves prices. Which rows are on the board changes
+    when a person reads a new mention, and a row that vanishes on its own
+    means Coingecko did not answer for it that morning.
+    """
+    old, new = longtail_prices.rows_of(before), longtail_prices.rows_of(board)
+    why = []
+    if old - new:
+        why.append(f"{len(old - new)} rows gone: {', '.join(sorted(old - new)[:5])}")
+    if new - old:
+        why.append(f"{len(new - old)} rows new: {', '.join(sorted(new - old)[:5])}")
+    had = sum(1 for t in before if t.get("price_now") is not None)
+    has = sum(1 for t in board if t.get("price_now") is not None)
+    if had - has > LOST_NOW:
+        why.append(f"{had - has} tokens lost today's price")
+    seen = sum(1 for t in before if t.get("second_source"))
+    sees = sum(1 for t in board if t.get("second_source"))
+    if seen - sees > LOST_NOW:
+        why.append(f"{seen - sees} tokens lost their second price")
+    return why
+
+
+def crosscheck(refresh: bool) -> None:
+    """Set the board beside a second price for each coin, and say where they differ.
+
+    The board is priced from Solana pool candles. A coin Coingecko lists
+    also has its own price, drawn from every market it trades on. For each
+    token's first mention the change since then is worked out again from
+    that price, and kept on the row next to the pool's.
+    """
+    doc = json.loads(BOARD.read_text())
+    second_prices(doc, refresh)
+    save(BOARD, json.dumps(doc, indent=1) + "\n")
+
+
+def second_prices(doc: dict, refresh: bool) -> None:
+    """crosscheck on a board held in memory. Nothing is written here."""
+    api = coingecko.Coingecko(coingecko.api_key())
+    ask = asker(api, refresh)
+    today = datetime.now(UTC).strftime("%Y%m%d")
+    for token in doc["tokens"]:
+        token.pop("second_source", None)
+    listed = [t for t in doc["tokens"] if t.get("coingecko_id") and t.get("order")]
+    ids = sorted({t["coingecko_id"] for t in listed})
+    now: dict[str, float] = {}
+    for i in range(0, len(ids), SIMPLE_BATCH):
+        batch = ",".join(ids[i:i + SIMPLE_BATCH])
+        # kept under the coins asked for, so a board that gained a token
+        # today is not answered from this morning's shorter list
+        asked = hashlib.sha256(batch.encode()).hexdigest()[:12]
+        got = ask(f"today/simple_{asked}_{today}.json", "/simple/price", ids=batch, vs_currencies="usd")
+        now.update({coin: float(v["usd"]) for coin, v in got.items() if v.get("usd")})
+    differ = []
+    compared = 0
+    for token in listed:
+        first = token["shows"][token["order"][0]]
+        coin_now = now.get(token["coingecko_id"])
+        if first.get("now") is None or coin_now is None:
+            continue
+        day = first["date"]
+        when = datetime.fromisoformat(first["when"]).timestamp() if first.get("when") else longtail_prices.day_end(day)
+        try:
+            got = ask(f"coinday_{token['coingecko_id']}_{day}.json",
+                      f"/coins/{token['coingecko_id']}/market_chart/range", vs_currency="usd",
+                      **{"from": longtail_prices.day_start(day), "to": longtail_prices.day_end(day) + 1})
+        except RuntimeError:
+            continue
+        # no price that day: the coin was named on air before Coingecko listed it
+        then = longtail_prices.price_near(got.get("prices") or [], when)
+        coin = longtail_prices.change(then, coin_now)
+        if coin is None:
+            continue
+        compared += 1
+        agrees = longtail_prices.sources_agree(first["now"], coin)
+        token["second_source"] = {"now": coin, "agrees": agrees}
+        if not agrees:
+            differ.append(token["symbol"])
+            print(f"  {token['symbol']:10} pool {first['now']:+.1f}%  coin {coin:+.1f}%")
+    doc["checked"]["second_source"] = {"compared": compared, "agree": compared - len(differ), "differ": sorted(differ)}
+    print(f"second price: {compared} tokens compared, {compared - len(differ)} agree, {len(differ)} differ, "
+          f"{len(doc['tokens']) - compared} with no second price, {api.calls} calls this run")
 
 
 def report(tokens: list[dict], rows: list[dict]) -> None:
@@ -520,6 +628,10 @@ def main() -> None:
                         help="with --review: read missing lines from Pinecone, once, and keep them")
     parser.add_argument("--price", action="store_true",
                         help="price every matched Solana token from when it was named (needs the key)")
+    parser.add_argument("--hold", action="store_true",
+                        help="with --price: write nothing if the rows on the board would change")
+    parser.add_argument("--crosscheck", action="store_true",
+                        help="compare the board with Coingecko's own price for each coin")
     parser.add_argument("--min-shows", type=int, default=2,
                         help="onchain pass only for tokens named on this many shows")
     args = parser.parse_args()
@@ -562,9 +674,22 @@ def main() -> None:
             "checked": checked,
             "tokens": board,
         }
-        BOARD.write_text(json.dumps(doc, indent=1) + "\n")
-        CHARTS.write_text(json.dumps({"built_at": now, "charts": charts}, separators=(",", ":")) + "\n")
+        if args.crosscheck:
+            # before anything is written: a board is saved with its second
+            # price or, if that fails, not saved at all
+            second_prices(doc, args.refresh)
+        if args.hold:
+            why = held(json.loads(BOARD.read_text())["tokens"] if BOARD.is_file() else [], board)
+            if why:
+                sys.exit("the board on file stays, nothing written: " + "; ".join(why))
+        cleared = prune(datetime.now(UTC).strftime("%Y%m%d"))
+        if cleared:
+            print(f"cleared {cleared} answers from earlier days")
+        save(BOARD, json.dumps(doc, indent=1) + "\n")
+        save(CHARTS, json.dumps({"built_at": now, "charts": charts}, separators=(",", ":")) + "\n")
         print(f"wrote {BOARD.relative_to(ROOT)} and {CHARTS.relative_to(ROOT)}")
+    elif args.crosscheck:
+        crosscheck(args.refresh)
 
 
 if __name__ == "__main__":

@@ -64,8 +64,42 @@ def first_pool(pools: dict) -> str:
     return min(made) if made else ""
 
 
+PRICED_APART = 3.0  # a pool this many times off the market price is a dead one
+
+
+def market_worth(pools: dict) -> float | None:
+    """What all of the token is worth by its busiest pool today.
+    None when no pool traded in the last day."""
+    best = None
+    for p in pools.get("data") or []:
+        a = p.get("attributes") or {}
+        traded = float((a.get("volume_usd") or {}).get("h24") or 0)
+        worth = float(a.get("fdv_usd") or 0)
+        if traded > 0 and worth > 0 and (best is None or traded > best[0]):
+            best = (traded, worth)
+    return best[1] if best else None
+
+
 def liquidity(pools: dict) -> float:
-    return sum(float((p.get("attributes") or {}).get("reserve_in_usd") or 0) for p in pools.get("data") or [])
+    """Dollars sitting in a token's pools, without the pools that cannot be right.
+
+    A pool nobody trades keeps the price of its last trade and values what
+    it holds at that price. On 6 Dec 2026 one of KIN's showed 2.2 billion
+    dollars for a token worth 1.5 million.
+    """
+    market = market_worth(pools)
+    total = 0.0
+    for p in pools.get("data") or []:
+        a = p.get("attributes") or {}
+        reserve = float(a.get("reserve_in_usd") or 0)
+        own = float(a.get("fdv_usd") or 0)
+        if market and own and not market / PRICED_APART <= own <= market * PRICED_APART:
+            continue  # still showing an old price
+        worth = market or own
+        if worth and reserve > 2 * worth:
+            continue  # two sides of a pool cannot hold more than twice the whole token
+        total += reserve
+    return total
 
 
 def was_trading(first: str, said: str) -> bool:
@@ -113,6 +147,35 @@ def pick_onchain(symbol: str, names: list[str], said: str,
     if len(alive) > 1:
         return None, f"{len(alive)} unlisted solana tokens share the ticker"
     return None, "one unlisted solana token, nothing to confirm it"
+
+
+def pick_by_show(token: dict, cands: list[dict]) -> tuple[dict | None, str]:
+    """pick_onchain for all the shows together, then one show at a time.
+
+    A ticker can mean two things on two days. ThreadGuy said CC for a card
+    site in June 2026, rasmr named Creator Capital that August, after it
+    launched. Together, the June date rules the August token out. So each
+    show that said a name is asked again with its own name and its own
+    date. Two shows settling on two tokens stays a guess.
+    """
+    symbol = token["symbol"]
+    pick, why = pick_onchain(symbol, token.get("names") or [], token["first_date"], cands)
+    if pick is not None:
+        return pick, why
+    found = {}
+    for show in (token.get("shows") or {}).values():
+        names = show.get("names") or []
+        said = (show.get("first") or {}).get("date") or ""
+        if not said or not said_names(names, symbol):
+            continue  # the ticker alone settles nothing here
+        got, reason = pick_onchain(symbol, names, said, cands)
+        if got is not None:
+            found[got["address"]] = (got, reason)
+    if len(found) == 1:
+        return next(iter(found.values()))
+    if len(found) > 1:
+        return None, f"the shows settle on {len(found)} different solana tokens"
+    return None, why
 
 
 def facts(info: dict) -> dict:

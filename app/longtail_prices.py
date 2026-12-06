@@ -217,6 +217,78 @@ def chart(days: list[list], since: float, points: int = 160) -> list[list]:
     return [kept[round(i * step)] for i in range(points)]
 
 
+def reaches(days: list[list], back_to: float, thin: int) -> bool:
+    """Does this history start by the day the token was named, and go on
+    for at least thin days after it?"""
+    if not days or min(c[0] for c in days) > back_to:
+        return False
+    return sum(1 for c in days if c[0] >= back_to) >= thin
+
+
+def with_older_pools(own: list[list], back_to: float, thin: int, pools, days_of_pool) -> list[list]:
+    """A token's day candles, filled in from older pools where its own fall short.
+
+    The token's own history follows its busiest pool today, which can be
+    younger than the mention or barely traded. pools() gives the pools that
+    existed that day, deepest first, and each is read until one reaches
+    back to the mention. LOYAL's deepest pool was made in October 2025 but
+    has no candle before June 2026, so stopping at the first pool with
+    recent days lost its November 2025 mention. Where both have a day, the
+    token's own candle wins.
+    """
+    filler: list[list] = []
+    if not reaches(own, back_to, thin):
+        for pool in pools():
+            got = days_of_pool(pool)
+            filler.extend(got)
+            if reaches(got, back_to, thin):
+                break
+    merged = {c[0]: c for c in filler}
+    merged.update({c[0]: c for c in own})
+    return sorted(merged.values())
+
+
+def rows_of(tokens: list[dict]) -> set[str]:
+    """Every first mention on a board, by the key its verdict is filed under."""
+    return {verdict_key(t["symbol"], show, m) for t in tokens for show, m in t["shows"].items()}
+
+
+AGREE_POINTS = 5.0  # changes this many percentage points apart still agree
+AGREE_WITHIN = 0.2  # so do multiples of the first price a fifth apart
+
+
+def price_near(points: list[list], when: float) -> float | None:
+    """A coin's listed price at a moment, from [[milliseconds, price], ...].
+
+    Coingecko keeps one price an hour for a past day, and a new token can
+    double inside an hour. So the moment is placed on the line between the
+    price before it and the price after it. With a price on one side only,
+    that one is used.
+    """
+    seen = sorted((p[0] / 1000, float(p[1])) for p in points)
+    before = [p for p in seen if p[0] <= when]
+    after = [p for p in seen if p[0] > when]
+    if before and after:
+        (t0, p0), (t1, p1) = before[-1], after[0]
+        return p0 + (p1 - p0) * (when - t0) / (t1 - t0)
+    if before or after:
+        return (before[-1] if before else after[0])[1]
+    return None
+
+
+def sources_agree(pool: float, coin: float) -> bool:
+    """Whether two percent changes since a token was named tell one story.
+
+    Far down, points decide: -99.7 and -99.5 agree though one multiple is
+    nearly twice the other. Far up, the multiples decide: +4,100 and +3,900
+    agree though they sit 200 points apart.
+    """
+    if abs(pool - coin) <= AGREE_POINTS:
+        return True
+    a, b = 1 + pool / 100, 1 + coin / 100
+    return min(a, b) > 0 and abs(a - b) / max(a, b) <= AGREE_WITHIN
+
+
 def _median(values: list[float]) -> float | None:
     values = sorted(v for v in values if v is not None)
     if not values:

@@ -852,3 +852,357 @@ def test_a_token_named_at_its_top_peaks_at_zero_not_below():
     assert got["now"] == -80.0
     # with no price it has no peak either
     assert longtail_prices.outcome(None, JUL1, days, 0.2)["peak"] is None
+
+
+# --- keeping the board current --------------------------------------------------
+
+def a_token(symbol: str, now: float | None = 1.0, **shows) -> dict:
+    return {"symbol": symbol, "price_now": now, "order": list(shows), "coingecko_id": symbol.lower(),
+            "shows": {s: {"episode_id": ep, "start_seconds": sec, "date": "2026-07-01", "now": -50.0}
+                      for s, (ep, sec) in shows.items()}}
+
+
+def test_rows_of_names_every_first_mention_like_its_verdict():
+    board = [a_token("GOAT", mcg=("ep1", 12.7), rasmr=("ep2", 40)), a_token("WIF", mcg=("ep3", 5))]
+    assert longtail_prices.rows_of(board) == {"GOAT|mcg|ep1|12", "GOAT|rasmr|ep2|40", "WIF|mcg|ep3|5"}
+
+
+def test_an_unattended_run_may_only_move_prices():
+    from scripts import build_longtail
+
+    before = [a_token("GOAT", mcg=("ep1", 12)), a_token("WIF", mcg=("ep3", 5))]
+    assert build_longtail.held(before, [a_token("GOAT", 2.0, mcg=("ep1", 12)), a_token("WIF", 0.1, mcg=("ep3", 5))]) == []
+    # Coingecko did not answer for WIF this morning
+    gone = build_longtail.held(before, [a_token("GOAT", mcg=("ep1", 12))])
+    assert gone == ["1 rows gone: WIF|mcg|ep3|5"]
+    # a row nobody has read yet cannot arrive on its own either
+    new = build_longtail.held(before, [*before, a_token("PNUT", mcg=("ep9", 1))])
+    assert new == ["1 rows new: PNUT|mcg|ep9|1"]
+
+
+def test_an_unattended_run_is_held_when_todays_price_goes_missing():
+    from scripts import build_longtail
+
+    before = [a_token(f"T{n}", mcg=(f"ep{n}", n)) for n in range(10)]
+    few = [a_token(f"T{n}", None if n < 3 else 1.0, mcg=(f"ep{n}", n)) for n in range(10)]
+    many = [a_token(f"T{n}", None if n < 4 else 1.0, mcg=(f"ep{n}", n)) for n in range(10)]
+    assert build_longtail.held(before, few) == []
+    assert build_longtail.held(before, many) == ["4 tokens lost today's price"]
+
+
+def test_only_answers_from_earlier_days_are_cleared(tmp_path, monkeypatch):
+    from scripts import build_longtail
+
+    monkeypatch.setattr(build_longtail, "CACHE", tmp_path)
+    (tmp_path / "onchain").mkdir()
+    (tmp_path / "today").mkdir()
+    keep = ["onchain/days_MINT_1764547200.json", "onchain/days_MINT_now-20261204.json",
+            "onchain/pools_MINT.json", "today/info_MINT_20261206.json", "coinday_goat_2026-07-01.json"]
+    drop = ["onchain/days_MINT_now-20261201.json", "today/pools_MINT_20261202.json", "today/simple_0_20261130.json"]
+    for name in keep + drop:
+        (tmp_path / name).write_text("{}")
+    assert build_longtail.prune("20261206") == 3
+    assert all((tmp_path / name).is_file() for name in keep)
+    assert not any((tmp_path / name).exists() for name in drop)
+
+
+def test_price_near_sits_between_the_price_before_and_the_price_after():
+    points = [[1000_000, 1.0], [2000_000, 2.0], [3000_000, 3.0]]
+    assert longtail_prices.price_near(points, 2000) == 2.0
+    assert longtail_prices.price_near(points, 2500) == 2.5
+    assert longtail_prices.price_near(list(reversed(points)), 1250) == 1.25
+    # after the last price of the day, and listed later the same day
+    assert longtail_prices.price_near(points, 9999) == 3.0
+    assert longtail_prices.price_near(points, 500) == 1.0
+    assert longtail_prices.price_near([], 500) is None
+
+
+def test_a_token_that_doubled_inside_the_hour_is_not_priced_an_hour_late():
+    # WASTED on 2 Nov 2026: named at 17:59:33 while it ran from 0.00082 to 0.0012.
+    # The pool's minute price was 0.001211.
+    five, six = 1793638800, 1793642400
+    points = [[five * 1000, 0.00082], [six * 1000, 0.001198]]
+    got = longtail_prices.price_near(points, six - 27)
+    assert abs(got - 0.001211) / 0.001211 < 0.02
+
+
+def test_two_sources_agree_by_points_far_down_and_by_multiple_far_up():
+    agree = longtail_prices.sources_agree
+    assert agree(-99.7, -99.5)        # one multiple is nearly twice the other
+    assert agree(4181.0, 3900.0)      # 281 points apart, 7% as multiples
+    assert agree(-48.7, -45.0)
+    assert not agree(21.7, -40.0)     # above by one source, well below by the other
+    assert not agree(-50.0, -90.0)
+    assert agree(-100.0, -98.0) and not agree(-100.0, -60.0)
+    # COPPER on 6 Dec 2026: its pool said -62.5, Coingecko's own price -50.3
+    assert not agree(-62.5, -50.3)
+    assert agree(-44.0, -33.3)        # a sixth apart, inside what an hourly price can miss
+
+
+class FakeCoingecko:
+    """Answers /simple/price and /coins/{id}/market_chart/range from a table."""
+
+    def __init__(self, now: dict, then: dict):
+        self.now, self.then, self.calls, self.asked = now, then, 0, []
+
+    def get(self, path: str, **params):
+        self.calls += 1
+        self.asked.append((path, params))
+        if path == "/simple/price":
+            return {coin: {"usd": self.now[coin]} for coin in params["ids"].split(",") if coin in self.now}
+        coin = path.split("/")[2]
+        price = self.then.get(coin)
+        return {"prices": [] if price is None else [[params["from"] * 1000, price]]}
+
+
+def test_the_second_price_is_kept_on_the_row_and_the_misses_are_named(tmp_path, monkeypatch):
+    import json
+
+    from scripts import build_longtail
+
+    board = tmp_path / "early.json"
+    tokens = [a_token("GOAT", mcg=("ep1", 1)), a_token("FLOAT", mcg=("ep2", 2)),
+              a_token("NEW", mcg=("ep3", 3)), {**a_token("RAW", mcg=("ep4", 4)), "coingecko_id": ""}]
+    board.write_text(json.dumps({"checked": {"mentions_read": 4}, "tokens": tokens}))
+    fake = FakeCoingecko(now={"goat": 0.52, "float": 2.0, "new": 1.0}, then={"goat": 1.0, "float": 1.0})
+    monkeypatch.setattr(build_longtail, "BOARD", board)
+    monkeypatch.setattr(build_longtail, "CACHE", tmp_path / "cache")
+    monkeypatch.setattr(build_longtail, "PACE", 0)
+    monkeypatch.setattr(build_longtail.coingecko, "Coingecko", lambda key: fake)
+    monkeypatch.setattr(build_longtail.coingecko, "api_key", lambda: "k")
+
+    build_longtail.crosscheck(False)
+
+    got = json.loads(board.read_text())
+    by = {t["symbol"]: t.get("second_source") for t in got["tokens"]}
+    assert by["GOAT"] == {"now": -48.0, "agrees": True}      # the pool says -50
+    assert by["FLOAT"] == {"now": 100.0, "agrees": False}
+    # named before Coingecko had a price for it, and one it does not list
+    assert by["NEW"] is None and by["RAW"] is None
+    assert got["checked"] == {"mentions_read": 4,
+                              "second_source": {"compared": 2, "agree": 1, "differ": ["FLOAT"]}}
+    # one call for today's prices, then one per coin for the day it was named
+    assert [path for path, _ in fake.asked].count("/simple/price") == 1
+    day = [params for path, params in fake.asked if path == "/coins/goat/market_chart/range"][0]
+    assert day["to"] - day["from"] == 86400 and day["vs_currency"] == "usd"
+
+
+def live_pool(reserve: float, worth: float, traded: float = 0.0) -> dict:
+    return {"attributes": {"reserve_in_usd": str(reserve), "fdv_usd": str(worth),
+                           "volume_usd": {"h24": str(traded)}}}
+
+
+def test_a_dead_pool_at_an_old_price_is_not_liquidity():
+    # KIN on 6 Dec 2026, as Coingecko gave it. The token was worth 1.5 million.
+    pools = {"data": [
+        live_pool(2229979182.288, 6646331.81),         # ONE / KIN, nobody trades it
+        live_pool(23843.8214, 1499145.80, 853.85),     # KIN / RAY, the busiest
+        live_pool(19769.9696, 37910024.29),            # KIN / USDC, last traded 25 times higher
+        live_pool(10755.0779, 1510025.51, 78.46),
+        live_pool(4039.1235, 1496160.43, 279.95),
+    ]}
+    assert longtail_onchain.market_worth(pools) == 1499145.80
+    assert round(longtail_onchain.liquidity(pools), 2) == 38638.02
+
+
+def test_a_quiet_pool_near_the_market_price_still_counts():
+    pools = {"data": [live_pool(5000, 1_000_000, 900), live_pool(700, 1_600_000), live_pool(300, 400_000)]}
+    assert longtail_onchain.liquidity(pools) == 6000
+
+
+def test_a_pool_cannot_hold_more_than_twice_the_whole_token():
+    # VALOR on 6 Dec 2026: its one traded pool showed 60,739 dollars for a token worth 24,873
+    pools = {"data": [live_pool(60739, 24873, 10.78), live_pool(900, 25000, 3)]}
+    assert longtail_onchain.liquidity(pools) == 900
+    # with no trade today there is no market price, so each pool is held to its own
+    quiet = {"data": [live_pool(9_013_502, 3_239_789), live_pool(12_995, 2_243_406)]}
+    assert longtail_onchain.market_worth(quiet) is None
+    assert longtail_onchain.liquidity(quiet) == 12_995
+
+
+def test_a_history_must_reach_the_day_it_was_named():
+    days = [candle(n, 1.0) for n in range(10, 20)]
+    assert not longtail_prices.reaches(days, JUL1, 5)           # starts ten days late
+    assert longtail_prices.reaches(days, JUL1 + 10 * D, 5)
+    assert not longtail_prices.reaches(days, JUL1 + 17 * D, 5)  # three days after is too thin
+    assert not longtail_prices.reaches([], JUL1, 5)
+
+
+def test_older_pools_are_read_until_one_reaches_the_mention():
+    # LOYAL: named in November 2025, and its deepest old pool has no candle before June 2026
+    own = [candle(n, 9.0) for n in range(200, 210)]
+    by_pool = {"DEEP": [candle(n, 8.0) for n in range(200, 380)],
+               "FIRST": [candle(n, 2.0) for n in range(0, 205)],
+               "SPARE": [candle(n, 3.0) for n in range(0, 30)]}
+    read = []
+
+    def days_of_pool(pool):
+        read.append(pool)
+        return by_pool[pool]
+
+    got = longtail_prices.with_older_pools(own, JUL1, 5, lambda: list(by_pool), days_of_pool)
+    assert read == ["DEEP", "FIRST"]                      # the third pool is not needed
+    assert longtail_prices.close_on(got, "2026-07-01") == 2.0
+    by_day = {c[0]: c[4] for c in got}
+    assert by_day[JUL1 + 204 * D] == 9.0                  # the token's own candle wins
+    assert by_day[JUL1 + 300 * D] == 8.0
+    assert [c[0] for c in got] == sorted(by_day)
+
+
+def test_a_history_that_reaches_asks_no_pool():
+    own = [candle(n, 1.0) for n in range(0, 9)]
+
+    def nothing():
+        raise AssertionError("the pool list was asked for")
+
+    assert longtail_prices.with_older_pools(own, JUL1, 5, nothing, None) == own
+
+
+def cc_token(**shows) -> dict:
+    dated = {name: {"names": names, "first": {"date": day}} for name, (names, day) in shows.items()}
+    return {"symbol": "CC", "names": sorted({n for names, _ in shows.values() for n in names}),
+            "first_date": min(day for _, day in shows.values()), "shows": dated}
+
+
+def test_a_ticker_that_meant_something_else_earlier_does_not_block_the_token():
+    # ThreadGuy said CC for a card site in June 2026. Creator Capital launched that August.
+    cands = [cand("E3i7", "creator capital", "2026-08-12T01:06:12Z", "creator-capital")]
+    token = cc_token(threadguy=(["Creative Capital"], "2026-06-08"), rasmr=(["Creator Capital"], "2026-08-24"))
+    assert longtail_onchain.pick_onchain("CC", token["names"], token["first_date"], cands)[0] is None
+    got, why = longtail_onchain.pick_by_show(token, cands)
+    assert got["address"] == "E3i7"
+    assert why == "name said on air matches, and it was trading when named"
+
+
+def test_a_show_that_only_said_the_ticker_settles_nothing_on_its_own():
+    # one show said "Cash Cat", the other just the ticker: the listed coin called CASH is not picked
+    cands = [cand("A", "CASH", "2025-10-05T00:00:00Z", "cash")]
+    token = {"symbol": "CASH", "names": ["Cash Cat"], "first_date": "2026-07-01",
+             "shows": {"mcg": {"names": ["Cash Cat"], "first": {"date": "2026-07-01"}},
+                       "rasmr": {"names": [], "first": {"date": "2026-08-01"}}}}
+    assert longtail_onchain.pick_by_show(token, cands) == (None, "name said on air matches no solana token")
+
+
+def test_two_shows_settling_on_two_tokens_is_a_guess():
+    cands = [cand("A", "Creator Capital", "2026-01-01T00:00:00Z"),
+             cand("B", "Canton Cash", "2026-01-01T00:00:00Z")]
+    token = cc_token(threadguy=(["Canton Cash"], "2026-06-08"), rasmr=(["Creator Capital"], "2026-08-24"))
+    assert longtail_onchain.pick_onchain("CC", token["names"], token["first_date"], cands) == (
+        None, "2 solana tokens match the name")
+    assert longtail_onchain.pick_by_show(token, cands) == (None, "the shows settle on 2 different solana tokens")
+
+
+def test_all_the_shows_together_are_asked_first():
+    cands = [cand("A", "Cash Cat", "2026-06-10T00:00:00Z"), cand("B", "Cash Money", "2026-01-01T00:00:00Z", "cash-money")]
+    token = {"symbol": "CASH", "names": ["Cash", "Cash Cat"], "first_date": "2026-07-01",
+             "shows": {"mcg": {"names": ["Cash Money"], "first": {"date": "2026-07-01"}}}}
+    assert longtail_onchain.pick_by_show(token, cands)[0]["address"] == "A"
+
+
+def test_a_token_added_the_same_day_gets_a_second_price_too(tmp_path, monkeypatch):
+    import json
+
+    from scripts import build_longtail
+
+    board = tmp_path / "early.json"
+    fake = FakeCoingecko(now={"goat": 0.5, "float": 2.0}, then={"goat": 1.0, "float": 1.0})
+    monkeypatch.setattr(build_longtail, "BOARD", board)
+    monkeypatch.setattr(build_longtail, "CACHE", tmp_path / "cache")
+    monkeypatch.setattr(build_longtail, "PACE", 0)
+    monkeypatch.setattr(build_longtail.coingecko, "Coingecko", lambda key: fake)
+    monkeypatch.setattr(build_longtail.coingecko, "api_key", lambda: "k")
+
+    board.write_text(json.dumps({"checked": {}, "tokens": [a_token("GOAT", mcg=("ep1", 1))]}))
+    build_longtail.crosscheck(False)
+    # the board gains a token later the same day: this morning's answer does not cover it
+    board.write_text(json.dumps({"checked": {}, "tokens": [a_token("GOAT", mcg=("ep1", 1)),
+                                                             a_token("FLOAT", mcg=("ep2", 2))]}))
+    build_longtail.crosscheck(False)
+
+    got = json.loads(board.read_text())
+    assert got["checked"]["second_source"]["compared"] == 2
+    assert [path for path, _ in fake.asked].count("/simple/price") == 2
+    # and a third run with the same board asks nothing again
+    build_longtail.crosscheck(False)
+    assert [path for path, _ in fake.asked].count("/simple/price") == 2
+
+
+def a_run(tmp_path, monkeypatch, *flags):
+    """main() with pricing stubbed out, writing under tmp_path."""
+    import json
+
+    from scripts import build_longtail
+
+    (tmp_path / "tokens.json").write_text(json.dumps({"tokens": []}))
+    for name, path in (("BOARD", "early.json"), ("CHARTS", "early_charts.json"), ("TOKENS", "tokens.json")):
+        monkeypatch.setattr(build_longtail, name, tmp_path / path)
+    monkeypatch.setattr(build_longtail, "ROOT", tmp_path)
+    monkeypatch.setattr(build_longtail, "CACHE", tmp_path / "cache")
+    monkeypatch.setattr(build_longtail, "build", lambda: [])
+    monkeypatch.setattr(build_longtail, "price", lambda rows, refresh: (
+        [a_token("GOAT", mcg=("ep1", 1))], {"GOAT": [[1, 1.0], [2, 2.0]]}, {"mentions_read": 1}))
+    monkeypatch.setattr(sys, "argv", ["build_longtail.py", *flags])
+    return build_longtail
+
+
+def test_a_board_is_saved_with_its_second_price(tmp_path, monkeypatch):
+    import json
+
+    run = a_run(tmp_path, monkeypatch, "--price", "--crosscheck")
+    monkeypatch.setattr(run, "second_prices",
+                        lambda doc, refresh: doc["checked"].update(second_source={"compared": 1}))
+    run.main()
+    got = json.loads((tmp_path / "early.json").read_text())
+    assert got["checked"] == {"mentions_read": 1, "second_source": {"compared": 1}}
+    assert json.loads((tmp_path / "early_charts.json").read_text())["charts"] == {"GOAT": [[1, 1.0], [2, 2.0]]}
+    assert sorted(p.name for p in tmp_path.iterdir() if p.is_file()) == [
+        "early.json", "early_charts.json", "tokens.json"]
+
+
+def test_a_board_whose_second_price_fails_is_not_saved_at_all(tmp_path, monkeypatch):
+    run = a_run(tmp_path, monkeypatch, "--price", "--crosscheck")
+    (tmp_path / "early.json").write_text('{"tokens": [], "checked": {}}')
+
+    def down(doc, refresh):
+        raise RuntimeError("coingecko did not answer")
+
+    monkeypatch.setattr(run, "second_prices", down)
+    with pytest.raises(RuntimeError):
+        run.main()
+    assert (tmp_path / "early.json").read_text() == '{"tokens": [], "checked": {}}'
+    assert not (tmp_path / "early_charts.json").exists()
+
+
+def test_save_swaps_the_file_in_whole(tmp_path):
+    from scripts import build_longtail
+
+    path = tmp_path / "early.json"
+    path.write_text("old")
+    build_longtail.save(path, "new")
+    assert path.read_text() == "new"
+    assert [p.name for p in tmp_path.iterdir()] == ["early.json"]
+
+
+def test_an_unattended_run_is_held_when_the_second_price_goes_missing():
+    from scripts import build_longtail
+
+    def board(with_second: int) -> list[dict]:
+        return [{**a_token(f"T{n}", mcg=(f"ep{n}", n)),
+                 **({"second_source": {"now": -50.0, "agrees": True}} if n < with_second else {})}
+                for n in range(10)]
+
+    assert build_longtail.held(board(10), board(7)) == []
+    assert build_longtail.held(board(10), board(6)) == ["4 tokens lost their second price"]
+    assert build_longtail.held(board(0), board(10)) == []       # gaining them is fine
+
+
+def test_a_held_run_writes_nothing_even_with_a_second_price(tmp_path, monkeypatch):
+    run = a_run(tmp_path, monkeypatch, "--price", "--hold", "--crosscheck")
+    on_file = '{"tokens": [], "checked": {}}'
+    (tmp_path / "early.json").write_text(on_file)      # the stubbed board has a row this one lacks
+    monkeypatch.setattr(run, "second_prices", lambda doc, refresh: None)
+    with pytest.raises(SystemExit) as stopped:
+        run.main()
+    assert "the board on file stays" in str(stopped.value) and "1 rows new" in str(stopped.value)
+    assert (tmp_path / "early.json").read_text() == on_file
+    assert not (tmp_path / "early_charts.json").exists()
