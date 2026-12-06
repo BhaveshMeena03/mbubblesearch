@@ -55,6 +55,7 @@ LOST_NOW = 3      # an unattended run may lose today's price on this many tokens
 
 # show -> the file pairing its YouTube ids with X broadcasts
 LINKS = {
+    "podcast": "broadcast_links.json",
     "mcg": "mcg_broadcast_links.json",
     "threadguy": "threadguy_broadcast_links.json",
     "rasmr": "rasmr_broadcast_links.json",

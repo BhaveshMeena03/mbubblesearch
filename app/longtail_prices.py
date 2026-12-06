@@ -43,7 +43,7 @@ def said_at(episode_id: str, seconds: float, links: dict[str, dict]) -> float | 
         # recorded off X: the id is the post, the seconds are X seconds
         return post_time(episode_id[2:]) + seconds
     link = links.get(episode_id)
-    if not link or not link.get("post"):
+    if not isinstance(link, dict) or not link.get("post"):
         return None
     offset = offset_at(link, seconds)
     if offset is None:
@@ -199,6 +199,8 @@ def day_end(day: str) -> int:
 def watch_link(link: str, episode_id: str, seconds: float, links: dict[str, dict]) -> str:
     """The same moment on the X broadcast when the show went out on X."""
     pair = links.get(episode_id)
+    if isinstance(pair, str):
+        pair = {"broadcast": pair}  # recorded off X: the seconds are X seconds already
     if not pair or not pair.get("broadcast"):
         return link
     offset = offset_at(pair, seconds)

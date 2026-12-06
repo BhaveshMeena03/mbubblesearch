@@ -59,13 +59,20 @@ for (const [w, h, mobile] of [[1440, 900, false], [768, 1024, true], [375, 812, 
       const sb = svg.getBoundingClientRect(), outside = items.filter(x => x.r.left < sb.left - 1 || x.r.right > sb.right + 1).map(x => x.t);
       const body = box.closest(".tok").querySelector(".body");
       const text = body.innerText;
-      return { hit, outside, bad: (text.match(/NaN|undefined|Infinity|\[object/g) || []), over: body.scrollWidth - body.clientWidth };
+      // each link names the site it opens and carries the second
+      const links = [...body.querySelectorAll("a.watch")].filter(a => {
+        const u = new URL(a.href), onX = u.hostname === "x.com", t = u.searchParams.get("t") || "";
+        if (/watch on X/.test(a.innerText) !== onX) return true;
+        return onX ? !/^\/i\/broadcasts\/\w+$/.test(u.pathname) || !/^\d+$/.test(t) : !/^\d+s$/.test(t);
+      }).map(a => a.innerText + " -> " + a.href);
+      return { hit, outside, links, bad: (text.match(/NaN|undefined|Infinity|\[object/g) || []), over: body.scrollWidth - body.clientWidth };
     }, s);
     if (r.empty) { empty++; note(w, `${s}: no chart`); continue; }
     charts++;
     if (r.hit.length) { overlaps++; note(w, `${s}: chart labels overlap: ${r.hit.slice(0, 3).join(" | ")}`); }
     if (r.outside.length) note(w, `${s}: label outside the chart: ${r.outside.join(", ")}`);
     if (r.bad.length) note(w, `${s}: bad text ${r.bad.join(",")}`);
+    if (r.links.length) note(w, `${s}: link that cannot jump: ${r.links.join(" | ")}`);
     if (r.over > 0) note(w, `${s}: token body scrolls sideways by ${r.over}px`);
     // hover at the right edge, the middle and the left edge: the readout stays inside and never covers a label
     await page.evaluate(sym => document.getElementById("chart-" + sym).scrollIntoView({ block: "center" }), s);

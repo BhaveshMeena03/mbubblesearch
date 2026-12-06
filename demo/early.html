@@ -515,7 +515,7 @@ function sorted(){
 
 function mentionRow(t, show, i){
   var m = t.shows[show], href = safeUrl(m.watch || m.link);
-  var on = /x\.com\/i\/broadcasts/.test(href) ? "X" : "YouTube";
+  var on = /^https:\/\/(x|twitter)\.com\//.test(href) ? "X" : "YouTube";
   var place = t.tied_first && t.tied_first.indexOf(show) !== -1 ? "tie" : ["1st","2nd","3rd","4th"][i];
   var when = m.precision === "minute" && m.when ? day(m.when) + ", " + clock(m.when) : day(m.date);
   var num = function(label, value){ return "<span class='num'><i>" + label + "</i>" + value + "</span>"; };

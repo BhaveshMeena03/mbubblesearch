@@ -679,6 +679,16 @@ def test_watch_link_opens_the_broadcast_at_the_same_moment():
     assert longtail_prices.watch_link(yt, "cut", 500, links) == yt
 
 
+def test_a_show_recorded_off_x_links_its_player_not_its_post():
+    # a post address with ?t= opens at 0:00, the player address seeks
+    post = "https://x.com/MarketBubble/status/2067707414028382656?t=16922"
+    players = {"x-2067707414028382656": "https://x.com/i/broadcasts/1DGleEqQkYVJL"}
+    got = longtail_prices.watch_link(post, "x-2067707414028382656", 16922.0, players)
+    assert got == "https://x.com/i/broadcasts/1DGleEqQkYVJL?t=16922"
+    assert longtail_prices.watch_link(post, "x-1", 5.0, players) == post
+    assert longtail_prices.said_at("abc", 5.0, {"abc": "https://x.com/i/broadcasts/1B"}) is None
+
+
 def test_chart_starts_two_weeks_before_and_is_thinned():
     days = [candle(i, float(i + 1)) for i in range(400)]
     got = longtail_prices.chart(days, JUL1 + 100 * D)

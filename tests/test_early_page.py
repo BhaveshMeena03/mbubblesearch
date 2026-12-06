@@ -179,6 +179,20 @@ def test_the_top_credit_is_coingeckos_own_logo_linked_to_its_api():
         assert risky not in drawing, risky
 
 
+def test_a_market_bubble_mention_opens_the_x_player_at_its_second():
+    players = json.loads((ROOT / "data" / "broadcast_links.json").read_text())
+    board = json.loads((ROOT / "data" / "early.json").read_text())
+    seen = 0
+    for token in board["tokens"]:
+        for m in token["shows"].values():
+            if m["episode_id"] in players:
+                assert m["watch"] == f"{players[m['episode_id']]}?t={round(m['start_seconds'])}", token["symbol"]
+                seen += 1
+    assert seen
+    # and the link says X, whichever X address it carries
+    assert '/^https:\\/\\/(x|twitter)\\.com\\//.test(href) ? "X" : "YouTube"' in PAGE
+
+
 def test_the_page_says_it_is_not_advice_and_how_a_row_got_there():
     text = " ".join(PAGE.split())
     assert "Not advice" in text
