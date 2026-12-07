@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-06T21:59:25+00:00",
+ "built_at": "2026-12-07T10:03:50+00:00",
  "source": "Coingecko API: /onchain/networks/solana/tokens/{address}/ohlcv/day and /ohlcv/minute",
  "checked": {
   "mentions_read": 864,
@@ -18,8 +18,8 @@
    "native to elrond": 1
   },
   "second_source": {
-   "compared": 152,
-   "agree": 151,
+   "compared": 151,
+   "agree": 150,
    "differ": [
     "COPPER"
    ]
@@ -33,11 +33,11 @@
    "coingecko_id": "the-black-bull",
    "first_pool": "2026-06-16T21:05:48Z",
    "verified": true,
-   "holders": 153067,
+   "holders": 152952,
    "twitter": "",
    "image": "https://coin-images.coingecko.com/coins/images/102174035/large/IMG_9497.jpeg?1782005339",
-   "liquidity_usd": 842621.95,
-   "price_now": 0.016151620978832007,
+   "liquidity_usd": 855288.94,
+   "price_now": 0.016802731000228804,
    "shows": {
     "podcast": {
      "episode_id": "x-2072780197179666519",
@@ -55,7 +55,7 @@
      "price": 0.17742120993260768,
      "d7": 37.0,
      "d30": 8.1,
-     "now": -90.9,
+     "now": -90.5,
      "peak": 138.5,
      "peak_date": "2026-07-06"
     },
@@ -74,7 +74,7 @@
      "price": 0.0004199543060371752,
      "d7": 33283.8,
      "d30": 41005.3,
-     "now": 3746.0,
+     "now": 3901.1,
      "peak": 100673.5,
      "peak_date": "2026-07-06"
     },
@@ -93,7 +93,7 @@
      "price": 0.1374810251830146,
      "d7": 207.8,
      "d30": 24.5,
-     "now": -88.3,
+     "now": -87.8,
      "peak": 207.8,
      "peak_date": "2026-07-06"
     },
@@ -112,7 +112,7 @@
      "price": 0.1774716659735289,
      "d7": 40.9,
      "d30": 9.1,
-     "now": -90.9,
+     "now": -90.5,
      "peak": 101.8,
      "peak_date": "2026-08-29"
     }
@@ -126,7 +126,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": 3856.8,
+    "now": 3936.9,
     "agrees": true
    }
   },
@@ -137,11 +137,11 @@
    "coingecko_id": "collector-crypt",
    "first_pool": "2025-08-29T18:54:46Z",
    "verified": true,
-   "holders": 64048,
+   "holders": 63999,
    "twitter": "Collector_Crypt",
    "image": "https://coin-images.coingecko.com/coins/images/68728/large/cards-logo.jpeg?1756534539",
-   "liquidity_usd": 4693821.49,
-   "price_now": 0.13606429540747497,
+   "liquidity_usd": 4731506.73,
+   "price_now": 0.13838559770731368,
    "shows": {
     "podcast": {
      "episode_id": "x-2065170470186651823",
@@ -159,7 +159,7 @@
      "price": 0.20602448382920666,
      "d7": 55.4,
      "d30": -26.9,
-     "now": -34.0,
+     "now": -32.8,
      "peak": 83.0,
      "peak_date": "2026-10-21"
     },
@@ -178,7 +178,7 @@
      "price": 0.2189409338772551,
      "d7": 33.4,
      "d30": -47.4,
-     "now": -37.9,
+     "now": -36.8,
      "peak": 72.2,
      "peak_date": "2026-10-21"
     },
@@ -197,7 +197,7 @@
      "price": 0.1861956634896352,
      "d7": -9.7,
      "d30": -33.6,
-     "now": -26.9,
+     "now": -25.7,
      "peak": 102.4,
      "peak_date": "2026-10-21"
     },
@@ -216,7 +216,7 @@
      "price": 0.21537738208087334,
      "d7": -22.4,
      "d30": -33.0,
-     "now": -36.8,
+     "now": -35.7,
      "peak": 75.0,
      "peak_date": "2026-10-21"
     }
@@ -230,7 +230,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -38.5,
+    "now": -38.8,
     "agrees": true
    }
   },
@@ -241,11 +241,11 @@
    "coingecko_id": "drift-protocol",
    "first_pool": "2024-05-14T19:49:50Z",
    "verified": true,
-   "holders": 27359,
+   "holders": 27355,
    "twitter": "DriftProtocol",
    "image": "https://coin-images.coingecko.com/coins/images/37509/large/DRIFT.png?1715842607",
-   "liquidity_usd": 27143.04,
-   "price_now": 0.007333810543988188,
+   "liquidity_usd": 27761.83,
+   "price_now": 0.007544857612282584,
    "shows": {
     "podcast": {
      "episode_id": "x-2080390322110992735",
@@ -263,7 +263,7 @@
      "price": 0.012232315438210732,
      "d7": -4.9,
      "d30": -1.8,
-     "now": -40.0,
+     "now": -38.3,
      "peak": 91.2,
      "peak_date": "2026-09-22"
     },
@@ -282,7 +282,7 @@
      "price": 0.772135003561572,
      "d7": -33.2,
      "d30": -53.8,
-     "now": -99.1,
+     "now": -99.0,
      "peak": 0.0,
      "peak_date": "2025-10-09"
     },
@@ -320,7 +320,7 @@
      "price": 0.03436165070704102,
      "d7": 16.0,
      "d30": -20.8,
-     "now": -78.7,
+     "now": -78.0,
      "peak": 21.2,
      "peak_date": "2026-04-30"
     }
@@ -345,11 +345,11 @@
    "coingecko_id": "goatseus-maximus",
    "first_pool": "2024-10-10T21:19:05Z",
    "verified": true,
-   "holders": 76463,
+   "holders": 76454,
    "twitter": "gospelofgoatse",
    "image": "https://coin-images.coingecko.com/coins/images/50717/large/GOAT_LOGO_NEW.jpg?1731292759",
-   "liquidity_usd": 976645.8,
-   "price_now": 0.009907942813788975,
+   "liquidity_usd": 986326.65,
+   "price_now": 0.010063242327088003,
    "shows": {
     "podcast": {
      "episode_id": "x-2095611959161082020",
@@ -367,7 +367,7 @@
      "price": 0.015409645414430389,
      "d7": -5.1,
      "d30": 22.8,
-     "now": -35.7,
+     "now": -34.7,
      "peak": 36.2,
      "peak_date": "2026-09-22"
     },
@@ -386,7 +386,7 @@
      "price": 0.03213991897522241,
      "d7": -3.5,
      "d30": -31.5,
-     "now": -69.2,
+     "now": -68.7,
      "peak": 0.0,
      "peak_date": "2026-01-21"
     },
@@ -405,7 +405,7 @@
      "price": 0.8638977328050866,
      "d7": 15.4,
      "d30": -6.2,
-     "now": -98.9,
+     "now": -98.8,
      "peak": 41.1,
      "peak_date": "2024-11-16"
     },
@@ -449,11 +449,11 @@
    "coingecko_id": "kled-ai",
    "first_pool": "2025-05-22T00:42:06Z",
    "verified": true,
-   "holders": 14804,
+   "holders": 14816,
    "twitter": "useKled",
    "image": "https://coin-images.coingecko.com/coins/images/56007/large/kled-logo.jpg?1748002176",
-   "liquidity_usd": 966075.41,
-   "price_now": 0.011042807722929752,
+   "liquidity_usd": 800416.7,
+   "price_now": 0.01032118636745449,
    "shows": {
     "podcast": {
      "episode_id": "x-2067707414028382656",
@@ -471,7 +471,7 @@
      "price": 0.007635726185728919,
      "d7": 125.1,
      "d30": 42.2,
-     "now": 44.6,
+     "now": 35.2,
      "peak": 274.7,
      "peak_date": "2026-06-27"
     },
@@ -490,7 +490,7 @@
      "price": 0.012480400979728655,
      "d7": 34.8,
      "d30": 7.4,
-     "now": -11.5,
+     "now": -17.3,
      "peak": 295.4,
      "peak_date": "2025-10-28"
     },
@@ -509,7 +509,7 @@
      "price": 0.020360503507799714,
      "d7": -3.3,
      "d30": -39.7,
-     "now": -45.8,
+     "now": -49.3,
      "peak": 142.4,
      "peak_date": "2025-10-28"
     },
@@ -528,7 +528,7 @@
      "price": 0.021015567084492547,
      "d7": 22.2,
      "d30": -50.9,
-     "now": -47.5,
+     "now": -50.9,
      "peak": 134.8,
      "peak_date": "2025-10-28"
     }
@@ -542,7 +542,7 @@
    "first_show": "threadguy",
    "tied_first": [],
    "second_source": {
-    "now": -46.1,
+    "now": -51.2,
     "agrees": true
    }
   },
@@ -553,11 +553,11 @@
    "coingecko_id": "360noscope420blazeit",
    "first_pool": "2024-04-20T23:12:41Z",
    "verified": true,
-   "holders": 22716,
+   "holders": 22713,
    "twitter": "mlgsolana420",
    "image": "https://coin-images.coingecko.com/coins/images/51079/large/MLGTICKERIMAGE2_%283%29.png?1732899940",
-   "liquidity_usd": 146960.85,
-   "price_now": 0.0003118827547087125,
+   "liquidity_usd": 146325.19,
+   "price_now": 0.0003120124144812654,
    "shows": {
     "podcast": {
      "episode_id": "x-2052486417154969659",
@@ -657,11 +657,11 @@
    "coingecko_id": "peanut-the-squirrel",
    "first_pool": "2024-10-31T15:06:47Z",
    "verified": true,
-   "holders": 83408,
+   "holders": 83407,
    "twitter": "pnutsolana",
    "image": "https://coin-images.coingecko.com/coins/images/51301/large/Peanut_the_Squirrel.png?1734941241",
-   "liquidity_usd": 1772181.42,
-   "price_now": 0.022886927568026925,
+   "liquidity_usd": 1798640.38,
+   "price_now": 0.023768191269183687,
    "shows": {
     "podcast": {
      "episode_id": "oqX0jt1C598",
@@ -678,7 +678,7 @@
      "price": 0.04991443206396959,
      "d7": -7.0,
      "d30": -34.6,
-     "now": -54.1,
+     "now": -52.4,
      "peak": 3.7,
      "peak_date": "2026-10-11"
     },
@@ -697,7 +697,7 @@
      "price": 0.04440179718946185,
      "d7": -6.6,
      "d30": -7.1,
-     "now": -48.5,
+     "now": -46.5,
      "peak": 30.4,
      "peak_date": "2026-09-22"
     },
@@ -716,7 +716,7 @@
      "price": 1.7497495215384435,
      "d7": -23.2,
      "d30": -34.4,
-     "now": -98.7,
+     "now": -98.6,
      "peak": 2.9,
      "peak_date": "2024-11-17"
     },
@@ -735,7 +735,7 @@
      "price": 0.04145294420232095,
      "d7": 25.4,
      "d30": 13.9,
-     "now": -44.8,
+     "now": -42.7,
      "peak": 39.7,
      "peak_date": "2026-09-22"
     }
@@ -760,11 +760,11 @@
    "coingecko_id": "popcat",
    "first_pool": "2023-12-12T22:00:11Z",
    "verified": true,
-   "holders": 137173,
+   "holders": 137170,
    "twitter": "popcatworld",
    "image": "https://coin-images.coingecko.com/coins/images/33760/large/image.jpg?1702964227",
-   "liquidity_usd": 2555353.45,
-   "price_now": 0.024619525221788393,
+   "liquidity_usd": 2542624.89,
+   "price_now": 0.024296114873077524,
    "shows": {
     "podcast": {
      "episode_id": "NzpJTWJfdg4",
@@ -781,7 +781,7 @@
      "price": 0.042464775387682334,
      "d7": 23.7,
      "d30": 8.1,
-     "now": -42.0,
+     "now": -42.8,
      "peak": 41.7,
      "peak_date": "2026-09-25"
     },
@@ -800,7 +800,7 @@
      "price": 0.27283307439357724,
      "d7": 5.8,
      "d30": -43.8,
-     "now": -91.0,
+     "now": -91.1,
      "peak": 9.5,
      "peak_date": "2025-09-13"
     },
@@ -852,7 +852,7 @@
    "first_show": "threadguy",
    "tied_first": [],
    "second_source": {
-    "now": -96.2,
+    "now": -96.3,
     "agrees": true
    }
   },
@@ -863,11 +863,11 @@
    "coingecko_id": "official-trump",
    "first_pool": "2025-01-18T06:53:58Z",
    "verified": true,
-   "holders": 694173,
+   "holders": 694160,
    "twitter": "realDonaldTrump",
    "image": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
-   "liquidity_usd": 4590681.08,
-   "price_now": 0.7577645866029223,
+   "liquidity_usd": 4571860.64,
+   "price_now": 0.7525865704622043,
    "shows": {
     "podcast": {
      "episode_id": "x-2070244072342827487",
@@ -885,7 +885,7 @@
      "price": 1.6224840565777991,
      "d7": 5.9,
      "d30": -3.4,
-     "now": -53.3,
+     "now": -53.6,
      "peak": 68.6,
      "peak_date": "2026-08-28"
     },
@@ -942,7 +942,7 @@
      "price": 10.113428167547887,
      "d7": 1.1,
      "d30": -14.7,
-     "now": -92.5,
+     "now": -92.6,
      "peak": 10.9,
      "peak_date": "2025-07-21"
     }
@@ -956,7 +956,7 @@
    "first_show": "threadguy",
    "tied_first": [],
    "second_source": {
-    "now": -95.6,
+    "now": -95.7,
     "agrees": true
    }
   },
@@ -967,11 +967,11 @@
    "coingecko_id": "dogwifcoin",
    "first_pool": "2023-11-20T20:10:04Z",
    "verified": true,
-   "holders": 264902,
+   "holders": 265022,
    "twitter": "dogwifcoin",
    "image": "https://coin-images.coingecko.com/coins/images/33566/large/dogwifhat.jpg?1702499428",
-   "liquidity_usd": 3719286.95,
-   "price_now": 0.12703895448817346,
+   "liquidity_usd": 3698871.41,
+   "price_now": 0.12542991983868512,
    "shows": {
     "podcast": {
      "episode_id": "PGxFNwh0TV4",
@@ -988,7 +988,7 @@
      "price": 0.18891854081887444,
      "d7": 19.2,
      "d30": 1.3,
-     "now": -32.8,
+     "now": -33.6,
      "peak": 35.5,
      "peak_date": "2026-09-22"
     },
@@ -1007,7 +1007,7 @@
      "price": 0.46405595422402085,
      "d7": 9.3,
      "d30": 3.2,
-     "now": -72.6,
+     "now": -73.0,
      "peak": 30.1,
      "peak_date": "2025-10-13"
     },
@@ -1026,7 +1026,7 @@
      "price": 2.2889655650805047,
      "d7": -44.9,
      "d30": -30.9,
-     "now": -94.4,
+     "now": -94.5,
      "peak": 81.2,
      "peak_date": "2024-11-13"
     },
@@ -1045,7 +1045,7 @@
      "price": 0.906328298940514,
      "d7": 5.8,
      "d30": -3.4,
-     "now": -86.0,
+     "now": -86.2,
      "peak": 40.1,
      "peak_date": "2025-07-22"
     }
@@ -1059,7 +1059,7 @@
    "first_show": "threadguy",
    "tied_first": [],
    "second_source": {
-    "now": -94.4,
+    "now": -94.6,
     "agrees": true
    }
   },
@@ -1070,11 +1070,11 @@
    "coingecko_id": "ai16z",
    "first_pool": "2024-10-25T02:29:53Z",
    "verified": true,
-   "holders": 95827,
+   "holders": 95818,
    "twitter": "pmairca",
    "image": "https://coin-images.coingecko.com/coins/images/51090/large/AI16Z.jpg?1730027175",
-   "liquidity_usd": 35830.34,
-   "price_now": 0.00021344950279007135,
+   "liquidity_usd": 33439.59,
+   "price_now": 0.00020602778455541189,
    "shows": {
     "mcg": {
      "episode_id": "WVuH7wyZwbY",
@@ -1091,7 +1091,7 @@
      "price": 0.000718487199838331,
      "d7": -13.3,
      "d30": -18.1,
-     "now": -70.3,
+     "now": -71.3,
      "peak": 23.5,
      "peak_date": "2026-03-11"
     },
@@ -1149,11 +1149,11 @@
    "coingecko_id": "billy",
    "first_pool": "2024-06-17T01:39:24Z",
    "verified": true,
-   "holders": 32849,
+   "holders": 32846,
    "twitter": "billycoin4ever",
    "image": "https://coin-images.coingecko.com/coins/images/38745/large/BILLY.jpg?1718680214",
-   "liquidity_usd": 213336.68,
-   "price_now": 0.00023556196502925544,
+   "liquidity_usd": 209300.88,
+   "price_now": 0.00023134647938015903,
    "shows": {
     "mcg": {
      "episode_id": "miBVXTzh_Tk",
@@ -1170,7 +1170,7 @@
      "price": 0.00278375321365231,
      "d7": -26.3,
      "d30": -46.1,
-     "now": -91.5,
+     "now": -91.7,
      "peak": 0.0,
      "peak_date": "2025-10-08"
     },
@@ -1208,7 +1208,7 @@
      "price": 0.0126312710224305,
      "d7": -27.0,
      "d30": -70.6,
-     "now": -98.1,
+     "now": -98.2,
      "peak": 14.7,
      "peak_date": "2025-01-17"
     }
@@ -1232,11 +1232,11 @@
    "coingecko_id": "bonk",
    "first_pool": "2023-01-05T08:16:55Z",
    "verified": true,
-   "holders": 1015224,
+   "holders": 1015249,
    "twitter": "bonk_inu",
    "image": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587",
-   "liquidity_usd": 727517.44,
-   "price_now": 1.8768197594830853e-06,
+   "liquidity_usd": 755220.5,
+   "price_now": 2.0095585295093065e-06,
    "shows": {
     "podcast": {
      "episode_id": "x-2052486417154969659",
@@ -1254,7 +1254,7 @@
      "price": 6.747783825654602e-06,
      "d7": 2.3,
      "d30": -37.2,
-     "now": -72.2,
+     "now": -70.2,
      "peak": 14.5,
      "peak_date": "2026-05-10"
     },
@@ -1273,7 +1273,7 @@
      "price": 1.806608010910142e-05,
      "d7": -12.5,
      "d30": 33.5,
-     "now": -89.6,
+     "now": -88.9,
      "peak": 195.8,
      "peak_date": "2024-11-21"
     },
@@ -1292,7 +1292,7 @@
      "price": 2.0805113165674068e-05,
      "d7": 84.5,
      "d30": 24.8,
-     "now": -91.0,
+     "now": -90.3,
      "peak": 84.5,
      "peak_date": "2025-07-16"
     }
@@ -1305,7 +1305,7 @@
    "first_show": "threadguy",
    "tied_first": [],
    "second_source": {
-    "now": -89.6,
+    "now": -89.3,
     "agrees": true
    }
   },
@@ -1316,11 +1316,11 @@
    "coingecko_id": "dolos-the-bully",
    "first_pool": "2024-10-16T22:38:20Z",
    "verified": true,
-   "holders": 27281,
+   "holders": 27280,
    "twitter": "dolos_diary",
    "image": "https://coin-images.coingecko.com/coins/images/51622/large/dolos_200.jpg?1731659298",
-   "liquidity_usd": 68316.03,
-   "price_now": 8.77673489551947e-05,
+   "liquidity_usd": 67655.35,
+   "price_now": 8.800871694968766e-05,
    "shows": {
     "mcg": {
      "episode_id": "ciuM5aJsxBo",
@@ -1337,7 +1337,7 @@
      "price": 0.0002272489233835255,
      "d7": -10.8,
      "d30": -15.8,
-     "now": -61.4,
+     "now": -61.3,
      "peak": 0.0,
      "peak_date": "2026-03-16"
     },
@@ -1402,8 +1402,8 @@
    "holders": 1962,
    "twitter": "crediblefin",
    "image": "https://coin-images.coingecko.com/coins/images/102174637/large/credible-finance.png?1784316427",
-   "liquidity_usd": 2669415.55,
-   "price_now": 0.663897668924468,
+   "liquidity_usd": 2702399.3,
+   "price_now": 0.683923958975093,
    "shows": {
     "podcast": {
      "episode_id": "x-2085464542763765841",
@@ -1421,7 +1421,7 @@
      "price": 0.595332374817407,
      "d7": -2.3,
      "d30": 4.1,
-     "now": 11.5,
+     "now": 14.9,
      "peak": 48.5,
      "peak_date": "2026-11-08"
     },
@@ -1440,7 +1440,7 @@
      "price": 0.531259642625579,
      "d7": 27.4,
      "d30": 34.5,
-     "now": 25.0,
+     "now": 28.7,
      "peak": 66.4,
      "peak_date": "2026-11-08"
     },
@@ -1459,7 +1459,7 @@
      "price": 0.748600571868167,
      "d7": -17.6,
      "d30": -20.1,
-     "now": -11.3,
+     "now": -8.6,
      "peak": 18.1,
      "peak_date": "2026-11-08"
     }
@@ -1472,7 +1472,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": 25.0,
+    "now": 29.0,
     "agrees": true
    }
   },
@@ -1483,11 +1483,11 @@
    "coingecko_id": "gigachad-2",
    "first_pool": "2024-05-03T16:24:00Z",
    "verified": true,
-   "holders": 82413,
+   "holders": 82412,
    "twitter": "",
    "image": "https://coin-images.coingecko.com/coins/images/34755/large/IMG_0015.png?1705957165",
-   "liquidity_usd": 1207065.05,
-   "price_now": 0.0012098834207044484,
+   "liquidity_usd": 1005623.23,
+   "price_now": 0.0011762574315805374,
    "shows": {
     "mcg": {
      "episode_id": "Hv02cXwAgFU",
@@ -1504,7 +1504,7 @@
      "price": 0.011379074645570624,
      "d7": -31.0,
      "d30": -54.4,
-     "now": -89.4,
+     "now": -89.7,
      "peak": 0.0,
      "peak_date": "2025-10-08"
     },
@@ -1542,7 +1542,7 @@
      "price": 0.06726395847050039,
      "d7": 8.7,
      "d30": -54.7,
-     "now": -98.2,
+     "now": -98.3,
      "peak": 18.5,
      "peak_date": "2025-01-20"
     }
@@ -1566,11 +1566,11 @@
    "coingecko_id": "grass",
    "first_pool": "2024-10-28T11:50:01Z",
    "verified": true,
-   "holders": 318550,
+   "holders": 318548,
    "twitter": "grass",
    "image": "https://coin-images.coingecko.com/coins/images/40094/large/Grass.jpg?1725697048",
-   "liquidity_usd": 306033.54,
-   "price_now": 0.24860186940849865,
+   "liquidity_usd": 330226.65,
+   "price_now": 0.26460092636138083,
    "shows": {
     "podcast": {
      "episode_id": "x-2082927683709628775",
@@ -1588,7 +1588,7 @@
      "price": 0.31141680896967777,
      "d7": -3.0,
      "d30": 16.8,
-     "now": -20.2,
+     "now": -15.0,
      "peak": 167.1,
      "peak_date": "2026-10-11"
     },
@@ -1607,7 +1607,7 @@
      "price": 0.32683313989854257,
      "d7": 41.0,
      "d30": -8.6,
-     "now": -23.9,
+     "now": -19.0,
      "peak": 154.5,
      "peak_date": "2026-10-11"
     },
@@ -1626,7 +1626,7 @@
      "price": 1.9568148680889306,
      "d7": -10.6,
      "d30": -43.9,
-     "now": -87.3,
+     "now": -86.5,
      "peak": 9.6,
      "peak_date": "2025-06-06"
     }
@@ -1639,7 +1639,7 @@
    "first_show": "threadguy",
    "tied_first": [],
    "second_source": {
-    "now": -87.2,
+    "now": -86.3,
     "agrees": true
    }
   },
@@ -1650,11 +1650,11 @@
    "coingecko_id": "helium",
    "first_pool": "2023-04-21T14:30:03Z",
    "verified": true,
-   "holders": 536501,
+   "holders": 536483,
    "twitter": "helium",
    "image": "https://coin-images.coingecko.com/coins/images/4284/large/helium_logo_use.png?1748092589",
-   "liquidity_usd": 326881.93,
-   "price_now": 0.1896318053571629,
+   "liquidity_usd": 321545.67,
+   "price_now": 0.18642841048515826,
    "shows": {
     "podcast": {
      "episode_id": "x-2057559650166559016",
@@ -1672,7 +1672,7 @@
      "price": 0.8044989846295167,
      "d7": -8.6,
      "d30": -65.3,
-     "now": -76.4,
+     "now": -76.8,
      "peak": 0.1,
      "peak_date": "2026-05-23"
     },
@@ -1691,7 +1691,7 @@
      "price": 2.458108562186018,
      "d7": -3.1,
      "d30": -14.1,
-     "now": -92.3,
+     "now": -92.4,
      "peak": 0.3,
      "peak_date": "2025-11-07"
     },
@@ -1710,7 +1710,7 @@
      "price": 7.03592741796883,
      "d7": 18.8,
      "d30": 7.2,
-     "now": -97.3,
+     "now": -97.4,
      "peak": 31.4,
      "peak_date": "2024-12-02"
     }
@@ -1734,11 +1734,11 @@
    "coingecko_id": "jito-governance-token",
    "first_pool": "2023-12-06T17:33:02Z",
    "verified": true,
-   "holders": 89476,
+   "holders": 89483,
    "twitter": "jito",
    "image": "https://coin-images.coingecko.com/coins/images/33228/large/jto.png?1701137022",
-   "liquidity_usd": 721929.55,
-   "price_now": 0.1633140249895753,
+   "liquidity_usd": 694931.34,
+   "price_now": 0.1560147111058373,
    "shows": {
     "podcast": {
      "episode_id": "x-2067707414028382656",
@@ -1756,7 +1756,7 @@
      "price": 0.7608264947037301,
      "d7": 5.4,
      "d30": -25.1,
-     "now": -78.5,
+     "now": -79.5,
      "peak": 7.6,
      "peak_date": "2026-06-28"
     },
@@ -1775,7 +1775,7 @@
      "price": 1.5527557621179955,
      "d7": -27.5,
      "d30": -48.4,
-     "now": -89.5,
+     "now": -90.0,
      "peak": 0.0,
      "peak_date": "2025-10-09"
     },
@@ -1794,7 +1794,7 @@
      "price": 0.543728331856774,
      "d7": 17.5,
      "d30": 47.5,
-     "now": -70.0,
+     "now": -71.3,
      "peak": 50.5,
      "peak_date": "2026-06-28"
     }
@@ -1807,7 +1807,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -89.6,
+    "now": -90.0,
     "agrees": true
    }
   },
@@ -1818,11 +1818,11 @@
    "coingecko_id": "jupiter-exchange-solana",
    "first_pool": "2024-02-08T02:04:35Z",
    "verified": true,
-   "holders": 825057,
+   "holders": 824999,
    "twitter": "JupiterExchange",
    "image": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489",
-   "liquidity_usd": 3248189.73,
-   "price_now": 0.21207525931749976,
+   "liquidity_usd": 3307536.14,
+   "price_now": 0.21390342312168334,
    "shows": {
     "podcast": {
      "episode_id": "x-2072780197179666519",
@@ -1840,7 +1840,7 @@
      "price": 0.24482528451939886,
      "d7": -12.8,
      "d30": -21.2,
-     "now": -13.4,
+     "now": -12.6,
      "peak": 52.9,
      "peak_date": "2026-10-09"
     },
@@ -1859,7 +1859,7 @@
      "price": 0.5129083086452901,
      "d7": 2.1,
      "d30": -0.8,
-     "now": -58.7,
+     "now": -58.3,
      "peak": 9.4,
      "peak_date": "2025-09-12"
     },
@@ -1878,7 +1878,7 @@
      "price": 0.7706790264812777,
      "d7": -8.5,
      "d30": 18.9,
-     "now": -72.5,
+     "now": -72.2,
      "peak": 78.8,
      "peak_date": "2024-12-07"
     }
@@ -1891,7 +1891,7 @@
    "first_show": "threadguy",
    "tied_first": [],
    "second_source": {
-    "now": -72.4,
+    "now": -73.4,
     "agrees": true
    }
   },
@@ -1902,11 +1902,11 @@
    "coingecko_id": "knots",
    "first_pool": "2026-09-06T05:58:05Z",
    "verified": true,
-   "holders": 14456,
+   "holders": 14454,
    "twitter": "KnotsOnStonk",
    "image": "https://coin-images.coingecko.com/coins/images/102176833/large/Untitled_Artwork_213.PNG?1788862086",
-   "liquidity_usd": 227892.17,
-   "price_now": 0.002045400765747621,
+   "liquidity_usd": 214470.89,
+   "price_now": 0.0020420188563414076,
    "shows": {
     "mcg": {
      "episode_id": "ZSBmoD9oLw8",
@@ -1986,11 +1986,11 @@
    "coingecko_id": "paid",
    "first_pool": "2026-09-15T19:22:24Z",
    "verified": true,
-   "holders": 36925,
+   "holders": 36929,
    "twitter": "UsePaid",
    "image": "https://coin-images.coingecko.com/coins/images/102178845/large/paid.jpg?1790453410",
-   "liquidity_usd": 220662.08,
-   "price_now": 0.0010783372419012841,
+   "liquidity_usd": 223621.0,
+   "price_now": 0.0010946067874412168,
    "shows": {
     "mcg": {
      "episode_id": "ct401gJf-as",
@@ -2007,7 +2007,7 @@
      "price": 0.009458572051300511,
      "d7": -45.5,
      "d30": -67.1,
-     "now": -88.6,
+     "now": -88.4,
      "peak": 28.7,
      "peak_date": "2026-09-30"
     },
@@ -2026,7 +2026,7 @@
      "price": 0.011789357482567295,
      "d7": 41.3,
      "d30": -69.7,
-     "now": -90.9,
+     "now": -90.7,
      "peak": 195.0,
      "peak_date": "2026-09-26"
     },
@@ -2046,7 +2046,7 @@
      "price": 0.012910208575412236,
      "d7": -34.3,
      "d30": -75.2,
-     "now": -91.6,
+     "now": -91.5,
      "peak": 169.4,
      "peak_date": "2026-09-26"
     }
@@ -2066,11 +2066,11 @@
    "coingecko_id": "pudgy-penguins",
    "first_pool": "2024-12-16T13:58:00Z",
    "verified": true,
-   "holders": 562370,
+   "holders": 562338,
    "twitter": "pudgypenguins",
    "image": "https://coin-images.coingecko.com/coins/images/52622/large/PUDGY_PENGUINS_PENGU_PFP.png?1733809110",
-   "liquidity_usd": 4551276.21,
-   "price_now": 0.0035199884943124147,
+   "liquidity_usd": 4550571.93,
+   "price_now": 0.0035306339874758273,
    "shows": {
     "podcast": {
      "episode_id": "x-2075316750439338088",
@@ -2088,7 +2088,7 @@
      "price": 0.006232548907108137,
      "d7": -3.3,
      "d30": 1.4,
-     "now": -43.5,
+     "now": -43.4,
      "peak": 65.2,
      "peak_date": "2026-09-25"
     },
@@ -2107,7 +2107,7 @@
      "price": 0.0354136583347155,
      "d7": 6.5,
      "d30": -8.2,
-     "now": -90.1,
+     "now": -90.0,
      "peak": 21.5,
      "peak_date": "2025-01-06"
     },
@@ -2139,7 +2139,7 @@
    "first_show": "threadguy",
    "tied_first": [],
    "second_source": {
-    "now": -90.1,
+    "now": -90.3,
     "agrees": true
    }
   },
@@ -2150,11 +2150,11 @@
    "coingecko_id": "pump-fun",
    "first_pool": "2025-07-14T13:20:00Z",
    "verified": true,
-   "holders": 465664,
+   "holders": 466385,
    "twitter": "pumpdotfun",
    "image": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
-   "liquidity_usd": 23129665.55,
-   "price_now": 0.0023760951024120475,
+   "liquidity_usd": 22607968.11,
+   "price_now": 0.0023601414227062156,
    "shows": {
     "podcast": {
      "episode_id": "x-2067707414028382656",
@@ -2172,7 +2172,7 @@
      "price": 0.0014489377869152408,
      "d7": -17.4,
      "d30": 15.1,
-     "now": 64.0,
+     "now": 62.9,
      "peak": 351.1,
      "peak_date": "2026-10-04"
     },
@@ -2191,7 +2191,7 @@
      "price": 0.006836695293292915,
      "d7": -44.1,
      "d30": -47.4,
-     "now": -65.2,
+     "now": -65.5,
      "peak": 26.4,
      "peak_date": "2025-09-15"
     },
@@ -2210,7 +2210,7 @@
      "price": 0.005871793176694116,
      "d7": -47.4,
      "d30": -40.7,
-     "now": -59.5,
+     "now": -59.8,
      "peak": 47.2,
      "peak_date": "2025-09-15"
     }
@@ -2223,7 +2223,7 @@
    "first_show": "threadguy",
    "tied_first": [],
    "second_source": {
-    "now": -65.1,
+    "now": -65.7,
     "agrees": true
    }
   },
@@ -2234,11 +2234,11 @@
    "coingecko_id": "troll-2",
    "first_pool": "2025-04-20T18:30:26Z",
    "verified": true,
-   "holders": 68856,
+   "holders": 68849,
    "twitter": "troll_",
    "image": "https://coin-images.coingecko.com/coins/images/55282/large/Untitled_design.png?1777015928",
-   "liquidity_usd": 1863935.26,
-   "price_now": 0.02104646088737059,
+   "liquidity_usd": 1802601.08,
+   "price_now": 0.020319174231884823,
    "shows": {
     "mcg": {
      "episode_id": "ktrph5SXzWU",
@@ -2255,7 +2255,7 @@
      "price": 0.185442622624645,
      "d7": 13.6,
      "d30": -25.1,
-     "now": -88.7,
+     "now": -89.0,
      "peak": 13.6,
      "peak_date": "2025-09-04"
     },
@@ -2274,7 +2274,7 @@
      "price": 0.1634879078045998,
      "d7": 24.8,
      "d30": -14.2,
-     "now": -87.1,
+     "now": -87.6,
      "peak": 68.8,
      "peak_date": "2025-08-22"
     },
@@ -2293,7 +2293,7 @@
      "price": 0.01565778972470782,
      "d7": -3.3,
      "d30": 8.1,
-     "now": 34.4,
+     "now": 29.8,
      "peak": 1662.7,
      "peak_date": "2025-08-22"
     }
@@ -2306,7 +2306,7 @@
    "first_show": "rasmr",
    "tied_first": [],
    "second_source": {
-    "now": 34.4,
+    "now": 29.7,
     "agrees": true
    }
   },
@@ -2317,11 +2317,11 @@
    "coingecko_id": "anonymous-cat",
    "first_pool": "2026-08-30T23:29:55Z",
    "verified": true,
-   "holders": 29390,
+   "holders": 29473,
    "twitter": "",
    "image": "https://coin-images.coingecko.com/coins/images/102176753/large/zcat.webp?1788637007",
-   "liquidity_usd": 897956.64,
-   "price_now": 0.019195680262761423,
+   "liquidity_usd": 814680.16,
+   "price_now": 0.016096302209089863,
    "shows": {
     "podcast": {
      "episode_id": "x-2098149424623132694",
@@ -2339,7 +2339,7 @@
      "price": 0.0994402688594457,
      "d7": 31.0,
      "d30": -52.8,
-     "now": -80.7,
+     "now": -83.8,
      "peak": 31.2,
      "peak_date": "2026-09-19"
     },
@@ -2358,7 +2358,7 @@
      "price": 0.12955333105275227,
      "d7": -29.8,
      "d30": -62.5,
-     "now": -85.2,
+     "now": -87.6,
      "peak": 0.7,
      "peak_date": "2026-09-19"
     },
@@ -2377,7 +2377,7 @@
      "price": 0.12955333105275227,
      "d7": -29.8,
      "d30": -62.5,
-     "now": -85.2,
+     "now": -87.6,
      "peak": 0.7,
      "peak_date": "2026-09-19"
     }
@@ -2393,7 +2393,7 @@
     "threadguy"
    ],
    "second_source": {
-    "now": -85.6,
+    "now": -87.0,
     "agrees": true
    }
   },
@@ -2404,11 +2404,11 @@
    "coingecko_id": "ani-grok-companion",
    "first_pool": "2025-07-14T10:34:39Z",
    "verified": true,
-   "holders": 16720,
+   "holders": 16713,
    "twitter": "",
    "image": "https://coin-images.coingecko.com/coins/images/67370/large/m69hOU76_400x400.jpg?1752574248",
-   "liquidity_usd": 70458.82,
-   "price_now": 0.00015396037492027662,
+   "liquidity_usd": 68002.56,
+   "price_now": 0.000146784494910148,
    "shows": {
     "threadguy": {
      "episode_id": "KptQg3-QPng",
@@ -2467,11 +2467,11 @@
    "coingecko_id": "creator-capital",
    "first_pool": "2026-08-12T01:06:12Z",
    "verified": true,
-   "holders": 4706,
+   "holders": 4707,
    "twitter": "creatorcapitalx",
    "image": "https://coin-images.coingecko.com/coins/images/102175542/large/3up28uin2k5ixizbg2p73uykq7co.?1786694305",
-   "liquidity_usd": 14881.98,
-   "price_now": 1.9263274470423916e-05,
+   "liquidity_usd": 14426.7,
+   "price_now": 2.0406146565242992e-05,
    "shows": {
     "threadguy": {
      "episode_id": "Z_KUYU2haWM",
@@ -2488,7 +2488,7 @@
      "price": 0.0043875119046056146,
      "d7": -82.2,
      "d30": -93.7,
-     "now": -99.6,
+     "now": -99.5,
      "peak": 0.0,
      "peak_date": "2026-08-27"
     },
@@ -2531,11 +2531,11 @@
    "coingecko_id": "collaterize",
    "first_pool": "2025-01-30T20:45:40Z",
    "verified": true,
-   "holders": 11994,
+   "holders": 12000,
    "twitter": "Collaterize",
    "image": "https://coin-images.coingecko.com/coins/images/54178/large/collaterize-logo.png?1761788970",
-   "liquidity_usd": 161758.3,
-   "price_now": 0.0004926849887700424,
+   "liquidity_usd": 159920.86,
+   "price_now": 0.0004947562023067882,
    "shows": {
     "mcg": {
      "episode_id": "BaruYl_Ksk0",
@@ -2594,11 +2594,11 @@
    "coingecko_id": "crawlnet",
    "first_pool": "2026-10-03T22:08:10Z",
    "verified": true,
-   "holders": 7738,
+   "holders": 7737,
    "twitter": "crawlnetwork",
    "image": "https://coin-images.coingecko.com/coins/images/102179116/large/10pn21cgbpfrpmee6cvv6w0nrv74.?1791208663",
-   "liquidity_usd": 11630.96,
-   "price_now": 1.372686959207774e-05,
+   "liquidity_usd": 11928.5,
+   "price_now": 1.4608661698986345e-05,
    "shows": {
     "mcg": {
      "episode_id": "__DYw4iUAQ0",
@@ -2659,11 +2659,11 @@
    "coingecko_id": "dacity-coin-2",
    "first_pool": "2026-10-11T11:16:59Z",
    "verified": true,
-   "holders": 21305,
+   "holders": 21291,
    "twitter": "",
    "image": "https://coin-images.coingecko.com/coins/images/102179596/large/dac.png?1792311847",
-   "liquidity_usd": 38755.42,
-   "price_now": 4.794716960081633e-05,
+   "liquidity_usd": 37887.51,
+   "price_now": 4.575518781305067e-05,
    "shows": {
     "threadguy": {
      "episode_id": "JSKPV5Qp4ZA",
@@ -2724,11 +2724,11 @@
    "coingecko_id": "daddy-tate",
    "first_pool": "2024-06-09T20:18:21Z",
    "verified": true,
-   "holders": 63752,
+   "holders": 63741,
    "twitter": "",
    "image": "https://coin-images.coingecko.com/coins/images/38684/large/DADDY_TATE.png?1718336003",
-   "liquidity_usd": 469405.98,
-   "price_now": 0.004841579919702572,
+   "liquidity_usd": 461062.7,
+   "price_now": 0.004703624491668303,
    "shows": {
     "threadguy": {
      "episode_id": "db5A6C6CxZw",
@@ -2745,7 +2745,7 @@
      "price": 0.16828596235550966,
      "d7": -10.7,
      "d30": -57.2,
-     "now": -97.1,
+     "now": -97.2,
      "peak": 0.0,
      "peak_date": "2024-07-08"
     },
@@ -2765,7 +2765,7 @@
      "price": 0.016881584961355764,
      "d7": -16.2,
      "d30": -44.3,
-     "now": -71.3,
+     "now": -72.1,
      "peak": 8.0,
      "peak_date": "2026-08-26"
     }
@@ -2777,7 +2777,7 @@
    "first_show": "threadguy",
    "tied_first": [],
    "second_source": {
-    "now": -97.1,
+    "now": -97.2,
     "agrees": true
    }
   },
@@ -2788,11 +2788,11 @@
    "coingecko_id": "dupe",
    "first_pool": "2025-04-29T00:48:41Z",
    "verified": true,
-   "holders": 7042,
+   "holders": 7036,
    "twitter": "dupe_solana",
    "image": "https://coin-images.coingecko.com/coins/images/55713/large/dupelogopercent.png?1747176779",
-   "liquidity_usd": 113538.38,
-   "price_now": 0.00038075504555001107,
+   "liquidity_usd": 110583.2,
+   "price_now": 0.0003784750904014366,
    "shows": {
     "mcg": {
      "episode_id": "jdWYjC_0kLM",
@@ -2840,7 +2840,7 @@
    "first_show": "threadguy",
    "tied_first": [],
    "second_source": {
-    "now": -97.2,
+    "now": -97.3,
     "agrees": true
    }
   },
@@ -2851,11 +2851,11 @@
    "coingecko_id": "fiona-the-hippo",
    "first_pool": "2026-11-19T20:53:29Z",
    "verified": true,
-   "holders": 8342,
+   "holders": 8275,
    "twitter": "FionaHippoOG",
    "image": "https://coin-images.coingecko.com/coins/images/102180381/large/1sopyh9vztlbskjzbj7zl8gr35sw.?1795304487",
-   "liquidity_usd": 74821.24,
-   "price_now": 0.0003062677363215959,
+   "liquidity_usd": 62691.96,
+   "price_now": 0.0002121268862126645,
    "shows": {
     "mcg": {
      "episode_id": "c-dQtmlJZxw",
@@ -2873,7 +2873,7 @@
      "price": 0.001453387538179847,
      "d7": -14.8,
      "d30": null,
-     "now": -78.9,
+     "now": -85.4,
      "peak": 163.9,
      "peak_date": "2026-11-23"
     },
@@ -2893,7 +2893,7 @@
      "price": 0.001064882917213729,
      "d7": -53.4,
      "d30": null,
-     "now": -71.2,
+     "now": -80.1,
      "peak": 16.2,
      "peak_date": "2026-11-27"
     }
@@ -2912,11 +2912,11 @@
    "coingecko_id": "fwog",
    "first_pool": "2024-07-30T01:34:18Z",
    "verified": true,
-   "holders": 67183,
+   "holders": 67174,
    "twitter": "itsafwog",
    "image": "https://coin-images.coingecko.com/coins/images/39453/large/fwog.png?1722318442",
-   "liquidity_usd": 927072.01,
-   "price_now": 0.002505228929090891,
+   "liquidity_usd": 936782.99,
+   "price_now": 0.0026181566569136415,
    "shows": {
     "threadguy": {
      "episode_id": "DItmwHSVUjQ",
@@ -2953,7 +2953,7 @@
      "price": 0.005026494722911869,
      "d7": -5.1,
      "d30": -36.4,
-     "now": -50.2,
+     "now": -47.9,
      "peak": 3.1,
      "peak_date": "2026-10-21"
     }
@@ -2976,11 +2976,11 @@
    "coingecko_id": "goblincoin",
    "first_pool": "2026-04-25T15:37:06Z",
    "verified": true,
-   "holders": 7704,
+   "holders": 7701,
    "twitter": "goblinpump",
    "image": "https://coin-images.coingecko.com/coins/images/102173092/large/178497B8-7F60-4346-8BF3-DD35B14DCDE5.png?1785394373",
-   "liquidity_usd": 31838.3,
-   "price_now": 3.918660005392021e-05,
+   "liquidity_usd": 31371.69,
+   "price_now": 3.9828378778902936e-05,
    "shows": {
     "mcg": {
      "episode_id": "dfCW-ey0eAo",
@@ -3016,7 +3016,7 @@
      "price": 0.0014481776807111725,
      "d7": 164.2,
      "d30": 358.8,
-     "now": -97.3,
+     "now": -97.2,
      "peak": 1400.7,
      "peak_date": "2026-05-11"
     }
@@ -3035,11 +3035,11 @@
    "coingecko_id": "hooked",
    "first_pool": "2026-09-28T20:05:16Z",
    "verified": true,
-   "holders": 10713,
+   "holders": 10710,
    "twitter": "Hoookedpad",
    "image": "https://coin-images.coingecko.com/coins/images/102178932/large/sdlvftnzz1uk8t8ebweqmox6zsin.?1790691569",
-   "liquidity_usd": 38081.4,
-   "price_now": 0.00021080446157440802,
+   "liquidity_usd": 36450.33,
+   "price_now": 0.00019538293052799843,
    "shows": {
     "mcg": {
      "episode_id": "Y9xI81lOP7U",
@@ -3057,7 +3057,7 @@
      "price": 0.007472296400324971,
      "d7": 19.5,
      "d30": -88.0,
-     "now": -97.2,
+     "now": -97.4,
      "peak": 84.8,
      "peak_date": "2026-10-02"
     },
@@ -3077,7 +3077,7 @@
      "price": 0.008029210421368725,
      "d7": -69.2,
      "d30": -93.6,
-     "now": -97.4,
+     "now": -97.6,
      "peak": 11.2,
      "peak_date": "2026-10-08"
     }
@@ -3089,7 +3089,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -96.4,
+    "now": -96.6,
     "agrees": true
    }
   },
@@ -3100,11 +3100,11 @@
    "coingecko_id": "io",
    "first_pool": "2024-06-11T08:34:00Z",
    "verified": true,
-   "holders": 86596,
+   "holders": 86585,
    "twitter": "ionet",
    "image": "https://coin-images.coingecko.com/coins/images/37754/large/io_blackbg.png?1715446363",
-   "liquidity_usd": 82146.81,
-   "price_now": 0.07086623229798446,
+   "liquidity_usd": 81348.48,
+   "price_now": 0.06919318207992184,
    "shows": {
     "mcg": {
      "episode_id": "WVuH7wyZwbY",
@@ -3121,7 +3121,7 @@
      "price": 0.11033126547721328,
      "d7": -7.0,
      "d30": -6.3,
-     "now": -35.8,
+     "now": -37.3,
      "peak": 77.5,
      "peak_date": "2026-06-21"
     },
@@ -3140,7 +3140,7 @@
      "price": 0.11046758749959851,
      "d7": -2.9,
      "d30": 10.0,
-     "now": -35.8,
+     "now": -37.4,
      "peak": 77.3,
      "peak_date": "2026-06-21"
     }
@@ -3152,7 +3152,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -36.1,
+    "now": -37.3,
     "agrees": true
    }
   },
@@ -3166,8 +3166,8 @@
    "holders": 1656,
    "twitter": "MAPS_ME",
    "image": "https://coin-images.coingecko.com/coins/images/13556/large/Copy_of_image_%28139%29.png?1696513311",
-   "liquidity_usd": 4436.1,
-   "price_now": 0.001954142410419505,
+   "liquidity_usd": 4213.16,
+   "price_now": 0.0018700876090144856,
    "shows": {
     "podcast": {
      "episode_id": "x-2103221357530263924",
@@ -3185,7 +3185,7 @@
      "price": 0.003668856309606473,
      "d7": -11.2,
      "d30": -16.5,
-     "now": -46.7,
+     "now": -49.0,
      "peak": 9.6,
      "peak_date": "2026-10-07"
     },
@@ -3204,7 +3204,7 @@
      "price": 0.017484693022284725,
      "d7": -20.8,
      "d30": -20.8,
-     "now": -88.8,
+     "now": -89.3,
      "peak": 92.8,
      "peak_date": "2024-11-08"
     }
@@ -3216,7 +3216,7 @@
    "first_show": "threadguy",
    "tied_first": [],
    "second_source": {
-    "now": -89.0,
+    "now": -89.4,
     "agrees": true
    }
   },
@@ -3227,11 +3227,11 @@
    "coingecko_id": "cat-in-a-dogs-world",
    "first_pool": "2024-03-26T05:26:00Z",
    "verified": true,
-   "holders": 156442,
+   "holders": 156439,
    "twitter": "mew",
    "image": "https://coin-images.coingecko.com/coins/images/36440/large/MEW.png?1711442286",
-   "liquidity_usd": 5720912.07,
-   "price_now": 0.0002644937276391811,
+   "liquidity_usd": 5647580.06,
+   "price_now": 0.0002612680968971001,
    "shows": {
     "podcast": {
      "episode_id": "x-2098149424623132694",
@@ -3249,7 +3249,7 @@
      "price": 0.00039713268779982785,
      "d7": -0.1,
      "d30": 20.3,
-     "now": -33.4,
+     "now": -34.2,
      "peak": 37.2,
      "peak_date": "2026-10-04"
     },
@@ -3269,7 +3269,7 @@
      "price": 0.00040720285775876555,
      "d7": 5.8,
      "d30": -25.3,
-     "now": -35.0,
+     "now": -35.8,
      "peak": 22.5,
      "peak_date": "2026-10-22"
     }
@@ -3281,7 +3281,7 @@
    "first_show": "podcast",
    "tied_first": [],
    "second_source": {
-    "now": -32.9,
+    "now": -33.8,
     "agrees": true
    }
   },
@@ -3292,11 +3292,11 @@
    "coingecko_id": "opal-4",
    "first_pool": "2026-01-24T20:15:22Z",
    "verified": true,
-   "holders": 2593,
+   "holders": 2591,
    "twitter": "opalbotgg",
    "image": "https://coin-images.coingecko.com/coins/images/102171753/large/OPAL.png?1769558491",
-   "liquidity_usd": 38499.47,
-   "price_now": 0.00013536499187210353,
+   "liquidity_usd": 38076.01,
+   "price_now": 0.00013025567464808666,
    "shows": {
     "mcg": {
      "episode_id": "z3lX46TPYvI",
@@ -3313,7 +3313,7 @@
      "price": 0.0010513868574531713,
      "d7": -34.9,
      "d30": -47.2,
-     "now": -87.1,
+     "now": -87.6,
      "peak": 357.6,
      "peak_date": "2026-05-29"
     },
@@ -3332,7 +3332,7 @@
      "price": 0.0012504728615185885,
      "d7": -15.9,
      "d30": -61.1,
-     "now": -89.2,
+     "now": -89.6,
      "peak": 284.7,
      "peak_date": "2026-05-29"
     }
@@ -3344,7 +3344,7 @@
    "first_show": "threadguy",
    "tied_first": [],
    "second_source": {
-    "now": -89.3,
+    "now": -89.6,
     "agrees": true
    }
   },
@@ -3355,11 +3355,11 @@
    "coingecko_id": "ore",
    "first_pool": "2024-08-02T23:21:25Z",
    "verified": true,
-   "holders": 33733,
+   "holders": 33783,
    "twitter": "OREsupply",
    "image": "https://coin-images.coingecko.com/coins/images/36854/large/IMG_7340.png?1712633659",
-   "liquidity_usd": 1502909.24,
-   "price_now": 78.66108783105824,
+   "liquidity_usd": 1521914.47,
+   "price_now": 73.9017198768816,
    "shows": {
     "mcg": {
      "episode_id": "SzXvuupwhCs",
@@ -3376,7 +3376,7 @@
      "price": 227.3101941995304,
      "d7": -67.2,
      "d30": -68.9,
-     "now": -65.4,
+     "now": -67.5,
      "peak": 0.0,
      "peak_date": "2025-11-24"
     },
@@ -3395,7 +3395,7 @@
      "price": 279.3409416889323,
      "d7": -11.6,
      "d30": -68.1,
-     "now": -71.8,
+     "now": -73.5,
      "peak": 0.0,
      "peak_date": "2025-11-11"
     }
@@ -3407,7 +3407,7 @@
    "first_show": "threadguy",
    "tied_first": [],
    "second_source": {
-    "now": -72.1,
+    "now": -73.6,
     "agrees": true
    }
   },
@@ -3418,11 +3418,11 @@
    "coingecko_id": "pangea-2",
    "first_pool": "2026-10-21T16:34:23Z",
    "verified": true,
-   "holders": 1983,
+   "holders": 1980,
    "twitter": "launchonpangea",
    "image": "https://coin-images.coingecko.com/coins/images/102179697/large/pangea.jpg?1792650662",
-   "liquidity_usd": 23009.33,
-   "price_now": 7.228579293651304e-05,
+   "liquidity_usd": 21883.02,
+   "price_now": 6.57812694839219e-05,
    "shows": {
     "mcg": {
      "episode_id": "4PlcWhQM96A",
@@ -3440,7 +3440,7 @@
      "price": 0.002118476180580953,
      "d7": -41.1,
      "d30": -93.2,
-     "now": -96.6,
+     "now": -96.9,
      "peak": 0.0,
      "peak_date": "2026-10-26"
     },
@@ -3459,7 +3459,7 @@
      "price": 0.0017287579392920934,
      "d7": -49.1,
      "d30": -93.0,
-     "now": -95.8,
+     "now": -96.2,
      "peak": 0.0,
      "peak_date": "2026-10-28"
     }
@@ -3471,7 +3471,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -96.5,
+    "now": -96.9,
     "agrees": true
    }
   },
@@ -3482,11 +3482,11 @@
    "coingecko_id": "raydium-cat",
    "first_pool": "2026-08-13T12:29:41Z",
    "verified": true,
-   "holders": 6739,
+   "holders": 6731,
    "twitter": "RayCat_Solana",
    "image": "https://coin-images.coingecko.com/coins/images/102176773/large/5odvlfddqijvfrzedylna2xd0fes.?1788680477",
-   "liquidity_usd": 75960.28,
-   "price_now": 0.0001909938993389115,
+   "liquidity_usd": 70815.41,
+   "price_now": 0.000175830057749934,
    "shows": {
     "mcg": {
      "episode_id": "UbKsP6WCsPs",
@@ -3503,7 +3503,7 @@
      "price": 0.007186560506507161,
      "d7": -14.9,
      "d30": -88.9,
-     "now": -97.3,
+     "now": -97.6,
      "peak": 44.2,
      "peak_date": "2026-09-11"
     },
@@ -3523,7 +3523,7 @@
      "price": 0.007652902350617114,
      "d7": 6.0,
      "d30": -90.6,
-     "now": -97.5,
+     "now": -97.7,
      "peak": 6.0,
      "peak_date": "2026-09-21"
     }
@@ -3535,7 +3535,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -97.2,
+    "now": -97.4,
     "agrees": true
    }
   },
@@ -3546,11 +3546,11 @@
    "coingecko_id": "super-inu-2",
    "first_pool": "2026-09-21T15:45:01Z",
    "verified": true,
-   "holders": 50682,
+   "holders": 50657,
    "twitter": "",
    "image": "https://coin-images.coingecko.com/coins/images/102178943/large/q628w8jis4oj4kojo982rwo68rje.?1790746669",
-   "liquidity_usd": 914025.67,
-   "price_now": 0.015890194673933235,
+   "liquidity_usd": 850443.66,
+   "price_now": 0.014645240065476331,
    "shows": {
     "podcast": {
      "episode_id": "oqX0jt1C598",
@@ -3567,7 +3567,7 @@
      "price": 0.02156933564786748,
      "d7": -10.7,
      "d30": -77.4,
-     "now": -26.3,
+     "now": -32.1,
      "peak": 29.3,
      "peak_date": "2026-10-10"
     },
@@ -3587,7 +3587,7 @@
      "price": 0.0016504107153986357,
      "d7": 1152.2,
      "d30": 607.0,
-     "now": 862.8,
+     "now": 787.4,
      "peak": 2402.2,
      "peak_date": "2026-09-29"
     }
@@ -3606,11 +3606,11 @@
    "coingecko_id": "unc",
    "first_pool": "2026-04-11T08:01:55Z",
    "verified": true,
-   "holders": 11875,
+   "holders": 11877,
    "twitter": "officialuncx",
    "image": "https://coin-images.coingecko.com/coins/images/102173025/large/3a4a5du6tealqcy0eh1hutz167bj.?1777284110",
-   "liquidity_usd": 80670.11,
-   "price_now": 0.00021698410520786283,
+   "liquidity_usd": 78402.43,
+   "price_now": 0.00020385261956879243,
    "shows": {
     "mcg": {
      "episode_id": "p1DZ7LSLlNM",
@@ -3627,7 +3627,7 @@
      "price": 0.0013977623498377038,
      "d7": 438.5,
      "d30": 154.5,
-     "now": -84.5,
+     "now": -85.4,
      "peak": 988.2,
      "peak_date": "2026-04-16"
     },
@@ -3646,7 +3646,7 @@
      "price": 0.008141938208024176,
      "d7": -4.5,
      "d30": -46.6,
-     "now": -97.3,
+     "now": -97.5,
      "peak": 28.2,
      "peak_date": "2026-04-21"
     }
@@ -3665,11 +3665,11 @@
    "coingecko_id": "uranus-4",
    "first_pool": "2025-07-03T04:20:21Z",
    "verified": true,
-   "holders": 12059,
+   "holders": 12070,
    "twitter": "Enter_Uranus",
    "image": "https://coin-images.coingecko.com/coins/images/67464/large/Logotype_%284%29.png?1756100209",
-   "liquidity_usd": 78807.4,
-   "price_now": 0.0016729378550657584,
+   "liquidity_usd": 85159.23,
+   "price_now": 0.0020688073307800073,
    "shows": {
     "mcg": {
      "episode_id": "RxsRk5I8fIk",
@@ -3686,7 +3686,7 @@
      "price": 0.5445713173824357,
      "d7": -24.0,
      "d30": -60.8,
-     "now": -99.7,
+     "now": -99.6,
      "peak": 0.0,
      "peak_date": "2025-08-26"
     },
@@ -3705,7 +3705,7 @@
      "price": 0.2592936217422656,
      "d7": 10.5,
      "d30": -17.7,
-     "now": -99.4,
+     "now": -99.2,
      "peak": 103.5,
      "peak_date": "2025-10-28"
     }
@@ -3717,7 +3717,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -99.7,
+    "now": -99.6,
     "agrees": true
    }
   },
@@ -3770,7 +3770,7 @@
    "holders": 3835,
    "twitter": "acedatacloud",
    "image": "https://coin-images.coingecko.com/coins/images/54501/large/6hHwGFLK_400x400_%281%29.jpg?1740032482",
-   "liquidity_usd": 18417.92,
+   "liquidity_usd": 145628.76,
    "price_now": 1.1952960006519453e-05,
    "shows": {
     "mcg": {
@@ -3810,11 +3810,11 @@
    "coingecko_id": "aiccelerate",
    "first_pool": "2025-01-10T02:42:00Z",
    "verified": true,
-   "holders": 2824,
+   "holders": 2823,
    "twitter": "aicceleratedao",
    "image": "https://coin-images.coingecko.com/coins/images/53514/large/aiccelerate-aic.webp?1736568547",
-   "liquidity_usd": 13705.69,
-   "price_now": 4.099455441896912e-05,
+   "liquidity_usd": 13517.98,
+   "price_now": 4.0203814547827504e-05,
    "shows": {
     "threadguy": {
      "episode_id": "64dorl6n2V4",
@@ -3831,7 +3831,7 @@
      "price": 0.00021942001200562797,
      "d7": -15.9,
      "d30": -36.4,
-     "now": -81.3,
+     "now": -81.7,
      "peak": 25.1,
      "peak_date": "2025-11-14"
     }
@@ -3842,7 +3842,7 @@
    "first_show": "threadguy",
    "tied_first": [],
    "second_source": {
-    "now": -81.6,
+    "now": -82.0,
     "agrees": true
    }
   },
@@ -3853,11 +3853,11 @@
    "coingecko_id": "ai-slop",
    "first_pool": "2025-03-30T02:49:45Z",
    "verified": true,
-   "holders": 2044,
+   "holders": 2045,
    "twitter": "AIslop_",
    "image": "https://coin-images.coingecko.com/coins/images/55199/large/slop.png?1744618006",
-   "liquidity_usd": 69710.71,
-   "price_now": 8.602962703399433e-05,
+   "liquidity_usd": 67772.49,
+   "price_now": 8.357879510043359e-05,
    "shows": {
     "mcg": {
      "episode_id": "JlFABCLweBc",
@@ -3874,7 +3874,7 @@
      "price": 0.0012814006826892376,
      "d7": -57.1,
      "d30": -38.7,
-     "now": -93.3,
+     "now": -93.5,
      "peak": 0.0,
      "peak_date": "2026-03-05"
     }
@@ -3885,7 +3885,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -93.1,
+    "now": -93.4,
     "agrees": true
    }
   },
@@ -3896,11 +3896,11 @@
    "coingecko_id": "alchemist-ai",
    "first_pool": "2024-11-27T21:41:18Z",
    "verified": true,
-   "holders": 26856,
+   "holders": 26860,
    "twitter": "alchemistAIapp",
    "image": "https://coin-images.coingecko.com/coins/images/52302/large/small-logo.png?1733053544",
-   "liquidity_usd": 1890840.62,
-   "price_now": 0.021095310936819767,
+   "liquidity_usd": 1892105.36,
+   "price_now": 0.021320488542357224,
    "shows": {
     "mcg": {
      "episode_id": "vBZ8pcgAzJY",
@@ -3918,7 +3918,7 @@
      "price": 0.049089000689251525,
      "d7": -18.0,
      "d30": -22.0,
-     "now": -57.0,
+     "now": -56.6,
      "peak": 0.0,
      "peak_date": "2026-10-05"
     }
@@ -3929,7 +3929,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -57.0,
+    "now": -56.2,
     "agrees": true
    }
   },
@@ -3943,7 +3943,7 @@
    "holders": 414,
    "twitter": "AlgonTrade",
    "image": "https://coin-images.coingecko.com/coins/images/68776/large/Frame_89.jpg?1758119638",
-   "liquidity_usd": 10216.38,
+   "liquidity_usd": 45043.36,
    "price_now": 6.1044405899951275e-06,
    "shows": {
     "mcg": {
@@ -3972,7 +3972,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -98.5,
+    "now": -98.6,
     "agrees": true
    }
   },
@@ -3983,11 +3983,11 @@
    "coingecko_id": "alon",
    "first_pool": "2024-03-26T02:26:00Z",
    "verified": true,
-   "holders": 19482,
+   "holders": 19475,
    "twitter": "a1lon9",
    "image": "https://coin-images.coingecko.com/coins/images/53922/large/alon-logo.jpg?1737721293",
-   "liquidity_usd": 336271.09,
-   "price_now": 0.0012137579176837643,
+   "liquidity_usd": 336313.55,
+   "price_now": 0.001233947856301257,
    "shows": {
     "rasmr": {
      "episode_id": "6Ody6OtI-ck",
@@ -4004,7 +4004,7 @@
      "price": 0.006544381248589442,
      "d7": -39.3,
      "d30": -47.2,
-     "now": -81.5,
+     "now": -81.1,
      "peak": 20.8,
      "peak_date": "2026-08-23"
     }
@@ -4015,7 +4015,7 @@
    "first_show": "rasmr",
    "tied_first": [],
    "second_source": {
-    "now": -81.5,
+    "now": -81.2,
     "agrees": true
    }
   },
@@ -4029,8 +4029,8 @@
    "holders": 4442,
    "twitter": "americadotfun",
    "image": "https://coin-images.coingecko.com/coins/images/69198/large/2.png?1757836350",
-   "liquidity_usd": 49468.29,
-   "price_now": 0.0001307769493291577,
+   "liquidity_usd": 48539.29,
+   "price_now": 0.00013186017504332592,
    "shows": {
     "mcg": {
      "episode_id": "5jCHeFohJNE",
@@ -4069,11 +4069,11 @@
    "coingecko_id": "api-2",
    "first_pool": "2026-10-09T22:01:07Z",
    "verified": true,
-   "holders": 1796,
+   "holders": 1795,
    "twitter": "holdapi",
    "image": "https://coin-images.coingecko.com/coins/images/102179392/large/ccdo70a8wtxp1dw13bktmncof6hc.?1791701774",
-   "liquidity_usd": 3663.47,
-   "price_now": 3.289938802758288e-06,
+   "liquidity_usd": 3575.5,
+   "price_now": 3.3381210574057405e-06,
    "shows": {
     "rasmr": {
      "episode_id": "x-2109683904819150927",
@@ -4113,11 +4113,11 @@
    "coingecko_id": "star-atlas",
    "first_pool": "2022-04-28T09:49:02Z",
    "verified": true,
-   "holders": 111827,
+   "holders": 111833,
    "twitter": "staratlas",
    "image": "https://coin-images.coingecko.com/coins/images/17659/large/Icon_Reverse.png?1696517190",
-   "liquidity_usd": 171742.05,
-   "price_now": 8.090160801794405e-05,
+   "liquidity_usd": 165619.78,
+   "price_now": 7.72880180145552e-05,
    "shows": {
     "mcg": {
      "episode_id": "-iilkByxBa8",
@@ -4134,7 +4134,7 @@
      "price": 0.0005443883742741548,
      "d7": -3.2,
      "d30": -21.2,
-     "now": -85.1,
+     "now": -85.8,
      "peak": 3.1,
      "peak_date": "2025-10-26"
     }
@@ -4145,7 +4145,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -85.3,
+    "now": -85.8,
     "agrees": true
    }
   },
@@ -4156,11 +4156,11 @@
    "coingecko_id": "autonomous-virtual-beings",
    "first_pool": "2024-10-27T17:57:12Z",
    "verified": true,
-   "holders": 8531,
+   "holders": 8529,
    "twitter": "AVbeingsCTO",
    "image": "https://coin-images.coingecko.com/coins/images/51295/large/logo_hd.webp?1730599885",
-   "liquidity_usd": 95046.63,
-   "price_now": 0.00013097414715878086,
+   "liquidity_usd": 89489.01,
+   "price_now": 0.00011944451000362122,
    "shows": {
     "mcg": {
      "episode_id": "G3CGZ5z12ZY",
@@ -4177,7 +4177,7 @@
      "price": 0.00849663264743362,
      "d7": -77.1,
      "d30": -77.9,
-     "now": -98.5,
+     "now": -98.6,
      "peak": 0.0,
      "peak_date": "2025-10-28"
     }
@@ -4188,7 +4188,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -98.5,
+    "now": -98.6,
     "agrees": true
    }
   },
@@ -4199,11 +4199,11 @@
    "coingecko_id": "avo",
    "first_pool": "2025-05-29T00:16:47Z",
    "verified": true,
-   "holders": 6359,
+   "holders": 6357,
    "twitter": "avodotso",
    "image": "https://coin-images.coingecko.com/coins/images/66182/large/avo-logo.jpg?1748591592",
-   "liquidity_usd": 97343.21,
-   "price_now": 7.40246389409303e-05,
+   "liquidity_usd": 96738.5,
+   "price_now": 7.247822168774521e-05,
    "shows": {
     "mcg": {
      "episode_id": "Kn2OtJcP980",
@@ -4242,11 +4242,11 @@
    "coingecko_id": "jeo-boden",
    "first_pool": "2024-03-03T18:33:54Z",
    "verified": true,
-   "holders": 25369,
+   "holders": 25367,
    "twitter": "boden4pres",
    "image": "https://coin-images.coingecko.com/coins/images/35872/large/boden.jpeg?1709974700",
-   "liquidity_usd": 236415.75,
-   "price_now": 0.001057359617188064,
+   "liquidity_usd": 231256.59,
+   "price_now": 0.0010461627323823336,
    "shows": {
     "threadguy": {
      "episode_id": "DItmwHSVUjQ",
@@ -4263,7 +4263,7 @@
      "price": 0.004065151778456534,
      "d7": 2.5,
      "d30": -19.5,
-     "now": -74.0,
+     "now": -74.3,
      "peak": 97.3,
      "peak_date": "2025-02-02"
     }
@@ -4274,7 +4274,7 @@
    "first_show": "threadguy",
    "tied_first": [],
    "second_source": {
-    "now": -74.0,
+    "now": -74.4,
     "agrees": true
    }
   },
@@ -4288,8 +4288,8 @@
    "holders": 5517,
    "twitter": "boopdotfun",
    "image": "https://coin-images.coingecko.com/coins/images/55464/large/BOOP_coin_UI_4x.png?1746504130",
-   "liquidity_usd": 309859.36,
-   "price_now": 0.0036500433745309366,
+   "liquidity_usd": 307043.69,
+   "price_now": 0.0036316780453217725,
    "shows": {
     "threadguy": {
      "episode_id": "huzBfbiU2Q4",
@@ -4303,11 +4303,11 @@
      "said": "with the boop launch like",
      "precision": "day",
      "watch": "https://www.youtube.com/watch?v=huzBfbiU2Q4&t=1099s",
-     "price": 0.026135106981819044,
-     "d7": 17.1,
-     "d30": -13.7,
-     "now": -86.0,
-     "peak": 32.0,
+     "price": 0.02580117656140258,
+     "d7": 20.3,
+     "d30": -13.3,
+     "now": -85.9,
+     "peak": 79.7,
      "peak_date": "2025-08-15"
     }
    },
@@ -4328,11 +4328,11 @@
    "coingecko_id": "backpack",
    "first_pool": "2026-03-23T09:12:00Z",
    "verified": true,
-   "holders": 31677,
+   "holders": 31674,
    "twitter": "Backpack",
    "image": "https://coin-images.coingecko.com/coins/images/102171961/large/image_%285%29.png?1774269858",
-   "liquidity_usd": 1566239.35,
-   "price_now": 0.6736699230903473,
+   "liquidity_usd": 1485223.33,
+   "price_now": 0.6160986793789572,
    "shows": {
     "rasmr": {
      "episode_id": "OgzcbjPbdPI",
@@ -4350,7 +4350,7 @@
      "price": 0.9789080959259444,
      "d7": 29.3,
      "d30": 17.1,
-     "now": -31.2,
+     "now": -37.1,
      "peak": 37.2,
      "peak_date": "2026-09-27"
     }
@@ -4361,7 +4361,7 @@
    "first_show": "rasmr",
    "tied_first": [],
    "second_source": {
-    "now": -27.4,
+    "now": -33.4,
     "agrees": true
    }
   },
@@ -4411,11 +4411,11 @@
    "coingecko_id": "caprisun-monkey",
    "first_pool": "2024-05-10T22:40:30Z",
    "verified": true,
-   "holders": 1889,
+   "holders": 1888,
    "twitter": "capricoinsol",
    "image": "https://coin-images.coingecko.com/coins/images/37784/large/Untitled_Artwork_%281%29.png?1715585959",
-   "liquidity_usd": 12002.66,
-   "price_now": 9.781132114225137e-06,
+   "liquidity_usd": 11528.24,
+   "price_now": 1.0241688171703022e-05,
    "shows": {
     "rasmr": {
      "episode_id": "x-2093124018115109174",
@@ -4433,7 +4433,7 @@
      "price": 2.3478176515262365e-05,
      "d7": -15.8,
      "d30": -6.2,
-     "now": -58.3,
+     "now": -56.4,
      "peak": 0.0,
      "peak_date": "2026-08-28"
     }
@@ -4444,7 +4444,7 @@
    "first_show": "rasmr",
    "tied_first": [],
    "second_source": {
-    "now": -57.3,
+    "now": -57.1,
     "agrees": true
    }
   },
@@ -4458,8 +4458,8 @@
    "holders": 1600,
    "twitter": "capycoinx",
    "image": "https://coin-images.coingecko.com/coins/images/102180045/large/5zi9p9xnij1uu7gipmhqswfbygpv.?1793708116",
-   "liquidity_usd": 17361.76,
-   "price_now": 1.1493968573025202e-05,
+   "liquidity_usd": 17055.6,
+   "price_now": 1.1313195430294845e-05,
    "shows": {
     "rasmr": {
      "episode_id": "z59C69VytXs",
@@ -4487,7 +4487,7 @@
    "first_show": "rasmr",
    "tied_first": [],
    "second_source": {
-    "now": -96.4,
+    "now": -96.5,
     "agrees": true
    }
   },
@@ -4498,11 +4498,11 @@
    "coingecko_id": "rip-cars",
    "first_pool": "2026-07-25T17:10:37Z",
    "verified": true,
-   "holders": 1288,
+   "holders": 1281,
    "twitter": "ripcarsio",
    "image": "https://coin-images.coingecko.com/coins/images/102174824/large/cars.jpg?1785007111",
-   "liquidity_usd": 494375.88,
-   "price_now": 0.159720471280665,
+   "liquidity_usd": 491306.37,
+   "price_now": 0.16086674958710998,
    "shows": {
     "mcg": {
      "episode_id": "j7kHMGQ1Lyw",
@@ -4519,7 +4519,7 @@
      "price": 0.0464681746273804,
      "d7": -5.0,
      "d30": 23.2,
-     "now": 243.7,
+     "now": 246.2,
      "peak": 441.9,
      "peak_date": "2026-11-07"
     }
@@ -4530,7 +4530,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": 241.5,
+    "now": 244.3,
     "agrees": true
    }
   },
@@ -4544,8 +4544,8 @@
    "holders": 5179,
    "twitter": "",
    "image": "https://coin-images.coingecko.com/coins/images/102172580/large/z70y5ax653p7vadtapjw482ex6em.?1774025094",
-   "liquidity_usd": 12094.22,
-   "price_now": 1.1714307226727238e-05,
+   "liquidity_usd": 11934.82,
+   "price_now": 1.1705120869087876e-05,
    "shows": {
     "mcg": {
      "episode_id": "iALVMVW4dok",
@@ -4584,11 +4584,11 @@
    "coingecko_id": "choo-choo",
    "first_pool": "2026-10-21T18:49:45Z",
    "verified": true,
-   "holders": 5531,
+   "holders": 5520,
    "twitter": "ChooTheRescue",
    "image": "https://coin-images.coingecko.com/coins/images/102180049/large/45abi3kx7king4t4hvtfhjk4unf4.?1793709272",
-   "liquidity_usd": 65825.91,
-   "price_now": 0.0003885099722429567,
+   "liquidity_usd": 67977.07,
+   "price_now": 0.0004084786346744786,
    "shows": {
     "mcg": {
      "episode_id": "3EoyxkUDpdY",
@@ -4606,7 +4606,7 @@
      "price": 0.004120348972531333,
      "d7": -63.1,
      "d30": -90.9,
-     "now": -90.6,
+     "now": -90.1,
      "peak": 0.0,
      "peak_date": "2026-11-03"
     }
@@ -4617,7 +4617,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -90.6,
+    "now": -90.2,
     "agrees": true
    }
   },
@@ -4628,11 +4628,11 @@
    "coingecko_id": "clude",
    "first_pool": "2026-02-24T03:12:30Z",
    "verified": true,
-   "holders": 3455,
+   "holders": 3454,
    "twitter": "cludebot",
    "image": "https://coin-images.coingecko.com/coins/images/102172164/large/yvtf2z3azgvs6b5fwvby7caew86f.?1771979283",
-   "liquidity_usd": 46977.53,
-   "price_now": 0.00016364819271569148,
+   "liquidity_usd": 46461.85,
+   "price_now": 0.00015958751313343048,
    "shows": {
     "mcg": {
      "episode_id": "avqW2h6oO7U",
@@ -4649,7 +4649,7 @@
      "price": 0.0021947490320597747,
      "d7": -54.4,
      "d30": -50.6,
-     "now": -92.5,
+     "now": -92.7,
      "peak": 53.6,
      "peak_date": "2026-05-30"
     }
@@ -4660,7 +4660,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -92.5,
+    "now": -92.6,
     "agrees": true
    }
   },
@@ -4671,11 +4671,11 @@
    "coingecko_id": "commons",
    "first_pool": "2026-08-24T15:41:28Z",
    "verified": true,
-   "holders": 845,
+   "holders": 844,
    "twitter": "commonsmade",
    "image": "https://coin-images.coingecko.com/coins/images/102176634/large/logo_correct_colors.png?1788377455",
-   "liquidity_usd": 9789.86,
-   "price_now": 1.3932654194487317e-05,
+   "liquidity_usd": 9592.25,
+   "price_now": 1.4105003322889845e-05,
    "shows": {
     "mcg": {
      "episode_id": "oI9Hv_D6UFk",
@@ -4710,11 +4710,11 @@
    "coingecko_id": "codec-flow",
    "first_pool": "2025-04-24T21:58:20Z",
    "verified": true,
-   "holders": 5874,
+   "holders": 5875,
    "twitter": "Codecopenflow",
    "image": "https://coin-images.coingecko.com/coins/images/56011/large/Mono_circle_black.png?1751697256",
-   "liquidity_usd": 307344.22,
-   "price_now": 0.0027509724758761627,
+   "liquidity_usd": 309975.55,
+   "price_now": 0.0028334655840580136,
    "shows": {
     "mcg": {
      "episode_id": "erGo382yexI",
@@ -4731,7 +4731,7 @@
      "price": 0.020225912975391325,
      "d7": 6.4,
      "d30": 14.2,
-     "now": -86.4,
+     "now": -86.0,
      "peak": 52.9,
      "peak_date": "2025-10-02"
     }
@@ -4742,7 +4742,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -86.5,
+    "now": -86.2,
     "agrees": true
    }
   },
@@ -4796,11 +4796,11 @@
    "coingecko_id": "covenant-foundation",
    "first_pool": "2026-05-12T01:34:55Z",
    "verified": true,
-   "holders": 337,
+   "holders": 336,
    "twitter": "LaunchCovenant",
    "image": "https://coin-images.coingecko.com/coins/images/102173396/large/Alternate_Logo_v3.jpg?1779344175",
-   "liquidity_usd": 12347.16,
-   "price_now": 1.5583318729961362e-05,
+   "liquidity_usd": 9113.72,
+   "price_now": 1.4628783952102554e-05,
    "shows": {
     "mcg": {
      "episode_id": "6s2rJfz01jQ",
@@ -4817,7 +4817,7 @@
      "price": 0.00026467272497476856,
      "d7": 88.9,
      "d30": -25.2,
-     "now": -94.1,
+     "now": -94.5,
      "peak": 238.2,
      "peak_date": "2026-05-16"
     }
@@ -4835,11 +4835,11 @@
    "coingecko_id": "dexter-ai",
    "first_pool": "2025-10-16T23:48:11Z",
    "verified": true,
-   "holders": 2457,
+   "holders": 2472,
    "twitter": "dexteraisol",
    "image": "https://coin-images.coingecko.com/coins/images/70313/large/logo1.png?1761530544",
-   "liquidity_usd": 48760.8,
-   "price_now": 0.00014162898465983493,
+   "liquidity_usd": 71096.96,
+   "price_now": 0.0002514633505913581,
    "shows": {
     "mcg": {
      "episode_id": "Lx_wuP1Zmzs",
@@ -4856,7 +4856,7 @@
      "price": 0.0033680229179361794,
      "d7": -5.6,
      "d30": -53.9,
-     "now": -95.8,
+     "now": -92.5,
      "peak": 21.3,
      "peak_date": "2026-01-13"
     }
@@ -4867,7 +4867,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -95.8,
+    "now": -92.6,
     "agrees": true
    }
   },
@@ -4878,11 +4878,11 @@
    "coingecko_id": "dregg",
    "first_pool": "2026-06-27T15:09:27Z",
    "verified": true,
-   "holders": 1896,
+   "holders": 1910,
    "twitter": "dreggnet",
    "image": "https://coin-images.coingecko.com/coins/images/102174255/large/vjxldb3yz7hvcgy8463bj6oag50r.?1782813124",
-   "liquidity_usd": 99889.11,
-   "price_now": 0.0008656350691092411,
+   "liquidity_usd": 95614.12,
+   "price_now": 0.0007945959998518895,
    "shows": {
     "mcg": {
      "episode_id": "Ck1DT4ivFl8",
@@ -4899,7 +4899,7 @@
      "price": 0.00030267153151832687,
      "d7": 146.1,
      "d30": 23.6,
-     "now": 186.0,
+     "now": 162.5,
      "peak": 843.6,
      "peak_date": "2026-10-02"
     }
@@ -4910,7 +4910,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": 198.4,
+    "now": 193.2,
     "agrees": true
    }
   },
@@ -4921,11 +4921,11 @@
    "coingecko_id": "eitherway",
    "first_pool": "2026-03-24T15:23:01Z",
    "verified": true,
-   "holders": 5154,
+   "holders": 5153,
    "twitter": "eitherwayai",
    "image": "https://coin-images.coingecko.com/coins/images/102172671/large/eitherway.jpg?1774677318",
-   "liquidity_usd": 6993.57,
-   "price_now": 9.211470637064945e-05,
+   "liquidity_usd": 6796.22,
+   "price_now": 8.913732290494788e-05,
    "shows": {
     "mcg": {
      "episode_id": "QEVkXGpsdRo",
@@ -4964,11 +4964,11 @@
    "coingecko_id": "flying-ketamine-horse",
    "first_pool": "2025-11-25T11:03:19Z",
    "verified": true,
-   "holders": 4165,
+   "holders": 4163,
    "twitter": "flyingkethorse",
    "image": "https://coin-images.coingecko.com/coins/images/70961/large/fkh.png?1764836533",
-   "liquidity_usd": 24467.08,
-   "price_now": 2.3022465789256914e-05,
+   "liquidity_usd": 24204.2,
+   "price_now": 2.2942200117905833e-05,
    "shows": {
     "mcg": {
      "episode_id": "_MYaYuhaTP4",
@@ -5007,11 +5007,11 @@
    "coingecko_id": "float",
    "first_pool": "2026-10-28T22:15:43Z",
    "verified": true,
-   "holders": 12341,
+   "holders": 12286,
    "twitter": "floatdotxyz",
    "image": "https://coin-images.coingecko.com/coins/images/102179914/large/b8o2ikjsmltstd4cpe8dd88pfdk1.?1793346521",
-   "liquidity_usd": 324921.09,
-   "price_now": 0.001229544794737729,
+   "liquidity_usd": 304022.87,
+   "price_now": 0.0011759009044404955,
    "shows": {
     "rasmr": {
      "episode_id": "06FEUKagHtg",
@@ -5029,7 +5029,7 @@
      "price": 0.002168151476605563,
      "d7": 317.6,
      "d30": -10.4,
-     "now": -43.3,
+     "now": -45.8,
      "peak": 535.9,
      "peak_date": "2026-11-08"
     }
@@ -5040,7 +5040,7 @@
    "first_show": "rasmr",
    "tied_first": [],
    "second_source": {
-    "now": -32.3,
+    "now": -34.9,
     "agrees": true
    }
   },
@@ -5054,7 +5054,7 @@
    "holders": 6383,
    "twitter": "flowerAI_sol",
    "image": "https://coin-images.coingecko.com/coins/images/51982/large/flowerAI.png?1732290392",
-   "liquidity_usd": 19185.27,
+   "liquidity_usd": 18890.81,
    "price_now": 1.5493845021053045e-05,
    "shows": {
     "threadguy": {
@@ -5094,11 +5094,11 @@
    "coingecko_id": "apeonfone",
    "first_pool": "2026-08-27T00:03:44Z",
    "verified": true,
-   "holders": 24548,
+   "holders": 24544,
    "twitter": "apeonfone",
    "image": "https://coin-images.coingecko.com/coins/images/102176480/large/4f8dx0m7hfvmbi1skahg5bjkwx7d.?1787890380",
-   "liquidity_usd": 200224.63,
-   "price_now": 0.0007029431320833594,
+   "liquidity_usd": 197709.78,
+   "price_now": 0.0006900938377527916,
    "shows": {
     "rasmr": {
      "episode_id": "eNYgyvAXIeE",
@@ -5116,7 +5116,7 @@
      "price": 0.012848692626397104,
      "d7": -52.1,
      "d30": -51.8,
-     "now": -94.5,
+     "now": -94.6,
      "peak": 49.0,
      "peak_date": "2026-09-02"
     }
@@ -5127,7 +5127,7 @@
    "first_show": "rasmr",
    "tied_first": [],
    "second_source": {
-    "now": -94.4,
+    "now": -94.7,
     "agrees": true
    }
   },
@@ -5138,11 +5138,11 @@
    "coingecko_id": "frags-fun-game",
    "first_pool": "2026-04-27T15:06:01Z",
    "verified": true,
-   "holders": 1649,
+   "holders": 1648,
    "twitter": "fragsonSOL",
    "image": "https://coin-images.coingecko.com/coins/images/102173957/large/1e002j854ho5lnlw45ev2hnof0lw.?1781521692",
-   "liquidity_usd": 8925.9,
-   "price_now": 3.1772963177538082e-06,
+   "liquidity_usd": 8851.23,
+   "price_now": 3.3531965259293374e-06,
    "shows": {
     "mcg": {
      "episode_id": "q1uWRv-0Bio",
@@ -5184,8 +5184,8 @@
    "holders": 6915,
    "twitter": "mirra",
    "image": "https://coin-images.coingecko.com/coins/images/52244/large/FXN_Chrome-Full.png?1732817709",
-   "liquidity_usd": 56847.27,
-   "price_now": 0.0001237011214741705,
+   "liquidity_usd": 55732.03,
+   "price_now": 0.00012396851630063548,
    "shows": {
     "mcg": {
      "episode_id": "miXTiMNMDCc",
@@ -5203,7 +5203,7 @@
      "price": 0.00021619133438952675,
      "d7": -17.8,
      "d30": -10.7,
-     "now": -42.8,
+     "now": -42.7,
      "peak": 16.7,
      "peak_date": "2026-10-28"
     }
@@ -5214,7 +5214,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -42.1,
+    "now": -43.2,
     "agrees": true
    }
   },
@@ -5225,11 +5225,11 @@
    "coingecko_id": "gas-town",
    "first_pool": "2026-01-06T04:44:20Z",
    "verified": true,
-   "holders": 7120,
+   "holders": 7119,
    "twitter": "",
    "image": "https://coin-images.coingecko.com/coins/images/71588/large/1o8q0pb3t7pcz6apzjmpdo6s2cy0.?1768430197",
-   "liquidity_usd": 7537.95,
-   "price_now": 1.5275956297666643e-05,
+   "liquidity_usd": 7532.42,
+   "price_now": 1.657864583886433e-05,
    "shows": {
     "mcg": {
      "episode_id": "cps1bWx9SrY",
@@ -5246,7 +5246,7 @@
      "price": 0.0008330705650133742,
      "d7": -70.3,
      "d30": -92.9,
-     "now": -98.2,
+     "now": -98.0,
      "peak": 28.4,
      "peak_date": "2026-01-21"
     }
@@ -5271,8 +5271,8 @@
    "holders": 1092,
    "twitter": "neukoai",
    "image": "https://coin-images.coingecko.com/coins/images/71115/large/2025-12-14_10.43.30.jpg?1765870640",
-   "liquidity_usd": 86318.88,
-   "price_now": 0.0005300949720743381,
+   "liquidity_usd": 86695.95,
+   "price_now": 0.0005265661480116279,
    "shows": {
     "mcg": {
      "episode_id": "LtFa7DOoCzs",
@@ -5289,7 +5289,7 @@
      "price": 0.0037870677602796746,
      "d7": 4.0,
      "d30": -22.9,
-     "now": -86.0,
+     "now": -86.1,
      "peak": 4.0,
      "peak_date": "2026-02-20"
     }
@@ -5300,7 +5300,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -85.9,
+    "now": -86.0,
     "agrees": true
    }
   },
@@ -5314,7 +5314,7 @@
    "holders": 658,
    "twitter": "",
    "image": "https://coin-images.coingecko.com/coins/images/102172507/large/691t6pmaj3qb2k87q1zdcgqjfmxh.?1773556090",
-   "liquidity_usd": 4380.23,
+   "liquidity_usd": 4803.34,
    "price_now": 2.4891853167980375e-06,
    "shows": {
     "mcg": {
@@ -5354,11 +5354,11 @@
    "coingecko_id": "hantavirus",
    "first_pool": "2026-05-03T21:27:40Z",
    "verified": true,
-   "holders": 13010,
+   "holders": 13004,
    "twitter": "HantaVirusol",
    "image": "https://coin-images.coingecko.com/coins/images/102173176/large/hantavirus.jpg?1778240055",
-   "liquidity_usd": 21244.57,
-   "price_now": 2.5544488302774332e-05,
+   "liquidity_usd": 20880.43,
+   "price_now": 2.5049383019929382e-05,
    "shows": {
     "rasmr": {
      "episode_id": "x-2092391504761311447",
@@ -5376,7 +5376,7 @@
      "price": 8.710954282284513e-05,
      "d7": -9.2,
      "d30": -45.8,
-     "now": -70.7,
+     "now": -71.2,
      "peak": 12.3,
      "peak_date": "2026-08-29"
     }
@@ -5387,7 +5387,7 @@
    "first_show": "rasmr",
    "tied_first": [],
    "second_source": {
-    "now": -70.7,
+    "now": -71.4,
     "agrees": true
    }
   },
@@ -5398,11 +5398,11 @@
    "coingecko_id": "higgspad",
    "first_pool": "2026-10-04T12:36:16Z",
    "verified": true,
-   "holders": 7600,
+   "holders": 7597,
    "twitter": "higgspad",
    "image": "https://coin-images.coingecko.com/coins/images/102179118/large/laq3fsorn4t00ragoegzybag9chg.?1791211263",
-   "liquidity_usd": 15023.9,
-   "price_now": 1.9118591259896402e-05,
+   "liquidity_usd": 15243.64,
+   "price_now": 1.992375453559783e-05,
    "shows": {
     "rasmr": {
      "episode_id": "is8tcUcnNO0",
@@ -5442,11 +5442,11 @@
    "coingecko_id": "hot-bot",
    "first_pool": "2026-10-02T05:47:10Z",
    "verified": true,
-   "holders": 4782,
+   "holders": 4774,
    "twitter": "usehotbot",
    "image": "https://coin-images.coingecko.com/coins/images/102179031/large/ttcdnyfx1pxqajvv25icnze9z0jh.?1791013003",
-   "liquidity_usd": 73231.0,
-   "price_now": 0.00040051887115377313,
+   "liquidity_usd": 69689.31,
+   "price_now": 0.00036487678618765093,
    "shows": {
     "rasmr": {
      "episode_id": "KXm8Eg2n1tM",
@@ -5464,7 +5464,7 @@
      "price": 0.0019082749316771941,
      "d7": 148.8,
      "d30": -64.8,
-     "now": -79.0,
+     "now": -80.9,
      "peak": 205.6,
      "peak_date": "2026-10-10"
     }
@@ -5475,7 +5475,7 @@
    "first_show": "rasmr",
    "tied_first": [],
    "second_source": {
-    "now": -79.1,
+    "now": -81.2,
     "agrees": true
    }
   },
@@ -5486,11 +5486,11 @@
    "coingecko_id": "ikun",
    "first_pool": "2025-05-12T06:21:57Z",
    "verified": true,
-   "holders": 6567,
+   "holders": 6566,
    "twitter": "",
    "image": "https://coin-images.coingecko.com/coins/images/55753/large/ikun-logo.jpg?1747295100",
-   "liquidity_usd": 36512.4,
-   "price_now": 3.3664500799063556e-05,
+   "liquidity_usd": 35907.82,
+   "price_now": 3.359113916633134e-05,
    "shows": {
     "threadguy": {
      "episode_id": "ZPV4fBwcO64",
@@ -5529,11 +5529,11 @@
    "coingecko_id": "infraxa",
    "first_pool": "2025-10-15T14:50:27Z",
    "verified": true,
-   "holders": 1057,
+   "holders": 1056,
    "twitter": "infraxa",
    "image": "https://coin-images.coingecko.com/coins/images/70676/large/infraxa.png?1763058527",
-   "liquidity_usd": 72005.48,
-   "price_now": 1.6780294529662817e-05,
+   "liquidity_usd": 71644.11,
+   "price_now": 1.810024682744857e-05,
    "shows": {
     "mcg": {
      "episode_id": "ci0xzN_3tpQ",
@@ -5550,7 +5550,7 @@
      "price": 0.0007567187040928843,
      "d7": -20.2,
      "d30": 65.3,
-     "now": -97.8,
+     "now": -97.6,
      "peak": 453.0,
      "peak_date": "2026-01-02"
     }
@@ -5571,8 +5571,8 @@
    "holders": 7226,
    "twitter": "IQ6900_",
    "image": "https://coin-images.coingecko.com/coins/images/51777/large/iconicon.png?1731940187",
-   "liquidity_usd": 23030.34,
-   "price_now": 1.7023732590960734e-05,
+   "liquidity_usd": 22664.43,
+   "price_now": 1.7456347871352045e-05,
    "shows": {
     "mcg": {
      "episode_id": "E9aA_DA3ehc",
@@ -5650,11 +5650,11 @@
    "coingecko_id": "jatevo",
    "first_pool": "2025-06-01T17:57:36Z",
    "verified": true,
-   "holders": 3747,
+   "holders": 3746,
    "twitter": "JatevoId",
    "image": "https://coin-images.coingecko.com/coins/images/66606/large/index.jpg?1749889504",
-   "liquidity_usd": 201656.74,
-   "price_now": 0.00012015849498981213,
+   "liquidity_usd": 198283.77,
+   "price_now": 0.00010754758947251318,
    "shows": {
     "mcg": {
      "episode_id": "59sU_69N5f0",
@@ -5671,7 +5671,7 @@
      "price": 0.00023661561231497802,
      "d7": 49.4,
      "d30": 123.6,
-     "now": -49.2,
+     "now": -54.5,
      "peak": 1152.1,
      "peak_date": "2026-06-22"
     }
@@ -5682,7 +5682,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -48.3,
+    "now": -54.9,
     "agrees": true
    }
   },
@@ -5696,8 +5696,8 @@
    "holders": 694,
    "twitter": "KarmaCoinSL",
    "image": "https://coin-images.coingecko.com/coins/images/67404/large/logo_200_png.png?1752680587",
-   "liquidity_usd": 11311.36,
-   "price_now": 1.6713574655573703e-05,
+   "liquidity_usd": 11124.7,
+   "price_now": 1.769520233501479e-05,
    "shows": {
     "mcg": {
      "episode_id": "iPjJs8t8PIU",
@@ -5736,11 +5736,11 @@
    "coingecko_id": "kin",
    "first_pool": "2023-07-29T12:43:02Z",
    "verified": true,
-   "holders": 6711417,
+   "holders": 6711419,
    "twitter": "Kin_Ecosystem",
    "image": "https://coin-images.coingecko.com/coins/images/959/large/image.png?1721122241",
-   "liquidity_usd": 51674.35,
-   "price_now": 5.672475544808715e-07,
+   "liquidity_usd": 49768.11,
+   "price_now": 5.4435763713189e-07,
    "shows": {
     "mcg": {
      "episode_id": "FVSdhpK8Lvs",
@@ -5757,7 +5757,7 @@
      "price": 1.1753977355324328e-06,
      "d7": -6.7,
      "d30": -2.4,
-     "now": -51.7,
+     "now": -53.7,
      "peak": 28.9,
      "peak_date": "2025-10-29"
     }
@@ -5768,7 +5768,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -52.4,
+    "now": -53.8,
     "agrees": true
    }
   },
@@ -5779,11 +5779,11 @@
    "coingecko_id": "kintara",
    "first_pool": "2026-05-22T17:47:24Z",
    "verified": true,
-   "holders": 20199,
+   "holders": 20202,
    "twitter": "PlayKintara",
    "image": "https://coin-images.coingecko.com/coins/images/102173474/large/fqh1kyqexcnpjt8420afe6bjhb00.?1779705768",
-   "liquidity_usd": 88143.16,
-   "price_now": 0.00041624851965610523,
+   "liquidity_usd": 84189.02,
+   "price_now": 0.0003810492119522342,
    "shows": {
     "mcg": {
      "episode_id": "YQWB9LmC_Yc",
@@ -5800,7 +5800,7 @@
      "price": 0.0013970141746933791,
      "d7": 38.8,
      "d30": 822.4,
-     "now": -70.2,
+     "now": -72.7,
      "peak": 1270.8,
      "peak_date": "2026-06-18"
     }
@@ -5811,7 +5811,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -70.0,
+    "now": -72.5,
     "agrees": true
    }
   },
@@ -5825,8 +5825,8 @@
    "holders": 1920,
    "twitter": "LayoffAI",
    "image": "https://coin-images.coingecko.com/coins/images/102172891/large/fulzhnslfqzyc01qguliha2cd6jg.?1776437946",
-   "liquidity_usd": 30455.77,
-   "price_now": 4.5712598039195414e-05,
+   "liquidity_usd": 29942.01,
+   "price_now": 4.3618274283976006e-05,
    "shows": {
     "mcg": {
      "episode_id": "YQWB9LmC_Yc",
@@ -5843,7 +5843,7 @@
      "price": 0.0019581800498833565,
      "d7": -14.9,
      "d30": 26.5,
-     "now": -97.7,
+     "now": -97.8,
      "peak": 85.7,
      "peak_date": "2026-05-31"
     }
@@ -5854,7 +5854,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -97.7,
+    "now": -97.8,
     "agrees": true
    }
   },
@@ -5908,11 +5908,11 @@
    "coingecko_id": "leon-ai",
    "first_pool": "2026-01-13T16:52:21Z",
    "verified": true,
-   "holders": 916,
+   "holders": 915,
    "twitter": "grenlouis",
    "image": "https://coin-images.coingecko.com/coins/images/71653/large/lke7cbfm1hn8srmh2azxp3c9y9an.?1768736515",
-   "liquidity_usd": 8316.42,
-   "price_now": 1.8963707366258224e-05,
+   "liquidity_usd": 8133.45,
+   "price_now": 1.8926116666721292e-05,
    "shows": {
     "mcg": {
      "episode_id": "O6XwfJE42O0",
@@ -5940,7 +5940,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -96.6,
+    "now": -96.7,
     "agrees": true
    }
   },
@@ -5951,11 +5951,11 @@
    "coingecko_id": "lock-in",
    "first_pool": "2024-03-16T00:50:00Z",
    "verified": true,
-   "holders": 19067,
+   "holders": 19061,
    "twitter": "",
    "image": "https://coin-images.coingecko.com/coins/images/38646/large/lockin.png?1718212159",
-   "liquidity_usd": 153171.51,
-   "price_now": 0.0004888842515102711,
+   "liquidity_usd": 152519.32,
+   "price_now": 0.0004947329793753095,
    "shows": {
     "mcg": {
      "episode_id": "g53-nw_F_68",
@@ -5972,7 +5972,7 @@
      "price": 0.0034826956261238312,
      "d7": -9.3,
      "d30": -19.2,
-     "now": -86.0,
+     "now": -85.8,
      "peak": 29.7,
      "peak_date": "2026-05-08"
     }
@@ -5983,7 +5983,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -85.9,
+    "now": -85.8,
     "agrees": true
    }
   },
@@ -5997,8 +5997,8 @@
    "holders": 1322,
    "twitter": "loyal_hq",
    "image": "https://coin-images.coingecko.com/coins/images/70178/large/LinkedIn_Avatar_Preview_%281%29.png?1768637534",
-   "liquidity_usd": 248638.23,
-   "price_now": 0.0663488349809948,
+   "liquidity_usd": 248965.41,
+   "price_now": 0.0654752647811616,
    "shows": {
     "mcg": {
      "episode_id": "tmItc3PRPR4",
@@ -6015,7 +6015,7 @@
      "price": 0.2445862984322289,
      "d7": -12.6,
      "d30": 11.0,
-     "now": -72.9,
+     "now": -73.2,
      "peak": 45.2,
      "peak_date": "2025-12-05"
     }
@@ -6026,7 +6026,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -73.2,
+    "now": -73.3,
     "agrees": true
    }
   },
@@ -6040,8 +6040,8 @@
    "holders": 3625,
    "twitter": "SP3NDdotshop",
    "image": "https://coin-images.coingecko.com/coins/images/102175745/large/spend.jpg?1787297858",
-   "liquidity_usd": 56965.02,
-   "price_now": 0.0001729461375269754,
+   "liquidity_usd": 53310.32,
+   "price_now": 0.0001628222873306874,
    "shows": {
     "mcg": {
      "episode_id": "n-1Tj9Emstc",
@@ -6059,7 +6059,7 @@
      "price": 0.0012300667156563425,
      "d7": -55.3,
      "d30": -78.5,
-     "now": -85.9,
+     "now": -86.8,
      "peak": 5.6,
      "peak_date": "2026-10-15"
     }
@@ -6070,7 +6070,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -86.5,
+    "now": -86.9,
     "agrees": true
    }
   },
@@ -6081,11 +6081,11 @@
    "coingecko_id": "make-aliens-great-again",
    "first_pool": "2026-02-20T22:02:46Z",
    "verified": true,
-   "holders": 10618,
+   "holders": 10612,
    "twitter": "MAGA_Aliens",
    "image": "https://coin-images.coingecko.com/coins/images/102172900/large/fnvekkfw3gzqdqmbmjvmxsvbolv3.?1776494845",
-   "liquidity_usd": 61244.22,
-   "price_now": 0.0002299162635985336,
+   "liquidity_usd": 59987.36,
+   "price_now": 0.0002282439094621796,
    "shows": {
     "mcg": {
      "episode_id": "ZoSF_Z3Bai4",
@@ -6127,8 +6127,8 @@
    "holders": 4900,
    "twitter": "",
    "image": "https://coin-images.coingecko.com/coins/images/50718/large/magnet.jpg?1728802765",
-   "liquidity_usd": 24678.02,
-   "price_now": 2.0512621855971484e-05,
+   "liquidity_usd": 24256.17,
+   "price_now": 2.0801517624303273e-05,
    "shows": {
     "threadguy": {
      "episode_id": "Z_KUYU2haWM",
@@ -6145,7 +6145,7 @@
      "price": 5.3408472915168744e-05,
      "d7": -6.6,
      "d30": 5.0,
-     "now": -61.6,
+     "now": -61.1,
      "peak": 8.7,
      "peak_date": "2026-10-03"
     }
@@ -6156,7 +6156,7 @@
    "first_show": "threadguy",
    "tied_first": [],
    "second_source": {
-    "now": -60.4,
+    "now": -60.3,
     "agrees": true
    }
   },
@@ -6167,11 +6167,11 @@
    "coingecko_id": "manlet",
    "first_pool": "2026-06-29T22:31:22Z",
    "verified": true,
-   "holders": 26493,
+   "holders": 26479,
    "twitter": "manletonpf",
    "image": "https://coin-images.coingecko.com/coins/images/102174309/large/j9p54pcsj8y59rluo2frybncj41n.?1783072832",
-   "liquidity_usd": 20974.29,
-   "price_now": 1.3788184435802565e-05,
+   "liquidity_usd": 20809.18,
+   "price_now": 1.3782341192748142e-05,
    "shows": {
     "podcast": {
      "episode_id": "x-2088002434253922358",
@@ -6200,7 +6200,7 @@
    "first_show": "podcast",
    "tied_first": [],
    "second_source": {
-    "now": -97.1,
+    "now": -97.2,
     "agrees": true
    }
   },
@@ -6211,11 +6211,11 @@
    "coingecko_id": "matrix-one",
    "first_pool": "2024-09-17T10:05:53Z",
    "verified": true,
-   "holders": 2165,
+   "holders": 2164,
    "twitter": "MatrixOneAI",
    "image": "https://coin-images.coingecko.com/coins/images/39027/large/m1logo.png?1720007265",
-   "liquidity_usd": 2598.83,
-   "price_now": 6.378579392083286e-07,
+   "liquidity_usd": 2271.27,
+   "price_now": 6.236340355784902e-07,
    "shows": {
     "mcg": {
      "episode_id": "2Jl0-QqtlMI",
@@ -6232,7 +6232,7 @@
      "price": 1.7191296095214416e-05,
      "d7": 1.9,
      "d30": 10.0,
-     "now": -96.3,
+     "now": -96.4,
      "peak": 14.9,
      "peak_date": "2025-10-04"
     }
@@ -6243,7 +6243,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -96.3,
+    "now": -96.4,
     "agrees": true
    }
   },
@@ -6297,11 +6297,11 @@
    "coingecko_id": "moby-ai",
    "first_pool": "2025-01-13T18:07:24Z",
    "verified": true,
-   "holders": 21943,
+   "holders": 21936,
    "twitter": "mobyagent",
    "image": "https://coin-images.coingecko.com/coins/images/53613/large/PFP_V3.png?1736888476",
-   "liquidity_usd": 234428.68,
-   "price_now": 0.0008925483199276312,
+   "liquidity_usd": 231846.84,
+   "price_now": 0.0009135446463953094,
    "shows": {
     "mcg": {
      "episode_id": "g53-nw_F_68",
@@ -6318,7 +6318,7 @@
      "price": 0.009121626714561825,
      "d7": 0.9,
      "d30": -25.6,
-     "now": -90.2,
+     "now": -90.0,
      "peak": 20.6,
      "peak_date": "2025-11-09"
     }
@@ -6329,7 +6329,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -90.2,
+    "now": -89.9,
     "agrees": true
    }
   },
@@ -6343,7 +6343,7 @@
    "holders": 149,
    "twitter": "momus_ai",
    "image": "https://coin-images.coingecko.com/coins/images/102173160/large/WhatsApp_Image_2026-05-04_at_20.59.18.jpeg?1778137666",
-   "liquidity_usd": 12220.94,
+   "liquidity_usd": 12198.53,
    "price_now": 1.388298872503315e-05,
    "shows": {
     "mcg": {
@@ -6383,11 +6383,11 @@
    "coingecko_id": "mother-iggy",
    "first_pool": "2024-05-28T21:04:37Z",
    "verified": true,
-   "holders": 24267,
+   "holders": 24262,
    "twitter": "MOTHERprovides",
    "image": "https://coin-images.coingecko.com/coins/images/38269/large/mother.png?1716954537",
-   "liquidity_usd": 136610.87,
-   "price_now": 0.00017825856158779858,
+   "liquidity_usd": 132212.54,
+   "price_now": 0.00017113001056712264,
    "shows": {
     "threadguy": {
      "episode_id": "Ugo-fM3vP-s",
@@ -6426,11 +6426,11 @@
    "coingecko_id": "mumu-the-bull-3",
    "first_pool": "2024-03-11T01:34:39Z",
    "verified": true,
-   "holders": 75356,
+   "holders": 75347,
    "twitter": "mumu_bull",
    "image": "https://coin-images.coingecko.com/coins/images/35966/large/24581.png?1710261982",
-   "liquidity_usd": 87873.28,
-   "price_now": 3.905460224017638e-08,
+   "liquidity_usd": 86062.02,
+   "price_now": 3.824017455396161e-08,
    "shows": {
     "mcg": {
      "episode_id": "oj43b_GW-2g",
@@ -6447,7 +6447,7 @@
      "price": 2.4974631399520087e-06,
      "d7": -19.7,
      "d30": -43.8,
-     "now": -98.4,
+     "now": -98.5,
      "peak": 0.0,
      "peak_date": "2025-09-19"
     }
@@ -6458,7 +6458,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -98.4,
+    "now": -98.5,
     "agrees": true
    }
   },
@@ -6472,7 +6472,7 @@
    "holders": 5030,
    "twitter": "naitzsche",
    "image": "https://coin-images.coingecko.com/coins/images/52676/large/ai_%283%29.png?1734021027",
-   "liquidity_usd": 55694.52,
+   "liquidity_usd": 55667.76,
    "price_now": 1.2359615891453336e-05,
    "shows": {
     "rasmr": {
@@ -6512,11 +6512,11 @@
    "coingecko_id": "nigi",
    "first_pool": "2024-05-18T05:46:48Z",
    "verified": true,
-   "holders": 2496,
+   "holders": 2495,
    "twitter": "",
    "image": "https://coin-images.coingecko.com/coins/images/37958/large/photo_2024-05-18_00-19-57_%281%29.jpg?1716097475",
    "liquidity_usd": 131002.26,
-   "price_now": 9.839389549048384e-06,
+   "price_now": 9.824395930257782e-06,
    "shows": {
     "rasmr": {
      "episode_id": "x-2092391504761311447",
@@ -6534,7 +6534,7 @@
      "price": 1.6665776812336692e-05,
      "d7": 4.1,
      "d30": 16.6,
-     "now": -41.0,
+     "now": -41.1,
      "peak": 20.3,
      "peak_date": "2026-10-04"
     }
@@ -6556,11 +6556,11 @@
    "coingecko_id": "normie-6",
    "first_pool": "2026-07-02T12:49:57Z",
    "verified": true,
-   "holders": 7176,
+   "holders": 7169,
    "twitter": "CTONORMIESOL",
    "image": "https://coin-images.coingecko.com/coins/images/102174439/large/QmVavVX7T2AMWzsRFGzbjjyh7c39YUmzt1beQzJ9TFRbcz.jpg?1783672768",
-   "liquidity_usd": 10333.12,
-   "price_now": 1.36476722801977e-05,
+   "liquidity_usd": 9629.51,
+   "price_now": 1.1910677216285514e-05,
    "shows": {
     "podcast": {
      "episode_id": "x-2080390322110992735",
@@ -6600,11 +6600,11 @@
    "coingecko_id": "9gnosis",
    "first_pool": "2026-08-09T07:35:38Z",
    "verified": true,
-   "holders": 1818,
+   "holders": 1817,
    "twitter": "plan9nosis",
    "image": "https://coin-images.coingecko.com/coins/images/102175494/large/j2hr2km9zwx70quibuvwyldzd8lk.?1786443311",
-   "liquidity_usd": 14682.32,
-   "price_now": 8.81122293254531e-06,
+   "liquidity_usd": 8757.67,
+   "price_now": 8.900151279499193e-06,
    "shows": {
     "mcg": {
      "episode_id": "AImBDqEWd8E",
@@ -6632,7 +6632,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -98.4,
+    "now": -98.6,
     "agrees": true
    }
   },
@@ -6643,11 +6643,11 @@
    "coingecko_id": "omnipair",
    "first_pool": "2025-07-28T16:03:12Z",
    "verified": true,
-   "holders": 1733,
+   "holders": 1731,
    "twitter": "omnipair",
    "image": "https://coin-images.coingecko.com/coins/images/68431/large/image_111142675_%281%29.png?1790778407",
-   "liquidity_usd": 518245.77,
-   "price_now": 0.09374511621964998,
+   "liquidity_usd": 505219.36,
+   "price_now": 0.090071903236518,
    "shows": {
     "mcg": {
      "episode_id": "sx4XO5IjYQ0",
@@ -6664,7 +6664,7 @@
      "price": 1.2277558147076268,
      "d7": -27.6,
      "d30": -49.4,
-     "now": -92.4,
+     "now": -92.7,
      "peak": 15.8,
      "peak_date": "2025-12-10"
     }
@@ -6675,7 +6675,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -92.2,
+    "now": -92.5,
     "agrees": true
    }
   },
@@ -6686,11 +6686,11 @@
    "coingecko_id": "orca",
    "first_pool": "2023-07-05T14:33:04Z",
    "verified": true,
-   "holders": 82844,
+   "holders": 82833,
    "twitter": "orca_so",
    "image": "https://coin-images.coingecko.com/coins/images/17547/large/Orca_Logo.png?1696517083",
-   "liquidity_usd": 2494012.16,
-   "price_now": 1.1047932085752317,
+   "liquidity_usd": 2309694.38,
+   "price_now": 1.0776954793360205,
    "shows": {
     "mcg": {
      "episode_id": "OzTOMKRwf2Y",
@@ -6707,7 +6707,7 @@
      "price": 2.28697071682343,
      "d7": -10.6,
      "d30": -38.5,
-     "now": -51.7,
+     "now": -52.9,
      "peak": 39.8,
      "peak_date": "2026-10-06"
     }
@@ -6718,7 +6718,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -51.6,
+    "now": -53.1,
     "agrees": true
    }
   },
@@ -6732,7 +6732,7 @@
    "holders": 2609,
    "twitter": "spncrk",
    "image": "https://coin-images.coingecko.com/coins/images/67564/large/new-logo.png?1767815344",
-   "liquidity_usd": 54518.87,
+   "liquidity_usd": 54210.21,
    "price_now": 8.277380314755054e-05,
    "shows": {
     "mcg": {
@@ -6761,7 +6761,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -97.7,
+    "now": -97.8,
     "agrees": true
    }
   },
@@ -6775,8 +6775,8 @@
    "holders": 2784,
    "twitter": "Oxygen_protocol",
    "image": "https://coin-images.coingecko.com/coins/images/13509/large/8DjBZ79V_400x400.jpg?1696513271",
-   "liquidity_usd": 4335.06,
-   "price_now": 0.0003770792671738705,
+   "liquidity_usd": 4081.72,
+   "price_now": 0.0003571745766896376,
    "shows": {
     "podcast": {
      "episode_id": "x-2103221357530263924",
@@ -6794,7 +6794,7 @@
      "price": 0.0010994409726550465,
      "d7": -34.8,
      "d30": -4.2,
-     "now": -65.7,
+     "now": -67.5,
      "peak": 2.7,
      "peak_date": "2026-10-21"
     }
@@ -6812,11 +6812,11 @@
    "coingecko_id": "picklevault",
    "first_pool": "2025-09-05T02:02:04Z",
    "verified": true,
-   "holders": 863,
+   "holders": 861,
    "twitter": "i",
    "image": "https://coin-images.coingecko.com/coins/images/69486/large/picklepfp.png?1758732747",
-   "liquidity_usd": 41290.1,
-   "price_now": 0.0001739120042120522,
+   "liquidity_usd": 40182.89,
+   "price_now": 0.00017057288689129962,
    "shows": {
     "mcg": {
      "episode_id": "v7fTaFrC_mA",
@@ -6833,7 +6833,7 @@
      "price": 0.007997752637243645,
      "d7": -21.7,
      "d30": -80.3,
-     "now": -97.8,
+     "now": -97.9,
      "peak": 9.6,
      "peak_date": "2025-09-11"
     }
@@ -6851,11 +6851,11 @@
    "coingecko_id": "pippin",
    "first_pool": "2024-11-09T20:49:12Z",
    "verified": true,
-   "holders": 49141,
+   "holders": 49134,
    "twitter": "pippinlovesyou",
    "image": "https://coin-images.coingecko.com/coins/images/51589/large/pippin_logo.png?1731570163",
-   "liquidity_usd": 2372301.55,
-   "price_now": 0.009999445766765869,
+   "liquidity_usd": 2350858.87,
+   "price_now": 0.00999363276740648,
    "shows": {
     "threadguy": {
      "episode_id": "pl2Xmr3il5Y",
@@ -6872,7 +6872,7 @@
      "price": 0.04023378259391717,
      "d7": -22.0,
      "d30": -45.4,
-     "now": -75.1,
+     "now": -75.2,
      "peak": 1924.1,
      "peak_date": "2026-02-26"
     }
@@ -6894,11 +6894,11 @@
    "coingecko_id": "russian-plague",
    "first_pool": "2026-10-04T19:54:05Z",
    "verified": true,
-   "holders": 270,
+   "holders": 268,
    "twitter": "PlagueOnSol_",
    "image": "https://coin-images.coingecko.com/coins/images/102179126/large/plague-coingecko-logo-200x200.png?1791245150",
-   "liquidity_usd": 1578.39,
-   "price_now": 1.5154373085659592e-06,
+   "liquidity_usd": 1552.07,
+   "price_now": 1.5943095572313134e-06,
    "shows": {
     "rasmr": {
      "episode_id": "B8kDiT2EJ2o",
@@ -6916,7 +6916,7 @@
      "price": 0.0002829190358011769,
      "d7": -98.6,
      "d30": -99.0,
-     "now": -99.5,
+     "now": -99.4,
      "peak": 0.0,
      "peak_date": "2026-10-05"
     }
@@ -6938,11 +6938,11 @@
    "coingecko_id": "ponke",
    "first_pool": "2023-12-24T04:10:28Z",
    "verified": true,
-   "holders": 68406,
+   "holders": 68397,
    "twitter": "ponkehq",
    "image": "https://coin-images.coingecko.com/coins/images/33929/large/ponke-logo.png?1747200908",
-   "liquidity_usd": 846531.62,
-   "price_now": 0.011100635747520423,
+   "liquidity_usd": 837869.24,
+   "price_now": 0.011020258370650874,
    "shows": {
     "rasmr": {
      "episode_id": "pbDfmy2hciE",
@@ -6959,7 +6959,7 @@
      "price": 0.14810522114967797,
      "d7": -11.7,
      "d30": -9.8,
-     "now": -92.5,
+     "now": -92.6,
      "peak": 42.3,
      "peak_date": "2025-05-13"
     }
@@ -6970,7 +6970,7 @@
    "first_show": "rasmr",
    "tied_first": [],
    "second_source": {
-    "now": -92.7,
+    "now": -92.6,
     "agrees": true
    }
   },
@@ -6984,8 +6984,8 @@
    "holders": 1079,
    "twitter": "pizzintwatch",
    "image": "https://coin-images.coingecko.com/coins/images/69255/large/PPW_logo.png?1757965285",
-   "liquidity_usd": 9871.26,
-   "price_now": 2.1068926657123646e-05,
+   "liquidity_usd": 9770.0,
+   "price_now": 2.1068221071542612e-05,
    "shows": {
     "mcg": {
      "episode_id": "Lx_wuP1Zmzs",
@@ -7024,11 +7024,11 @@
    "coingecko_id": "pvs",
    "first_pool": "2025-03-13T04:47:52Z",
    "verified": true,
-   "holders": 6114,
+   "holders": 6113,
    "twitter": "PVT_Paraverse",
    "image": "https://coin-images.coingecko.com/coins/images/54898/large/pvs.jpg?1742442693",
-   "liquidity_usd": 61079.64,
-   "price_now": 8.57195653191161e-05,
+   "liquidity_usd": 60396.88,
+   "price_now": 8.971027657867257e-05,
    "shows": {
     "mcg": {
      "episode_id": "AW4jHLT1xig",
@@ -7045,7 +7045,7 @@
      "price": 0.0031902920430698137,
      "d7": 70.8,
      "d30": 2.9,
-     "now": -97.3,
+     "now": -97.2,
      "peak": 129.5,
      "peak_date": "2025-11-02"
     }
@@ -7067,11 +7067,11 @@
    "coingecko_id": "pyth-network",
    "first_pool": "2023-11-20T12:23:03Z",
    "verified": true,
-   "holders": 297399,
+   "holders": 297388,
    "twitter": "PythNetwork",
    "image": "https://coin-images.coingecko.com/coins/images/31924/large/pyth.png?1701245725",
-   "liquidity_usd": 408673.31,
-   "price_now": 0.0421413017838488,
+   "liquidity_usd": 399019.47,
+   "price_now": 0.04096219578827066,
    "shows": {
     "mcg": {
      "episode_id": "dHFyU0S98K4",
@@ -7088,7 +7088,7 @@
      "price": 0.08411178792336678,
      "d7": -6.2,
      "d30": -31.1,
-     "now": -49.9,
+     "now": -51.3,
      "peak": 10.7,
      "peak_date": "2026-10-15"
     }
@@ -7099,7 +7099,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -49.8,
+    "now": -51.2,
     "agrees": true
    }
   },
@@ -7110,11 +7110,11 @@
    "coingecko_id": "pythia",
    "first_pool": "2024-12-26T14:31:57Z",
    "verified": true,
-   "holders": 40059,
+   "holders": 40058,
    "twitter": "neirylab",
    "image": "https://coin-images.coingecko.com/coins/images/53301/large/PYTHIA-Coingecko.png?1736062694",
-   "liquidity_usd": 66061.87,
-   "price_now": 9.621459454393981e-05,
+   "liquidity_usd": 65037.02,
+   "price_now": 9.670128644897314e-05,
    "shows": {
     "threadguy": {
      "episode_id": "M1l0BX3Uysg",
@@ -7156,8 +7156,8 @@
    "holders": 3788,
    "twitter": "quanto",
    "image": "https://coin-images.coingecko.com/coins/images/67237/large/qto.jpg?1752148353",
-   "liquidity_usd": 28515.2,
-   "price_now": 3.2395132635016235e-05,
+   "liquidity_usd": 28041.91,
+   "price_now": 3.17400305887418e-05,
    "shows": {
     "mcg": {
      "episode_id": "M6xIpdqlyAE",
@@ -7196,11 +7196,11 @@
    "coingecko_id": "raydium",
    "first_pool": "2022-04-28T09:49:03Z",
    "verified": true,
-   "holders": 214415,
+   "holders": 214385,
    "twitter": "Raydium",
    "image": "https://coin-images.coingecko.com/coins/images/13928/large/PSigc4ie_400x400.jpg?1696513668",
-   "liquidity_usd": 12617445.85,
-   "price_now": 1.255613031486956,
+   "liquidity_usd": 12249955.37,
+   "price_now": 1.193765158333422,
    "shows": {
     "mcg": {
      "episode_id": "56LF5PHOXms",
@@ -7217,7 +7217,7 @@
      "price": 1.729874134830667,
      "d7": 4.8,
      "d30": -26.7,
-     "now": -27.4,
+     "now": -31.0,
      "peak": 43.0,
      "peak_date": "2026-10-07"
     }
@@ -7228,7 +7228,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -27.7,
+    "now": -31.1,
     "agrees": true
    }
   },
@@ -7242,7 +7242,7 @@
    "holders": 225,
    "twitter": "RecapThisBot",
    "image": "https://coin-images.coingecko.com/coins/images/102172282/large/photo_2026-03-02_02-44-18.jpg?1772609036",
-   "liquidity_usd": 29399.92,
+   "liquidity_usd": 29180.34,
    "price_now": 4.1038589751555495e-05,
    "shows": {
     "mcg": {
@@ -7282,11 +7282,11 @@
    "coingecko_id": "rings",
    "first_pool": "2026-11-10T19:09:10Z",
    "verified": true,
-   "holders": 3140,
+   "holders": 3138,
    "twitter": "ringssol",
    "image": "https://coin-images.coingecko.com/coins/images/102180285/large/oja6jbk07v954ndda75uqq5jok58.?1794730196",
-   "liquidity_usd": 287782.59,
-   "price_now": 0.0019362489699293378,
+   "liquidity_usd": 261142.27,
+   "price_now": 0.0016802650356792335,
    "shows": {
     "mcg": {
      "episode_id": "fTT9R0_vqAY",
@@ -7304,7 +7304,7 @@
      "price": 0.0012845677959238352,
      "d7": 38.9,
      "d30": null,
-     "now": 50.7,
+     "now": 30.8,
      "peak": 197.3,
      "peak_date": "2026-11-21"
     }
@@ -7315,7 +7315,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": 49.8,
+    "now": 32.0,
     "agrees": true
    }
   },
@@ -7326,11 +7326,11 @@
    "coingecko_id": "said-protocol",
    "first_pool": "2026-02-17T03:08:57Z",
    "verified": true,
-   "holders": 988,
+   "holders": 986,
    "twitter": "saidinfra",
    "image": "https://coin-images.coingecko.com/coins/images/102172062/large/06k6bfjsy2qk9hac6596gktbke6w.?1771332940",
-   "liquidity_usd": 17897.47,
-   "price_now": 3.8642415913155574e-05,
+   "liquidity_usd": 17629.64,
+   "price_now": 3.840063612511423e-05,
    "shows": {
     "mcg": {
      "episode_id": "9lEczLHExQ4",
@@ -7358,7 +7358,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -92.4,
+    "now": -92.9,
     "agrees": true
    }
   },
@@ -7369,11 +7369,11 @@
    "coingecko_id": "samoyedcoin",
    "first_pool": "2023-07-05T14:33:05Z",
    "verified": true,
-   "holders": 70233,
+   "holders": 70237,
    "twitter": "samoyedcoin",
    "image": "https://coin-images.coingecko.com/coins/images/15051/large/IXeEj5e.png?1696514710",
-   "liquidity_usd": 153682.09,
-   "price_now": 0.00023135720073953747,
+   "liquidity_usd": 151559.93,
+   "price_now": 0.00022767336550535495,
    "shows": {
     "podcast": {
      "episode_id": "x-2082927683709628775",
@@ -7391,7 +7391,7 @@
      "price": 0.00020018224345709623,
      "d7": 23.4,
      "d30": 54.2,
-     "now": 15.6,
+     "now": 13.7,
      "peak": 144.5,
      "peak_date": "2026-09-22"
     }
@@ -7402,7 +7402,7 @@
    "first_show": "podcast",
    "tied_first": [],
    "second_source": {
-    "now": 2.3,
+    "now": 1.6,
     "agrees": true
    }
   },
@@ -7413,11 +7413,11 @@
    "coingecko_id": "sanafi-onchain",
    "first_pool": "2025-05-30T09:51:20Z",
    "verified": true,
-   "holders": 2543,
+   "holders": 2544,
    "twitter": "sanafionchain",
    "image": "https://coin-images.coingecko.com/coins/images/66947/large/sana-greenlight.png?1779347936",
-   "liquidity_usd": 28691.57,
-   "price_now": 4.6350068745960966e-05,
+   "liquidity_usd": 28567.77,
+   "price_now": 4.66224694085475e-05,
    "shows": {
     "mcg": {
      "episode_id": "7acI4jr9ZOI",
@@ -7456,11 +7456,11 @@
    "coingecko_id": "scam-altman",
    "first_pool": "2026-04-27T16:22:11Z",
    "verified": true,
-   "holders": 7544,
+   "holders": 7543,
    "twitter": "",
    "image": "https://coin-images.coingecko.com/coins/images/102173029/large/scamman.png?1777384483",
-   "liquidity_usd": 53421.65,
-   "price_now": 6.609119906121941e-05,
+   "liquidity_usd": 53055.07,
+   "price_now": 6.55185602655721e-05,
    "shows": {
     "rasmr": {
      "episode_id": "ojUijniV8cs",
@@ -7477,7 +7477,7 @@
      "price": 0.0006652240558709625,
      "d7": -4.6,
      "d30": -56.2,
-     "now": -90.1,
+     "now": -90.2,
      "peak": 91.8,
      "peak_date": "2026-05-02"
     }
@@ -7488,7 +7488,7 @@
    "first_show": "rasmr",
    "tied_first": [],
    "second_source": {
-    "now": -90.0,
+    "now": -90.2,
     "agrees": true
    }
   },
@@ -7499,11 +7499,11 @@
    "coingecko_id": "send-2",
    "first_pool": "2024-07-13T09:52:01Z",
    "verified": true,
-   "holders": 12960,
+   "holders": 12959,
    "twitter": "thesendcoincom",
    "image": "https://coin-images.coingecko.com/coins/images/39222/large/photo1719676966.jpeg?1721182505",
-   "liquidity_usd": 14431.4,
-   "price_now": 1.7898693515331727e-05,
+   "liquidity_usd": 14180.21,
+   "price_now": 1.785256017652286e-05,
    "shows": {
     "mcg": {
      "episode_id": "oj43b_GW-2g",
@@ -7542,11 +7542,11 @@
    "coingecko_id": "shaft-strategic-hub-for-ai-focused-technology",
    "first_pool": "2025-09-09T03:12:26Z",
    "verified": true,
-   "holders": 941,
+   "holders": 940,
    "twitter": "shaftfinance",
    "image": "https://coin-images.coingecko.com/coins/images/69345/large/Coin_Gecko_Logo.png?1758258779",
-   "liquidity_usd": 11757.51,
-   "price_now": 9.346780194523456e-06,
+   "liquidity_usd": 11565.68,
+   "price_now": 9.323849853148194e-06,
    "shows": {
     "mcg": {
      "episode_id": "tmItc3PRPR4",
@@ -7585,11 +7585,11 @@
    "coingecko_id": "sigma",
    "first_pool": "2024-07-11T20:07:42Z",
    "verified": true,
-   "holders": 25589,
+   "holders": 25579,
    "twitter": "sigmaonsol69",
    "image": "https://coin-images.coingecko.com/coins/images/39408/large/sigma_logo.jpg?1722053407",
-   "liquidity_usd": 220408.42,
-   "price_now": 0.0007846863445499777,
+   "liquidity_usd": 218790.98,
+   "price_now": 0.0007801309038928104,
    "shows": {
     "rasmr": {
      "episode_id": "CRyObEBe0J4",
@@ -7631,8 +7631,8 @@
    "holders": 519,
    "twitter": "simdcompute",
    "image": "https://coin-images.coingecko.com/coins/images/71296/large/logo.png?1766990909",
-   "liquidity_usd": 32708.44,
-   "price_now": 0.00012817326287780723,
+   "liquidity_usd": 31885.52,
+   "price_now": 0.00012804448732856849,
    "shows": {
     "mcg": {
      "episode_id": "n8w_k4atbMM",
@@ -7649,7 +7649,7 @@
      "price": 0.0003645196174832137,
      "d7": 1.5,
      "d30": 3.9,
-     "now": -64.8,
+     "now": -64.9,
      "peak": 73.3,
      "peak_date": "2026-07-07"
     }
@@ -7660,7 +7660,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -64.7,
+    "now": -65.0,
     "agrees": true
    }
   },
@@ -7671,11 +7671,11 @@
    "coingecko_id": "smog",
    "first_pool": "2024-02-07T17:00:06Z",
    "verified": true,
-   "holders": 94336,
+   "holders": 94330,
    "twitter": "SMOGToken",
    "image": "https://coin-images.coingecko.com/coins/images/35117/large/SMOG_TOKEN__2.png?1707398947",
-   "liquidity_usd": 27448.43,
-   "price_now": 3.1921495558495845e-05,
+   "liquidity_usd": 26890.4,
+   "price_now": 3.221687066640386e-05,
    "shows": {
     "rasmr": {
      "episode_id": "CRyObEBe0J4",
@@ -7756,7 +7756,7 @@
    "holders": 1872,
    "twitter": "GigaStacyCTO",
    "image": "https://coin-images.coingecko.com/coins/images/50611/large/Stacy_200200.jpg?1728474575",
-   "liquidity_usd": 11967.84,
+   "liquidity_usd": 15315.21,
    "price_now": 6.984019430268539e-06,
    "shows": {
     "rasmr": {
@@ -7785,7 +7785,7 @@
    "first_show": "rasmr",
    "tied_first": [],
    "second_source": {
-    "now": -47.0,
+    "now": -47.4,
     "agrees": true
    }
   },
@@ -7799,8 +7799,8 @@
    "holders": 21950,
    "twitter": "stepfinance_",
    "image": "https://coin-images.coingecko.com/coins/images/14988/large/step.png?1696514652",
-   "liquidity_usd": 26288.86,
-   "price_now": 0.00010473605986083907,
+   "liquidity_usd": 26083.02,
+   "price_now": 0.00010416084773897246,
    "shows": {
     "mcg": {
      "episode_id": "DoIrsWxNQTk",
@@ -7839,11 +7839,11 @@
    "coingecko_id": "swarmed",
    "first_pool": "2026-09-25T08:43:25Z",
    "verified": true,
-   "holders": 1682,
+   "holders": 1680,
    "twitter": "Swarmedfun",
    "image": "https://coin-images.coingecko.com/coins/images/102178820/large/nzkdn6uf3czpkd2yazc1bza263ew.?1790407206",
-   "liquidity_usd": 3283.81,
-   "price_now": 2.979991070355648e-06,
+   "liquidity_usd": 3221.72,
+   "price_now": 3.0184598881434986e-06,
    "shows": {
     "rasmr": {
      "episode_id": "S12nd4GiZUg",
@@ -7879,11 +7879,11 @@
    "coingecko_id": "switchboard-2",
    "first_pool": "2026-06-24T19:46:31Z",
    "verified": true,
-   "holders": 406,
+   "holders": 405,
    "twitter": "SwitchesBoard",
    "image": "https://coin-images.coingecko.com/coins/images/102174261/large/B8NrTf5b_400x400.jpg?1782839321",
-   "liquidity_usd": 7607.93,
-   "price_now": 6.5238524806486095e-06,
+   "liquidity_usd": 7368.15,
+   "price_now": 6.123413840031298e-06,
    "shows": {
     "mcg": {
      "episode_id": "iUVxxnoZH10",
@@ -7900,7 +7900,7 @@
      "price": 0.00018140271584793333,
      "d7": -23.5,
      "d30": -34.9,
-     "now": -96.4,
+     "now": -96.6,
      "peak": 33.5,
      "peak_date": "2026-07-06"
     }
@@ -7911,7 +7911,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -96.4,
+    "now": -96.7,
     "agrees": true
    }
   },
@@ -7922,11 +7922,11 @@
    "coingecko_id": "three-ws",
    "first_pool": "2026-04-29T05:41:49Z",
    "verified": true,
-   "holders": 15056,
+   "holders": 15070,
    "twitter": "trythreews",
    "image": "https://coin-images.coingecko.com/coins/images/102173088/large/Generated_Image_April_29__2026_-_11_39AM.jpg?1777732999",
-   "liquidity_usd": 108017.8,
-   "price_now": 0.00034543332958042266,
+   "liquidity_usd": 100288.32,
+   "price_now": 0.0003023114775853627,
    "shows": {
     "mcg": {
      "episode_id": "L33A0DnDUbE",
@@ -7943,7 +7943,7 @@
      "price": 0.0027674988544891766,
      "d7": 43.4,
      "d30": -20.3,
-     "now": -87.5,
+     "now": -89.1,
      "peak": 160.9,
      "peak_date": "2026-06-04"
     }
@@ -7954,7 +7954,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -87.5,
+    "now": -89.0,
     "agrees": true
    }
   },
@@ -7965,11 +7965,11 @@
    "coingecko_id": "toescoin",
    "first_pool": "2026-05-19T09:23:44Z",
    "verified": true,
-   "holders": 20339,
+   "holders": 20332,
    "twitter": "ToesCoinSOL",
    "image": "https://coin-images.coingecko.com/coins/images/102173370/large/111111.png?1779223810",
-   "liquidity_usd": 24964.03,
-   "price_now": 3.9763498964231523e-05,
+   "liquidity_usd": 25480.36,
+   "price_now": 4.1101472389369956e-05,
    "shows": {
     "threadguy": {
      "episode_id": "5su0qkG5ye0",
@@ -8008,11 +8008,11 @@
    "coingecko_id": "the-spirit-of-gambling",
    "first_pool": "2025-06-07T00:30:20Z",
    "verified": true,
-   "holders": 10848,
+   "holders": 10846,
    "twitter": "TokabuTheSpirit",
    "image": "https://coin-images.coingecko.com/coins/images/66772/large/tokaby_logo.png?1752656543",
-   "liquidity_usd": 215440.4,
-   "price_now": 0.0007724993988611914,
+   "liquidity_usd": 210854.22,
+   "price_now": 0.0007540332907248241,
    "shows": {
     "threadguy": {
      "episode_id": "Jou6Hq1duyg",
@@ -8051,10 +8051,10 @@
    "coingecko_id": "top-g",
    "first_pool": "2024-06-07T13:50:19Z",
    "verified": true,
-   "holders": 7741,
+   "holders": 7740,
    "twitter": "topgsolanacto",
    "image": "https://coin-images.coingecko.com/coins/images/38533/large/topg.png?1717784814",
-   "liquidity_usd": 56815.61,
+   "liquidity_usd": 55881.87,
    "price_now": 0.0001133051777928783,
    "shows": {
     "threadguy": {
@@ -8083,7 +8083,7 @@
    "first_show": "threadguy",
    "tied_first": [],
    "second_source": {
-    "now": -47.9,
+    "now": -48.1,
     "agrees": true
    }
   },
@@ -8094,11 +8094,11 @@
    "coingecko_id": "unstable-coin",
    "first_pool": "2025-05-18T22:24:23Z",
    "verified": true,
-   "holders": 14835,
+   "holders": 14833,
    "twitter": "usduc_official",
    "image": "https://coin-images.coingecko.com/coins/images/56006/large/usduc-logo.jpg?1748000956",
-   "liquidity_usd": 290886.64,
-   "price_now": 0.0012477389243434897,
+   "liquidity_usd": 287875.61,
+   "price_now": 0.0012236264971370319,
    "shows": {
     "threadguy": {
      "episode_id": "DRR5T1bSAOU",
@@ -8115,7 +8115,7 @@
      "price": 0.017434549891686642,
      "d7": -34.1,
      "d30": 62.1,
-     "now": -92.8,
+     "now": -93.0,
      "peak": 272.1,
      "peak_date": "2025-08-31"
     }
@@ -8126,7 +8126,7 @@
    "first_show": "threadguy",
    "tied_first": [],
    "second_source": {
-    "now": -93.1,
+    "now": -93.0,
     "agrees": true
    }
   },
@@ -8137,11 +8137,11 @@
    "coingecko_id": "valor-2",
    "first_pool": "2025-10-21T22:17:09Z",
    "verified": true,
-   "holders": 8125,
+   "holders": 8123,
    "twitter": "valoramerica",
    "image": "https://coin-images.coingecko.com/coins/images/70248/large/VALOR.jpg?1761244246",
    "liquidity_usd": null,
-   "price_now": 2.4876681929346298e-05,
+   "price_now": 2.4517042939230282e-05,
    "shows": {
     "mcg": {
      "episode_id": "5jCHeFohJNE",
@@ -8169,7 +8169,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -97.5,
+    "now": -97.6,
     "agrees": true
    }
   },
@@ -8183,8 +8183,8 @@
    "holders": 1103,
    "twitter": "tradevala",
    "image": "https://coin-images.coingecko.com/coins/images/67486/large/5pgw7kzgf5p5wcuon5tyg06zt7ke.?1752941518",
-   "liquidity_usd": 7402.13,
-   "price_now": 1.4353062355486816e-06,
+   "liquidity_usd": 7391.79,
+   "price_now": 1.429694656262006e-06,
    "shows": {
     "mcg": {
      "episode_id": "P7rTA8MXAiE",
@@ -8223,11 +8223,11 @@
    "coingecko_id": "virus-2",
    "first_pool": "2025-07-23T19:06:44Z",
    "verified": true,
-   "holders": 3828,
+   "holders": 3827,
    "twitter": "pndmdotorg",
    "image": "https://coin-images.coingecko.com/coins/images/67649/large/sfvxxxwnrg0my0bsdfdpbe7dnx8f.?1753387384",
-   "liquidity_usd": 118316.99,
-   "price_now": 7.047703027534523e-05,
+   "liquidity_usd": 117798.49,
+   "price_now": 7.036133312203375e-05,
    "shows": {
     "mcg": {
      "episode_id": "IEthkGXrbtk",
@@ -8269,8 +8269,8 @@
    "holders": 11334,
    "twitter": "vivabo",
    "image": "https://coin-images.coingecko.com/coins/images/67466/large/IMG_5225.PNG?1752883184",
-   "liquidity_usd": 32590.93,
-   "price_now": 4.514948777206475e-05,
+   "liquidity_usd": 32150.3,
+   "price_now": 4.709562194682045e-05,
    "shows": {
     "mcg": {
      "episode_id": "c8_sczVlVro",
@@ -8287,7 +8287,7 @@
      "price": 0.0026628430852302662,
      "d7": -15.9,
      "d30": 44.8,
-     "now": -98.3,
+     "now": -98.2,
      "peak": 278.3,
      "peak_date": "2025-10-06"
     }
@@ -8298,7 +8298,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -98.2,
+    "now": -98.3,
     "agrees": true
    }
   },
@@ -8309,11 +8309,11 @@
    "coingecko_id": "wasted",
    "first_pool": "2026-10-30T18:09:35Z",
    "verified": true,
-   "holders": 8651,
+   "holders": 8690,
    "twitter": "wastedrespawned",
    "image": "https://coin-images.coingecko.com/coins/images/102179982/large/wasted.jpg?1793587811",
-   "liquidity_usd": 85053.83,
-   "price_now": 0.0006425021212898222,
+   "liquidity_usd": 71878.1,
+   "price_now": 0.00044405828757782543,
    "shows": {
     "rasmr": {
      "episode_id": "06FEUKagHtg",
@@ -8331,7 +8331,7 @@
      "price": 0.00121125189655643,
      "d7": -21.8,
      "d30": -72.5,
-     "now": -47.0,
+     "now": -63.3,
      "peak": 360.3,
      "peak_date": "2026-11-14"
     }
@@ -8342,7 +8342,7 @@
    "first_show": "rasmr",
    "tied_first": [],
    "second_source": {
-    "now": -44.6,
+    "now": -63.4,
     "agrees": true
    }
   },
@@ -8356,8 +8356,8 @@
    "holders": 3717,
    "twitter": "waveformbackup",
    "image": "https://coin-images.coingecko.com/coins/images/53383/large/wTn_iCMI_400x400.jpg?1736273875",
-   "liquidity_usd": 7838.75,
-   "price_now": 4.0033006232091025e-06,
+   "liquidity_usd": 88407.24,
+   "price_now": 4.370933761473122e-06,
    "shows": {
     "rasmr": {
      "episode_id": "FFBZbsjdieE",
@@ -8396,11 +8396,11 @@
    "coingecko_id": "weed-token",
    "first_pool": "2025-09-30T01:04:43Z",
    "verified": true,
-   "holders": 10970,
+   "holders": 10969,
    "twitter": "addicteddotfun",
    "image": "https://coin-images.coingecko.com/coins/images/69703/large/weed.png?1759343025",
-   "liquidity_usd": 25298.48,
-   "price_now": 0.0007616212324692779,
+   "liquidity_usd": 24897.65,
+   "price_now": 0.0007558602247914216,
    "shows": {
     "mcg": {
      "episode_id": "56LF5PHOXms",
@@ -8439,11 +8439,11 @@
    "coingecko_id": "weft-finance-2",
    "first_pool": "2026-10-17T17:58:15Z",
    "verified": true,
-   "holders": 1621,
+   "holders": 1619,
    "twitter": "weftfinance",
    "image": "https://coin-images.coingecko.com/coins/images/102179641/large/ddjopbgu1wkt7ajxtzjruo31r8na.?1792417814",
-   "liquidity_usd": 4943.39,
-   "price_now": 4.1494031568131995e-06,
+   "liquidity_usd": 4835.05,
+   "price_now": 4.409994584357889e-06,
    "shows": {
     "mcg": {
      "episode_id": "qHavUGBG56A",
@@ -8483,11 +8483,11 @@
    "coingecko_id": "winter-arc",
    "first_pool": "2024-09-29T18:29:37Z",
    "verified": true,
-   "holders": 25013,
+   "holders": 25011,
    "twitter": "winterarcsolana",
    "image": "https://coin-images.coingecko.com/coins/images/50542/large/IMG_1333.jpeg?1728285326",
-   "liquidity_usd": 31942.62,
-   "price_now": 4.562722101866053e-05,
+   "liquidity_usd": 31203.95,
+   "price_now": 4.478208020467737e-05,
    "shows": {
     "threadguy": {
      "episode_id": "lEW0tqQZ8R0",
@@ -8526,11 +8526,11 @@
    "coingecko_id": "wizard-gang",
    "first_pool": "2025-04-09T16:11:33Z",
    "verified": true,
-   "holders": 6490,
+   "holders": 6488,
    "twitter": "",
    "image": "https://coin-images.coingecko.com/coins/images/55292/large/wizardgang.jpeg?1745223467",
-   "liquidity_usd": 58800.73,
-   "price_now": 6.650388870457858e-05,
+   "liquidity_usd": 57888.95,
+   "price_now": 6.474267393662338e-05,
    "shows": {
     "mcg": {
      "episode_id": "ktrph5SXzWU",
@@ -8547,7 +8547,7 @@
      "price": 0.0033626805958883025,
      "d7": -26.1,
      "d30": -50.9,
-     "now": -98.0,
+     "now": -98.1,
      "peak": 0.0,
      "peak_date": "2025-08-28"
     }
@@ -8608,11 +8608,11 @@
    "coingecko_id": "xeriscoin",
    "first_pool": "2025-10-17T18:53:56Z",
    "verified": true,
-   "holders": 2364,
+   "holders": 2329,
    "twitter": "xeriscoin",
    "image": "https://coin-images.coingecko.com/coins/images/70879/large/0c1n8gvps655qp1plzcjmryv9gmc.?1764363933",
-   "liquidity_usd": 152403.67,
-   "price_now": 0.0027118561093548346,
+   "liquidity_usd": 153428.05,
+   "price_now": 0.002808614503877094,
    "shows": {
     "mcg": {
      "episode_id": "_mLaSJLAPJs",
@@ -8630,7 +8630,7 @@
      "price": 0.0031800606105956823,
      "d7": -8.4,
      "d30": -8.5,
-     "now": -14.7,
+     "now": -11.7,
      "peak": 7.2,
      "peak_date": "2026-11-27"
     }
@@ -8641,7 +8641,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -13.2,
+    "now": -10.3,
     "agrees": true
    }
   },
@@ -8652,11 +8652,11 @@
    "coingecko_id": "xst",
    "first_pool": "2026-07-23T22:08:18Z",
    "verified": true,
-   "holders": 67344,
+   "holders": 67313,
    "twitter": "XSolutAI",
    "image": "https://coin-images.coingecko.com/coins/images/102175240/large/d1fdlf92ith3sd0hn5yetjc0r9fa.?1785896378",
-   "liquidity_usd": 85299.55,
-   "price_now": 0.0008775936060417276,
+   "liquidity_usd": 86017.32,
+   "price_now": 0.0008970212701919922,
    "shows": {
     "rasmr": {
      "episode_id": "z4HXgf4SIB8",
@@ -8695,11 +8695,11 @@
    "coingecko_id": "yne",
    "first_pool": "2024-12-19T22:04:01Z",
    "verified": true,
-   "holders": 11539,
+   "holders": 11538,
    "twitter": "yesnoerror",
    "image": "https://coin-images.coingecko.com/coins/images/52985/large/JDNsIn4O_400x400_%281%29.jpg?1757832128",
-   "liquidity_usd": 72290.02,
-   "price_now": 0.00010219117752770618,
+   "liquidity_usd": 71443.46,
+   "price_now": 0.00010298141926372616,
    "shows": {
     "threadguy": {
      "episode_id": "M1l0BX3Uysg",
@@ -8741,7 +8741,7 @@
    "holders": 971,
    "twitter": "yonaprivacy",
    "image": "https://coin-images.coingecko.com/coins/images/71789/large/62s27196gh2hbneqsg1rq8mx7zf1.?1769337016",
-   "liquidity_usd": 8274.86,
+   "liquidity_usd": 13049.71,
    "price_now": 1.531895537930726e-05,
    "shows": {
     "mcg": {
@@ -8781,11 +8781,11 @@
    "coingecko_id": "z500",
    "first_pool": "2026-08-17T16:00:03Z",
    "verified": true,
-   "holders": 4491,
+   "holders": 4484,
    "twitter": "Z500_Ansemio",
    "image": "https://coin-images.coingecko.com/coins/images/102175602/large/j31yni4ybtntj1wecu1os3pvq2kf.?1787073090",
-   "liquidity_usd": 10257.17,
-   "price_now": 1.0767637383792766e-05,
+   "liquidity_usd": 10062.36,
+   "price_now": 1.0828363790717892e-05,
    "shows": {
     "rasmr": {
      "episode_id": "PuhcmPK882U",
@@ -8824,7 +8824,7 @@
    "twitter": "Zala_AI",
    "image": "https://coin-images.coingecko.com/coins/images/55528/large/coin_final.png?1746541551",
    "liquidity_usd": 22652.32,
-   "price_now": 5.464888939898458e-06,
+   "price_now": null,
    "shows": {
     "mcg": {
      "episode_id": "nUOvUrp_JDw",
@@ -8841,7 +8841,7 @@
      "price": 9.018487722521788e-05,
      "d7": -17.3,
      "d30": -66.6,
-     "now": -93.9,
+     "now": null,
      "peak": 107.8,
      "peak_date": "2025-10-27"
     }
@@ -8850,11 +8850,7 @@
     "mcg"
    ],
    "first_show": "mcg",
-   "tied_first": [],
-   "second_source": {
-    "now": -92.7,
-    "agrees": true
-   }
+   "tied_first": []
   },
   {
    "symbol": "ZAUTH",
@@ -8863,11 +8859,11 @@
    "coingecko_id": "zauthx402",
    "first_pool": "2025-12-09T17:05:09Z",
    "verified": true,
-   "holders": 2740,
+   "holders": 2742,
    "twitter": "zauthinc",
    "image": "https://coin-images.coingecko.com/coins/images/71051/large/ZAUTH_LOGO.png?1765445510",
-   "liquidity_usd": 140216.61,
-   "price_now": 0.0010250027797710254,
+   "liquidity_usd": 134876.77,
+   "price_now": 0.0009471605236518111,
    "shows": {
     "mcg": {
      "episode_id": "Gis4-WUtq8M",
@@ -8884,7 +8880,7 @@
      "price": 0.001285796119588519,
      "d7": 12.8,
      "d30": null,
-     "now": -20.3,
+     "now": -26.3,
      "peak": 15.1,
      "peak_date": "2026-11-28"
     }
@@ -8895,7 +8891,7 @@
    "first_show": "mcg",
    "tied_first": [],
    "second_source": {
-    "now": -20.0,
+    "now": -26.1,
     "agrees": true
    }
   },
@@ -8909,8 +8905,8 @@
    "holders": 561,
    "twitter": "zcombinatorio",
    "image": "https://coin-images.coingecko.com/coins/images/69877/large/Untitled_design_%2855%29.png?1759925478",
-   "liquidity_usd": 10806.35,
-   "price_now": 2.0191633995570178e-05,
+   "liquidity_usd": 10779.62,
+   "price_now": 2.0097806958322325e-05,
    "shows": {
     "mcg": {
      "episode_id": "y-dVmUtS2hQ",
@@ -8945,11 +8941,11 @@
    "coingecko_id": "zera",
    "first_pool": "2025-10-02T17:43:14Z",
    "verified": true,
-   "holders": 5033,
+   "holders": 5031,
    "twitter": "ZeraLabs",
    "image": "https://coin-images.coingecko.com/coins/images/69781/large/zera-token-image-01-200x200.png?1759634482",
-   "liquidity_usd": 36313.31,
-   "price_now": 8.760998250595098e-05,
+   "liquidity_usd": 34386.22,
+   "price_now": 8.005027038625357e-05,
    "shows": {
     "mcg": {
      "episode_id": "tmItc3PRPR4",
@@ -8991,8 +8987,8 @@
    "holders": 2854,
    "twitter": "zinc_cash",
    "image": "https://coin-images.coingecko.com/coins/images/102173518/large/c2gms7eaj25ocxrqej2vkhuxyv4n.?1779949438",
-   "liquidity_usd": 10208.55,
-   "price_now": 0.05585218271333835,
+   "liquidity_usd": 10064.23,
+   "price_now": 0.05578279520508202,
    "shows": {
     "mcg": {
      "episode_id": "20OApcj88ZM",
@@ -9027,10 +9023,10 @@
    "coingecko_id": "zkforge",
    "first_pool": "2025-11-05T20:53:27Z",
    "verified": true,
-   "holders": 1277,
+   "holders": 1276,
    "twitter": "ZKForge_io",
    "image": "https://coin-images.coingecko.com/coins/images/70570/large/zkfg.png?1762561379",
-   "liquidity_usd": 6143.16,
+   "liquidity_usd": 10177.79,
    "price_now": 4.311956286583168e-06,
    "shows": {
     "mcg": {
