@@ -65,7 +65,7 @@ written from 1 December 2026 on, and the commit history shows it.
 | `data/rasmr_assets.json` | The coins named on rasmr's streams, which had never been pulled. |
 | `tests/test_longtail.py`, `tests/test_early_page.py` | The tests for all of it. |
 
-Two routes were added to the site: `/v1/early` and
+Three routes were added to the site: `/v1/early`, `/v1/early/charts` and
 `/v1/early/{symbol}/chart`.
 
 ### How Coingecko API is used
@@ -114,7 +114,7 @@ dead pool showed 2.2 billion dollars for a token worth 1.5 million.
 5. The change since each token was first named is worked out a second
    time from Coingecko's own price for the coin, which is drawn from every
    market it trades on, and shown beside the pool's. A token where the two
-   differ says so on its row. On 7 December 2026, 151 of the 152 listed
+   differ says so on its row. On 7 December 2026, 150 of the 151 listed
    tokens agreed.
 
 That leaves 172 tokens and 255 first mentions on the board.
