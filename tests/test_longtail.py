@@ -611,6 +611,61 @@ def test_first_after_skips_what_was_said_before_the_token_traded():
     assert longtail_prices.first_after([moment("old", 10)], dates, "2026-06-16T08:00:00Z") is None
 
 
+def test_a_line_found_by_hand_stands_in_for_a_moment_the_report_missed():
+    # rasmr read SI's market cap 80 minutes before the line the report kept
+    verdicts = {
+        "SI|rasmr|ep|5209": {"keep": True, "quote": "What do you think SI"},
+        "SI|rasmr|ep|478": {"keep": True, "found": True, "quote": "Anyways, SI is 2.5 mil.", "why": "reads the cap",
+                            "title": "Everything Is Green", "link": "https://youtu.be/ep?t=478"},
+    }
+    report = [moment("ep", 5209)]
+    found = longtail_prices.found_moments("SI", "rasmr", verdicts, report)
+    assert found == [{"episode_id": "ep", "start_seconds": 478.0, "episode_title": "Everything Is Green",
+                      "deep_link": "https://youtu.be/ep?t=478", "kind": "mention", "note": "reads the cap"}]
+    dates = {"ep": {"date": "2026-09-21", "format": "stream"}}
+    got = longtail_prices.mentions_after(report + found, dates, "2026-09-21T15:45:01Z")
+    assert [m["start_seconds"] for m in got] == [478.0, 5209.0]
+    first = longtail_prices.first_kept("SI", "rasmr", got, verdicts)
+    assert (first["start_seconds"], first["title"], first["link"]) == (478.0, "Everything Is Green",
+                                                                       "https://youtu.be/ep?t=478")
+
+
+def test_only_kept_lines_of_this_token_and_show_are_found():
+    verdicts = {
+        "SI|rasmr|ep|478": {"keep": False, "found": True},     # read and thrown out
+        "SI|rasmr|ep|500": {"keep": True},                     # the report's own, not found by hand
+        "SI|podcast|ep|600": {"keep": True, "found": True},    # another show
+        "SIX|rasmr|ep|700": {"keep": True, "found": True},     # another token
+        "SI|rasmr|ep|soon": {"keep": True, "found": True},     # no second to open it at
+        "SI|rasmr||900": {"keep": True, "found": True},        # no recording
+        "SI|rasmr|ep|5209": {"keep": True, "found": True},     # the report has it since
+        "SI|rasmr|x-12|a|30": {"keep": True, "found": True},
+    }
+    found = longtail_prices.found_moments("SI", "rasmr", verdicts, [moment("ep", 5209.4)])
+    assert [(m["episode_id"], m["start_seconds"]) for m in found] == [("x-12|a", 30.0)]
+    assert found[0]["episode_title"] == "" and found[0]["deep_link"] == "" and found[0]["note"] == ""
+
+
+def test_a_line_found_before_the_token_traded_is_still_left_out():
+    verdicts = {"SI|rasmr|old|10": {"keep": True, "found": True}}
+    dates = {"old": {"date": "2026-09-20", "format": "stream"}}
+    found = longtail_prices.found_moments("SI", "rasmr", verdicts, [])
+    assert longtail_prices.mentions_after(found, dates, "2026-09-21T15:45:01Z") == []
+
+
+def test_the_board_reads_found_lines_along_with_the_report():
+    from scripts import build_longtail
+
+    data = {"moments": {"SI": [moment("ep", 5209), moment("ep", 6000), moment("ep", 7000)]},
+            "dates": {"ep": {"date": "2026-09-21", "format": "stream"}}}
+    verdicts = {"SI|rasmr|ep|478": {"keep": True, "found": True}}
+    got = build_longtail.mentions_of("SI", "rasmr", data, "2026-09-21T15:45:01Z", verdicts)
+    assert [m["start_seconds"] for m in got] == [478.0, 5209.0, 6000.0]
+    assert [m["start_seconds"] for m in build_longtail.mentions_of("SI", "mcg", data, "2026-09-21", verdicts)] == [
+        5209.0, 6000.0, 7000.0]
+    assert build_longtail.mentions_of("NOPE", "rasmr", data, "2026-09-21", verdicts) == []
+
+
 def candle(day_offset: int, close: float, high: float | None = None) -> list:
     return [JUL1 + day_offset * D, close, high or close, close, close, 1000.0]
 

@@ -218,6 +218,14 @@ def moments_by_show() -> dict[str, dict]:
     return out
 
 
+def mentions_of(symbol: str, show: str, data: dict, born: str, verdicts: dict) -> list[dict]:
+    """The first few mentions of a token on one show: the report's moments
+    and any line a person found that the report missed."""
+    moments = data["moments"].get(symbol, [])
+    moments = moments + longtail_prices.found_moments(symbol, show, verdicts, moments)
+    return longtail_prices.mentions_after(moments, data["dates"], born, CHECK_FIRST)
+
+
 def worth_reading(row: dict) -> bool:
     """A match the transcript can settle: a Solana token Coingecko lists.
 
@@ -303,8 +311,7 @@ def review(rows: list[dict], read_index: bool) -> None:
         if not worth_reading(row) or off_board(row, ask):
             continue
         for show, data in shows.items():
-            found = longtail_prices.mentions_after(data["moments"].get(row["symbol"], []), data["dates"],
-                                                   row["first_pool"], CHECK_FIRST)
+            found = mentions_of(row["symbol"], show, data, row["first_pool"], verdicts)
             for m in found:
                 key = longtail_prices.verdict_key(row["symbol"], show, m)
                 lines = lines_for(show, m["episode_id"], podcast, reader)
@@ -415,8 +422,7 @@ def price(rows: list[dict], refresh: bool) -> tuple[list[dict], dict, dict]:
             continue
         named = {}
         for show, data in shows.items():
-            found = longtail_prices.mentions_after(data["moments"].get(row["symbol"], []), data["dates"],
-                                                   born, CHECK_FIRST)
+            found = mentions_of(row["symbol"], show, data, born, verdicts)
             if not found:
                 continue
             # only a mention somebody read against the transcript and kept

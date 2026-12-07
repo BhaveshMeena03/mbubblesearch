@@ -82,6 +82,34 @@ def mentions_after(moments: list[dict], dates: dict[str, dict], first_pool: str,
     return out
 
 
+def found_moments(symbol: str, show: str, verdicts: dict[str, dict], moments: list[dict]) -> list[dict]:
+    """Lines a person found in the transcript that the token report missed.
+
+    The report keeps a few moments per ticker, so the first time it was
+    said can be absent from it. A kept verdict marked "found" stands in
+    for the missing moment. One that was read and thrown out adds nothing,
+    so it cannot push a real mention past the few that get checked.
+    """
+    have = {(m.get("episode_id"), int(m["start_seconds"])) for m in moments if m.get("start_seconds") is not None}
+    start = f"{symbol}|{show}|"
+    out = []
+    for key, verdict in verdicts.items():
+        if not key.startswith(start) or not verdict.get("found") or not verdict.get("keep"):
+            continue
+        episode_id, _, seconds = key[len(start):].rpartition("|")
+        if not episode_id or not seconds.isdigit() or (episode_id, int(seconds)) in have:
+            continue
+        out.append({
+            "episode_id": episode_id,
+            "start_seconds": float(seconds),
+            "episode_title": verdict.get("title") or "",
+            "deep_link": verdict.get("link") or "",
+            "kind": "mention",
+            "note": verdict.get("why") or "",
+        })
+    return out
+
+
 def first_after(moments: list[dict], dates: dict[str, dict], first_pool: str) -> dict | None:
     """The earliest mention on or after the day the token first traded."""
     found = mentions_after(moments, dates, first_pool, limit=1)

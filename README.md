@@ -109,7 +109,7 @@ dead pool showed 2.2 billion dollars for a token worth 1.5 million.
 3. A token that is neither listed nor verified by Coingecko is not taken
    on its name alone.
 4. Every first mention is read against the transcript, with the minute
-   around it. 864 were read and 290 thrown out: lines about a
+   around it. 865 were read and 290 thrown out: lines about a
    person, a company, an app, or another coin with the same name.
 5. The change since each token was first named is worked out a second
    time from Coingecko's own price for the coin, which is drawn from every
