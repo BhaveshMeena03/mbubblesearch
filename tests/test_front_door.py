@@ -371,10 +371,10 @@ def test_what_the_site_does_besides_search_is_on_the_front_door():
     all live and none of them was reachable from the page people land on."""
     more = PAGE.split('id="more"')[1].split("</section>")[0]
     for href in ("/calls", "/demo/assets.html", "/mcg/assets", "/threadguy/tokens",
-                 "https://x.com/mbubbleSearch", "/llms.txt"):
+                 "/early", "https://x.com/mbubbleSearch", "/llms.txt"):
         assert f'href="{href}"' in more, href
     assert 'target="_blank" rel="noopener"' in more
-    assert '<a href="/calls">Calls board</a>' in PAGE.split("<footer>")[1]
+    assert '<a href="/calls">Calls board</a><a href="/early">Who was early</a>' in PAGE.split("<footer>")[1]
     assert "\u2014" not in more and "\u2013" not in more
 
 

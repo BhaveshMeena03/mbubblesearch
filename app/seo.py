@@ -41,6 +41,7 @@ PAGES: tuple[tuple[str, str | None], ...] = (
     ("finance.html", "tradfi"),
     ("assets.html", "podcast"),
     ("calls.html", None),
+    ("early.html", None),
     ("how-it-works.html", None),
     ("extension-privacy.html", None),
 )

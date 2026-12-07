@@ -112,12 +112,37 @@ def test_the_page_is_reachable_at_its_short_address():
         assert client.get("/demo/early.html").status_code == 200
 
 
-def test_the_page_waits_for_his_ok_and_reads_only_its_own_board():
-    assert '<meta name="robots" content="noindex">' in PAGE
+def test_the_page_is_launched_and_reads_only_its_own_board():
+    """Out of hiding on 7 Dec 2026: indexed at one address, in the sitemap,
+    and on the front door with its own numbers."""
+    from app import seo
+
+    assert "noindex" not in PAGE.split("</head>")[0]
+    assert '<link rel="canonical" href="https://search.lexthedev.com/demo/early.html">' in PAGE
+    assert seo.canonical("early.html") == "https://search.lexthedev.com/demo/early.html"
+    assert seo.robots_header("/demo/early.html") is None
+    assert "<loc>https://search.lexthedev.com/demo/early.html</loc>" in seo.sitemap_xml()
     assert 'fetch(API + "/v1/early")' in PAGE
     assert "/v1/calls" not in PAGE and "/v1/threadguy" not in PAGE
-    for page in ("home.html", "podcast.html", "mcg.html", "threadguy.html", "rasmr.html", "nav.js"):
-        assert "/early" not in (ROOT / "demo" / page).read_text(), page
+
+
+def test_the_front_door_shows_the_board_with_the_boards_own_numbers():
+    home = (ROOT / "demo" / "home.html").read_text()
+    card = home.split('class="tool t-early"')[1].split('class="tool t-x"')[0]
+    assert home.count('href="/early"') == 2 and 'id="eledger"' in card
+    assert '<a class="go" href="/early">' in card
+    # Coingecko's prices are on the card, so its credit is too, as a link.
+    assert 'href="https://www.coingecko.com/en/api?utm_source=marketbubblesearch&utm_medium=referral"' in card
+    assert "powered by Coingecko API</a>" in card
+    # And in the menu every page carries.
+    assert '{ href: "/early",            name: "Who was early" }' in (ROOT / "demo" / "nav.js").read_text()
+    # Read from the board when the card is nearly on screen, never typed in.
+    filler = home.split('getElementById("eledger")')[1].split("})();")[0]
+    assert 'fetch("/v1/early")' in filler and "IntersectionObserver" in filler
+    assert "s.below" in filler and "s.priced" in filler and "s.median_now" in filler
+    assert not re.search(r"\d{2,}", card), "a number typed into the card goes stale"
+    # Text from the board is set as text, never as markup.
+    assert "innerHTML = t." not in filler and "innerHTML = m." not in filler
 
 
 def test_data_is_escaped_and_links_are_checked():
