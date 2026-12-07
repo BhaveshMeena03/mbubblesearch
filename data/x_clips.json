@@ -6815,5 +6815,36 @@
   "copies": 1,
   "heard_from": "audio",
   "placed": "2026-12-07"
+ },
+ "2129971236193407155": {
+  "account": "blknoiz06",
+  "archive": "podcast",
+  "episode_id": "x-2128603626633388181",
+  "start": 278,
+  "end": 5030,
+  "before": "and they're happy to see us back i'm happy to be back i miss doing this but um just you kind of want to in your own words just kind of give them kind of a whole quick rundown the cliff notes on everything your month your your life the last couple months and um yeah maybe tell them where they can find um those interviews and stuff yeah uh",
+  "after": "you",
+  "after_at": 5060,
+  "duration": 2300.1,
+  "matches": 4350,
+  "copies": 2,
+  "heard_from": "captions",
+  "stitched": true,
+  "placed": "2026-12-07"
+ },
+ "2129972929161298060": {
+  "account": "MCGlive",
+  "archive": "mcg",
+  "episode_id": "LW68UF8qOFc",
+  "start": 2268,
+  "end": 2435,
+  "before": "It like five or six doors that you open at the same time and you are able to enter the system And so the biggest for me risk is having too many doors into your system and not being able to monitor them. And, yeah, I think, and we have seen that for the past months, but I think the next year is going to be pretty crazy.",
+  "after": "so aeon has really progressed and you found this really exciting angle you're probably going to be very in demand from companies and software writers in terms of how they can secure their systems so if i understand it correctly like you were really focused on agent coordination before now you found this new use case that is extremely acute right now which is like hey we we want to use our agent coordination to kind of be an offensive white hack swarm basically Report vulnerabilities And I noted on your site on X here you mentioned you have in monthly reoccurring revenue Can you just talk a bit about what companies are actually paying for? Are those bug bounties that are kind of like, hey, you find it and then you say, and then they pay out? Or are they coming to Aon and saying, hey, man, look, we need help today. Like, let us sign a contract. We're going to license your swarm to kind of penetrate, test our systems and find these vulnerabilities. How does it work? How do customers come into Aon's pipeline? Yeah, so about the split. So, yeah, we have 25K of revenue just external this month. Congratulations. Thanks. About token fees or anything. It's just about security. I would say the split right now is 80% contracts and 20% back bounty.",
+  "after_at": 2443,
+  "duration": 174.6,
+  "matches": 356,
+  "copies": 2,
+  "heard_from": "audio",
+  "placed": "2026-12-07"
  }
 }
