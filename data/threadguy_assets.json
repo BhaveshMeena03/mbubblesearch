@@ -4,8 +4,8 @@
    "symbol": "BTC",
    "name": "Bitcoin",
    "asset_class": "crypto",
-   "mentions": 2993,
-   "analysis": 1703,
+   "mentions": 3013,
+   "analysis": 1721,
    "moments": [
     {
      "episode_id": "-A0rmPYG0s0",
@@ -3653,6 +3653,87 @@
      "note": "Bitcoin is mentioned in passing as an example of crypto gaining mainstream attention, with the phrase 'grandparents start asking you about Bitcoin.'"
     },
     {
+     "episode_id": "6DgsfsBCqb0",
+     "episode_title": "I Asked Cryptography Experts How To Stop The Biggest Threat To Bitcoin",
+     "start_seconds": 207.0,
+     "timestamp": "3:27",
+     "deep_link": "https://www.youtube.com/watch?v=6DgsfsBCqb0&t=207s",
+     "kind": "mention",
+     "note": "Referenced in passing when discussing reactions from Bitcoin community on CT (Crypto Twitter) regarding lattice cryptography concerns."
+    },
+    {
+     "episode_id": "6DgsfsBCqb0",
+     "episode_title": "I Asked Cryptography Experts How To Stop The Biggest Threat To Bitcoin",
+     "start_seconds": 763.0,
+     "timestamp": "12:43",
+     "deep_link": "https://www.youtube.com/watch?v=6DgsfsBCqb0&t=763s",
+     "kind": "analysis",
+     "note": "The Bitcoin network's hashing with custom ASIC buildup throughout the world costs the network about $10 billion a year; would need a billion times more compute before some things could start breaking."
+    },
+    {
+     "episode_id": "6DgsfsBCqb0",
+     "episode_title": "I Asked Cryptography Experts How To Stop The Biggest Threat To Bitcoin",
+     "start_seconds": 1340.0,
+     "timestamp": "22:20",
+     "deep_link": "https://www.youtube.com/watch?v=6DgsfsBCqb0&t=1340s",
+     "kind": "analysis",
+     "note": "Discussion of Bitcoin cryptography vulnerability, political coordination required for upgrades, and concerns about Satoshi coins in context of potential elliptic curve cryptography compromise."
+    },
+    {
+     "episode_id": "6DgsfsBCqb0",
+     "episode_title": "I Asked Cryptography Experts How To Stop The Biggest Threat To Bitcoin",
+     "start_seconds": 1436.0,
+     "timestamp": "23:56",
+     "deep_link": "https://www.youtube.com/watch?v=6DgsfsBCqb0&t=1436s",
+     "kind": "analysis",
+     "note": "Discussion about Satoshi's coins and whether their existence delegitimizes what Bitcoin stands for, including concerns about messaging and community perception."
+    },
+    {
+     "episode_id": "6DgsfsBCqb0",
+     "episode_title": "I Asked Cryptography Experts How To Stop The Biggest Threat To Bitcoin",
+     "start_seconds": 1788.0,
+     "timestamp": "29:48",
+     "deep_link": "https://www.youtube.com/watch?v=6DgsfsBCqb0&t=1788s",
+     "kind": "analysis",
+     "note": "Discussed post-quantum upgrade scenario where every Bitcoin holder would need to manually migrate their holdings; concerns raised about the time it would take due to blockchain bandwidth limitations."
+    },
+    {
+     "episode_id": "6DgsfsBCqb0",
+     "episode_title": "I Asked Cryptography Experts How To Stop The Biggest Threat To Bitcoin",
+     "start_seconds": 2164.0,
+     "timestamp": "36:04",
+     "deep_link": "https://www.youtube.com/watch?v=6DgsfsBCqb0&t=2164s",
+     "kind": "analysis",
+     "note": "Bitcoin is following a similar approach towards hash-based schemes; referenced as having computational costs quantified at a dollar amount for quantum attacks."
+    },
+    {
+     "episode_id": "6DgsfsBCqb0",
+     "episode_title": "I Asked Cryptography Experts How To Stop The Biggest Threat To Bitcoin",
+     "start_seconds": 2498.0,
+     "timestamp": "41:38",
+     "deep_link": "https://www.youtube.com/watch?v=6DgsfsBCqb0&t=2498s",
+     "kind": "analysis",
+     "note": "Discussed extensively regarding quantum computing preparedness, migration readiness, and the possibility of a 5x price drop in a theoretical scenario; speakers debate whether crypto could exist without Bitcoin."
+    },
+    {
+     "episode_id": "6DgsfsBCqb0",
+     "episode_title": "I Asked Cryptography Experts How To Stop The Biggest Threat To Bitcoin",
+     "start_seconds": 2833.0,
+     "timestamp": "47:13",
+     "deep_link": "https://www.youtube.com/watch?v=6DgsfsBCqb0&t=2833s",
+     "kind": "analysis",
+     "note": "Discussion of Bitcoin holdings at Coinbase (20% of Bitcoin held between exchange and custodian products) and expectations that Bitcoin will upgrade its chain."
+    },
+    {
+     "episode_id": "6DgsfsBCqb0",
+     "episode_title": "I Asked Cryptography Experts How To Stop The Biggest Threat To Bitcoin",
+     "start_seconds": 3286.0,
+     "timestamp": "54:46",
+     "deep_link": "https://www.youtube.com/watch?v=6DgsfsBCqb0&t=3286s",
+     "kind": "analysis",
+     "note": "Discussion of how well the migration for Bitcoin will be executed and the implications of that migration in the context of post-quantum cryptography."
+    },
+    {
      "episode_id": "6Esd0pkRuS4",
      "episode_title": "Anthropic\u2019s Revenue Leaked, Kelxyz Stops By Stream, and Pumpfun Makes a Comeback",
      "start_seconds": 168.0,
@@ -4425,6 +4506,105 @@
      "deep_link": "https://www.youtube.com/watch?v=84G-QwMas-g&t=10130s",
      "kind": "analysis",
      "note": "Bitcoin price action from this point forward is described as going to be very telling for the market."
+    },
+    {
+     "episode_id": "8I3v0AMHNnU",
+     "episode_title": "AI Is Coming For Satoshi's Bitcoin. You Have 2 Years To Prepare",
+     "start_seconds": 113.0,
+     "timestamp": "1:53",
+     "deep_link": "https://www.youtube.com/watch?v=8I3v0AMHNnU&t=113s",
+     "kind": "analysis",
+     "note": "Speaker discusses learning cryptography through textbooks when getting into Bitcoin over 10 years ago, and discusses Bitcoin's specific elliptic curve in context of potential cryptographic attacks."
+    },
+    {
+     "episode_id": "8I3v0AMHNnU",
+     "episode_title": "AI Is Coming For Satoshi's Bitcoin. You Have 2 Years To Prepare",
+     "start_seconds": 469.0,
+     "timestamp": "7:49",
+     "deep_link": "https://www.youtube.com/watch?v=8I3v0AMHNnU&t=469s",
+     "kind": "analysis",
+     "note": "Discussion of Bitcoin upgrade path forward in response to quantum computing threat, including proposal for post-quantum signature scheme to be added, with developer and custodian consensus emerging."
+    },
+    {
+     "episode_id": "8I3v0AMHNnU",
+     "episode_title": "AI Is Coming For Satoshi's Bitcoin. You Have 2 Years To Prepare",
+     "start_seconds": 723.0,
+     "timestamp": "12:03",
+     "deep_link": "https://www.youtube.com/watch?v=8I3v0AMHNnU&t=723s",
+     "kind": "analysis",
+     "note": "Discussion of Bitcoin losing security from elliptic curve cryptography at a potential rate of 10 bits per year, requiring migration of coins to hash-based signatures within a compressed timeframe."
+    },
+    {
+     "episode_id": "8I3v0AMHNnU",
+     "episode_title": "AI Is Coming For Satoshi's Bitcoin. You Have 2 Years To Prepare",
+     "start_seconds": 1205.0,
+     "timestamp": "20:05",
+     "deep_link": "https://www.youtube.com/watch?v=8I3v0AMHNnU&t=1205s",
+     "kind": "analysis",
+     "note": "Discussion of potential attack cost on Bitcoin in GPU terms under assumed cryptographic vulnerabilities, modeling scenarios where security deteriorates from 85 bits to lower levels over time."
+    },
+    {
+     "episode_id": "8I3v0AMHNnU",
+     "episode_title": "AI Is Coming For Satoshi's Bitcoin. You Have 2 Years To Prepare",
+     "start_seconds": 1715.0,
+     "timestamp": "28:35",
+     "deep_link": "https://www.youtube.com/watch?v=8I3v0AMHNnU&t=1715s",
+     "kind": "mention",
+     "note": "Discussed in context of post-quantum cryptography migration and politics around vulnerable coins that haven't migrated."
+    },
+    {
+     "episode_id": "8I3v0AMHNnU",
+     "episode_title": "AI Is Coming For Satoshi's Bitcoin. You Have 2 Years To Prepare",
+     "start_seconds": 1795.0,
+     "timestamp": "29:55",
+     "deep_link": "https://www.youtube.com/watch?v=8I3v0AMHNnU&t=1795s",
+     "kind": "analysis",
+     "note": "Discussed extensively regarding quantum computing threats, potential coin freezing scenarios, protocol forks, and the role of ETF sponsors (BlackRock, Fidelity, Franklin Templeton) in determining which side of a fork to support."
+    },
+    {
+     "episode_id": "8I3v0AMHNnU",
+     "episode_title": "AI Is Coming For Satoshi's Bitcoin. You Have 2 Years To Prepare",
+     "start_seconds": 2142.0,
+     "timestamp": "35:42",
+     "deep_link": "https://www.youtube.com/watch?v=8I3v0AMHNnU&t=2142s",
+     "kind": "analysis",
+     "note": "Discussed Tether's potential influence on Bitcoin's direction and the challenges asset managers face regarding Bitcoin's regulatory and technical risks, including concerns about block rewards halving over time and security implications."
+    },
+    {
+     "episode_id": "8I3v0AMHNnU",
+     "episode_title": "AI Is Coming For Satoshi's Bitcoin. You Have 2 Years To Prepare",
+     "start_seconds": 2491.0,
+     "timestamp": "41:31",
+     "deep_link": "https://www.youtube.com/watch?v=8I3v0AMHNnU&t=2491s",
+     "kind": "analysis",
+     "note": "Discussion of Bitcoin security vulnerabilities when cracking costs reach $1.5 billion and the concept of Bitcoin becoming unsafe at certain security thresholds."
+    },
+    {
+     "episode_id": "8I3v0AMHNnU",
+     "episode_title": "AI Is Coming For Satoshi's Bitcoin. You Have 2 Years To Prepare",
+     "start_seconds": 2825.0,
+     "timestamp": "47:05",
+     "deep_link": "https://www.youtube.com/watch?v=8I3v0AMHNnU&t=2825s",
+     "kind": "analysis",
+     "note": "Discussed as increasingly financialized with Wall Street stakeholders; debated whether the block size war victory actually harmed Bitcoin by entrenching ultra-conservative development culture and lack of adaptability to future cryptographic needs."
+    },
+    {
+     "episode_id": "8I3v0AMHNnU",
+     "episode_title": "AI Is Coming For Satoshi's Bitcoin. You Have 2 Years To Prepare",
+     "start_seconds": 3233.0,
+     "timestamp": "53:53",
+     "deep_link": "https://www.youtube.com/watch?v=8I3v0AMHNnU&t=3233s",
+     "kind": "analysis",
+     "note": "Speaker discusses Bitcoin as a trillion-dollar asset class that almost died many times in early days, now worth $42K and previously at $100K. Speaker has never sold Bitcoin and will not short it, expressing conviction in fixing Bitcoin's technical issues related to cryptographic security."
+    },
+    {
+     "episode_id": "8I3v0AMHNnU",
+     "episode_title": "AI Is Coming For Satoshi's Bitcoin. You Have 2 Years To Prepare",
+     "start_seconds": 3514.0,
+     "timestamp": "58:34",
+     "deep_link": "https://www.youtube.com/watch?v=8I3v0AMHNnU&t=3514s",
+     "kind": "analysis",
+     "note": "Discussion on the future of Bitcoin, including intellectual engagement with the community, quantum-related concerns, and comparisons with Ethereum's handling of post-quantum cryptography."
     },
     {
      "episode_id": "8Xdyla5sLF8",
@@ -26945,15 +27125,15 @@
      "note": "Speaker describes Bitcoin as being in free fall and characterizes the price action over 295 days as extremely painful."
     }
    ],
-   "episode_count": 558,
+   "episode_count": 560,
    "single_reference": false
   },
   {
    "symbol": "SOL",
    "name": "Solana",
    "asset_class": "crypto",
-   "mentions": 1263,
-   "analysis": 592,
+   "mentions": 1268,
+   "analysis": 593,
    "moments": [
     {
      "episode_id": "-A0rmPYG0s0",
@@ -28585,6 +28765,33 @@
      "note": "Speaker compares Solana's media coverage to Flow, noting Solana has received more attention; later discusses how culture exists on Solana and Ethereum as key differentiators from Flow."
     },
     {
+     "episode_id": "6DgsfsBCqb0",
+     "episode_title": "I Asked Cryptography Experts How To Stop The Biggest Threat To Bitcoin",
+     "start_seconds": 2081.0,
+     "timestamp": "34:41",
+     "deep_link": "https://www.youtube.com/watch?v=6DgsfsBCqb0&t=2081s",
+     "kind": "mention",
+     "note": "Mentioned as one of the systems being upgraded to post-quantum cryptography."
+    },
+    {
+     "episode_id": "6DgsfsBCqb0",
+     "episode_title": "I Asked Cryptography Experts How To Stop The Biggest Threat To Bitcoin",
+     "start_seconds": 2573.0,
+     "timestamp": "42:53",
+     "deep_link": "https://www.youtube.com/watch?v=6DgsfsBCqb0&t=2573s",
+     "kind": "mention",
+     "note": "Named as one of several projects (along with Near, Zcash, and Ethereum) that will be ready in advance for quantum computing migration."
+    },
+    {
+     "episode_id": "6DgsfsBCqb0",
+     "episode_title": "I Asked Cryptography Experts How To Stop The Biggest Threat To Bitcoin",
+     "start_seconds": 2840.0,
+     "timestamp": "47:20",
+     "deep_link": "https://www.youtube.com/watch?v=6DgsfsBCqb0&t=2840s",
+     "kind": "mention",
+     "note": "Mentioned as one of the chains that is expected to upgrade."
+    },
+    {
      "episode_id": "6FXZq-UAG6A",
      "episode_title": "How Pumpfun ACTUALLY works | Founder Explains for BEGINNERS",
      "start_seconds": 43.0,
@@ -28898,6 +29105,24 @@
      "deep_link": "https://www.youtube.com/watch?v=84G-QwMas-g&t=8132s",
      "kind": "mention",
      "note": "YouTube chat user made 1k SOL on a trade, valued at approximately $80,000-$85,000."
+    },
+    {
+     "episode_id": "8I3v0AMHNnU",
+     "episode_title": "AI Is Coming For Satoshi's Bitcoin. You Have 2 Years To Prepare",
+     "start_seconds": 925.0,
+     "timestamp": "15:25",
+     "deep_link": "https://www.youtube.com/watch?v=8I3v0AMHNnU&t=925s",
+     "kind": "analysis",
+     "note": "Solana cited as having 500 times more data flowing through it per second than Bitcoin, used as a comparison point for how blockchains can handle larger blocks."
+    },
+    {
+     "episode_id": "8I3v0AMHNnU",
+     "episode_title": "AI Is Coming For Satoshi's Bitcoin. You Have 2 Years To Prepare",
+     "start_seconds": 2859.0,
+     "timestamp": "47:39",
+     "deep_link": "https://www.youtube.com/watch?v=8I3v0AMHNnU&t=2859s",
+     "kind": "mention",
+     "note": "Referenced as analogy when describing a 'Solana faction inside of Bitcoin' that wanted to increase block size to make Bitcoin function as a payments network."
     },
     {
      "episode_id": "8ePuL0cxNnA",
@@ -38323,15 +38548,15 @@
      "note": "Solana price quoted at 71 (implied dollars)."
     }
    ],
-   "episode_count": 448,
+   "episode_count": 450,
    "single_reference": false
   },
   {
    "symbol": "ZEC",
    "name": "Zcash",
    "asset_class": "crypto",
-   "mentions": 974,
-   "analysis": 553,
+   "mentions": 978,
+   "analysis": 554,
    "moments": [
     {
      "episode_id": "-IboaV4KXK8",
@@ -39466,6 +39691,42 @@
      "deep_link": "https://www.youtube.com/watch?v=686f1IKnWgE&t=319s",
      "kind": "mention",
      "note": "Zcash is under 500."
+    },
+    {
+     "episode_id": "6DgsfsBCqb0",
+     "episode_title": "I Asked Cryptography Experts How To Stop The Biggest Threat To Bitcoin",
+     "start_seconds": 318.0,
+     "timestamp": "5:18",
+     "deep_link": "https://www.youtube.com/watch?v=6DgsfsBCqb0&t=318s",
+     "kind": "mention",
+     "note": "Mentioned in context of cryptographic vulnerability discussion; someone suggested cracking Zcash first in relation to shielded pools."
+    },
+    {
+     "episode_id": "6DgsfsBCqb0",
+     "episode_title": "I Asked Cryptography Experts How To Stop The Biggest Threat To Bitcoin",
+     "start_seconds": 2164.0,
+     "timestamp": "36:04",
+     "deep_link": "https://www.youtube.com/watch?v=6DgsfsBCqb0&t=2164s",
+     "kind": "analysis",
+     "note": "Zcash is leading towards hash-based cryptographic schemes for user private keys as a security approach; the project includes original authors of hash-based signatures like Sphincs."
+    },
+    {
+     "episode_id": "6DgsfsBCqb0",
+     "episode_title": "I Asked Cryptography Experts How To Stop The Biggest Threat To Bitcoin",
+     "start_seconds": 2573.0,
+     "timestamp": "42:53",
+     "deep_link": "https://www.youtube.com/watch?v=6DgsfsBCqb0&t=2573s",
+     "kind": "mention",
+     "note": "Named as one of several projects that will be ready in advance for quantum computing migration."
+    },
+    {
+     "episode_id": "6DgsfsBCqb0",
+     "episode_title": "I Asked Cryptography Experts How To Stop The Biggest Threat To Bitcoin",
+     "start_seconds": 2840.0,
+     "timestamp": "47:20",
+     "deep_link": "https://www.youtube.com/watch?v=6DgsfsBCqb0&t=2840s",
+     "kind": "mention",
+     "note": "Mentioned as one of the chains expected to upgrade."
     },
     {
      "episode_id": "6Esd0pkRuS4",
@@ -47100,7 +47361,7 @@
      "note": "Speaker mentioned ZEC at 1000 in passing, alongside Bitcoin at 74."
     }
    ],
-   "episode_count": 312,
+   "episode_count": 313,
    "single_reference": false
   },
   {
@@ -54138,8 +54399,8 @@
    "symbol": "ETH",
    "name": "Ethereum",
    "asset_class": "crypto",
-   "mentions": 1058,
-   "analysis": 479,
+   "mentions": 1061,
+   "analysis": 480,
    "moments": [
     {
      "episode_id": "-A0rmPYG0s0",
@@ -55366,6 +55627,24 @@
      "note": "Mentioned in context of brands potentially doing drops on Ethereum."
     },
     {
+     "episode_id": "6DgsfsBCqb0",
+     "episode_title": "I Asked Cryptography Experts How To Stop The Biggest Threat To Bitcoin",
+     "start_seconds": 2573.0,
+     "timestamp": "42:53",
+     "deep_link": "https://www.youtube.com/watch?v=6DgsfsBCqb0&t=2573s",
+     "kind": "mention",
+     "note": "Named as one of several projects that will be ready in advance for quantum computing migration."
+    },
+    {
+     "episode_id": "6DgsfsBCqb0",
+     "episode_title": "I Asked Cryptography Experts How To Stop The Biggest Threat To Bitcoin",
+     "start_seconds": 2840.0,
+     "timestamp": "47:20",
+     "deep_link": "https://www.youtube.com/watch?v=6DgsfsBCqb0&t=2840s",
+     "kind": "mention",
+     "note": "Mentioned as being on top of the chain upgrade."
+    },
+    {
      "episode_id": "6FXZq-UAG6A",
      "episode_title": "How Pumpfun ACTUALLY works | Founder Explains for BEGINNERS",
      "start_seconds": 43.0,
@@ -55598,6 +55877,15 @@
      "deep_link": "https://www.youtube.com/watch?v=84G-QwMas-g&t=10199s",
      "kind": "analysis",
      "note": "Ethereum is discussed as having strong fundamentals with much being built on it; Tom Lee is quoted as bullish on Ethereum, and a speaker mentions buying more Ethereum on the dip at approximately $100 million per week at current price levels."
+    },
+    {
+     "episode_id": "8I3v0AMHNnU",
+     "episode_title": "AI Is Coming For Satoshi's Bitcoin. You Have 2 Years To Prepare",
+     "start_seconds": 3606.0,
+     "timestamp": "1:00:06",
+     "deep_link": "https://www.youtube.com/watch?v=8I3v0AMHNnU&t=3606s",
+     "kind": "analysis",
+     "note": "Ethereum core developers credited for being ahead on quantum-related cryptographic challenges, including reprioritizing their roadmap around hash-based signatures before the quantum problem became widely discussed."
     },
     {
      "episode_id": "8ePuL0cxNnA",
@@ -63664,7 +63952,7 @@
      "note": "Ethereum price quoted at 1750 (implied dollars)."
     }
    ],
-   "episode_count": 415,
+   "episode_count": 417,
    "single_reference": false
   },
   {
@@ -131190,7 +131478,7 @@
    "symbol": "USDT",
    "name": "Tether",
    "asset_class": "crypto",
-   "mentions": 96,
+   "mentions": 97,
    "analysis": 51,
    "moments": [
     {
@@ -131336,6 +131624,15 @@
      "deep_link": "https://www.youtube.com/watch?v=6U5O6GSAPdU&t=400s",
      "kind": "analysis",
      "note": "Speaker discusses stablecoins as real and important in the world, being used for increasingly more applications including DoorDash driver payments on Tempo."
+    },
+    {
+     "episode_id": "8I3v0AMHNnU",
+     "episode_title": "AI Is Coming For Satoshi's Bitcoin. You Have 2 Years To Prepare",
+     "start_seconds": 2142.0,
+     "timestamp": "35:42",
+     "deep_link": "https://www.youtube.com/watch?v=8I3v0AMHNnU&t=2142s",
+     "kind": "mention",
+     "note": "Mentioned as potentially influencing Bitcoin's market direction; described as an anti-freeze mechanism."
     },
     {
      "episode_id": "Ajp2ayr40F8",
@@ -132058,14 +132355,14 @@
      "note": "Speaker mentioned Tether equity as untradeable compared to Circle."
     }
    ],
-   "episode_count": 66,
+   "episode_count": 67,
    "single_reference": false
   },
   {
    "symbol": "NEAR",
    "name": "Near",
    "asset_class": "crypto",
-   "mentions": 127,
+   "mentions": 128,
    "analysis": 50,
    "moments": [
     {
@@ -132274,6 +132571,15 @@
      "deep_link": "https://www.youtube.com/watch?v=60AzVdev5hU&t=1096s",
      "kind": "mention",
      "note": "Speaker mentions NEAR in passing when discussing potential upside multiples compared to other coins."
+    },
+    {
+     "episode_id": "6DgsfsBCqb0",
+     "episode_title": "I Asked Cryptography Experts How To Stop The Biggest Threat To Bitcoin",
+     "start_seconds": 2573.0,
+     "timestamp": "42:53",
+     "deep_link": "https://www.youtube.com/watch?v=6DgsfsBCqb0&t=2573s",
+     "kind": "mention",
+     "note": "Named as one of several projects that will be ready in advance for quantum computing migration."
     },
     {
      "episode_id": "6WP7HN3NYIg",
@@ -133212,7 +133518,7 @@
      "note": "Near mentioned alongside Uniswap as a larger-cap token that funds prefer to size into."
     }
    ],
-   "episode_count": 70,
+   "episode_count": 71,
    "single_reference": false
   },
   {
@@ -189413,6 +189719,134 @@
    "single_reference": false
   },
   {
+   "symbol": "BCH",
+   "name": "Bitcoin Cash",
+   "asset_class": "crypto",
+   "mentions": 13,
+   "analysis": 6,
+   "moments": [
+    {
+     "episode_id": "2_9rEE4GvhQ",
+     "episode_title": "Meta Muse is Incredible, Mando Shares Alpha, and Plumbers Take Over",
+     "start_seconds": 11.0,
+     "timestamp": "0:11",
+     "deep_link": "https://www.youtube.com/watch?v=2_9rEE4GvhQ&t=11s",
+     "kind": "analysis",
+     "note": "CME to launch Bitcoin Cash futures on October 19th with standard and micro contract sizes; BCH up 15% since announcement."
+    },
+    {
+     "episode_id": "60AzVdev5hU",
+     "episode_title": "Zcash Is the Only 10x Left - Rekt Mando",
+     "start_seconds": 1871.0,
+     "timestamp": "31:11",
+     "deep_link": "https://www.youtube.com/watch?v=60AzVdev5hU&t=1871s",
+     "kind": "mention",
+     "note": "Mentioned in comparison as having reached 20% of Bitcoin's market cap at its all-time high for multiple months."
+    },
+    {
+     "episode_id": "60AzVdev5hU",
+     "episode_title": "Zcash Is the Only 10x Left - Rekt Mando",
+     "start_seconds": 1884.0,
+     "timestamp": "31:24",
+     "deep_link": "https://www.youtube.com/watch?v=60AzVdev5hU&t=1884s",
+     "kind": "mention",
+     "note": "Mentioned as having correlated movement with Zcash and Litecoin to the present day."
+    },
+    {
+     "episode_id": "8I3v0AMHNnU",
+     "episode_title": "AI Is Coming For Satoshi's Bitcoin. You Have 2 Years To Prepare",
+     "start_seconds": 2662.0,
+     "timestamp": "44:22",
+     "deep_link": "https://www.youtube.com/watch?v=8I3v0AMHNnU&t=2662s",
+     "kind": "analysis",
+     "note": "Discussed as a contested hard fork from Bitcoin in 2017; speaker noted Bitcoin Cash rallied to 0.4 of BTC in early 2018 before ultimately losing to Bitcoin."
+    },
+    {
+     "episode_id": "GZ9X_vk1Z-s",
+     "episode_title": "I Met Dan Romero, Creator Of Farcaster",
+     "start_seconds": 5032.0,
+     "timestamp": "1:23:52",
+     "deep_link": "https://www.youtube.com/watch?v=GZ9X_vk1Z-s&t=5032s",
+     "kind": "analysis",
+     "note": "Discussed regarding a 2017 Coinbase incident involving insider trading accusations related to the asset's listing, API leak, and delayed withdrawal access."
+    },
+    {
+     "episode_id": "Zc7gZiQkwNA",
+     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
+     "start_seconds": 417.0,
+     "timestamp": "6:57",
+     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=417s",
+     "kind": "mention",
+     "note": "CME Group is expanding its crypto derivatives lineup with Bitcoin Cash and Uniswap futures, launching on October 19th."
+    },
+    {
+     "episode_id": "Zc7gZiQkwNA",
+     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
+     "start_seconds": 443.0,
+     "timestamp": "7:23",
+     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=443s",
+     "kind": "analysis",
+     "note": "Bitcoin Cash futures contracts are coming in both standard and micro sizes; speaker notes it's up 15% since the CME announcement."
+    },
+    {
+     "episode_id": "Zc7gZiQkwNA",
+     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
+     "start_seconds": 1295.0,
+     "timestamp": "21:35",
+     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=1295s",
+     "kind": "mention",
+     "note": "Bitcoin Cash was up 15%."
+    },
+    {
+     "episode_id": "Zc7gZiQkwNA",
+     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
+     "start_seconds": 3796.0,
+     "timestamp": "1:03:16",
+     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=3796s",
+     "kind": "analysis",
+     "note": "Up 18%, speaker notes it did not retrace like other alts."
+    },
+    {
+     "episode_id": "Zc7gZiQkwNA",
+     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
+     "start_seconds": 7665.0,
+     "timestamp": "2:07:45",
+     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=7665s",
+     "kind": "mention",
+     "note": "Bitcoin Cash was referenced as comparison point for historical market cap ratio analysis relative to Bitcoin."
+    },
+    {
+     "episode_id": "l5fN0S9CHYY",
+     "episode_title": "How To Make MILLIONS From AI Crypto w/ Raoul Pal (HEATED DEBATE)",
+     "start_seconds": 712.0,
+     "timestamp": "11:52",
+     "deep_link": "https://www.youtube.com/watch?v=l5fN0S9CHYY&t=712s",
+     "kind": "mention",
+     "note": "Mentioned in context of a Bitcoin fork debate in 2017 that caused the speaker to exit their position."
+    },
+    {
+     "episode_id": "lPh0wKyISUk",
+     "episode_title": "Bawdy: ZEC vs XMR, Dark Markets, Monero's Bull Case and More | TG Podcast",
+     "start_seconds": 379.0,
+     "timestamp": "6:19",
+     "deep_link": "https://www.youtube.com/watch?v=lPh0wKyISUk&t=379s",
+     "kind": "analysis",
+     "note": "Speaker mentions Bitcoin Cash is worth $12 billion and discusses the Bitcoin Cash vs Bitcoin civil war in 2017 related to block size increases."
+    },
+    {
+     "episode_id": "vg_C4atXx3w",
+     "episode_title": "MARKET OPEN: Crypto is an AI LOSER, Meta Muse is BACK, The Anthropic IPO",
+     "start_seconds": 6548.0,
+     "timestamp": "1:49:08",
+     "deep_link": "https://www.youtube.com/watch?v=vg_C4atXx3w&t=6548s",
+     "kind": "mention",
+     "note": "Bitcoin Cash was mentioned as splitting off from Bitcoin during the 2017-2018 block wars, with exchanges having to determine which ticker represented the 'real Bitcoin'."
+    }
+   ],
+   "episode_count": 8,
+   "single_reference": false
+  },
+  {
    "symbol": "PEARL",
    "name": "Pearl",
    "asset_class": "crypto",
@@ -192817,125 +193251,6 @@
     }
    ],
    "episode_count": 10,
-   "single_reference": false
-  },
-  {
-   "symbol": "BCH",
-   "name": "Bitcoin Cash",
-   "asset_class": "crypto",
-   "mentions": 12,
-   "analysis": 5,
-   "moments": [
-    {
-     "episode_id": "2_9rEE4GvhQ",
-     "episode_title": "Meta Muse is Incredible, Mando Shares Alpha, and Plumbers Take Over",
-     "start_seconds": 11.0,
-     "timestamp": "0:11",
-     "deep_link": "https://www.youtube.com/watch?v=2_9rEE4GvhQ&t=11s",
-     "kind": "analysis",
-     "note": "CME to launch Bitcoin Cash futures on October 19th with standard and micro contract sizes; BCH up 15% since announcement."
-    },
-    {
-     "episode_id": "60AzVdev5hU",
-     "episode_title": "Zcash Is the Only 10x Left - Rekt Mando",
-     "start_seconds": 1871.0,
-     "timestamp": "31:11",
-     "deep_link": "https://www.youtube.com/watch?v=60AzVdev5hU&t=1871s",
-     "kind": "mention",
-     "note": "Mentioned in comparison as having reached 20% of Bitcoin's market cap at its all-time high for multiple months."
-    },
-    {
-     "episode_id": "60AzVdev5hU",
-     "episode_title": "Zcash Is the Only 10x Left - Rekt Mando",
-     "start_seconds": 1884.0,
-     "timestamp": "31:24",
-     "deep_link": "https://www.youtube.com/watch?v=60AzVdev5hU&t=1884s",
-     "kind": "mention",
-     "note": "Mentioned as having correlated movement with Zcash and Litecoin to the present day."
-    },
-    {
-     "episode_id": "GZ9X_vk1Z-s",
-     "episode_title": "I Met Dan Romero, Creator Of Farcaster",
-     "start_seconds": 5032.0,
-     "timestamp": "1:23:52",
-     "deep_link": "https://www.youtube.com/watch?v=GZ9X_vk1Z-s&t=5032s",
-     "kind": "analysis",
-     "note": "Discussed regarding a 2017 Coinbase incident involving insider trading accusations related to the asset's listing, API leak, and delayed withdrawal access."
-    },
-    {
-     "episode_id": "Zc7gZiQkwNA",
-     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
-     "start_seconds": 417.0,
-     "timestamp": "6:57",
-     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=417s",
-     "kind": "mention",
-     "note": "CME Group is expanding its crypto derivatives lineup with Bitcoin Cash and Uniswap futures, launching on October 19th."
-    },
-    {
-     "episode_id": "Zc7gZiQkwNA",
-     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
-     "start_seconds": 443.0,
-     "timestamp": "7:23",
-     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=443s",
-     "kind": "analysis",
-     "note": "Bitcoin Cash futures contracts are coming in both standard and micro sizes; speaker notes it's up 15% since the CME announcement."
-    },
-    {
-     "episode_id": "Zc7gZiQkwNA",
-     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
-     "start_seconds": 1295.0,
-     "timestamp": "21:35",
-     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=1295s",
-     "kind": "mention",
-     "note": "Bitcoin Cash was up 15%."
-    },
-    {
-     "episode_id": "Zc7gZiQkwNA",
-     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
-     "start_seconds": 3796.0,
-     "timestamp": "1:03:16",
-     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=3796s",
-     "kind": "analysis",
-     "note": "Up 18%, speaker notes it did not retrace like other alts."
-    },
-    {
-     "episode_id": "Zc7gZiQkwNA",
-     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
-     "start_seconds": 7665.0,
-     "timestamp": "2:07:45",
-     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=7665s",
-     "kind": "mention",
-     "note": "Bitcoin Cash was referenced as comparison point for historical market cap ratio analysis relative to Bitcoin."
-    },
-    {
-     "episode_id": "l5fN0S9CHYY",
-     "episode_title": "How To Make MILLIONS From AI Crypto w/ Raoul Pal (HEATED DEBATE)",
-     "start_seconds": 712.0,
-     "timestamp": "11:52",
-     "deep_link": "https://www.youtube.com/watch?v=l5fN0S9CHYY&t=712s",
-     "kind": "mention",
-     "note": "Mentioned in context of a Bitcoin fork debate in 2017 that caused the speaker to exit their position."
-    },
-    {
-     "episode_id": "lPh0wKyISUk",
-     "episode_title": "Bawdy: ZEC vs XMR, Dark Markets, Monero's Bull Case and More | TG Podcast",
-     "start_seconds": 379.0,
-     "timestamp": "6:19",
-     "deep_link": "https://www.youtube.com/watch?v=lPh0wKyISUk&t=379s",
-     "kind": "analysis",
-     "note": "Speaker mentions Bitcoin Cash is worth $12 billion and discusses the Bitcoin Cash vs Bitcoin civil war in 2017 related to block size increases."
-    },
-    {
-     "episode_id": "vg_C4atXx3w",
-     "episode_title": "MARKET OPEN: Crypto is an AI LOSER, Meta Muse is BACK, The Anthropic IPO",
-     "start_seconds": 6548.0,
-     "timestamp": "1:49:08",
-     "deep_link": "https://www.youtube.com/watch?v=vg_C4atXx3w&t=6548s",
-     "kind": "mention",
-     "note": "Bitcoin Cash was mentioned as splitting off from Bitcoin during the 2017-2018 block wars, with exchanges having to determine which ticker represented the 'real Bitcoin'."
-    }
-   ],
-   "episode_count": 7,
    "single_reference": false
   },
   {
@@ -242608,10 +242923,10 @@
    "single_reference": true
   }
  ],
- "total_hits": 24606,
- "dropped_low_confidence": 1900,
+ "total_hits": 24641,
+ "dropped_low_confidence": 1901,
  "dropped_not_an_asset": 1467,
- "episodes_processed": 681,
+ "episodes_processed": 683,
  "episode_ids": [
   "-A0rmPYG0s0",
   "-CYcuGbAnpI",
@@ -242714,6 +243029,7 @@
   "67rkaWvWGpE",
   "686f1IKnWgE",
   "6AHw-0SLmXo",
+  "6DgsfsBCqb0",
   "6Esd0pkRuS4",
   "6FXZq-UAG6A",
   "6LMZwl10Ts4",
@@ -242733,6 +243049,7 @@
   "7ydPj9pJcqY",
   "83EdizHjxRg",
   "84G-QwMas-g",
+  "8I3v0AMHNnU",
   "8Xdyla5sLF8",
   "8ePuL0cxNnA",
   "8uYau2r6NsQ",
