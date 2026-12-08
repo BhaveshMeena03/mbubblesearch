@@ -313,6 +313,10 @@ async def _run_x_bot(app: FastAPI, settings) -> None:
         # rasmr's, by the same two rules: his name or @rasmr_eth, or a
         # bare question in one of his threads.
         rasmr_index=getattr(app.state, "rasmr", None),
+        # Each streamer's own archive that started (STREAMERS). Never a
+        # shelf for anybody else's question: see streamer_for.
+        streamers={who: {**STREAMERS[who], "index": index}
+                   for who, index in getattr(app.state, "streamers", {}).items()},
         daily_reply_cap=settings.x_bot_daily_reply_cap,
         per_thread_cap=settings.x_bot_per_thread_cap,
         include_links=settings.x_bot_include_links,
@@ -3843,6 +3847,12 @@ STREAMERS: dict[str, dict] = {
         # His YouTube streams that also went out on X (from 6 Oct 2026), and
         # how far apart the two run: X second = YouTube second + offset.
         "links": _ROOT / "data" / "zach_broadcast_links.json",
+        # The bot answers from this archive when he asks about himself, when
+        # a mention names him, or in his threads (app/x_bot.streamer_for).
+        # The id from his own tweet's metadata: a handle can change hands.
+        "x_id": "1531327171",
+        "x_handle": "CryptoZachLA",
+        "called": r"(?i)\b(?:crypto\s?zach(?:la)?|zach)\b",
         # Each asked of the archive before it went here, and each answered.
         "tries": [
             "when did i mention bitcoin at 48k",

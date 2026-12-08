@@ -80,7 +80,7 @@ async def compose(text: str, author: str | None) -> str | None:
     os.environ.update(production_settings())
     from app import main as live
     from app.config import get_settings
-    from app.podcast import PodcastIndex
+    from app.podcast import PodcastIndex, streamer_prompt
     from app.summaries import SummaryStore
     from app.x_api import Mention
     from app.x_bot import MentionBot, load_guest_windows
@@ -114,11 +114,23 @@ async def compose(text: str, author: str | None) -> str | None:
         follow = getattr(index, "follow", None)
         if follow is not None:
             follow(shelves[name])
+    # Streamers' own archives, built the way the server builds them.
+    streamers = {}
+    for who, spec in live.STREAMERS.items():
+        index = archive(lambda spec=spec: PodcastIndex(
+            namespace=spec["namespace"], system_prompt=streamer_prompt(spec["name"])),
+            lambda who=who: live._streamer_episodes(who))
+        if index is not None:
+            follow = getattr(index, "follow", None)
+            if follow is not None:
+                follow(live._shelf_of(lambda who=who: live._streamer_episodes(who)))
+            streamers[who] = {**spec, "index": index}
 
     bot = MentionBot(
         NoX(settings.x_bot_user_id), rooms["podcast"],
         elon_index=rooms["elon"], tradfi_index=rooms["tradfi"], mcg_index=rooms["mcg"],
         threadguy_index=rooms["threadguy"], rasmr_index=rooms["rasmr"],
+        streamers=streamers,
         daily_reply_cap=settings.x_bot_daily_reply_cap,
         per_thread_cap=settings.x_bot_per_thread_cap,
         include_links=settings.x_bot_include_links,

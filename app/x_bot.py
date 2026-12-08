@@ -3865,6 +3865,45 @@ def rasmr_thread(mention_text: str) -> bool:
     return bool(lead and _RASMR_HANDLES.search(lead.group(0)))
 
 
+def streamer_for(routed_on: str, mention_text: str, author_id: str,
+                 streamers: dict) -> tuple[str | None, bool]:
+    """Which streamer's own archive (STREAMERS in app/main.py) a mention is
+    for, and whether the mention itself chose it.
+
+    Chosen, in this order:
+      - he asks about himself: "what did i say about bitcoin 48k level?"
+        from @CryptoZachLA is about his own streams, whatever else it
+        names. Lex told him to ask exactly that on 9 Dec 2026. Read off
+        the author id, never the text, so nobody else's "i" lands here;
+      - the question names him ahead of any other archive, the rule rasmr
+        has: "what did zach say about ansem" wants Zach, "what did ansem
+        say about zach" wants Ansem;
+      - he asks, and names no other archive.
+    Not chosen, only suggested: asked in a thread he leads and naming
+    nothing. A miss there may still be answered from another archive.
+    """
+    text = _OWN_HANDLE.sub(" ", routed_on or "")
+    others = [m.start() for pattern in (_OF_THE_SHOW, _OF_THE_MUSK_ARCHIVE,
+                                         _OF_THE_MCG_ARCHIVE, _OF_THREADGUY,
+                                         _OF_RASMR)
+              if (m := pattern.search(text))]
+    for slug, spec in streamers.items():
+        his = str(spec.get("x_id") or "") == str(author_id or "")
+        if his and _ASKS_ABOUT_SELF.search(text):
+            return slug, True
+        named = spec.get("called") and re.search(spec["called"], text)
+        if named and all(named.start() < at for at in others):
+            return slug, True
+        if his and not others:
+            return slug, True
+    lead = _LEADING_HANDLES.match(mention_text or "")
+    for slug, spec in streamers.items():
+        handle = spec.get("x_handle")
+        if lead and handle and re.search(rf"(?i)@{re.escape(handle)}\b", lead.group(0)):
+            return slug, False
+    return None, False
+
+
 def corpus_for(question: str) -> str:
     """"podcast" or "elon" — which archive should answer this.
 
@@ -3977,6 +4016,9 @@ class MentionBot:
                  tradfi_index=None,
                  threadguy_index=None,
                  rasmr_index=None,
+                 # Streamers' own archives (STREAMERS in app/main.py):
+                 # slug -> {"index", "name", "x_id", "x_handle", "called"}.
+                 streamers: dict | None = None,
                  state_path: Path = STATE_PATH) -> None:
         self._client = client
         self._index = index
@@ -4035,6 +4077,12 @@ class MentionBot:
         # audience. A stranger getting no reply costs nothing. One of
         # them getting no reply is the only failure here that does.
         self._priority = set(priority_authors or ())
+        # Only the ones that started. A streamer whose archive is his own
+        # is also never met with silence: he is the one who shows it off.
+        self._streamers = {slug: spec for slug, spec in (streamers or {}).items()
+                           if spec.get("index") is not None}
+        self._priority |= {str(spec["x_id"]) for spec in self._streamers.values()
+                           if spec.get("x_id")}
         # author id -> the name that speaker carries in the
         # archive, so a host can ask what he himself said.
         self._speaker_ids = dict(speaker_ids or {})
@@ -4958,6 +5006,17 @@ class MentionBot:
         if corpus != "podcast" and not available.get(corpus):
             corpus = "podcast"
         index = available.get(corpus) or self._index
+        # A streamer's own archive, when the mention chose it, or when it
+        # was asked in his thread and nothing else was chosen. Kept out of
+        # `available`, so a miss elsewhere is never answered from his
+        # streams: those are his, not a shelf for anybody's question.
+        streamer, chosen = streamer_for(routed_on, mention.text,
+                                        mention.author_id, self._streamers)
+        if streamer and (chosen or (corpus == "podcast"
+                                    and not routed_on_evidence(routed_on))):
+            corpus, index = streamer, self._streamers[streamer]["index"]
+        else:
+            chosen = False
         if corpus != "podcast":
             logger.info("%s: answering from the %s archive", mention.id, corpus)
 
@@ -5007,8 +5066,11 @@ class MentionBot:
         # would be answering something nobody asked.
         #
         # Costs one retrieval per rescued question, on misses only.
+        # A streamer asking about himself, or a question naming him, has
+        # been answered by his archive even when it found nothing: Ansem's
+        # 48k is not his.
         if (is_a_miss(result.answer) and not salvage(result.answer)
-                and not routed_on_evidence(routed_on)):
+                and not routed_on_evidence(routed_on) and not chosen):
             # The broadcast too, when it was not the first shelf tried: a
             # question routed to ThreadGuy by its thread alone can still
             # be one the show answers.

@@ -108,6 +108,29 @@ def said_phrases(said: list[str]) -> list[str]:
     return list(dict.fromkeys(found))
 
 
+def level_forms(query: str) -> list[str]:
+    """Every way a price level the query names is written in this index.
+
+    A level is asked one way and said another. Zach's "what did i say about
+    bitcoin 48k" (9 Dec 2026) missed the line it was asked for, because the
+    transcript wrote "down to like 52,000, 48,000", which tokenises as the
+    phrase "48 000", and only "48k" was looked up.
+    """
+    from app.said import level_name, levels  # said imports this module
+
+    forms = []
+    for value in sorted(levels(query)):
+        name = level_name(value)               # 48k, 63.7k, 1.5m
+        spoken = {"k": "thousand", "m": "million", "b": "billion"}.get(name[-1:])
+        forms.append(name)
+        if spoken:
+            forms.append(f"{name[:-1]} {spoken}")
+        if 1000 <= value < 1_000_000:
+            thousands, rest = divmod(value, 1000)
+            forms.append(f"{thousands} {rest:03d}")
+    return forms
+
+
 def worth_indexing(word: str) -> bool:
     """Three characters or more, or two that mix letters and digits.
 
@@ -185,6 +208,7 @@ class TermIndex:
         # of its words is not: the window that says it then outranks the
         # ones that only say half of it.
         found += [p for p in said_phrases(said) if self._known(p)]
+        found += [f for f in level_forms(query) if self._known(f)]
         return list(dict.fromkeys(found))
 
     def lookup(self, query: str, limit: int = 8) -> list[str]:
@@ -214,7 +238,14 @@ class TermIndex:
                 score[position] += weight
             for position in self._title.get(term, ()):
                 score[position] += weight * _IN_TITLE
+        # A question that names a price level is about that level: every
+        # window that says it, in any spelling, comes before one that only
+        # shares a word with the question. "48k level" put five windows
+        # that said "level" a few times ahead of the one that said
+        # "48,000" (9 Dec 2026).
+        sayers = {p for form in level_forms(query)
+                  for p in self._terms.get(form, ())}
         ranked = sorted((p for p in score if p < total),
-                        key=lambda p: (-score[p], p))
+                        key=lambda p: (p not in sayers, -score[p], p))
         logger.debug("term index matched %s", terms[:3])
         return [self._ids[p] for p in ranked[:limit]]

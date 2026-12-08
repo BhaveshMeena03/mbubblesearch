@@ -29,8 +29,12 @@ the clocks moved, and keeps its YouTube link.
 rasmr goes live on both at once as well, and his pairs are in
 data/rasmr_broadcast_links.json: the same shape, measured the same way by
 scripts/pair_rasmr_broadcasts.py, with the same rule that X's second is
-YouTube's plus the offset. A video id belongs to one channel, so the two
+YouTube's plus the offset. A video id belongs to one channel, so the
 files are read as one table.
+
+And each streamer's own archive (STREAMERS in app/main.py), whose pairs
+are data/<slug>_broadcast_links.json in the same shape. CryptoZachLA's,
+measured 9 Dec 2026 by matching the two transcripts, is the first.
 """
 
 from __future__ import annotations
@@ -45,6 +49,7 @@ logger = logging.getLogger(__name__)
 
 _PATH = Path(__file__).resolve().parent.parent / "data" / "mcg_broadcast_links.json"
 _RASMR_PATH = Path(__file__).resolve().parent.parent / "data" / "rasmr_broadcast_links.json"
+_STREAMER_PATHS = (Path(__file__).resolve().parent.parent / "data" / "zach_broadcast_links.json",)
 
 _YOUTUBE = re.compile(
     r"(?:youtube\.com/watch\?(?:[^ ]*&)?v=|youtu\.be/)([A-Za-z0-9_-]{11})")
@@ -64,7 +69,10 @@ def _read(path: Path) -> dict[str, dict]:
 @lru_cache(maxsize=1)
 def _pairs() -> dict[str, dict]:
     # Each file on its own, so a broken one costs only its own links.
-    return {**_read(_RASMR_PATH), **_read(_PATH)}
+    pairs = {}
+    for path in _STREAMER_PATHS:
+        pairs.update(_read(path))
+    return {**pairs, **_read(_RASMR_PATH), **_read(_PATH)}
 
 
 def on_x(link: str) -> str:
