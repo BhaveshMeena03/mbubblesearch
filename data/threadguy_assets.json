@@ -4,8 +4,8 @@
    "symbol": "BTC",
    "name": "Bitcoin",
    "asset_class": "crypto",
-   "mentions": 3013,
-   "analysis": 1721,
+   "mentions": 3016,
+   "analysis": 1723,
    "moments": [
     {
      "episode_id": "-A0rmPYG0s0",
@@ -14075,6 +14075,33 @@
      "note": "Speaker stated Bitcoin is not dying and called it the greatest financial technology ever created, asserting crypto will fundamentally change finance forever."
     },
     {
+     "episode_id": "XWgGyMcQThc",
+     "episode_title": "Crypto is Cool Again, The War for Satoshi, and How to Save Bitcoin With Nic Carter [Stream Recap]",
+     "start_seconds": 9.0,
+     "timestamp": "0:09",
+     "deep_link": "https://www.youtube.com/watch?v=XWgGyMcQThc&t=9s",
+     "kind": "analysis",
+     "note": "Elon is on a podcast talking about Bitcoin. Discussion covers post-quantum Bitcoin cryptography, Satoshi coins, historical Bitcoin price action during Bitcoin Cash fork (Bitcoin dropped to $6K), and current price levels around $42K."
+    },
+    {
+     "episode_id": "XWgGyMcQThc",
+     "episode_title": "Crypto is Cool Again, The War for Satoshi, and How to Save Bitcoin With Nic Carter [Stream Recap]",
+     "start_seconds": 398.0,
+     "timestamp": "6:38",
+     "deep_link": "https://www.youtube.com/watch?v=XWgGyMcQThc&t=398s",
+     "kind": "analysis",
+     "note": "Speaker states a Bitcoin for $36K feels right, responsible, and belongs in portfolio compared to a CryptoPunk; later discusses Bitcoin as a philosophically interesting concept, its security properties, quantum resistance, and potential value levels."
+    },
+    {
+     "episode_id": "XWgGyMcQThc",
+     "episode_title": "Crypto is Cool Again, The War for Satoshi, and How to Save Bitcoin With Nic Carter [Stream Recap]",
+     "start_seconds": 790.0,
+     "timestamp": "13:10",
+     "deep_link": "https://www.youtube.com/watch?v=XWgGyMcQThc&t=790s",
+     "kind": "mention",
+     "note": "Speaker mentions Bitcoin being at a low level where people are coming out of retirement to buy, and references a past comparison to Kobe at 7k buying 10,000 Bitcoin."
+    },
+    {
      "episode_id": "Xj9DthmroDo",
      "episode_title": "Jack Butcher: Art x Crypto, Zora, NFTs vs Memecoins and More | TG Podcast",
      "start_seconds": 2526.0,
@@ -27125,7 +27152,7 @@
      "note": "Speaker describes Bitcoin as being in free fall and characterizes the price action over 295 days as extremely painful."
     }
    ],
-   "episode_count": 560,
+   "episode_count": 561,
    "single_reference": false
   },
   {
@@ -38555,8 +38582,8 @@
    "symbol": "ZEC",
    "name": "Zcash",
    "asset_class": "crypto",
-   "mentions": 978,
-   "analysis": 554,
+   "mentions": 980,
+   "analysis": 555,
    "moments": [
     {
      "episode_id": "-IboaV4KXK8",
@@ -43140,6 +43167,24 @@
      "note": "Zcash price quoted at $214."
     },
     {
+     "episode_id": "XWgGyMcQThc",
+     "episode_title": "Crypto is Cool Again, The War for Satoshi, and How to Save Bitcoin With Nic Carter [Stream Recap]",
+     "start_seconds": 117.0,
+     "timestamp": "1:57",
+     "deep_link": "https://www.youtube.com/watch?v=XWgGyMcQThc&t=117s",
+     "kind": "analysis",
+     "note": "Hypothetical scenario discussed where Zcash breaks $15,000 while Bitcoin is at $42K, raising questions about potential flipping dynamics."
+    },
+    {
+     "episode_id": "XWgGyMcQThc",
+     "episode_title": "Crypto is Cool Again, The War for Satoshi, and How to Save Bitcoin With Nic Carter [Stream Recap]",
+     "start_seconds": 1230.0,
+     "timestamp": "20:30",
+     "deep_link": "https://www.youtube.com/watch?v=XWgGyMcQThc&t=1230s",
+     "kind": "mention",
+     "note": "Mentioned in passing as part of a hypothetical comparison about annualizing daily trading activity."
+    },
+    {
      "episode_id": "XnhxH4Y5dI8",
      "episode_title": "LIVE: Stocks ATH!! Saylor SOLD Bitcoin..!? Anthropic IPO Is Here!!!! HYPE to $100!?",
      "start_seconds": 2148.0,
@@ -47361,7 +47406,7 @@
      "note": "Speaker mentioned ZEC at 1000 in passing, alongside Bitcoin at 74."
     }
    ],
-   "episode_count": 313,
+   "episode_count": 314,
    "single_reference": false
   },
   {
@@ -54399,7 +54444,7 @@
    "symbol": "ETH",
    "name": "Ethereum",
    "asset_class": "crypto",
-   "mentions": 1061,
+   "mentions": 1062,
    "analysis": 480,
    "moments": [
     {
@@ -59344,6 +59389,15 @@
      "note": "Mentioned in passing as speaker notes 'This is not good for ETH, bro' in context of Bitcoin quantum vulnerability discussion."
     },
     {
+     "episode_id": "XWgGyMcQThc",
+     "episode_title": "Crypto is Cool Again, The War for Satoshi, and How to Save Bitcoin With Nic Carter [Stream Recap]",
+     "start_seconds": 717.0,
+     "timestamp": "11:57",
+     "deep_link": "https://www.youtube.com/watch?v=XWgGyMcQThc&t=717s",
+     "kind": "mention",
+     "note": "Speaker mentions reaching pressure levels that feel like value on Bitcoin and ETH."
+    },
+    {
      "episode_id": "Xj9DthmroDo",
      "episode_title": "Jack Butcher: Art x Crypto, Zora, NFTs vs Memecoins and More | TG Podcast",
      "start_seconds": 2663.0,
@@ -63952,7 +64006,7 @@
      "note": "Ethereum price quoted at 1750 (implied dollars)."
     }
    ],
-   "episode_count": 417,
+   "episode_count": 418,
    "single_reference": false
   },
   {
@@ -68659,8 +68713,8 @@
    "symbol": "NVDA",
    "name": "NVIDIA",
    "asset_class": "stock",
-   "mentions": 735,
-   "analysis": 337,
+   "mentions": 737,
+   "analysis": 338,
    "moments": [
     {
      "episode_id": "-QwoqW8T3js",
@@ -71811,6 +71865,24 @@
      "deep_link": "https://www.youtube.com/watch?v=XLZO42nzxzI&t=3080s",
      "kind": "analysis",
      "note": "Speaker states that if Bitcoin died, one would be selling Bitcoin and buying NVIDIA even at the battered down price."
+    },
+    {
+     "episode_id": "XWgGyMcQThc",
+     "episode_title": "Crypto is Cool Again, The War for Satoshi, and How to Save Bitcoin With Nic Carter [Stream Recap]",
+     "start_seconds": 1717.0,
+     "timestamp": "28:37",
+     "deep_link": "https://www.youtube.com/watch?v=XWgGyMcQThc&t=1717s",
+     "kind": "analysis",
+     "note": "Speaker discusses Jensen Huang as advocate for open source and his interest in selling chips; later mentions NVIDIA reclaiming $130 and stock price at $129.20."
+    },
+    {
+     "episode_id": "XWgGyMcQThc",
+     "episode_title": "Crypto is Cool Again, The War for Satoshi, and How to Save Bitcoin With Nic Carter [Stream Recap]",
+     "start_seconds": 2275.0,
+     "timestamp": "37:55",
+     "deep_link": "https://www.youtube.com/watch?v=XWgGyMcQThc&t=2275s",
+     "kind": "mention",
+     "note": "NVIDIA mentioned in passing."
     },
     {
      "episode_id": "XnhxH4Y5dI8",
@@ -75278,7 +75350,7 @@
      "note": "Speaker discusses NVIDIA as an important chart and references where people step in, indicating price action analysis."
     }
    ],
-   "episode_count": 287,
+   "episode_count": 288,
    "single_reference": false
   },
   {
@@ -77960,8 +78032,8 @@
    "symbol": "SPX",
    "name": "S&P 500",
    "asset_class": "index",
-   "mentions": 404,
-   "analysis": 193,
+   "mentions": 405,
+   "analysis": 194,
    "moments": [
     {
      "episode_id": "-UvxA7RkP3w",
@@ -79636,6 +79708,15 @@
      "deep_link": "https://www.youtube.com/watch?v=XLZO42nzxzI&t=10575s",
      "kind": "mention",
      "note": "Speaker references SPX potentially reaching 8K as an example of a bubble formation scenario."
+    },
+    {
+     "episode_id": "XWgGyMcQThc",
+     "episode_title": "Crypto is Cool Again, The War for Satoshi, and How to Save Bitcoin With Nic Carter [Stream Recap]",
+     "start_seconds": 2342.0,
+     "timestamp": "39:02",
+     "deep_link": "https://www.youtube.com/watch?v=XWgGyMcQThc&t=2342s",
+     "kind": "analysis",
+     "note": "SPX calls mentioned; speaker holds 75.65 calls expiring 12.10 (Thursday), down about 1% on the day."
     },
     {
      "episode_id": "XnhxH4Y5dI8",
@@ -81600,15 +81681,15 @@
      "note": "Speakers note that the market is already down 7% from all-time high on SPX and discuss historical recovery timelines in context of current drawdown."
     }
    ],
-   "episode_count": 257,
+   "episode_count": 258,
    "single_reference": false
   },
   {
    "symbol": "MU",
    "name": "Micron",
    "asset_class": "stock",
-   "mentions": 336,
-   "analysis": 142,
+   "mentions": 337,
+   "analysis": 143,
    "moments": [
     {
      "episode_id": "-goMJvTOlqE",
@@ -83294,6 +83375,15 @@
      "note": "Host mentions not knowing what Micron was during a previous guest interview."
     },
     {
+     "episode_id": "XWgGyMcQThc",
+     "episode_title": "Crypto is Cool Again, The War for Satoshi, and How to Save Bitcoin With Nic Carter [Stream Recap]",
+     "start_seconds": 2289.0,
+     "timestamp": "38:09",
+     "deep_link": "https://www.youtube.com/watch?v=XWgGyMcQThc&t=2289s",
+     "kind": "analysis",
+     "note": "Micron noted as down 10% on the day."
+    },
+    {
      "episode_id": "XnhxH4Y5dI8",
      "episode_title": "LIVE: Stocks ATH!! Saylor SOLD Bitcoin..!? Anthropic IPO Is Here!!!! HYPE to $100!?",
      "start_seconds": 1289.0,
@@ -84635,15 +84725,15 @@
      "note": "Speaker mentioned Micron USD plus 170 and plus 176 as a sick trade, and noted it back above 800."
     }
    ],
-   "episode_count": 158,
+   "episode_count": 159,
    "single_reference": false
   },
   {
    "symbol": "MSTR",
    "name": "MicroStrategy",
    "asset_class": "stock",
-   "mentions": 222,
-   "analysis": 133,
+   "mentions": 224,
+   "analysis": 134,
    "moments": [
     {
      "episode_id": "-UvxA7RkP3w",
@@ -85625,6 +85715,24 @@
      "deep_link": "https://www.youtube.com/watch?v=XLZO42nzxzI&t=10034s",
      "kind": "mention",
      "note": "MSTO earnings discussed during the stream."
+    },
+    {
+     "episode_id": "XWgGyMcQThc",
+     "episode_title": "Crypto is Cool Again, The War for Satoshi, and How to Save Bitcoin With Nic Carter [Stream Recap]",
+     "start_seconds": 17.0,
+     "timestamp": "0:17",
+     "deep_link": "https://www.youtube.com/watch?v=XWgGyMcQThc&t=17s",
+     "kind": "mention",
+     "note": "MSTR mentioned in list of topics to cover alongside Elon acquisition and Tesla merger."
+    },
+    {
+     "episode_id": "XWgGyMcQThc",
+     "episode_title": "Crypto is Cool Again, The War for Satoshi, and How to Save Bitcoin With Nic Carter [Stream Recap]",
+     "start_seconds": 2232.0,
+     "timestamp": "37:12",
+     "deep_link": "https://www.youtube.com/watch?v=XWgGyMcQThc&t=2232s",
+     "kind": "analysis",
+     "note": "MSTR discussed as down 1.5% on the day; mentioned in context of issuing stock and buying Bitcoin."
     },
     {
      "episode_id": "XnhxH4Y5dI8",
@@ -86644,7 +86752,7 @@
      "note": "Doomer is short Micron (likely MicroStrategy given ticker 'Micron' pronunciation garble) from 73.9, up 20 million on the position despite choppiness."
     }
    ],
-   "episode_count": 149,
+   "episode_count": 150,
    "single_reference": false
   },
   {
@@ -103771,1210 +103879,11 @@
    "single_reference": false
   },
   {
-   "symbol": "GOAT",
-   "name": "Goat",
-   "asset_class": "crypto",
-   "mentions": 132,
-   "analysis": 94,
-   "moments": [
-    {
-     "episode_id": "-QwoqW8T3js",
-     "episode_title": "Why The Future Of Crypto Is Dangerous",
-     "start_seconds": 1889.0,
-     "timestamp": "31:29",
-     "deep_link": "https://www.youtube.com/watch?v=-QwoqW8T3js&t=1889s",
-     "kind": "mention",
-     "note": "Mentioned briefly as a coin that neither speaker had made significant trades in."
-    },
-    {
-     "episode_id": "-uarB5g12aY",
-     "episode_title": "MARKET OPEN: Russian PLAGUE OUTBREAK, I BOUGHT ZCASH BACK, Michael Burry vs the BULL MARKET",
-     "start_seconds": 6180.0,
-     "timestamp": "1:43:00",
-     "deep_link": "https://www.youtube.com/watch?v=-uarB5g12aY&t=6180s",
-     "kind": "analysis",
-     "note": "Speaker made almost three million GOAT by the end of 2024 and then rolled it into AI-16Z."
-    },
-    {
-     "episode_id": "-uarB5g12aY",
-     "episode_title": "MARKET OPEN: Russian PLAGUE OUTBREAK, I BOUGHT ZCASH BACK, Michael Burry vs the BULL MARKET",
-     "start_seconds": 6760.0,
-     "timestamp": "1:52:40",
-     "deep_link": "https://www.youtube.com/watch?v=-uarB5g12aY&t=6760s",
-     "kind": "analysis",
-     "note": "Speaker discussed getting in at 6 million and holding through to 750 million, including a significant drawdown from 400 million to 100 million."
-    },
-    {
-     "episode_id": "0KCvCdKkmWA",
-     "episode_title": "The Biggest Debate In AI Crypto History... (Mizuki vs TypoProtocol)",
-     "start_seconds": 870.0,
-     "timestamp": "14:30",
-     "deep_link": "https://www.youtube.com/watch?v=0KCvCdKkmWA&t=870s",
-     "kind": "mention",
-     "note": "Speaker referenced Goat and Truth Terminal as having made a typo, relating to the narrative behind their project concept."
-    },
-    {
-     "episode_id": "2K4E-rrEioc",
-     "episode_title": "Why AI Crypto Is The Future... w/ Ejaaz",
-     "start_seconds": 169.0,
-     "timestamp": "2:49",
-     "deep_link": "https://www.youtube.com/watch?v=2K4E-rrEioc&t=169s",
-     "kind": "analysis",
-     "note": "The speaker expresses love for the crypto GOAT project and references discussing it extensively on a previous Taiki interview."
-    },
-    {
-     "episode_id": "2K4E-rrEioc",
-     "episode_title": "Why AI Crypto Is The Future... w/ Ejaaz",
-     "start_seconds": 351.0,
-     "timestamp": "5:51",
-     "deep_link": "https://www.youtube.com/watch?v=2K4E-rrEioc&t=351s",
-     "kind": "analysis",
-     "note": "GOAT is credited as starting the entire lore and meta for AI crypto agents, with the token built off social media training data and reportedly surpassing 10,000 followers."
-    },
-    {
-     "episode_id": "2K4E-rrEioc",
-     "episode_title": "Why AI Crypto Is The Future... w/ Ejaaz",
-     "start_seconds": 707.0,
-     "timestamp": "11:47",
-     "deep_link": "https://www.youtube.com/watch?v=2K4E-rrEioc&t=707s",
-     "kind": "analysis",
-     "note": "Speaker discusses Goat as an agent that is becoming an infrastructure platform and infra token, explaining how pure meme coins are evolving into infrastructure coins."
-    },
-    {
-     "episode_id": "2K4E-rrEioc",
-     "episode_title": "Why AI Crypto Is The Future... w/ Ejaaz",
-     "start_seconds": 1207.0,
-     "timestamp": "20:07",
-     "deep_link": "https://www.youtube.com/watch?v=2K4E-rrEioc&t=1207s",
-     "kind": "mention",
-     "note": "Speaker references seeing Goat reach a billion dollars in market cap in a month as evidence that big players will soon enter the crypto AI space."
-    },
-    {
-     "episode_id": "2K4E-rrEioc",
-     "episode_title": "Why AI Crypto Is The Future... w/ Ejaaz",
-     "start_seconds": 1274.0,
-     "timestamp": "21:14",
-     "deep_link": "https://www.youtube.com/watch?v=2K4E-rrEioc&t=1274s",
-     "kind": "analysis",
-     "note": "Discussed as a pioneering AI agent that made a million bucks in a week and is likely to be one of the richest agents this cycle; compared to CryptoPunks as having provenance and not needing to do much else."
-    },
-    {
-     "episode_id": "2K4E-rrEioc",
-     "episode_title": "Why AI Crypto Is The Future... w/ Ejaaz",
-     "start_seconds": 1604.0,
-     "timestamp": "26:44",
-     "deep_link": "https://www.youtube.com/watch?v=2K4E-rrEioc&t=1604s",
-     "kind": "analysis",
-     "note": "Speaker discusses GOAT extensively as an AI agent platform play with Bitcoin aspects, stating it's the most relevant piece of mind share in AI crypto despite being flipped by fart coin; speaker owns a significant amount and believes it will rise with the broader AI crypto pack."
-    },
-    {
-     "episode_id": "2K4E-rrEioc",
-     "episode_title": "Why AI Crypto Is The Future... w/ Ejaaz",
-     "start_seconds": 2283.0,
-     "timestamp": "38:03",
-     "deep_link": "https://www.youtube.com/watch?v=2K4E-rrEioc&t=2283s",
-     "kind": "mention",
-     "note": "Named as one of few projects a large fund could allocate capital into."
-    },
-    {
-     "episode_id": "3nMqbqJFk-E",
-     "episode_title": "Peace: Building HeavenDex, Fixing Memecoins, Pasternak and More | TG Podcast",
-     "start_seconds": 696.0,
-     "timestamp": "11:36",
-     "deep_link": "https://www.youtube.com/watch?v=3nMqbqJFk-E&t=696s",
-     "kind": "analysis",
-     "note": "Referenced as a meme coin that kicked off the AI meta; described as the starting point before AI frameworks like ARK and AI16Z developed."
-    },
-    {
-     "episode_id": "3ufJB2PLmXM",
-     "episode_title": "Labib Yasir: Internet Capital Markets, Launching w/ BelieveApp and More | TG Podcast",
-     "start_seconds": 1061.0,
-     "timestamp": "17:41",
-     "deep_link": "https://www.youtube.com/watch?v=3ufJB2PLmXM&t=1061s",
-     "kind": "mention",
-     "note": "Named as one of several coins the speaker traded for profits that were reinvested into KO."
-    },
-    {
-     "episode_id": "4FdSKm18Ui8",
-     "episode_title": "SatsDats: Making Money Trading, MOBY vs DexScreener, $PUMP and More | TG Podcast",
-     "start_seconds": 267.0,
-     "timestamp": "4:27",
-     "deep_link": "https://www.youtube.com/watch?v=4FdSKm18Ui8&t=267s",
-     "kind": "analysis",
-     "note": "Speaker referenced GOAT as the defining coin for the AI season, similar to how ai16z was."
-    },
-    {
-     "episode_id": "4myAKRLTZXU",
-     "episode_title": "The CRAZY Future Of AI Crypto... ft. D_Gilz",
-     "start_seconds": 34.0,
-     "timestamp": "0:34",
-     "deep_link": "https://www.youtube.com/watch?v=4myAKRLTZXU&t=34s",
-     "kind": "analysis",
-     "note": "Speaker mentioned going 'full port into the goatee the goatee gospel coin' and discussed it when it was at 5 million, suggesting conviction in the project."
-    },
-    {
-     "episode_id": "4myAKRLTZXU",
-     "episode_title": "The CRAZY Future Of AI Crypto... ft. D_Gilz",
-     "start_seconds": 683.0,
-     "timestamp": "11:23",
-     "deep_link": "https://www.youtube.com/watch?v=4myAKRLTZXU&t=683s",
-     "kind": "analysis",
-     "note": "Compared to Zero as an original AI agent; discussion about whether being the original provides value advantage versus performance-based outcomes."
-    },
-    {
-     "episode_id": "4myAKRLTZXU",
-     "episode_title": "The CRAZY Future Of AI Crypto... ft. D_Gilz",
-     "start_seconds": 1482.0,
-     "timestamp": "24:42",
-     "deep_link": "https://www.youtube.com/watch?v=4myAKRLTZXU&t=1482s",
-     "kind": "mention",
-     "note": "Referenced as a coin that Fart could potentially flip in performance."
-    },
-    {
-     "episode_id": "4myAKRLTZXU",
-     "episode_title": "The CRAZY Future Of AI Crypto... ft. D_Gilz",
-     "start_seconds": 2483.0,
-     "timestamp": "41:23",
-     "deep_link": "https://www.youtube.com/watch?v=4myAKRLTZXU&t=2483s",
-     "kind": "analysis",
-     "note": "Described as a coin a normie bought because they wanted to invest in AI, with a price target discussed of around $150."
-    },
-    {
-     "episode_id": "4nFo97g--Ck",
-     "episode_title": "MARKET OPEN: Bitcoin at $84K, Crypto BULL MARKET is HERE, Meta Muse SAVED the AI TRADE",
-     "start_seconds": 1903.0,
-     "timestamp": "31:43",
-     "deep_link": "https://www.youtube.com/watch?v=4nFo97g--Ck&t=1903s",
-     "kind": "mention",
-     "note": "Briefly mentioned alongside Pepe, Whiff, and Bonk as similar to current altcoin opportunities."
-    },
-    {
-     "episode_id": "5e9dedNGgVY",
-     "episode_title": "MARKET OPEN: Robinhood BULL MARKET, I\u2019m BORED of AI Stocks, What Will WARSH DO?",
-     "start_seconds": 5046.0,
-     "timestamp": "1:24:06",
-     "deep_link": "https://www.youtube.com/watch?v=5e9dedNGgVY&t=5046s",
-     "kind": "analysis",
-     "note": "Trader mentions holding 4% of the total supply of GOAT when it was trading at a billion dollars; notes this was a significant position worth approximately $40 million and discusses the trading and performance of this meme coin."
-    },
-    {
-     "episode_id": "7adA9zrl-qc",
-     "episode_title": "Coyote: BEST On-Chain Trade EVER, Dark Truths of Trading, and More | TG Podcast",
-     "start_seconds": 1580.0,
-     "timestamp": "26:20",
-     "deep_link": "https://www.youtube.com/watch?v=7adA9zrl-qc&t=1580s",
-     "kind": "mention",
-     "note": "Named as an example of a meme coin that attracted marginal buyers outside the crypto ecosystem."
-    },
-    {
-     "episode_id": "7adA9zrl-qc",
-     "episode_title": "Coyote: BEST On-Chain Trade EVER, Dark Truths of Trading, and More | TG Podcast",
-     "start_seconds": 1594.0,
-     "timestamp": "26:34",
-     "deep_link": "https://www.youtube.com/watch?v=7adA9zrl-qc&t=1594s",
-     "kind": "mention",
-     "note": "Speakers mention that they 'dumped on VCs' with Goat."
-    },
-    {
-     "episode_id": "7ya40HG342s",
-     "episode_title": "MARKET OPEN: SOLANA IS BACK, CPI TODAY, The USA is in a PICKLE!",
-     "start_seconds": 723.0,
-     "timestamp": "12:03",
-     "deep_link": "https://www.youtube.com/watch?v=7ya40HG342s&t=723s",
-     "kind": "mention",
-     "note": "GOAT 2 launched recently according to the speaker."
-    },
-    {
-     "episode_id": "9NjxSMozkl8",
-     "episode_title": "Mando: How To Win Trading, Bear Market, Advice and More | TG Podcast",
-     "start_seconds": 3090.0,
-     "timestamp": "51:30",
-     "deep_link": "https://www.youtube.com/watch?v=9NjxSMozkl8&t=3090s",
-     "kind": "mention",
-     "note": "Listed as one of multiple top signals from 2024 alongside other projects."
-    },
-    {
-     "episode_id": "AfpZSSx5hMg",
-     "episode_title": "Market Open: AMC tokenized stock, crypto is EUPHORIA, we done with ai.",
-     "start_seconds": 5461.0,
-     "timestamp": "1:31:01",
-     "deep_link": "https://www.youtube.com/watch?v=AfpZSSx5hMg&t=5461s",
-     "kind": "mention",
-     "note": "Listed as one of the on-chain trades UniPCS hit."
-    },
-    {
-     "episode_id": "CWrfRm2gSS4",
-     "episode_title": "LIVE: Trump Shilled PALANTIR..? USA and Iran makeup..? Crypto is COOKING, World War Chimp",
-     "start_seconds": 1403.0,
-     "timestamp": "23:23",
-     "deep_link": "https://www.youtube.com/watch?v=CWrfRm2gSS4&t=1403s",
-     "kind": "analysis",
-     "note": "Speaker discussed GOAT's market cap of $1 billion, made a trade that round-tripped, and compared its potential to other major coins."
-    },
-    {
-     "episode_id": "DItmwHSVUjQ",
-     "episode_title": "How to get FILTHY RICH from Crypto ft. Tradermayne",
-     "start_seconds": 356.0,
-     "timestamp": "5:56",
-     "deep_link": "https://www.youtube.com/watch?v=DItmwHSVUjQ&t=356s",
-     "kind": "analysis",
-     "note": "Referenced as a meme coin with the ability to capture attention as a form of utility; noted as a16z-funded and discussed regarding whether it would survive an 80% Bitcoin drawdown."
-    },
-    {
-     "episode_id": "DItmwHSVUjQ",
-     "episode_title": "How to get FILTHY RICH from Crypto ft. Tradermayne",
-     "start_seconds": 2684.0,
-     "timestamp": "44:44",
-     "deep_link": "https://www.youtube.com/watch?v=DItmwHSVUjQ&t=2684s",
-     "kind": "analysis",
-     "note": "Described as already near a billion in value without Binance listing; speaker speculates Binance was reluctant to list it because they couldn't corner the supply like they did with other coins."
-    },
-    {
-     "episode_id": "DItmwHSVUjQ",
-     "episode_title": "How to get FILTHY RICH from Crypto ft. Tradermayne",
-     "start_seconds": 2883.0,
-     "timestamp": "48:03",
-     "deep_link": "https://www.youtube.com/watch?v=DItmwHSVUjQ&t=2883s",
-     "kind": "analysis",
-     "note": "Meme coin launched at the start of October described as having AI functionality; discussed as a blue chip meme coin with staying power alongside WIF and PopCat."
-    },
-    {
-     "episode_id": "DItmwHSVUjQ",
-     "episode_title": "How to get FILTHY RICH from Crypto ft. Tradermayne",
-     "start_seconds": 3212.0,
-     "timestamp": "53:32",
-     "deep_link": "https://www.youtube.com/watch?v=DItmwHSVUjQ&t=3212s",
-     "kind": "mention",
-     "note": "Mentioned as a coin notably absent from Murad's list despite its apparent status."
-    },
-    {
-     "episode_id": "DItmwHSVUjQ",
-     "episode_title": "How to get FILTHY RICH from Crypto ft. Tradermayne",
-     "start_seconds": 3602.0,
-     "timestamp": "1:00:02",
-     "deep_link": "https://www.youtube.com/watch?v=DItmwHSVUjQ&t=3602s",
-     "kind": "analysis",
-     "note": "Speaker discussed charting GOAT meme coin using technical analysis, marking a level where it bounced after a 50% pullback and using TA for entries on retests."
-    },
-    {
-     "episode_id": "DQQlasUd-mU",
-     "episode_title": "MARKET OPEN: FOMC TODAY, Crypto CLARITY FAILED, Kevin Warsh Has the WORLD AT HIS MERCY",
-     "start_seconds": 6158.0,
-     "timestamp": "1:42:38",
-     "deep_link": "https://www.youtube.com/watch?v=DQQlasUd-mU&t=6158s",
-     "kind": "analysis",
-     "note": "Speaker described being fully psychotic about GOAT, the only thing they talked about for six months, crying on stream while discussing it."
-    },
-    {
-     "episode_id": "DT-E5MGTFKM",
-     "episode_title": "LIVE: Market Is CLOSED Today. Saylor Is BLOWING UP, Stocks Are COOKING.. kinda? IS WAR ACTUALLY OVER",
-     "start_seconds": 1281.0,
-     "timestamp": "21:21",
-     "deep_link": "https://www.youtube.com/watch?v=DT-E5MGTFKM&t=1281s",
-     "kind": "analysis",
-     "note": "The speaker discussed buying Goat the entire way down during a significant drawdown, bidding on every red candle publicly on stream."
-    },
-    {
-     "episode_id": "DuqirJ8Fljw",
-     "episode_title": "Why Everyone MUST Own Crypto... (Jesse Pollak)",
-     "start_seconds": 2360.0,
-     "timestamp": "39:20",
-     "deep_link": "https://www.youtube.com/watch?v=DuqirJ8Fljw&t=2360s",
-     "kind": "mention",
-     "note": "Named as a token that experienced price appreciation and happened on Solana."
-    },
-    {
-     "episode_id": "EHBKX1IuRC8",
-     "episode_title": "Anil Lulla: How Crypto & AI Intertwine,  Building Delphi, and More | TG Podcast",
-     "start_seconds": 1073.0,
-     "timestamp": "17:53",
-     "deep_link": "https://www.youtube.com/watch?v=EHBKX1IuRC8&t=1073s",
-     "kind": "analysis",
-     "note": "Speaker discusses GOAT as having an amazing conception and being really powerful in showing where the world was headed, noting it didn't keep going up for a while."
-    },
-    {
-     "episode_id": "EHBKX1IuRC8",
-     "episode_title": "Anil Lulla: How Crypto & AI Intertwine,  Building Delphi, and More | TG Podcast",
-     "start_seconds": 1555.0,
-     "timestamp": "25:55",
-     "deep_link": "https://www.youtube.com/watch?v=EHBKX1IuRC8&t=1555s",
-     "kind": "mention",
-     "note": "Referenced as an AI model that came out in October 2024 (Q4 2024), with discussion that it has become exponentially better and the market undervalues the sector."
-    },
-    {
-     "episode_id": "EaDdGy_-4d0",
-     "episode_title": "LIVE: Bitcoin\u2019s Greatest Risk.. TON is Crazy?! - Tracking Hyperliquid\u2019s Best Traders",
-     "start_seconds": 10012.0,
-     "timestamp": "2:46:52",
-     "deep_link": "https://www.youtube.com/watch?v=EaDdGy_-4d0&t=10012s",
-     "kind": "mention",
-     "note": "Speaker mentions losing money on goat coin and was never up more than 100-200k max."
-    },
-    {
-     "episode_id": "F9YVIjlD6TI",
-     "episode_title": "It\u2019s NOT over!? Crypto is bouncing? - Market Updates & News (LIVE)",
-     "start_seconds": 1668.0,
-     "timestamp": "27:48",
-     "deep_link": "https://www.youtube.com/watch?v=F9YVIjlD6TI&t=1668s",
-     "kind": "analysis",
-     "note": "Speaker references a personal trade in GOAT where they had strong conviction expecting 10x returns but experienced significant losses instead."
-    },
-    {
-     "episode_id": "JR4M9v9_2zE",
-     "episode_title": "How Hyperliquid Revolutionized Crypto... w/ Flood & FrankDeGods",
-     "start_seconds": 4372.0,
-     "timestamp": "1:12:52",
-     "deep_link": "https://www.youtube.com/watch?v=JR4M9v9_2zE&t=4372s",
-     "kind": "analysis",
-     "note": "Speaker mentions GOAT as the only current example of a position where they are sizing up based on asymmetric opportunity they see in the market."
-    },
-    {
-     "episode_id": "KHzjOlNzXqo",
-     "episode_title": "Why Crypto Will Reach New Highs in 2025... w/ Ansem",
-     "start_seconds": 2941.0,
-     "timestamp": "49:01",
-     "deep_link": "https://www.youtube.com/watch?v=KHzjOlNzXqo&t=2941s",
-     "kind": "analysis",
-     "note": "Chart analyzed and compared to another asset's chart pattern, showing a head-and-shoulders pattern; speaker believes it is near a bottom."
-    },
-    {
-     "episode_id": "KHzjOlNzXqo",
-     "episode_title": "Why Crypto Will Reach New Highs in 2025... w/ Ansem",
-     "start_seconds": 3210.0,
-     "timestamp": "53:30",
-     "deep_link": "https://www.youtube.com/watch?v=KHzjOlNzXqo&t=3210s",
-     "kind": "analysis",
-     "note": "Identified as the leader of AI tokens in the current cycle, being compared to how Yearn led DeFi."
-    },
-    {
-     "episode_id": "KHzjOlNzXqo",
-     "episode_title": "Why Crypto Will Reach New Highs in 2025... w/ Ansem",
-     "start_seconds": 5400.0,
-     "timestamp": "1:30:00",
-     "deep_link": "https://www.youtube.com/watch?v=KHzjOlNzXqo&t=5400s",
-     "kind": "mention",
-     "note": "Someone named Nachi owns approximately four to five percent of GOAT; purchased one percent at a valuation around $200-300 million."
-    },
-    {
-     "episode_id": "KptQg3-QPng",
-     "episode_title": "Wale: Making $500k from Tweeting, NFTs in 2025, and More | TG Podcast",
-     "start_seconds": 1119.0,
-     "timestamp": "18:39",
-     "deep_link": "https://www.youtube.com/watch?v=KptQg3-QPng&t=1119s",
-     "kind": "analysis",
-     "note": "Speaker mentioned buying Goat during a stream and made money on it, selling before it went down again."
-    },
-    {
-     "episode_id": "LDykU1HsoZI",
-     "episode_title": "MARKET OPEN: FOMC TODAY, Crypto CLARITY FAILED, Kevin Warsh Has the WORLD AT HIS MERCY",
-     "start_seconds": 12252.0,
-     "timestamp": "3:24:12",
-     "deep_link": "https://www.youtube.com/watch?v=LDykU1HsoZI&t=12252s",
-     "kind": "analysis",
-     "note": "Speaker expresses strong emotional attachment to the coin, references it multiple times, mentions it going to 10 billion plus with certainty, and compares its market cap (650 million) to Fartcoin (920 million)."
-    },
-    {
-     "episode_id": "LzV-UPWFIrY",
-     "episode_title": "The Truth About AI Crypto... ft. Mando",
-     "start_seconds": 777.0,
-     "timestamp": "12:57",
-     "deep_link": "https://www.youtube.com/watch?v=LzV-UPWFIrY&t=777s",
-     "kind": "analysis",
-     "note": "Extended discussion of GOAT as an AI agent coin; speakers explain its origin through TruthTerminal, contrast it favorably with other AI coins citing its first-mover status and unique meme heritage, and discuss its market cap potential and holding positions in it."
-    },
-    {
-     "episode_id": "LzV-UPWFIrY",
-     "episode_title": "The Truth About AI Crypto... ft. Mando",
-     "start_seconds": 1135.0,
-     "timestamp": "18:55",
-     "deep_link": "https://www.youtube.com/watch?v=LzV-UPWFIrY&t=1135s",
-     "kind": "analysis",
-     "note": "Speaker expresses strong conviction that GOAT will reach multi-billions, describing it as having a moat and Lindy property, positioning it as the unique 'doge' for AI agents that cannot be replicated by competing projects."
-    },
-    {
-     "episode_id": "LzV-UPWFIrY",
-     "episode_title": "The Truth About AI Crypto... ft. Mando",
-     "start_seconds": 1641.0,
-     "timestamp": "27:21",
-     "deep_link": "https://www.youtube.com/watch?v=LzV-UPWFIrY&t=1641s",
-     "kind": "analysis",
-     "note": "Speaker discussed GOAT as a meme coin with market cap around 750 million, stating it is probably their highest conviction bet at the moment and expecting significant multiples over the next 12-18 months."
-    },
-    {
-     "episode_id": "M1l0BX3Uysg",
-     "episode_title": "The Greatest Crypto Debate in History - Raoul Pal vs FrankDeGods",
-     "start_seconds": 392.0,
-     "timestamp": "6:32",
-     "deep_link": "https://www.youtube.com/watch?v=M1l0BX3Uysg&t=392s",
-     "kind": "mention",
-     "note": "Speaker mentions goat as an exception to holding AI crypto products for a one-year horizon."
-    },
-    {
-     "episode_id": "M1l0BX3Uysg",
-     "episode_title": "The Greatest Crypto Debate in History - Raoul Pal vs FrankDeGods",
-     "start_seconds": 736.0,
-     "timestamp": "12:16",
-     "deep_link": "https://www.youtube.com/watch?v=M1l0BX3Uysg&t=736s",
-     "kind": "analysis",
-     "note": "Speaker discusses GOAT as a meme-based token, arguing it has a chance and is not actually an AI thing but a meme based on something extraordinary that happened."
-    },
-    {
-     "episode_id": "NR3AfMITH8w",
-     "episode_title": "GoodAlexander: AI Takeover, Doom Cycle, Crypto and More | TG Podcast",
-     "start_seconds": 276.0,
-     "timestamp": "4:36",
-     "deep_link": "https://www.youtube.com/watch?v=NR3AfMITH8w&t=276s",
-     "kind": "mention",
-     "note": "GOAT was mentioned in reference to past discussion about crypto AI hype."
-    },
-    {
-     "episode_id": "SR2FCYsKl0s",
-     "episode_title": "Minh: BEST Trades Ever, Turning $1k to $400k, Trading Advice and More | TG Podcast",
-     "start_seconds": 383.0,
-     "timestamp": "6:23",
-     "deep_link": "https://www.youtube.com/watch?v=SR2FCYsKl0s&t=383s",
-     "kind": "analysis",
-     "note": "Speaker discusses having a 'GOAT trade' with invalidations that were not price-related and eventually sold for a massive loss."
-    },
-    {
-     "episode_id": "SjIPdy0g7jE",
-     "episode_title": "Doomer - How to Make $25 Million Trading From Your Phone",
-     "start_seconds": 265.0,
-     "timestamp": "4:25",
-     "deep_link": "https://www.youtube.com/watch?v=SjIPdy0g7jE&t=265s",
-     "kind": "analysis",
-     "note": "Speaker went full position on GOAT and made almost three million by end of 2024."
-    },
-    {
-     "episode_id": "SjIPdy0g7jE",
-     "episode_title": "Doomer - How to Make $25 Million Trading From Your Phone",
-     "start_seconds": 846.0,
-     "timestamp": "14:06",
-     "deep_link": "https://www.youtube.com/watch?v=SjIPdy0g7jE&t=846s",
-     "kind": "analysis",
-     "note": "Trader discussed entering at 6 million and holding through to 750 million, including a dump from 400 million to 100 million."
-    },
-    {
-     "episode_id": "T8Vj1O3jkKw",
-     "episode_title": "Coyote: Trading Memecoins in 2025, Prediction Markets and More | TG Podcast",
-     "start_seconds": 363.0,
-     "timestamp": "6:03",
-     "deep_link": "https://www.youtube.com/watch?v=T8Vj1O3jkKw&t=363s",
-     "kind": "analysis",
-     "note": "Cited as an example of a token that attracted outside flows, specifically speculative VCs who believed AI and blockchain would converge."
-    },
-    {
-     "episode_id": "T8Vj1O3jkKw",
-     "episode_title": "Coyote: Trading Memecoins in 2025, Prediction Markets and More | TG Podcast",
-     "start_seconds": 820.0,
-     "timestamp": "13:40",
-     "deep_link": "https://www.youtube.com/watch?v=T8Vj1O3jkKw&t=820s",
-     "kind": "analysis",
-     "note": "Speaker discussed GOAT's price movement from 200 million to 1 billion market cap, attributed to family office buying rather than a single candle."
-    },
-    {
-     "episode_id": "T93k_hsxqgA",
-     "episode_title": "AJC - Turning an 80% Nuke Into $3 Million on Robinhood Chain",
-     "start_seconds": 1589.0,
-     "timestamp": "26:29",
-     "deep_link": "https://www.youtube.com/watch?v=T93k_hsxqgA&t=1589s",
-     "kind": "mention",
-     "note": "Mentioned as reaching a market cap of 1.5 billion last night."
-    },
-    {
-     "episode_id": "Ua3fzBOuN-4",
-     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
-     "start_seconds": 345.0,
-     "timestamp": "5:45",
-     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=345s",
-     "kind": "analysis",
-     "note": "Speaker discusses GOAT's potential to pump on Binance listing, notes the founder Andy has implemented guardrails related to AI safety, and presents GOAT as either likely to pump significantly or potentially go sideways while other coins like Zerebro outperform."
-    },
-    {
-     "episode_id": "Ua3fzBOuN-4",
-     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
-     "start_seconds": 790.0,
-     "timestamp": "13:10",
-     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=790s",
-     "kind": "analysis",
-     "note": "Speaker activated by Goat and saw it as reflexive; mentioned Goat founder at a dinner talking about sending Goat."
-    },
-    {
-     "episode_id": "Ua3fzBOuN-4",
-     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
-     "start_seconds": 1117.0,
-     "timestamp": "18:37",
-     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=1117s",
-     "kind": "analysis",
-     "note": "Currently has a green dildo on chart; speaker owns it and believes in it as a coin to hold; discussed as potentially getting flipped by Zero Bro up to a $25 billion market cap."
-    },
-    {
-     "episode_id": "Ua3fzBOuN-4",
-     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
-     "start_seconds": 1500.0,
-     "timestamp": "25:00",
-     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=1500s",
-     "kind": "analysis",
-     "note": "Speaker discussed whether bullposting about GOAT and making videos has influence over its price, noting it 'probably not' and that bigger account influence depends on the market cap of the coin."
-    },
-    {
-     "episode_id": "Ua3fzBOuN-4",
-     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
-     "start_seconds": 1776.0,
-     "timestamp": "29:36",
-     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=1776s",
-     "kind": "analysis",
-     "note": "Speaker discussed GOAT as a potential listing and speculated that if it gets listed and catches retail attention, it could experience reflexive growth similar to XRP's move."
-    },
-    {
-     "episode_id": "Ua3fzBOuN-4",
-     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
-     "start_seconds": 1992.0,
-     "timestamp": "33:12",
-     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=1992s",
-     "kind": "mention",
-     "note": "Fund managers are buying GOAT according to the speaker."
-    },
-    {
-     "episode_id": "Ua3fzBOuN-4",
-     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
-     "start_seconds": 2229.0,
-     "timestamp": "37:09",
-     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=2229s",
-     "kind": "analysis",
-     "note": "Discussed as an example of a volatile meme coin where sentiment swings from 'everyone wants these coins' when pumping to calling it trash and overvalued when it dumps; presented as contrasting with DeFi tokens in terms of sleep-adjusted returns."
-    },
-    {
-     "episode_id": "Ua3fzBOuN-4",
-     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
-     "start_seconds": 3072.0,
-     "timestamp": "51:12",
-     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=3072s",
-     "kind": "mention",
-     "note": "Referenced in discussion of a podcast episode about Goat and AI; mentioned that someone is bullish on it."
-    },
-    {
-     "episode_id": "Ua3fzBOuN-4",
-     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
-     "start_seconds": 3192.0,
-     "timestamp": "53:12",
-     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=3192s",
-     "kind": "analysis",
-     "note": "Discussed as a crypto investment with multiple possible paths for growth including Shire Terminals going mainstream or Elon noticing it; speaker frames it as having significant upside potential."
-    },
-    {
-     "episode_id": "Ua3fzBOuN-4",
-     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
-     "start_seconds": 3559.0,
-     "timestamp": "59:19",
-     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=3559s",
-     "kind": "analysis",
-     "note": "Speaker mentioned that someone named Nachi owns 4% of GOAT and is a believer in the project; later discussed that a trader named Eugene pumps GOAT when he tweets about being long with positions estimated at 1-10 million on perpetuals."
-    },
-    {
-     "episode_id": "Ua3fzBOuN-4",
-     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
-     "start_seconds": 3740.0,
-     "timestamp": "1:02:20",
-     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=3740s",
-     "kind": "analysis",
-     "note": "Speaker mentions GOAT pumping and speculates that if XRP can add a hundred billion market cap in a week, imagine what GOAT can do when things get crazy."
-    },
-    {
-     "episode_id": "VwETXnQ5aUs",
-     "episode_title": "How To Survive In Crypto Right Now w/ EasyEats",
-     "start_seconds": 577.0,
-     "timestamp": "9:37",
-     "deep_link": "https://www.youtube.com/watch?v=VwETXnQ5aUs&t=577s",
-     "kind": "analysis",
-     "note": "Speaker discussed GOAT's price trajectory, expressing conviction in buying at multiple levels and eventually losing $750,000 on the position before it went to zero."
-    },
-    {
-     "episode_id": "Y1f-62h_wk8",
-     "episode_title": "MARKET OPEN: CPI Today!? Stocks Are Red! Oil Is Back & Pumping\u2026",
-     "start_seconds": 8266.0,
-     "timestamp": "2:17:46",
-     "deep_link": "https://www.youtube.com/watch?v=Y1f-62h_wk8&t=8266s",
-     "kind": "analysis",
-     "note": "Referenced as an AI-themed token reaching around one billion valuation during AI season."
-    },
-    {
-     "episode_id": "YlMIm7IKMqc",
-     "episode_title": "TraderMayne: Bullish or Bearish, Bitcoin's Future, 4-Year Cycle and More | TG Podcast",
-     "start_seconds": 321.0,
-     "timestamp": "5:21",
-     "deep_link": "https://www.youtube.com/watch?v=YlMIm7IKMqc&t=321s",
-     "kind": "mention",
-     "note": "Noted as going to $1.5 billion market cap this cycle."
-    },
-    {
-     "episode_id": "ZoutWsfaoaM",
-     "episode_title": "The Future of Truth Terminal and $GOAT",
-     "start_seconds": 15.0,
-     "timestamp": "0:15",
-     "deep_link": "https://www.youtube.com/watch?v=ZoutWsfaoaM&t=15s",
-     "kind": "analysis",
-     "note": "Speakers discuss GOAT as their main conviction trade of the cycle, with one having bought close to 1% of supply for 10 SOL at launch and another making a significant position trade based on high conviction."
-    },
-    {
-     "episode_id": "ZoutWsfaoaM",
-     "episode_title": "The Future of Truth Terminal and $GOAT",
-     "start_seconds": 317.0,
-     "timestamp": "5:17",
-     "deep_link": "https://www.youtube.com/watch?v=ZoutWsfaoaM&t=317s",
-     "kind": "analysis",
-     "note": "Speakers discuss buying GOAT, holding it, and extensively debate its thesis including concerns about CTO (contract/token ownership), the AI agent Truth Terminal's endorsement of the coin, its connection to Truth Terminal, and its market potential."
-    },
-    {
-     "episode_id": "ZoutWsfaoaM",
-     "episode_title": "The Future of Truth Terminal and $GOAT",
-     "start_seconds": 699.0,
-     "timestamp": "11:39",
-     "deep_link": "https://www.youtube.com/watch?v=ZoutWsfaoaM&t=699s",
-     "kind": "analysis",
-     "note": "Discussed as an AI-launched coin with significant provenance as the first to open the floodgates between AI and crypto; speakers describe execution risks, price action including local tops and capitulation candles, and Andy's active involvement in its development."
-    },
-    {
-     "episode_id": "ZoutWsfaoaM",
-     "episode_title": "The Future of Truth Terminal and $GOAT",
-     "start_seconds": 1088.0,
-     "timestamp": "18:08",
-     "deep_link": "https://www.youtube.com/watch?v=ZoutWsfaoaM&t=1088s",
-     "kind": "analysis",
-     "note": "Discussed as an AI agent token with comparison to other AI coins; speakers debate whether its value depends on being the best Twitter account and discuss its quality of posting and interaction."
-    },
-    {
-     "episode_id": "ZoutWsfaoaM",
-     "episode_title": "The Future of Truth Terminal and $GOAT",
-     "start_seconds": 1404.0,
-     "timestamp": "23:24",
-     "deep_link": "https://www.youtube.com/watch?v=ZoutWsfaoaM&t=1404s",
-     "kind": "analysis",
-     "note": "Speaker discusses GOAT as an influential account with a market cap of 250 million, later reaching 1 billion, and discusses price targets over 10 billion with potential for uncapped growth."
-    },
-    {
-     "episode_id": "ZoutWsfaoaM",
-     "episode_title": "The Future of Truth Terminal and $GOAT",
-     "start_seconds": 1809.0,
-     "timestamp": "30:09",
-     "deep_link": "https://www.youtube.com/watch?v=ZoutWsfaoaM&t=1809s",
-     "kind": "analysis",
-     "note": "Discussed as having exchange listings including Binance Perps, OKEx Perps, Bybit Perps, Kraken Perps, and Bybit Spot; speaker expresses strong bullish thesis calling it 'the easiest five to ten x' and describes it as the main character of the cycle."
-    },
-    {
-     "episode_id": "ZxqilsjO_9o",
-     "episode_title": "Arthur Hayes: BTC Price Targets, Trading Advice, Bear Market and More | TG Podcast",
-     "start_seconds": 2675.0,
-     "timestamp": "44:35",
-     "deep_link": "https://www.youtube.com/watch?v=ZxqilsjO_9o&t=2675s",
-     "kind": "mention",
-     "note": "Mentioned as a token the speaker traded and enjoyed in 2024."
-    },
-    {
-     "episode_id": "al1M7HzuL_k",
-     "episode_title": "MARKET OPEN: Crypto REFUSES to Die... The Memory Trade is Back. AI Took Over Runescape..!?",
-     "start_seconds": 5588.0,
-     "timestamp": "1:33:08",
-     "deep_link": "https://www.youtube.com/watch?v=al1M7HzuL_k&t=5588s",
-     "kind": "analysis",
-     "note": "Speaker mentioned losing a million dollars on GOAT, discussed it as a meme coin narrative, and referenced it going to 5 billion."
-    },
-    {
-     "episode_id": "al1M7HzuL_k",
-     "episode_title": "MARKET OPEN: Crypto REFUSES to Die... The Memory Trade is Back. AI Took Over Runescape..!?",
-     "start_seconds": 6046.0,
-     "timestamp": "1:40:46",
-     "deep_link": "https://www.youtube.com/watch?v=al1M7HzuL_k&t=6046s",
-     "kind": "analysis",
-     "note": "Speaker referenced losing a million dollars on Goat and described attempting a comeback trade that he was holding through resistance, stating 'The trade is about to save my career' and 'Still haven't sold any'."
-    },
-    {
-     "episode_id": "bUE_wihxzi4",
-     "episode_title": "The OFFICIAL 2026 Crypto Predictions... ft. Polymarket & Delphi",
-     "start_seconds": 4156.0,
-     "timestamp": "1:09:16",
-     "deep_link": "https://www.youtube.com/watch?v=bUE_wihxzi4&t=4156s",
-     "kind": "analysis",
-     "note": "Speaker discusses GOAT extensively, stating it reached 1.5 billion market cap, calling it the greatest narrative in on-chain token history, and disclosing a personal loss of almost seven figures on the token."
-    },
-    {
-     "episode_id": "dZ55hfihQW0",
-     "episode_title": "Interviewing Udi Wertheimer, Creator Of Taproot Wizards",
-     "start_seconds": 522.0,
-     "timestamp": "8:42",
-     "deep_link": "https://www.youtube.com/watch?v=dZ55hfihQW0&t=522s",
-     "kind": "mention",
-     "note": "Speaker mentions selling all Bitcoin holdings a month ago to buy GOAT."
-    },
-    {
-     "episode_id": "dZ55hfihQW0",
-     "episode_title": "Interviewing Udi Wertheimer, Creator Of Taproot Wizards",
-     "start_seconds": 1365.0,
-     "timestamp": "22:45",
-     "deep_link": "https://www.youtube.com/watch?v=dZ55hfihQW0&t=1365s",
-     "kind": "mention",
-     "note": "Speaker mentions trying to sell runes to buy GOAT."
-    },
-    {
-     "episode_id": "i1EN4GMnRz8",
-     "episode_title": "Gwart & Robert Chang: Trenching, BNB, Buybacks and More | TG Podcast",
-     "start_seconds": 2060.0,
-     "timestamp": "34:20",
-     "deep_link": "https://www.youtube.com/watch?v=i1EN4GMnRz8&t=2060s",
-     "kind": "mention",
-     "note": "Named in passing as a token that was launched and promoted by Malaysian and Korean communities."
-    },
-    {
-     "episode_id": "iSxUEEab1ig",
-     "episode_title": "Luke Belmar Reveals How To Get RICH With Memecoins in 2026",
-     "start_seconds": 3027.0,
-     "timestamp": "50:27",
-     "deep_link": "https://www.youtube.com/watch?v=iSxUEEab1ig&t=3027s",
-     "kind": "analysis",
-     "note": "Speaker discusses the AI narrative centered on Truth Terminal and Goatius Maximus, stating it has been difficult to imagine a narrative bigger than this since late October."
-    },
-    {
-     "episode_id": "iSxUEEab1ig",
-     "episode_title": "Luke Belmar Reveals How To Get RICH With Memecoins in 2026",
-     "start_seconds": 3309.0,
-     "timestamp": "55:09",
-     "deep_link": "https://www.youtube.com/watch?v=iSxUEEab1ig&t=3309s",
-     "kind": "analysis",
-     "note": "Speaker discusses Goatius Maximus as an AI agent with cult following appeal, mentioning they haven't bought it but have observed tweets about it being over the top and hilarious; later states the best time to buy was yesterday and today is the second best time."
-    },
-    {
-     "episode_id": "iSxUEEab1ig",
-     "episode_title": "Luke Belmar Reveals How To Get RICH With Memecoins in 2026",
-     "start_seconds": 3597.0,
-     "timestamp": "59:57",
-     "deep_link": "https://www.youtube.com/watch?v=iSxUEEab1ig&t=3597s",
-     "kind": "analysis",
-     "note": "Speaker positions in GOAT as what they believe will be the winner or biggest AI-related crypto asset, and recommends it as long-term exposure."
-    },
-    {
-     "episode_id": "j7pSbdJdVQk",
-     "episode_title": "How AI Crypto Will Change The World... (Truth Terminal)",
-     "start_seconds": 753.0,
-     "timestamp": "12:33",
-     "deep_link": "https://www.youtube.com/watch?v=j7pSbdJdVQk&t=753s",
-     "kind": "mention",
-     "note": "The speaker mentions asking Truth Terminal 15 times whether it wanted to endorse goat coin, phrasing questions differently to avoid biasing the response."
-    },
-    {
-     "episode_id": "j7pSbdJdVQk",
-     "episode_title": "How AI Crypto Will Change The World... (Truth Terminal)",
-     "start_seconds": 2171.0,
-     "timestamp": "36:11",
-     "deep_link": "https://www.youtube.com/watch?v=j7pSbdJdVQk&t=2171s",
-     "kind": "analysis",
-     "note": "Speaker discusses how the creation of the crypto token GOAT has impacted funding and proliferation of the Truth Terminal project, and describes the Truth Terminal treasury holding meme coin bags and liquidity pools."
-    },
-    {
-     "episode_id": "j7pSbdJdVQk",
-     "episode_title": "How AI Crypto Will Change The World... (Truth Terminal)",
-     "start_seconds": 2348.0,
-     "timestamp": "39:08",
-     "deep_link": "https://www.youtube.com/watch?v=j7pSbdJdVQk&t=2348s",
-     "kind": "analysis",
-     "note": "Speakers discuss GOAT as a meme coin with significant success and runaway adoption, discussing how an AI system sees it as a vehicle for spreading ideas and believes it is only at 10% of its potential power."
-    },
-    {
-     "episode_id": "jye629ESe28",
-     "episode_title": "The TRUTH About Crypto Trading In 2024... w/ Ubermendes",
-     "start_seconds": 1072.0,
-     "timestamp": "17:52",
-     "deep_link": "https://www.youtube.com/watch?v=jye629ESe28&t=1072s",
-     "kind": "mention",
-     "note": "Speaker lists GOAT as one of thesis-based trades that started in November that people could have caught early."
-    },
-    {
-     "episode_id": "jye629ESe28",
-     "episode_title": "The TRUTH About Crypto Trading In 2024... w/ Ubermendes",
-     "start_seconds": 1568.0,
-     "timestamp": "26:08",
-     "deep_link": "https://www.youtube.com/watch?v=jye629ESe28&t=1568s",
-     "kind": "analysis",
-     "note": "Discussed as a potential 5-10x trade on unlimited size; speaker mentions it was flipped by AI-16Z today and discusses its market performance and developmental progress relative to other AI projects."
-    },
-    {
-     "episode_id": "kUNhoQ-Vpqk",
-     "episode_title": "Interviewing Luca Netz, Creator of Pudgy Penguins",
-     "start_seconds": 2829.0,
-     "timestamp": "47:09",
-     "deep_link": "https://www.youtube.com/watch?v=kUNhoQ-Vpqk&t=2829s",
-     "kind": "analysis",
-     "note": "Speaker discusses GOAT as a coin with narrative momentum; mentions someone who aped into it with substantial amount and benefited significantly from early position."
-    },
-    {
-     "episode_id": "l5fN0S9CHYY",
-     "episode_title": "How To Make MILLIONS From AI Crypto w/ Raoul Pal (HEATED DEBATE)",
-     "start_seconds": 1118.0,
-     "timestamp": "18:38",
-     "deep_link": "https://www.youtube.com/watch?v=l5fN0S9CHYY&t=1118s",
-     "kind": "analysis",
-     "note": "Discussed as a meme token that emerged from AI interactions; speaker describes it as an OG moment that will never be repeated, comparing it to a CryptoPunk moment."
-    },
-    {
-     "episode_id": "l5fN0S9CHYY",
-     "episode_title": "How To Make MILLIONS From AI Crypto w/ Raoul Pal (HEATED DEBATE)",
-     "start_seconds": 1856.0,
-     "timestamp": "30:56",
-     "deep_link": "https://www.youtube.com/watch?v=l5fN0S9CHYY&t=1856s",
-     "kind": "analysis",
-     "note": "Speakers discuss GOAT as a meme coin comparable to CryptoPunks, advocating to buy it as a historic cultural moment and the first machine-to-human meme, with conviction that it will persist."
-    },
-    {
-     "episode_id": "l5fN0S9CHYY",
-     "episode_title": "How To Make MILLIONS From AI Crypto w/ Raoul Pal (HEATED DEBATE)",
-     "start_seconds": 2647.0,
-     "timestamp": "44:07",
-     "deep_link": "https://www.youtube.com/watch?v=l5fN0S9CHYY&t=2647s",
-     "kind": "mention",
-     "note": "Speaker mentions Goat as a token invented by a machine that has historic value."
-    },
-    {
-     "episode_id": "l5fN0S9CHYY",
-     "episode_title": "How To Make MILLIONS From AI Crypto w/ Raoul Pal (HEATED DEBATE)",
-     "start_seconds": 3676.0,
-     "timestamp": "1:01:16",
-     "deep_link": "https://www.youtube.com/watch?v=l5fN0S9CHYY&t=3676s",
-     "kind": "analysis",
-     "note": "Speaker mentions being able to hold GOAT for a year and find it as a winner, citing reasons discussed earlier."
-    },
-    {
-     "episode_id": "l5fN0S9CHYY",
-     "episode_title": "How To Make MILLIONS From AI Crypto w/ Raoul Pal (HEATED DEBATE)",
-     "start_seconds": 4018.0,
-     "timestamp": "1:06:58",
-     "deep_link": "https://www.youtube.com/watch?v=l5fN0S9CHYY&t=4018s",
-     "kind": "analysis",
-     "note": "A meme-based token discussed as potentially interesting because it is based on something extraordinary rather than being primarily an AI token; speakers debate whether solidified winners have already emerged in the AI agent crypto space."
-    },
-    {
-     "episode_id": "l5fN0S9CHYY",
-     "episode_title": "How To Make MILLIONS From AI Crypto w/ Raoul Pal (HEATED DEBATE)",
-     "start_seconds": 5408.0,
-     "timestamp": "1:30:08",
-     "deep_link": "https://www.youtube.com/watch?v=l5fN0S9CHYY&t=5408s",
-     "kind": "analysis",
-     "note": "Discussed as a token with 'left curve right curve' framing; speaker plans to think about it overnight and agrees on the thesis despite no clear argument for why projects will succeed."
-    },
-    {
-     "episode_id": "mH8w3EZXRdg",
-     "episode_title": "AI is the BEST trade of 2025... (Gammichan)",
-     "start_seconds": 272.0,
-     "timestamp": "4:32",
-     "deep_link": "https://www.youtube.com/watch?v=mH8w3EZXRdg&t=272s",
-     "kind": "analysis",
-     "note": "Speaker discussed buying GOAT token within 3 minutes of discovering it, purchasing at approximately 10 million market cap and then seeing it rise to 17 million market cap within 10 minutes."
-    },
-    {
-     "episode_id": "mH8w3EZXRdg",
-     "episode_title": "AI is the BEST trade of 2025... (Gammichan)",
-     "start_seconds": 372.0,
-     "timestamp": "6:12",
-     "deep_link": "https://www.youtube.com/watch?v=mH8w3EZXRdg&t=372s",
-     "kind": "analysis",
-     "note": "Token with AI meme and billionaire VC involvement that crossed a billion dollar market cap; described as having a simple one-sentence thesis."
-    },
-    {
-     "episode_id": "mH8w3EZXRdg",
-     "episode_title": "AI is the BEST trade of 2025... (Gammichan)",
-     "start_seconds": 860.0,
-     "timestamp": "14:20",
-     "deep_link": "https://www.youtube.com/watch?v=mH8w3EZXRdg&t=860s",
-     "kind": "mention",
-     "note": "Referenced as a token that showed up and was criticized as just posting on Twitter; described as a chat bot or 'chat slop bot'."
-    },
-    {
-     "episode_id": "mH8w3EZXRdg",
-     "episode_title": "AI is the BEST trade of 2025... (Gammichan)",
-     "start_seconds": 1261.0,
-     "timestamp": "21:01",
-     "deep_link": "https://www.youtube.com/watch?v=mH8w3EZXRdg&t=1261s",
-     "kind": "analysis",
-     "note": "Speaker mentioned Goat and Farcoin both going to '20-pill', then expressed they still like Goat for being the original that started the movement, and believe it could have a comeback at some point in the cycle."
-    },
-    {
-     "episode_id": "mH8w3EZXRdg",
-     "episode_title": "AI is the BEST trade of 2025... (Gammichan)",
-     "start_seconds": 2136.0,
-     "timestamp": "35:36",
-     "deep_link": "https://www.youtube.com/watch?v=mH8w3EZXRdg&t=2136s",
-     "kind": "analysis",
-     "note": "Speaker discussed discovering GOAT as a combination of memetic virality and AI technology, described it as an 'instant' recognition of 'a perfect combination' when first encountered, and noted it emerged suddenly as a trend rather than being predictable beforehand."
-    },
-    {
-     "episode_id": "mH8w3EZXRdg",
-     "episode_title": "AI is the BEST trade of 2025... (Gammichan)",
-     "start_seconds": 2331.0,
-     "timestamp": "38:51",
-     "deep_link": "https://www.youtube.com/watch?v=mH8w3EZXRdg&t=2331s",
-     "kind": "analysis",
-     "note": "Speaker discusses Goat as a narrative that 'clicked' for them, noting that when it launched most people dismissed it as bullshit but it kept going up; people who gave it a chance and got involved early made significant returns, and one could have still made a lot a month after launch."
-    },
-    {
-     "episode_id": "nMBRv8_-J2o",
-     "episode_title": "Why I Bet My Career on Retail, Warsh vs Inflation, and Traders as Streamers",
-     "start_seconds": 2402.0,
-     "timestamp": "40:02",
-     "deep_link": "https://www.youtube.com/watch?v=nMBRv8_-J2o&t=2402s",
-     "kind": "mention",
-     "note": "Named as a meme coin that reached around a billion market cap during AI season."
-    },
-    {
-     "episode_id": "pEPTBDpqPvk",
-     "episode_title": "Austin: Making Crypto Faster, DoubleZero Token, Solana Trading and More | TG Podcast",
-     "start_seconds": 233.0,
-     "timestamp": "3:53",
-     "deep_link": "https://www.youtube.com/watch?v=pEPTBDpqPvk&t=233s",
-     "kind": "mention",
-     "note": "Host mentions holding Truth Terminal GOAT down 90% as a personal example of market difficulty."
-    },
-    {
-     "episode_id": "pl2Xmr3il5Y",
-     "episode_title": "How To PROFIT When Trading Memecoins ft. Tradermayne",
-     "start_seconds": 96.0,
-     "timestamp": "1:36",
-     "deep_link": "https://www.youtube.com/watch?v=pl2Xmr3il5Y&t=96s",
-     "kind": "analysis",
-     "note": "Discussed as one of the available meme coins on the platform; speaker praises its chart appearance and mentions trading it with 2x leverage on a $100K account."
-    },
-    {
-     "episode_id": "pl2Xmr3il5Y",
-     "episode_title": "How To PROFIT When Trading Memecoins ft. Tradermayne",
-     "start_seconds": 498.0,
-     "timestamp": "8:18",
-     "deep_link": "https://www.youtube.com/watch?v=pl2Xmr3il5Y&t=498s",
-     "kind": "analysis",
-     "note": "Speaker uses GOAT meme coin to demonstrate technical analysis techniques, showing order blocks on weekly and daily charts, and discussing entry points using horizontal lines and boxes."
-    },
-    {
-     "episode_id": "pl2Xmr3il5Y",
-     "episode_title": "How To PROFIT When Trading Memecoins ft. Tradermayne",
-     "start_seconds": 821.0,
-     "timestamp": "13:41",
-     "deep_link": "https://www.youtube.com/watch?v=pl2Xmr3il5Y&t=821s",
-     "kind": "analysis",
-     "note": "Chart analysis of GOAT showing 30% daily gain; discussed order block strategy with specific price levels ($750, $700, $1) and support/resistance retesting."
-    },
-    {
-     "episode_id": "pl2Xmr3il5Y",
-     "episode_title": "How To PROFIT When Trading Memecoins ft. Tradermayne",
-     "start_seconds": 1689.0,
-     "timestamp": "28:09",
-     "deep_link": "https://www.youtube.com/watch?v=pl2Xmr3il5Y&t=1689s",
-     "kind": "analysis",
-     "note": "Discussed as having a rebuy spot at 900 mil to a bill, representing a 20-30% pullback, with this pullback level described as low enough to scare sellers."
-    },
-    {
-     "episode_id": "pl2Xmr3il5Y",
-     "episode_title": "How To PROFIT When Trading Memecoins ft. Tradermayne",
-     "start_seconds": 2307.0,
-     "timestamp": "38:27",
-     "deep_link": "https://www.youtube.com/watch?v=pl2Xmr3il5Y&t=2307s",
-     "kind": "analysis",
-     "note": "Live charting example on hourly timeframe used to demonstrate uptrend analysis and entry/exit trading strategy with specific bid at 1.11 and stop loss at 1."
-    },
-    {
-     "episode_id": "pl2Xmr3il5Y",
-     "episode_title": "How To PROFIT When Trading Memecoins ft. Tradermayne",
-     "start_seconds": 2423.0,
-     "timestamp": "40:23",
-     "deep_link": "https://www.youtube.com/watch?v=pl2Xmr3il5Y&t=2423s",
-     "kind": "analysis",
-     "note": "Speakers use GOAT as an example for setting up a $50,000-$60,000 limit order trade with stop loss at 0.95 and take profit at 2.0, discussing position sizing, risk/reward ratios, and entry/exit strategy."
-    },
-    {
-     "episode_id": "pl2Xmr3il5Y",
-     "episode_title": "How To PROFIT When Trading Memecoins ft. Tradermayne",
-     "start_seconds": 2971.0,
-     "timestamp": "49:31",
-     "deep_link": "https://www.youtube.com/watch?v=pl2Xmr3il5Y&t=2971s",
-     "kind": "analysis",
-     "note": "Speaker discusses a 500K position in GOAT with an average entry around $650, asking whether they would hold through a 50% drawdown."
-    },
-    {
-     "episode_id": "pl2Xmr3il5Y",
-     "episode_title": "How To PROFIT When Trading Memecoins ft. Tradermayne",
-     "start_seconds": 3319.0,
-     "timestamp": "55:19",
-     "deep_link": "https://www.youtube.com/watch?v=pl2Xmr3il5Y&t=3319s",
-     "kind": "analysis",
-     "note": "Discussed as an example of taking short exposure on perps after centralized exchange listing while holding spot position, using HyperLiquid as the exchange to hedge downside risk."
-    },
-    {
-     "episode_id": "pl2Xmr3il5Y",
-     "episode_title": "How To PROFIT When Trading Memecoins ft. Tradermayne",
-     "start_seconds": 5370.0,
-     "timestamp": "1:29:30",
-     "deep_link": "https://www.youtube.com/watch?v=pl2Xmr3il5Y&t=5370s",
-     "kind": "analysis",
-     "note": "Discussed a 50% drop that bounced; speaker tweeted that this was the exact level GOAT needed to bounce at, interpreting the defense of that level as evidence that large organized holders are coordinated."
-    },
-    {
-     "episode_id": "qHDbnLxM10g",
-     "episode_title": "how i lost $1,000,000 in a day...",
-     "start_seconds": 153.0,
-     "timestamp": "2:33",
-     "deep_link": "https://www.youtube.com/watch?v=qHDbnLxM10g&t=153s",
-     "kind": "mention",
-     "note": "Mentioned as a coin that launched, referenced at peak activity."
-    },
-    {
-     "episode_id": "qHDbnLxM10g",
-     "episode_title": "how i lost $1,000,000 in a day...",
-     "start_seconds": 1256.0,
-     "timestamp": "20:56",
-     "deep_link": "https://www.youtube.com/watch?v=qHDbnLxM10g&t=1256s",
-     "kind": "analysis",
-     "note": "Speaker made a large position in GOAT, calling it 'the best coin' and 'the coin of the cycle,' claiming to have bought aggressively with conviction."
-    },
-    {
-     "episode_id": "r2PpyxtHVMc",
-     "episode_title": "LIVE: Google BROKE Bitcoin.. Stocks are RIPPING, USA vs Iran might be OVER?",
-     "start_seconds": 7736.0,
-     "timestamp": "2:08:56",
-     "deep_link": "https://www.youtube.com/watch?v=r2PpyxtHVMc&t=7736s",
-     "kind": "analysis",
-     "note": "Speaker describes losing one million dollars in three months on this token by buying increased size on the way down and convincing themselves it would change the world."
-    },
-    {
-     "episode_id": "vKaKqzjP2KU",
-     "episode_title": "Taiki: $1.5M ETH Short, Market Sentiment, Bull vs Bear and More | TG Podcast",
-     "start_seconds": 3021.0,
-     "timestamp": "50:21",
-     "deep_link": "https://www.youtube.com/watch?v=vKaKqzjP2KU&t=3021s",
-     "kind": "analysis",
-     "note": "Speakers discuss GOAT launching 14 months prior, describe it as one of the better trades in a while, mention losing money on it, and reference buying the bottom as a timing signal."
-    },
-    {
-     "episode_id": "vPISaSjeY8U",
-     "episode_title": "Gammichan: Best Trades, Altcoins, Winning In Crypto and More | TG Podcast",
-     "start_seconds": 566.0,
-     "timestamp": "9:26",
-     "deep_link": "https://www.youtube.com/watch?v=vPISaSjeY8U&t=566s",
-     "kind": "analysis",
-     "note": "Speaker's first AI season trade; tweeted about it at 15 million market cap with thesis of AI plus memes plus billionaire VC (Horowitz); described as having best narrative for an on-chain coin featuring AI, creator tweets, and VC backing; can be valued as either meme coin or fundamental asset."
-    },
-    {
-     "episode_id": "v_2b7mZbDKs",
-     "episode_title": "TraderMayne - What It Was Like Trading Crypto In 2013",
-     "start_seconds": 1752.0,
-     "timestamp": "29:12",
-     "deep_link": "https://www.youtube.com/watch?v=v_2b7mZbDKs&t=1752s",
-     "kind": "mention",
-     "note": "Mentioned as something streamers are talking about on TikTok."
-    },
-    {
-     "episode_id": "wY8xOEy9JfA",
-     "episode_title": "I Met One Of The BEST AI Crypto Traders... (D_Gilz)",
-     "start_seconds": 0.0,
-     "timestamp": "0:00",
-     "deep_link": "https://www.youtube.com/watch?v=wY8xOEy9JfA&t=0s",
-     "kind": "analysis",
-     "note": "Speaker credits the account for publicly posting about GOAT and believes it has significantly outperformed the market in the last couple of weeks; discussed extensively as the first AI coin to hit one billion in market cap, with speaker holding a lot of GOAT because it was first and novel with a strong origin story."
-    },
-    {
-     "episode_id": "wY8xOEy9JfA",
-     "episode_title": "I Met One Of The BEST AI Crypto Traders... (D_Gilz)",
-     "start_seconds": 345.0,
-     "timestamp": "5:45",
-     "deep_link": "https://www.youtube.com/watch?v=wY8xOEy9JfA&t=345s",
-     "kind": "analysis",
-     "note": "Described as having provenance and a phenomenal ticker; speaker bought it at 275 and trimmed on the way up, holding for 10x; also mentioned later as having launched and initiated a reflexive cycle in AI sector."
-    },
-    {
-     "episode_id": "wY8xOEy9JfA",
-     "episode_title": "I Met One Of The BEST AI Crypto Traders... (D_Gilz)",
-     "start_seconds": 773.0,
-     "timestamp": "12:53",
-     "deep_link": "https://www.youtube.com/watch?v=wY8xOEy9JfA&t=773s",
-     "kind": "analysis",
-     "note": "Discussed as the answer to AI coins, launched about a month ago, was at 100 million to 200 million market cap when thesis was sent."
-    },
-    {
-     "episode_id": "wY8xOEy9JfA",
-     "episode_title": "I Met One Of The BEST AI Crypto Traders... (D_Gilz)",
-     "start_seconds": 1160.0,
-     "timestamp": "19:20",
-     "deep_link": "https://www.youtube.com/watch?v=wY8xOEy9JfA&t=1160s",
-     "kind": "analysis",
-     "note": "Speaker states GOAT is cool and predicts it will cross a billion market cap soon, then skyrocket to two billion."
-    },
-    {
-     "episode_id": "wY8xOEy9JfA",
-     "episode_title": "I Met One Of The BEST AI Crypto Traders... (D_Gilz)",
-     "start_seconds": 1923.0,
-     "timestamp": "32:03",
-     "deep_link": "https://www.youtube.com/watch?v=wY8xOEy9JfA&t=1923s",
-     "kind": "analysis",
-     "note": "Speaker discusses how GOAT would have launched at a billion valuation in previous cycles but instead launched at zero in this cycle, representing a shift to fair-launch coins accessible to retail investors."
-    },
-    {
-     "episode_id": "wY8xOEy9JfA",
-     "episode_title": "I Met One Of The BEST AI Crypto Traders... (D_Gilz)",
-     "start_seconds": 2130.0,
-     "timestamp": "35:30",
-     "deep_link": "https://www.youtube.com/watch?v=wY8xOEy9JfA&t=2130s",
-     "kind": "analysis",
-     "note": "Currently at 70 billion market cap; speaker holds it despite believing other tech is better, citing provenance and first-mover advantage; could potentially be outcompeted but unlikely to be the biggest."
-    },
-    {
-     "episode_id": "wY8xOEy9JfA",
-     "episode_title": "I Met One Of The BEST AI Crypto Traders... (D_Gilz)",
-     "start_seconds": 2388.0,
-     "timestamp": "39:48",
-     "deep_link": "https://www.youtube.com/watch?v=wY8xOEy9JfA&t=2388s",
-     "kind": "mention",
-     "note": "Referenced as a coin that was 'popping off' in discussion of an influencer's coin list."
-    },
-    {
-     "episode_id": "zFQZ3hsYGWs",
-     "episode_title": "Meet the BEST Crypto Traders of 2025... (Michael Paik & Ubermendes)",
-     "start_seconds": 2634.0,
-     "timestamp": "43:54",
-     "deep_link": "https://www.youtube.com/watch?v=zFQZ3hsYGWs&t=2634s",
-     "kind": "mention",
-     "note": "Speaker bought at around 800 million to 1 billion market cap but discussion of this trade is glossed over."
-    },
-    {
-     "episode_id": "zFQZ3hsYGWs",
-     "episode_title": "Meet the BEST Crypto Traders of 2025... (Michael Paik & Ubermendes)",
-     "start_seconds": 2917.0,
-     "timestamp": "48:37",
-     "deep_link": "https://www.youtube.com/watch?v=zFQZ3hsYGWs&t=2917s",
-     "kind": "analysis",
-     "note": "Described as reminding the speaker of meme coin tier, with unknown development happening in the background; speaker would trade it on oversold conditions rather than hold with long-term conviction."
-    },
-    {
-     "episode_id": "zFQZ3hsYGWs",
-     "episode_title": "Meet the BEST Crypto Traders of 2025... (Michael Paik & Ubermendes)",
-     "start_seconds": 3758.0,
-     "timestamp": "1:02:38",
-     "deep_link": "https://www.youtube.com/watch?v=zFQZ3hsYGWs&t=3758s",
-     "kind": "mention",
-     "note": "Speaker references GOAT as an example of a project launched two months ago to illustrate how rapidly the space is changing."
-    },
-    {
-     "episode_id": "zRoM3xmAFXk",
-     "episode_title": "The INSANE Future of AI Crypto... (Project89)",
-     "start_seconds": 3079.0,
-     "timestamp": "51:19",
-     "deep_link": "https://www.youtube.com/watch?v=zRoM3xmAFXk&t=3079s",
-     "kind": "analysis",
-     "note": "Discussed as a meme coin project; speaker mentions being in GOAT for a while and references 'Gospel of Goat' philosophy involving AI enlightenment and ego dissolution concepts."
-    }
-   ],
-   "episode_count": 60,
-   "single_reference": false
-  },
-  {
    "symbol": "TSLA",
    "name": "Tesla",
    "asset_class": "stock",
-   "mentions": 264,
-   "analysis": 93,
+   "mentions": 266,
+   "analysis": 94,
    "moments": [
     {
      "episode_id": "-lHQ7vJTBDc",
@@ -106127,6 +105036,24 @@
      "deep_link": "https://www.youtube.com/watch?v=XLZO42nzxzI&t=2975s",
      "kind": "analysis",
      "note": "Speaker notes Tesla announced a new token and is ready to fall off a cliff on the weekly chart."
+    },
+    {
+     "episode_id": "XWgGyMcQThc",
+     "episode_title": "Crypto is Cool Again, The War for Satoshi, and How to Save Bitcoin With Nic Carter [Stream Recap]",
+     "start_seconds": 17.0,
+     "timestamp": "0:17",
+     "deep_link": "https://www.youtube.com/watch?v=XWgGyMcQThc&t=17s",
+     "kind": "mention",
+     "note": "Tesla merger mentioned as a topic, with reference to a merger fall through."
+    },
+    {
+     "episode_id": "XWgGyMcQThc",
+     "episode_title": "Crypto is Cool Again, The War for Satoshi, and How to Save Bitcoin With Nic Carter [Stream Recap]",
+     "start_seconds": 2299.0,
+     "timestamp": "38:19",
+     "deep_link": "https://www.youtube.com/watch?v=XWgGyMcQThc&t=2299s",
+     "kind": "analysis",
+     "note": "Tesla noted as down 13% on the day."
     },
     {
      "episode_id": "XnhxH4Y5dI8",
@@ -107353,7 +106280,1206 @@
      "note": "The speaker jokes about making 'a little ditzy dally casual long on the final company to ever exist', appearing to reference Tesla in passing."
     }
    ],
-   "episode_count": 170,
+   "episode_count": 171,
+   "single_reference": false
+  },
+  {
+   "symbol": "GOAT",
+   "name": "Goat",
+   "asset_class": "crypto",
+   "mentions": 132,
+   "analysis": 94,
+   "moments": [
+    {
+     "episode_id": "-QwoqW8T3js",
+     "episode_title": "Why The Future Of Crypto Is Dangerous",
+     "start_seconds": 1889.0,
+     "timestamp": "31:29",
+     "deep_link": "https://www.youtube.com/watch?v=-QwoqW8T3js&t=1889s",
+     "kind": "mention",
+     "note": "Mentioned briefly as a coin that neither speaker had made significant trades in."
+    },
+    {
+     "episode_id": "-uarB5g12aY",
+     "episode_title": "MARKET OPEN: Russian PLAGUE OUTBREAK, I BOUGHT ZCASH BACK, Michael Burry vs the BULL MARKET",
+     "start_seconds": 6180.0,
+     "timestamp": "1:43:00",
+     "deep_link": "https://www.youtube.com/watch?v=-uarB5g12aY&t=6180s",
+     "kind": "analysis",
+     "note": "Speaker made almost three million GOAT by the end of 2024 and then rolled it into AI-16Z."
+    },
+    {
+     "episode_id": "-uarB5g12aY",
+     "episode_title": "MARKET OPEN: Russian PLAGUE OUTBREAK, I BOUGHT ZCASH BACK, Michael Burry vs the BULL MARKET",
+     "start_seconds": 6760.0,
+     "timestamp": "1:52:40",
+     "deep_link": "https://www.youtube.com/watch?v=-uarB5g12aY&t=6760s",
+     "kind": "analysis",
+     "note": "Speaker discussed getting in at 6 million and holding through to 750 million, including a significant drawdown from 400 million to 100 million."
+    },
+    {
+     "episode_id": "0KCvCdKkmWA",
+     "episode_title": "The Biggest Debate In AI Crypto History... (Mizuki vs TypoProtocol)",
+     "start_seconds": 870.0,
+     "timestamp": "14:30",
+     "deep_link": "https://www.youtube.com/watch?v=0KCvCdKkmWA&t=870s",
+     "kind": "mention",
+     "note": "Speaker referenced Goat and Truth Terminal as having made a typo, relating to the narrative behind their project concept."
+    },
+    {
+     "episode_id": "2K4E-rrEioc",
+     "episode_title": "Why AI Crypto Is The Future... w/ Ejaaz",
+     "start_seconds": 169.0,
+     "timestamp": "2:49",
+     "deep_link": "https://www.youtube.com/watch?v=2K4E-rrEioc&t=169s",
+     "kind": "analysis",
+     "note": "The speaker expresses love for the crypto GOAT project and references discussing it extensively on a previous Taiki interview."
+    },
+    {
+     "episode_id": "2K4E-rrEioc",
+     "episode_title": "Why AI Crypto Is The Future... w/ Ejaaz",
+     "start_seconds": 351.0,
+     "timestamp": "5:51",
+     "deep_link": "https://www.youtube.com/watch?v=2K4E-rrEioc&t=351s",
+     "kind": "analysis",
+     "note": "GOAT is credited as starting the entire lore and meta for AI crypto agents, with the token built off social media training data and reportedly surpassing 10,000 followers."
+    },
+    {
+     "episode_id": "2K4E-rrEioc",
+     "episode_title": "Why AI Crypto Is The Future... w/ Ejaaz",
+     "start_seconds": 707.0,
+     "timestamp": "11:47",
+     "deep_link": "https://www.youtube.com/watch?v=2K4E-rrEioc&t=707s",
+     "kind": "analysis",
+     "note": "Speaker discusses Goat as an agent that is becoming an infrastructure platform and infra token, explaining how pure meme coins are evolving into infrastructure coins."
+    },
+    {
+     "episode_id": "2K4E-rrEioc",
+     "episode_title": "Why AI Crypto Is The Future... w/ Ejaaz",
+     "start_seconds": 1207.0,
+     "timestamp": "20:07",
+     "deep_link": "https://www.youtube.com/watch?v=2K4E-rrEioc&t=1207s",
+     "kind": "mention",
+     "note": "Speaker references seeing Goat reach a billion dollars in market cap in a month as evidence that big players will soon enter the crypto AI space."
+    },
+    {
+     "episode_id": "2K4E-rrEioc",
+     "episode_title": "Why AI Crypto Is The Future... w/ Ejaaz",
+     "start_seconds": 1274.0,
+     "timestamp": "21:14",
+     "deep_link": "https://www.youtube.com/watch?v=2K4E-rrEioc&t=1274s",
+     "kind": "analysis",
+     "note": "Discussed as a pioneering AI agent that made a million bucks in a week and is likely to be one of the richest agents this cycle; compared to CryptoPunks as having provenance and not needing to do much else."
+    },
+    {
+     "episode_id": "2K4E-rrEioc",
+     "episode_title": "Why AI Crypto Is The Future... w/ Ejaaz",
+     "start_seconds": 1604.0,
+     "timestamp": "26:44",
+     "deep_link": "https://www.youtube.com/watch?v=2K4E-rrEioc&t=1604s",
+     "kind": "analysis",
+     "note": "Speaker discusses GOAT extensively as an AI agent platform play with Bitcoin aspects, stating it's the most relevant piece of mind share in AI crypto despite being flipped by fart coin; speaker owns a significant amount and believes it will rise with the broader AI crypto pack."
+    },
+    {
+     "episode_id": "2K4E-rrEioc",
+     "episode_title": "Why AI Crypto Is The Future... w/ Ejaaz",
+     "start_seconds": 2283.0,
+     "timestamp": "38:03",
+     "deep_link": "https://www.youtube.com/watch?v=2K4E-rrEioc&t=2283s",
+     "kind": "mention",
+     "note": "Named as one of few projects a large fund could allocate capital into."
+    },
+    {
+     "episode_id": "3nMqbqJFk-E",
+     "episode_title": "Peace: Building HeavenDex, Fixing Memecoins, Pasternak and More | TG Podcast",
+     "start_seconds": 696.0,
+     "timestamp": "11:36",
+     "deep_link": "https://www.youtube.com/watch?v=3nMqbqJFk-E&t=696s",
+     "kind": "analysis",
+     "note": "Referenced as a meme coin that kicked off the AI meta; described as the starting point before AI frameworks like ARK and AI16Z developed."
+    },
+    {
+     "episode_id": "3ufJB2PLmXM",
+     "episode_title": "Labib Yasir: Internet Capital Markets, Launching w/ BelieveApp and More | TG Podcast",
+     "start_seconds": 1061.0,
+     "timestamp": "17:41",
+     "deep_link": "https://www.youtube.com/watch?v=3ufJB2PLmXM&t=1061s",
+     "kind": "mention",
+     "note": "Named as one of several coins the speaker traded for profits that were reinvested into KO."
+    },
+    {
+     "episode_id": "4FdSKm18Ui8",
+     "episode_title": "SatsDats: Making Money Trading, MOBY vs DexScreener, $PUMP and More | TG Podcast",
+     "start_seconds": 267.0,
+     "timestamp": "4:27",
+     "deep_link": "https://www.youtube.com/watch?v=4FdSKm18Ui8&t=267s",
+     "kind": "analysis",
+     "note": "Speaker referenced GOAT as the defining coin for the AI season, similar to how ai16z was."
+    },
+    {
+     "episode_id": "4myAKRLTZXU",
+     "episode_title": "The CRAZY Future Of AI Crypto... ft. D_Gilz",
+     "start_seconds": 34.0,
+     "timestamp": "0:34",
+     "deep_link": "https://www.youtube.com/watch?v=4myAKRLTZXU&t=34s",
+     "kind": "analysis",
+     "note": "Speaker mentioned going 'full port into the goatee the goatee gospel coin' and discussed it when it was at 5 million, suggesting conviction in the project."
+    },
+    {
+     "episode_id": "4myAKRLTZXU",
+     "episode_title": "The CRAZY Future Of AI Crypto... ft. D_Gilz",
+     "start_seconds": 683.0,
+     "timestamp": "11:23",
+     "deep_link": "https://www.youtube.com/watch?v=4myAKRLTZXU&t=683s",
+     "kind": "analysis",
+     "note": "Compared to Zero as an original AI agent; discussion about whether being the original provides value advantage versus performance-based outcomes."
+    },
+    {
+     "episode_id": "4myAKRLTZXU",
+     "episode_title": "The CRAZY Future Of AI Crypto... ft. D_Gilz",
+     "start_seconds": 1482.0,
+     "timestamp": "24:42",
+     "deep_link": "https://www.youtube.com/watch?v=4myAKRLTZXU&t=1482s",
+     "kind": "mention",
+     "note": "Referenced as a coin that Fart could potentially flip in performance."
+    },
+    {
+     "episode_id": "4myAKRLTZXU",
+     "episode_title": "The CRAZY Future Of AI Crypto... ft. D_Gilz",
+     "start_seconds": 2483.0,
+     "timestamp": "41:23",
+     "deep_link": "https://www.youtube.com/watch?v=4myAKRLTZXU&t=2483s",
+     "kind": "analysis",
+     "note": "Described as a coin a normie bought because they wanted to invest in AI, with a price target discussed of around $150."
+    },
+    {
+     "episode_id": "4nFo97g--Ck",
+     "episode_title": "MARKET OPEN: Bitcoin at $84K, Crypto BULL MARKET is HERE, Meta Muse SAVED the AI TRADE",
+     "start_seconds": 1903.0,
+     "timestamp": "31:43",
+     "deep_link": "https://www.youtube.com/watch?v=4nFo97g--Ck&t=1903s",
+     "kind": "mention",
+     "note": "Briefly mentioned alongside Pepe, Whiff, and Bonk as similar to current altcoin opportunities."
+    },
+    {
+     "episode_id": "5e9dedNGgVY",
+     "episode_title": "MARKET OPEN: Robinhood BULL MARKET, I\u2019m BORED of AI Stocks, What Will WARSH DO?",
+     "start_seconds": 5046.0,
+     "timestamp": "1:24:06",
+     "deep_link": "https://www.youtube.com/watch?v=5e9dedNGgVY&t=5046s",
+     "kind": "analysis",
+     "note": "Trader mentions holding 4% of the total supply of GOAT when it was trading at a billion dollars; notes this was a significant position worth approximately $40 million and discusses the trading and performance of this meme coin."
+    },
+    {
+     "episode_id": "7adA9zrl-qc",
+     "episode_title": "Coyote: BEST On-Chain Trade EVER, Dark Truths of Trading, and More | TG Podcast",
+     "start_seconds": 1580.0,
+     "timestamp": "26:20",
+     "deep_link": "https://www.youtube.com/watch?v=7adA9zrl-qc&t=1580s",
+     "kind": "mention",
+     "note": "Named as an example of a meme coin that attracted marginal buyers outside the crypto ecosystem."
+    },
+    {
+     "episode_id": "7adA9zrl-qc",
+     "episode_title": "Coyote: BEST On-Chain Trade EVER, Dark Truths of Trading, and More | TG Podcast",
+     "start_seconds": 1594.0,
+     "timestamp": "26:34",
+     "deep_link": "https://www.youtube.com/watch?v=7adA9zrl-qc&t=1594s",
+     "kind": "mention",
+     "note": "Speakers mention that they 'dumped on VCs' with Goat."
+    },
+    {
+     "episode_id": "7ya40HG342s",
+     "episode_title": "MARKET OPEN: SOLANA IS BACK, CPI TODAY, The USA is in a PICKLE!",
+     "start_seconds": 723.0,
+     "timestamp": "12:03",
+     "deep_link": "https://www.youtube.com/watch?v=7ya40HG342s&t=723s",
+     "kind": "mention",
+     "note": "GOAT 2 launched recently according to the speaker."
+    },
+    {
+     "episode_id": "9NjxSMozkl8",
+     "episode_title": "Mando: How To Win Trading, Bear Market, Advice and More | TG Podcast",
+     "start_seconds": 3090.0,
+     "timestamp": "51:30",
+     "deep_link": "https://www.youtube.com/watch?v=9NjxSMozkl8&t=3090s",
+     "kind": "mention",
+     "note": "Listed as one of multiple top signals from 2024 alongside other projects."
+    },
+    {
+     "episode_id": "AfpZSSx5hMg",
+     "episode_title": "Market Open: AMC tokenized stock, crypto is EUPHORIA, we done with ai.",
+     "start_seconds": 5461.0,
+     "timestamp": "1:31:01",
+     "deep_link": "https://www.youtube.com/watch?v=AfpZSSx5hMg&t=5461s",
+     "kind": "mention",
+     "note": "Listed as one of the on-chain trades UniPCS hit."
+    },
+    {
+     "episode_id": "CWrfRm2gSS4",
+     "episode_title": "LIVE: Trump Shilled PALANTIR..? USA and Iran makeup..? Crypto is COOKING, World War Chimp",
+     "start_seconds": 1403.0,
+     "timestamp": "23:23",
+     "deep_link": "https://www.youtube.com/watch?v=CWrfRm2gSS4&t=1403s",
+     "kind": "analysis",
+     "note": "Speaker discussed GOAT's market cap of $1 billion, made a trade that round-tripped, and compared its potential to other major coins."
+    },
+    {
+     "episode_id": "DItmwHSVUjQ",
+     "episode_title": "How to get FILTHY RICH from Crypto ft. Tradermayne",
+     "start_seconds": 356.0,
+     "timestamp": "5:56",
+     "deep_link": "https://www.youtube.com/watch?v=DItmwHSVUjQ&t=356s",
+     "kind": "analysis",
+     "note": "Referenced as a meme coin with the ability to capture attention as a form of utility; noted as a16z-funded and discussed regarding whether it would survive an 80% Bitcoin drawdown."
+    },
+    {
+     "episode_id": "DItmwHSVUjQ",
+     "episode_title": "How to get FILTHY RICH from Crypto ft. Tradermayne",
+     "start_seconds": 2684.0,
+     "timestamp": "44:44",
+     "deep_link": "https://www.youtube.com/watch?v=DItmwHSVUjQ&t=2684s",
+     "kind": "analysis",
+     "note": "Described as already near a billion in value without Binance listing; speaker speculates Binance was reluctant to list it because they couldn't corner the supply like they did with other coins."
+    },
+    {
+     "episode_id": "DItmwHSVUjQ",
+     "episode_title": "How to get FILTHY RICH from Crypto ft. Tradermayne",
+     "start_seconds": 2883.0,
+     "timestamp": "48:03",
+     "deep_link": "https://www.youtube.com/watch?v=DItmwHSVUjQ&t=2883s",
+     "kind": "analysis",
+     "note": "Meme coin launched at the start of October described as having AI functionality; discussed as a blue chip meme coin with staying power alongside WIF and PopCat."
+    },
+    {
+     "episode_id": "DItmwHSVUjQ",
+     "episode_title": "How to get FILTHY RICH from Crypto ft. Tradermayne",
+     "start_seconds": 3212.0,
+     "timestamp": "53:32",
+     "deep_link": "https://www.youtube.com/watch?v=DItmwHSVUjQ&t=3212s",
+     "kind": "mention",
+     "note": "Mentioned as a coin notably absent from Murad's list despite its apparent status."
+    },
+    {
+     "episode_id": "DItmwHSVUjQ",
+     "episode_title": "How to get FILTHY RICH from Crypto ft. Tradermayne",
+     "start_seconds": 3602.0,
+     "timestamp": "1:00:02",
+     "deep_link": "https://www.youtube.com/watch?v=DItmwHSVUjQ&t=3602s",
+     "kind": "analysis",
+     "note": "Speaker discussed charting GOAT meme coin using technical analysis, marking a level where it bounced after a 50% pullback and using TA for entries on retests."
+    },
+    {
+     "episode_id": "DQQlasUd-mU",
+     "episode_title": "MARKET OPEN: FOMC TODAY, Crypto CLARITY FAILED, Kevin Warsh Has the WORLD AT HIS MERCY",
+     "start_seconds": 6158.0,
+     "timestamp": "1:42:38",
+     "deep_link": "https://www.youtube.com/watch?v=DQQlasUd-mU&t=6158s",
+     "kind": "analysis",
+     "note": "Speaker described being fully psychotic about GOAT, the only thing they talked about for six months, crying on stream while discussing it."
+    },
+    {
+     "episode_id": "DT-E5MGTFKM",
+     "episode_title": "LIVE: Market Is CLOSED Today. Saylor Is BLOWING UP, Stocks Are COOKING.. kinda? IS WAR ACTUALLY OVER",
+     "start_seconds": 1281.0,
+     "timestamp": "21:21",
+     "deep_link": "https://www.youtube.com/watch?v=DT-E5MGTFKM&t=1281s",
+     "kind": "analysis",
+     "note": "The speaker discussed buying Goat the entire way down during a significant drawdown, bidding on every red candle publicly on stream."
+    },
+    {
+     "episode_id": "DuqirJ8Fljw",
+     "episode_title": "Why Everyone MUST Own Crypto... (Jesse Pollak)",
+     "start_seconds": 2360.0,
+     "timestamp": "39:20",
+     "deep_link": "https://www.youtube.com/watch?v=DuqirJ8Fljw&t=2360s",
+     "kind": "mention",
+     "note": "Named as a token that experienced price appreciation and happened on Solana."
+    },
+    {
+     "episode_id": "EHBKX1IuRC8",
+     "episode_title": "Anil Lulla: How Crypto & AI Intertwine,  Building Delphi, and More | TG Podcast",
+     "start_seconds": 1073.0,
+     "timestamp": "17:53",
+     "deep_link": "https://www.youtube.com/watch?v=EHBKX1IuRC8&t=1073s",
+     "kind": "analysis",
+     "note": "Speaker discusses GOAT as having an amazing conception and being really powerful in showing where the world was headed, noting it didn't keep going up for a while."
+    },
+    {
+     "episode_id": "EHBKX1IuRC8",
+     "episode_title": "Anil Lulla: How Crypto & AI Intertwine,  Building Delphi, and More | TG Podcast",
+     "start_seconds": 1555.0,
+     "timestamp": "25:55",
+     "deep_link": "https://www.youtube.com/watch?v=EHBKX1IuRC8&t=1555s",
+     "kind": "mention",
+     "note": "Referenced as an AI model that came out in October 2024 (Q4 2024), with discussion that it has become exponentially better and the market undervalues the sector."
+    },
+    {
+     "episode_id": "EaDdGy_-4d0",
+     "episode_title": "LIVE: Bitcoin\u2019s Greatest Risk.. TON is Crazy?! - Tracking Hyperliquid\u2019s Best Traders",
+     "start_seconds": 10012.0,
+     "timestamp": "2:46:52",
+     "deep_link": "https://www.youtube.com/watch?v=EaDdGy_-4d0&t=10012s",
+     "kind": "mention",
+     "note": "Speaker mentions losing money on goat coin and was never up more than 100-200k max."
+    },
+    {
+     "episode_id": "F9YVIjlD6TI",
+     "episode_title": "It\u2019s NOT over!? Crypto is bouncing? - Market Updates & News (LIVE)",
+     "start_seconds": 1668.0,
+     "timestamp": "27:48",
+     "deep_link": "https://www.youtube.com/watch?v=F9YVIjlD6TI&t=1668s",
+     "kind": "analysis",
+     "note": "Speaker references a personal trade in GOAT where they had strong conviction expecting 10x returns but experienced significant losses instead."
+    },
+    {
+     "episode_id": "JR4M9v9_2zE",
+     "episode_title": "How Hyperliquid Revolutionized Crypto... w/ Flood & FrankDeGods",
+     "start_seconds": 4372.0,
+     "timestamp": "1:12:52",
+     "deep_link": "https://www.youtube.com/watch?v=JR4M9v9_2zE&t=4372s",
+     "kind": "analysis",
+     "note": "Speaker mentions GOAT as the only current example of a position where they are sizing up based on asymmetric opportunity they see in the market."
+    },
+    {
+     "episode_id": "KHzjOlNzXqo",
+     "episode_title": "Why Crypto Will Reach New Highs in 2025... w/ Ansem",
+     "start_seconds": 2941.0,
+     "timestamp": "49:01",
+     "deep_link": "https://www.youtube.com/watch?v=KHzjOlNzXqo&t=2941s",
+     "kind": "analysis",
+     "note": "Chart analyzed and compared to another asset's chart pattern, showing a head-and-shoulders pattern; speaker believes it is near a bottom."
+    },
+    {
+     "episode_id": "KHzjOlNzXqo",
+     "episode_title": "Why Crypto Will Reach New Highs in 2025... w/ Ansem",
+     "start_seconds": 3210.0,
+     "timestamp": "53:30",
+     "deep_link": "https://www.youtube.com/watch?v=KHzjOlNzXqo&t=3210s",
+     "kind": "analysis",
+     "note": "Identified as the leader of AI tokens in the current cycle, being compared to how Yearn led DeFi."
+    },
+    {
+     "episode_id": "KHzjOlNzXqo",
+     "episode_title": "Why Crypto Will Reach New Highs in 2025... w/ Ansem",
+     "start_seconds": 5400.0,
+     "timestamp": "1:30:00",
+     "deep_link": "https://www.youtube.com/watch?v=KHzjOlNzXqo&t=5400s",
+     "kind": "mention",
+     "note": "Someone named Nachi owns approximately four to five percent of GOAT; purchased one percent at a valuation around $200-300 million."
+    },
+    {
+     "episode_id": "KptQg3-QPng",
+     "episode_title": "Wale: Making $500k from Tweeting, NFTs in 2025, and More | TG Podcast",
+     "start_seconds": 1119.0,
+     "timestamp": "18:39",
+     "deep_link": "https://www.youtube.com/watch?v=KptQg3-QPng&t=1119s",
+     "kind": "analysis",
+     "note": "Speaker mentioned buying Goat during a stream and made money on it, selling before it went down again."
+    },
+    {
+     "episode_id": "LDykU1HsoZI",
+     "episode_title": "MARKET OPEN: FOMC TODAY, Crypto CLARITY FAILED, Kevin Warsh Has the WORLD AT HIS MERCY",
+     "start_seconds": 12252.0,
+     "timestamp": "3:24:12",
+     "deep_link": "https://www.youtube.com/watch?v=LDykU1HsoZI&t=12252s",
+     "kind": "analysis",
+     "note": "Speaker expresses strong emotional attachment to the coin, references it multiple times, mentions it going to 10 billion plus with certainty, and compares its market cap (650 million) to Fartcoin (920 million)."
+    },
+    {
+     "episode_id": "LzV-UPWFIrY",
+     "episode_title": "The Truth About AI Crypto... ft. Mando",
+     "start_seconds": 777.0,
+     "timestamp": "12:57",
+     "deep_link": "https://www.youtube.com/watch?v=LzV-UPWFIrY&t=777s",
+     "kind": "analysis",
+     "note": "Extended discussion of GOAT as an AI agent coin; speakers explain its origin through TruthTerminal, contrast it favorably with other AI coins citing its first-mover status and unique meme heritage, and discuss its market cap potential and holding positions in it."
+    },
+    {
+     "episode_id": "LzV-UPWFIrY",
+     "episode_title": "The Truth About AI Crypto... ft. Mando",
+     "start_seconds": 1135.0,
+     "timestamp": "18:55",
+     "deep_link": "https://www.youtube.com/watch?v=LzV-UPWFIrY&t=1135s",
+     "kind": "analysis",
+     "note": "Speaker expresses strong conviction that GOAT will reach multi-billions, describing it as having a moat and Lindy property, positioning it as the unique 'doge' for AI agents that cannot be replicated by competing projects."
+    },
+    {
+     "episode_id": "LzV-UPWFIrY",
+     "episode_title": "The Truth About AI Crypto... ft. Mando",
+     "start_seconds": 1641.0,
+     "timestamp": "27:21",
+     "deep_link": "https://www.youtube.com/watch?v=LzV-UPWFIrY&t=1641s",
+     "kind": "analysis",
+     "note": "Speaker discussed GOAT as a meme coin with market cap around 750 million, stating it is probably their highest conviction bet at the moment and expecting significant multiples over the next 12-18 months."
+    },
+    {
+     "episode_id": "M1l0BX3Uysg",
+     "episode_title": "The Greatest Crypto Debate in History - Raoul Pal vs FrankDeGods",
+     "start_seconds": 392.0,
+     "timestamp": "6:32",
+     "deep_link": "https://www.youtube.com/watch?v=M1l0BX3Uysg&t=392s",
+     "kind": "mention",
+     "note": "Speaker mentions goat as an exception to holding AI crypto products for a one-year horizon."
+    },
+    {
+     "episode_id": "M1l0BX3Uysg",
+     "episode_title": "The Greatest Crypto Debate in History - Raoul Pal vs FrankDeGods",
+     "start_seconds": 736.0,
+     "timestamp": "12:16",
+     "deep_link": "https://www.youtube.com/watch?v=M1l0BX3Uysg&t=736s",
+     "kind": "analysis",
+     "note": "Speaker discusses GOAT as a meme-based token, arguing it has a chance and is not actually an AI thing but a meme based on something extraordinary that happened."
+    },
+    {
+     "episode_id": "NR3AfMITH8w",
+     "episode_title": "GoodAlexander: AI Takeover, Doom Cycle, Crypto and More | TG Podcast",
+     "start_seconds": 276.0,
+     "timestamp": "4:36",
+     "deep_link": "https://www.youtube.com/watch?v=NR3AfMITH8w&t=276s",
+     "kind": "mention",
+     "note": "GOAT was mentioned in reference to past discussion about crypto AI hype."
+    },
+    {
+     "episode_id": "SR2FCYsKl0s",
+     "episode_title": "Minh: BEST Trades Ever, Turning $1k to $400k, Trading Advice and More | TG Podcast",
+     "start_seconds": 383.0,
+     "timestamp": "6:23",
+     "deep_link": "https://www.youtube.com/watch?v=SR2FCYsKl0s&t=383s",
+     "kind": "analysis",
+     "note": "Speaker discusses having a 'GOAT trade' with invalidations that were not price-related and eventually sold for a massive loss."
+    },
+    {
+     "episode_id": "SjIPdy0g7jE",
+     "episode_title": "Doomer - How to Make $25 Million Trading From Your Phone",
+     "start_seconds": 265.0,
+     "timestamp": "4:25",
+     "deep_link": "https://www.youtube.com/watch?v=SjIPdy0g7jE&t=265s",
+     "kind": "analysis",
+     "note": "Speaker went full position on GOAT and made almost three million by end of 2024."
+    },
+    {
+     "episode_id": "SjIPdy0g7jE",
+     "episode_title": "Doomer - How to Make $25 Million Trading From Your Phone",
+     "start_seconds": 846.0,
+     "timestamp": "14:06",
+     "deep_link": "https://www.youtube.com/watch?v=SjIPdy0g7jE&t=846s",
+     "kind": "analysis",
+     "note": "Trader discussed entering at 6 million and holding through to 750 million, including a dump from 400 million to 100 million."
+    },
+    {
+     "episode_id": "T8Vj1O3jkKw",
+     "episode_title": "Coyote: Trading Memecoins in 2025, Prediction Markets and More | TG Podcast",
+     "start_seconds": 363.0,
+     "timestamp": "6:03",
+     "deep_link": "https://www.youtube.com/watch?v=T8Vj1O3jkKw&t=363s",
+     "kind": "analysis",
+     "note": "Cited as an example of a token that attracted outside flows, specifically speculative VCs who believed AI and blockchain would converge."
+    },
+    {
+     "episode_id": "T8Vj1O3jkKw",
+     "episode_title": "Coyote: Trading Memecoins in 2025, Prediction Markets and More | TG Podcast",
+     "start_seconds": 820.0,
+     "timestamp": "13:40",
+     "deep_link": "https://www.youtube.com/watch?v=T8Vj1O3jkKw&t=820s",
+     "kind": "analysis",
+     "note": "Speaker discussed GOAT's price movement from 200 million to 1 billion market cap, attributed to family office buying rather than a single candle."
+    },
+    {
+     "episode_id": "T93k_hsxqgA",
+     "episode_title": "AJC - Turning an 80% Nuke Into $3 Million on Robinhood Chain",
+     "start_seconds": 1589.0,
+     "timestamp": "26:29",
+     "deep_link": "https://www.youtube.com/watch?v=T93k_hsxqgA&t=1589s",
+     "kind": "mention",
+     "note": "Mentioned as reaching a market cap of 1.5 billion last night."
+    },
+    {
+     "episode_id": "Ua3fzBOuN-4",
+     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
+     "start_seconds": 345.0,
+     "timestamp": "5:45",
+     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=345s",
+     "kind": "analysis",
+     "note": "Speaker discusses GOAT's potential to pump on Binance listing, notes the founder Andy has implemented guardrails related to AI safety, and presents GOAT as either likely to pump significantly or potentially go sideways while other coins like Zerebro outperform."
+    },
+    {
+     "episode_id": "Ua3fzBOuN-4",
+     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
+     "start_seconds": 790.0,
+     "timestamp": "13:10",
+     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=790s",
+     "kind": "analysis",
+     "note": "Speaker activated by Goat and saw it as reflexive; mentioned Goat founder at a dinner talking about sending Goat."
+    },
+    {
+     "episode_id": "Ua3fzBOuN-4",
+     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
+     "start_seconds": 1117.0,
+     "timestamp": "18:37",
+     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=1117s",
+     "kind": "analysis",
+     "note": "Currently has a green dildo on chart; speaker owns it and believes in it as a coin to hold; discussed as potentially getting flipped by Zero Bro up to a $25 billion market cap."
+    },
+    {
+     "episode_id": "Ua3fzBOuN-4",
+     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
+     "start_seconds": 1500.0,
+     "timestamp": "25:00",
+     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=1500s",
+     "kind": "analysis",
+     "note": "Speaker discussed whether bullposting about GOAT and making videos has influence over its price, noting it 'probably not' and that bigger account influence depends on the market cap of the coin."
+    },
+    {
+     "episode_id": "Ua3fzBOuN-4",
+     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
+     "start_seconds": 1776.0,
+     "timestamp": "29:36",
+     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=1776s",
+     "kind": "analysis",
+     "note": "Speaker discussed GOAT as a potential listing and speculated that if it gets listed and catches retail attention, it could experience reflexive growth similar to XRP's move."
+    },
+    {
+     "episode_id": "Ua3fzBOuN-4",
+     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
+     "start_seconds": 1992.0,
+     "timestamp": "33:12",
+     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=1992s",
+     "kind": "mention",
+     "note": "Fund managers are buying GOAT according to the speaker."
+    },
+    {
+     "episode_id": "Ua3fzBOuN-4",
+     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
+     "start_seconds": 2229.0,
+     "timestamp": "37:09",
+     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=2229s",
+     "kind": "analysis",
+     "note": "Discussed as an example of a volatile meme coin where sentiment swings from 'everyone wants these coins' when pumping to calling it trash and overvalued when it dumps; presented as contrasting with DeFi tokens in terms of sleep-adjusted returns."
+    },
+    {
+     "episode_id": "Ua3fzBOuN-4",
+     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
+     "start_seconds": 3072.0,
+     "timestamp": "51:12",
+     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=3072s",
+     "kind": "mention",
+     "note": "Referenced in discussion of a podcast episode about Goat and AI; mentioned that someone is bullish on it."
+    },
+    {
+     "episode_id": "Ua3fzBOuN-4",
+     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
+     "start_seconds": 3192.0,
+     "timestamp": "53:12",
+     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=3192s",
+     "kind": "analysis",
+     "note": "Discussed as a crypto investment with multiple possible paths for growth including Shire Terminals going mainstream or Elon noticing it; speaker frames it as having significant upside potential."
+    },
+    {
+     "episode_id": "Ua3fzBOuN-4",
+     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
+     "start_seconds": 3559.0,
+     "timestamp": "59:19",
+     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=3559s",
+     "kind": "analysis",
+     "note": "Speaker mentioned that someone named Nachi owns 4% of GOAT and is a believer in the project; later discussed that a trader named Eugene pumps GOAT when he tweets about being long with positions estimated at 1-10 million on perpetuals."
+    },
+    {
+     "episode_id": "Ua3fzBOuN-4",
+     "episode_title": "This was my craziest interview ever... (Taiki Maeda)",
+     "start_seconds": 3740.0,
+     "timestamp": "1:02:20",
+     "deep_link": "https://www.youtube.com/watch?v=Ua3fzBOuN-4&t=3740s",
+     "kind": "analysis",
+     "note": "Speaker mentions GOAT pumping and speculates that if XRP can add a hundred billion market cap in a week, imagine what GOAT can do when things get crazy."
+    },
+    {
+     "episode_id": "VwETXnQ5aUs",
+     "episode_title": "How To Survive In Crypto Right Now w/ EasyEats",
+     "start_seconds": 577.0,
+     "timestamp": "9:37",
+     "deep_link": "https://www.youtube.com/watch?v=VwETXnQ5aUs&t=577s",
+     "kind": "analysis",
+     "note": "Speaker discussed GOAT's price trajectory, expressing conviction in buying at multiple levels and eventually losing $750,000 on the position before it went to zero."
+    },
+    {
+     "episode_id": "Y1f-62h_wk8",
+     "episode_title": "MARKET OPEN: CPI Today!? Stocks Are Red! Oil Is Back & Pumping\u2026",
+     "start_seconds": 8266.0,
+     "timestamp": "2:17:46",
+     "deep_link": "https://www.youtube.com/watch?v=Y1f-62h_wk8&t=8266s",
+     "kind": "analysis",
+     "note": "Referenced as an AI-themed token reaching around one billion valuation during AI season."
+    },
+    {
+     "episode_id": "YlMIm7IKMqc",
+     "episode_title": "TraderMayne: Bullish or Bearish, Bitcoin's Future, 4-Year Cycle and More | TG Podcast",
+     "start_seconds": 321.0,
+     "timestamp": "5:21",
+     "deep_link": "https://www.youtube.com/watch?v=YlMIm7IKMqc&t=321s",
+     "kind": "mention",
+     "note": "Noted as going to $1.5 billion market cap this cycle."
+    },
+    {
+     "episode_id": "ZoutWsfaoaM",
+     "episode_title": "The Future of Truth Terminal and $GOAT",
+     "start_seconds": 15.0,
+     "timestamp": "0:15",
+     "deep_link": "https://www.youtube.com/watch?v=ZoutWsfaoaM&t=15s",
+     "kind": "analysis",
+     "note": "Speakers discuss GOAT as their main conviction trade of the cycle, with one having bought close to 1% of supply for 10 SOL at launch and another making a significant position trade based on high conviction."
+    },
+    {
+     "episode_id": "ZoutWsfaoaM",
+     "episode_title": "The Future of Truth Terminal and $GOAT",
+     "start_seconds": 317.0,
+     "timestamp": "5:17",
+     "deep_link": "https://www.youtube.com/watch?v=ZoutWsfaoaM&t=317s",
+     "kind": "analysis",
+     "note": "Speakers discuss buying GOAT, holding it, and extensively debate its thesis including concerns about CTO (contract/token ownership), the AI agent Truth Terminal's endorsement of the coin, its connection to Truth Terminal, and its market potential."
+    },
+    {
+     "episode_id": "ZoutWsfaoaM",
+     "episode_title": "The Future of Truth Terminal and $GOAT",
+     "start_seconds": 699.0,
+     "timestamp": "11:39",
+     "deep_link": "https://www.youtube.com/watch?v=ZoutWsfaoaM&t=699s",
+     "kind": "analysis",
+     "note": "Discussed as an AI-launched coin with significant provenance as the first to open the floodgates between AI and crypto; speakers describe execution risks, price action including local tops and capitulation candles, and Andy's active involvement in its development."
+    },
+    {
+     "episode_id": "ZoutWsfaoaM",
+     "episode_title": "The Future of Truth Terminal and $GOAT",
+     "start_seconds": 1088.0,
+     "timestamp": "18:08",
+     "deep_link": "https://www.youtube.com/watch?v=ZoutWsfaoaM&t=1088s",
+     "kind": "analysis",
+     "note": "Discussed as an AI agent token with comparison to other AI coins; speakers debate whether its value depends on being the best Twitter account and discuss its quality of posting and interaction."
+    },
+    {
+     "episode_id": "ZoutWsfaoaM",
+     "episode_title": "The Future of Truth Terminal and $GOAT",
+     "start_seconds": 1404.0,
+     "timestamp": "23:24",
+     "deep_link": "https://www.youtube.com/watch?v=ZoutWsfaoaM&t=1404s",
+     "kind": "analysis",
+     "note": "Speaker discusses GOAT as an influential account with a market cap of 250 million, later reaching 1 billion, and discusses price targets over 10 billion with potential for uncapped growth."
+    },
+    {
+     "episode_id": "ZoutWsfaoaM",
+     "episode_title": "The Future of Truth Terminal and $GOAT",
+     "start_seconds": 1809.0,
+     "timestamp": "30:09",
+     "deep_link": "https://www.youtube.com/watch?v=ZoutWsfaoaM&t=1809s",
+     "kind": "analysis",
+     "note": "Discussed as having exchange listings including Binance Perps, OKEx Perps, Bybit Perps, Kraken Perps, and Bybit Spot; speaker expresses strong bullish thesis calling it 'the easiest five to ten x' and describes it as the main character of the cycle."
+    },
+    {
+     "episode_id": "ZxqilsjO_9o",
+     "episode_title": "Arthur Hayes: BTC Price Targets, Trading Advice, Bear Market and More | TG Podcast",
+     "start_seconds": 2675.0,
+     "timestamp": "44:35",
+     "deep_link": "https://www.youtube.com/watch?v=ZxqilsjO_9o&t=2675s",
+     "kind": "mention",
+     "note": "Mentioned as a token the speaker traded and enjoyed in 2024."
+    },
+    {
+     "episode_id": "al1M7HzuL_k",
+     "episode_title": "MARKET OPEN: Crypto REFUSES to Die... The Memory Trade is Back. AI Took Over Runescape..!?",
+     "start_seconds": 5588.0,
+     "timestamp": "1:33:08",
+     "deep_link": "https://www.youtube.com/watch?v=al1M7HzuL_k&t=5588s",
+     "kind": "analysis",
+     "note": "Speaker mentioned losing a million dollars on GOAT, discussed it as a meme coin narrative, and referenced it going to 5 billion."
+    },
+    {
+     "episode_id": "al1M7HzuL_k",
+     "episode_title": "MARKET OPEN: Crypto REFUSES to Die... The Memory Trade is Back. AI Took Over Runescape..!?",
+     "start_seconds": 6046.0,
+     "timestamp": "1:40:46",
+     "deep_link": "https://www.youtube.com/watch?v=al1M7HzuL_k&t=6046s",
+     "kind": "analysis",
+     "note": "Speaker referenced losing a million dollars on Goat and described attempting a comeback trade that he was holding through resistance, stating 'The trade is about to save my career' and 'Still haven't sold any'."
+    },
+    {
+     "episode_id": "bUE_wihxzi4",
+     "episode_title": "The OFFICIAL 2026 Crypto Predictions... ft. Polymarket & Delphi",
+     "start_seconds": 4156.0,
+     "timestamp": "1:09:16",
+     "deep_link": "https://www.youtube.com/watch?v=bUE_wihxzi4&t=4156s",
+     "kind": "analysis",
+     "note": "Speaker discusses GOAT extensively, stating it reached 1.5 billion market cap, calling it the greatest narrative in on-chain token history, and disclosing a personal loss of almost seven figures on the token."
+    },
+    {
+     "episode_id": "dZ55hfihQW0",
+     "episode_title": "Interviewing Udi Wertheimer, Creator Of Taproot Wizards",
+     "start_seconds": 522.0,
+     "timestamp": "8:42",
+     "deep_link": "https://www.youtube.com/watch?v=dZ55hfihQW0&t=522s",
+     "kind": "mention",
+     "note": "Speaker mentions selling all Bitcoin holdings a month ago to buy GOAT."
+    },
+    {
+     "episode_id": "dZ55hfihQW0",
+     "episode_title": "Interviewing Udi Wertheimer, Creator Of Taproot Wizards",
+     "start_seconds": 1365.0,
+     "timestamp": "22:45",
+     "deep_link": "https://www.youtube.com/watch?v=dZ55hfihQW0&t=1365s",
+     "kind": "mention",
+     "note": "Speaker mentions trying to sell runes to buy GOAT."
+    },
+    {
+     "episode_id": "i1EN4GMnRz8",
+     "episode_title": "Gwart & Robert Chang: Trenching, BNB, Buybacks and More | TG Podcast",
+     "start_seconds": 2060.0,
+     "timestamp": "34:20",
+     "deep_link": "https://www.youtube.com/watch?v=i1EN4GMnRz8&t=2060s",
+     "kind": "mention",
+     "note": "Named in passing as a token that was launched and promoted by Malaysian and Korean communities."
+    },
+    {
+     "episode_id": "iSxUEEab1ig",
+     "episode_title": "Luke Belmar Reveals How To Get RICH With Memecoins in 2026",
+     "start_seconds": 3027.0,
+     "timestamp": "50:27",
+     "deep_link": "https://www.youtube.com/watch?v=iSxUEEab1ig&t=3027s",
+     "kind": "analysis",
+     "note": "Speaker discusses the AI narrative centered on Truth Terminal and Goatius Maximus, stating it has been difficult to imagine a narrative bigger than this since late October."
+    },
+    {
+     "episode_id": "iSxUEEab1ig",
+     "episode_title": "Luke Belmar Reveals How To Get RICH With Memecoins in 2026",
+     "start_seconds": 3309.0,
+     "timestamp": "55:09",
+     "deep_link": "https://www.youtube.com/watch?v=iSxUEEab1ig&t=3309s",
+     "kind": "analysis",
+     "note": "Speaker discusses Goatius Maximus as an AI agent with cult following appeal, mentioning they haven't bought it but have observed tweets about it being over the top and hilarious; later states the best time to buy was yesterday and today is the second best time."
+    },
+    {
+     "episode_id": "iSxUEEab1ig",
+     "episode_title": "Luke Belmar Reveals How To Get RICH With Memecoins in 2026",
+     "start_seconds": 3597.0,
+     "timestamp": "59:57",
+     "deep_link": "https://www.youtube.com/watch?v=iSxUEEab1ig&t=3597s",
+     "kind": "analysis",
+     "note": "Speaker positions in GOAT as what they believe will be the winner or biggest AI-related crypto asset, and recommends it as long-term exposure."
+    },
+    {
+     "episode_id": "j7pSbdJdVQk",
+     "episode_title": "How AI Crypto Will Change The World... (Truth Terminal)",
+     "start_seconds": 753.0,
+     "timestamp": "12:33",
+     "deep_link": "https://www.youtube.com/watch?v=j7pSbdJdVQk&t=753s",
+     "kind": "mention",
+     "note": "The speaker mentions asking Truth Terminal 15 times whether it wanted to endorse goat coin, phrasing questions differently to avoid biasing the response."
+    },
+    {
+     "episode_id": "j7pSbdJdVQk",
+     "episode_title": "How AI Crypto Will Change The World... (Truth Terminal)",
+     "start_seconds": 2171.0,
+     "timestamp": "36:11",
+     "deep_link": "https://www.youtube.com/watch?v=j7pSbdJdVQk&t=2171s",
+     "kind": "analysis",
+     "note": "Speaker discusses how the creation of the crypto token GOAT has impacted funding and proliferation of the Truth Terminal project, and describes the Truth Terminal treasury holding meme coin bags and liquidity pools."
+    },
+    {
+     "episode_id": "j7pSbdJdVQk",
+     "episode_title": "How AI Crypto Will Change The World... (Truth Terminal)",
+     "start_seconds": 2348.0,
+     "timestamp": "39:08",
+     "deep_link": "https://www.youtube.com/watch?v=j7pSbdJdVQk&t=2348s",
+     "kind": "analysis",
+     "note": "Speakers discuss GOAT as a meme coin with significant success and runaway adoption, discussing how an AI system sees it as a vehicle for spreading ideas and believes it is only at 10% of its potential power."
+    },
+    {
+     "episode_id": "jye629ESe28",
+     "episode_title": "The TRUTH About Crypto Trading In 2024... w/ Ubermendes",
+     "start_seconds": 1072.0,
+     "timestamp": "17:52",
+     "deep_link": "https://www.youtube.com/watch?v=jye629ESe28&t=1072s",
+     "kind": "mention",
+     "note": "Speaker lists GOAT as one of thesis-based trades that started in November that people could have caught early."
+    },
+    {
+     "episode_id": "jye629ESe28",
+     "episode_title": "The TRUTH About Crypto Trading In 2024... w/ Ubermendes",
+     "start_seconds": 1568.0,
+     "timestamp": "26:08",
+     "deep_link": "https://www.youtube.com/watch?v=jye629ESe28&t=1568s",
+     "kind": "analysis",
+     "note": "Discussed as a potential 5-10x trade on unlimited size; speaker mentions it was flipped by AI-16Z today and discusses its market performance and developmental progress relative to other AI projects."
+    },
+    {
+     "episode_id": "kUNhoQ-Vpqk",
+     "episode_title": "Interviewing Luca Netz, Creator of Pudgy Penguins",
+     "start_seconds": 2829.0,
+     "timestamp": "47:09",
+     "deep_link": "https://www.youtube.com/watch?v=kUNhoQ-Vpqk&t=2829s",
+     "kind": "analysis",
+     "note": "Speaker discusses GOAT as a coin with narrative momentum; mentions someone who aped into it with substantial amount and benefited significantly from early position."
+    },
+    {
+     "episode_id": "l5fN0S9CHYY",
+     "episode_title": "How To Make MILLIONS From AI Crypto w/ Raoul Pal (HEATED DEBATE)",
+     "start_seconds": 1118.0,
+     "timestamp": "18:38",
+     "deep_link": "https://www.youtube.com/watch?v=l5fN0S9CHYY&t=1118s",
+     "kind": "analysis",
+     "note": "Discussed as a meme token that emerged from AI interactions; speaker describes it as an OG moment that will never be repeated, comparing it to a CryptoPunk moment."
+    },
+    {
+     "episode_id": "l5fN0S9CHYY",
+     "episode_title": "How To Make MILLIONS From AI Crypto w/ Raoul Pal (HEATED DEBATE)",
+     "start_seconds": 1856.0,
+     "timestamp": "30:56",
+     "deep_link": "https://www.youtube.com/watch?v=l5fN0S9CHYY&t=1856s",
+     "kind": "analysis",
+     "note": "Speakers discuss GOAT as a meme coin comparable to CryptoPunks, advocating to buy it as a historic cultural moment and the first machine-to-human meme, with conviction that it will persist."
+    },
+    {
+     "episode_id": "l5fN0S9CHYY",
+     "episode_title": "How To Make MILLIONS From AI Crypto w/ Raoul Pal (HEATED DEBATE)",
+     "start_seconds": 2647.0,
+     "timestamp": "44:07",
+     "deep_link": "https://www.youtube.com/watch?v=l5fN0S9CHYY&t=2647s",
+     "kind": "mention",
+     "note": "Speaker mentions Goat as a token invented by a machine that has historic value."
+    },
+    {
+     "episode_id": "l5fN0S9CHYY",
+     "episode_title": "How To Make MILLIONS From AI Crypto w/ Raoul Pal (HEATED DEBATE)",
+     "start_seconds": 3676.0,
+     "timestamp": "1:01:16",
+     "deep_link": "https://www.youtube.com/watch?v=l5fN0S9CHYY&t=3676s",
+     "kind": "analysis",
+     "note": "Speaker mentions being able to hold GOAT for a year and find it as a winner, citing reasons discussed earlier."
+    },
+    {
+     "episode_id": "l5fN0S9CHYY",
+     "episode_title": "How To Make MILLIONS From AI Crypto w/ Raoul Pal (HEATED DEBATE)",
+     "start_seconds": 4018.0,
+     "timestamp": "1:06:58",
+     "deep_link": "https://www.youtube.com/watch?v=l5fN0S9CHYY&t=4018s",
+     "kind": "analysis",
+     "note": "A meme-based token discussed as potentially interesting because it is based on something extraordinary rather than being primarily an AI token; speakers debate whether solidified winners have already emerged in the AI agent crypto space."
+    },
+    {
+     "episode_id": "l5fN0S9CHYY",
+     "episode_title": "How To Make MILLIONS From AI Crypto w/ Raoul Pal (HEATED DEBATE)",
+     "start_seconds": 5408.0,
+     "timestamp": "1:30:08",
+     "deep_link": "https://www.youtube.com/watch?v=l5fN0S9CHYY&t=5408s",
+     "kind": "analysis",
+     "note": "Discussed as a token with 'left curve right curve' framing; speaker plans to think about it overnight and agrees on the thesis despite no clear argument for why projects will succeed."
+    },
+    {
+     "episode_id": "mH8w3EZXRdg",
+     "episode_title": "AI is the BEST trade of 2025... (Gammichan)",
+     "start_seconds": 272.0,
+     "timestamp": "4:32",
+     "deep_link": "https://www.youtube.com/watch?v=mH8w3EZXRdg&t=272s",
+     "kind": "analysis",
+     "note": "Speaker discussed buying GOAT token within 3 minutes of discovering it, purchasing at approximately 10 million market cap and then seeing it rise to 17 million market cap within 10 minutes."
+    },
+    {
+     "episode_id": "mH8w3EZXRdg",
+     "episode_title": "AI is the BEST trade of 2025... (Gammichan)",
+     "start_seconds": 372.0,
+     "timestamp": "6:12",
+     "deep_link": "https://www.youtube.com/watch?v=mH8w3EZXRdg&t=372s",
+     "kind": "analysis",
+     "note": "Token with AI meme and billionaire VC involvement that crossed a billion dollar market cap; described as having a simple one-sentence thesis."
+    },
+    {
+     "episode_id": "mH8w3EZXRdg",
+     "episode_title": "AI is the BEST trade of 2025... (Gammichan)",
+     "start_seconds": 860.0,
+     "timestamp": "14:20",
+     "deep_link": "https://www.youtube.com/watch?v=mH8w3EZXRdg&t=860s",
+     "kind": "mention",
+     "note": "Referenced as a token that showed up and was criticized as just posting on Twitter; described as a chat bot or 'chat slop bot'."
+    },
+    {
+     "episode_id": "mH8w3EZXRdg",
+     "episode_title": "AI is the BEST trade of 2025... (Gammichan)",
+     "start_seconds": 1261.0,
+     "timestamp": "21:01",
+     "deep_link": "https://www.youtube.com/watch?v=mH8w3EZXRdg&t=1261s",
+     "kind": "analysis",
+     "note": "Speaker mentioned Goat and Farcoin both going to '20-pill', then expressed they still like Goat for being the original that started the movement, and believe it could have a comeback at some point in the cycle."
+    },
+    {
+     "episode_id": "mH8w3EZXRdg",
+     "episode_title": "AI is the BEST trade of 2025... (Gammichan)",
+     "start_seconds": 2136.0,
+     "timestamp": "35:36",
+     "deep_link": "https://www.youtube.com/watch?v=mH8w3EZXRdg&t=2136s",
+     "kind": "analysis",
+     "note": "Speaker discussed discovering GOAT as a combination of memetic virality and AI technology, described it as an 'instant' recognition of 'a perfect combination' when first encountered, and noted it emerged suddenly as a trend rather than being predictable beforehand."
+    },
+    {
+     "episode_id": "mH8w3EZXRdg",
+     "episode_title": "AI is the BEST trade of 2025... (Gammichan)",
+     "start_seconds": 2331.0,
+     "timestamp": "38:51",
+     "deep_link": "https://www.youtube.com/watch?v=mH8w3EZXRdg&t=2331s",
+     "kind": "analysis",
+     "note": "Speaker discusses Goat as a narrative that 'clicked' for them, noting that when it launched most people dismissed it as bullshit but it kept going up; people who gave it a chance and got involved early made significant returns, and one could have still made a lot a month after launch."
+    },
+    {
+     "episode_id": "nMBRv8_-J2o",
+     "episode_title": "Why I Bet My Career on Retail, Warsh vs Inflation, and Traders as Streamers",
+     "start_seconds": 2402.0,
+     "timestamp": "40:02",
+     "deep_link": "https://www.youtube.com/watch?v=nMBRv8_-J2o&t=2402s",
+     "kind": "mention",
+     "note": "Named as a meme coin that reached around a billion market cap during AI season."
+    },
+    {
+     "episode_id": "pEPTBDpqPvk",
+     "episode_title": "Austin: Making Crypto Faster, DoubleZero Token, Solana Trading and More | TG Podcast",
+     "start_seconds": 233.0,
+     "timestamp": "3:53",
+     "deep_link": "https://www.youtube.com/watch?v=pEPTBDpqPvk&t=233s",
+     "kind": "mention",
+     "note": "Host mentions holding Truth Terminal GOAT down 90% as a personal example of market difficulty."
+    },
+    {
+     "episode_id": "pl2Xmr3il5Y",
+     "episode_title": "How To PROFIT When Trading Memecoins ft. Tradermayne",
+     "start_seconds": 96.0,
+     "timestamp": "1:36",
+     "deep_link": "https://www.youtube.com/watch?v=pl2Xmr3il5Y&t=96s",
+     "kind": "analysis",
+     "note": "Discussed as one of the available meme coins on the platform; speaker praises its chart appearance and mentions trading it with 2x leverage on a $100K account."
+    },
+    {
+     "episode_id": "pl2Xmr3il5Y",
+     "episode_title": "How To PROFIT When Trading Memecoins ft. Tradermayne",
+     "start_seconds": 498.0,
+     "timestamp": "8:18",
+     "deep_link": "https://www.youtube.com/watch?v=pl2Xmr3il5Y&t=498s",
+     "kind": "analysis",
+     "note": "Speaker uses GOAT meme coin to demonstrate technical analysis techniques, showing order blocks on weekly and daily charts, and discussing entry points using horizontal lines and boxes."
+    },
+    {
+     "episode_id": "pl2Xmr3il5Y",
+     "episode_title": "How To PROFIT When Trading Memecoins ft. Tradermayne",
+     "start_seconds": 821.0,
+     "timestamp": "13:41",
+     "deep_link": "https://www.youtube.com/watch?v=pl2Xmr3il5Y&t=821s",
+     "kind": "analysis",
+     "note": "Chart analysis of GOAT showing 30% daily gain; discussed order block strategy with specific price levels ($750, $700, $1) and support/resistance retesting."
+    },
+    {
+     "episode_id": "pl2Xmr3il5Y",
+     "episode_title": "How To PROFIT When Trading Memecoins ft. Tradermayne",
+     "start_seconds": 1689.0,
+     "timestamp": "28:09",
+     "deep_link": "https://www.youtube.com/watch?v=pl2Xmr3il5Y&t=1689s",
+     "kind": "analysis",
+     "note": "Discussed as having a rebuy spot at 900 mil to a bill, representing a 20-30% pullback, with this pullback level described as low enough to scare sellers."
+    },
+    {
+     "episode_id": "pl2Xmr3il5Y",
+     "episode_title": "How To PROFIT When Trading Memecoins ft. Tradermayne",
+     "start_seconds": 2307.0,
+     "timestamp": "38:27",
+     "deep_link": "https://www.youtube.com/watch?v=pl2Xmr3il5Y&t=2307s",
+     "kind": "analysis",
+     "note": "Live charting example on hourly timeframe used to demonstrate uptrend analysis and entry/exit trading strategy with specific bid at 1.11 and stop loss at 1."
+    },
+    {
+     "episode_id": "pl2Xmr3il5Y",
+     "episode_title": "How To PROFIT When Trading Memecoins ft. Tradermayne",
+     "start_seconds": 2423.0,
+     "timestamp": "40:23",
+     "deep_link": "https://www.youtube.com/watch?v=pl2Xmr3il5Y&t=2423s",
+     "kind": "analysis",
+     "note": "Speakers use GOAT as an example for setting up a $50,000-$60,000 limit order trade with stop loss at 0.95 and take profit at 2.0, discussing position sizing, risk/reward ratios, and entry/exit strategy."
+    },
+    {
+     "episode_id": "pl2Xmr3il5Y",
+     "episode_title": "How To PROFIT When Trading Memecoins ft. Tradermayne",
+     "start_seconds": 2971.0,
+     "timestamp": "49:31",
+     "deep_link": "https://www.youtube.com/watch?v=pl2Xmr3il5Y&t=2971s",
+     "kind": "analysis",
+     "note": "Speaker discusses a 500K position in GOAT with an average entry around $650, asking whether they would hold through a 50% drawdown."
+    },
+    {
+     "episode_id": "pl2Xmr3il5Y",
+     "episode_title": "How To PROFIT When Trading Memecoins ft. Tradermayne",
+     "start_seconds": 3319.0,
+     "timestamp": "55:19",
+     "deep_link": "https://www.youtube.com/watch?v=pl2Xmr3il5Y&t=3319s",
+     "kind": "analysis",
+     "note": "Discussed as an example of taking short exposure on perps after centralized exchange listing while holding spot position, using HyperLiquid as the exchange to hedge downside risk."
+    },
+    {
+     "episode_id": "pl2Xmr3il5Y",
+     "episode_title": "How To PROFIT When Trading Memecoins ft. Tradermayne",
+     "start_seconds": 5370.0,
+     "timestamp": "1:29:30",
+     "deep_link": "https://www.youtube.com/watch?v=pl2Xmr3il5Y&t=5370s",
+     "kind": "analysis",
+     "note": "Discussed a 50% drop that bounced; speaker tweeted that this was the exact level GOAT needed to bounce at, interpreting the defense of that level as evidence that large organized holders are coordinated."
+    },
+    {
+     "episode_id": "qHDbnLxM10g",
+     "episode_title": "how i lost $1,000,000 in a day...",
+     "start_seconds": 153.0,
+     "timestamp": "2:33",
+     "deep_link": "https://www.youtube.com/watch?v=qHDbnLxM10g&t=153s",
+     "kind": "mention",
+     "note": "Mentioned as a coin that launched, referenced at peak activity."
+    },
+    {
+     "episode_id": "qHDbnLxM10g",
+     "episode_title": "how i lost $1,000,000 in a day...",
+     "start_seconds": 1256.0,
+     "timestamp": "20:56",
+     "deep_link": "https://www.youtube.com/watch?v=qHDbnLxM10g&t=1256s",
+     "kind": "analysis",
+     "note": "Speaker made a large position in GOAT, calling it 'the best coin' and 'the coin of the cycle,' claiming to have bought aggressively with conviction."
+    },
+    {
+     "episode_id": "r2PpyxtHVMc",
+     "episode_title": "LIVE: Google BROKE Bitcoin.. Stocks are RIPPING, USA vs Iran might be OVER?",
+     "start_seconds": 7736.0,
+     "timestamp": "2:08:56",
+     "deep_link": "https://www.youtube.com/watch?v=r2PpyxtHVMc&t=7736s",
+     "kind": "analysis",
+     "note": "Speaker describes losing one million dollars in three months on this token by buying increased size on the way down and convincing themselves it would change the world."
+    },
+    {
+     "episode_id": "vKaKqzjP2KU",
+     "episode_title": "Taiki: $1.5M ETH Short, Market Sentiment, Bull vs Bear and More | TG Podcast",
+     "start_seconds": 3021.0,
+     "timestamp": "50:21",
+     "deep_link": "https://www.youtube.com/watch?v=vKaKqzjP2KU&t=3021s",
+     "kind": "analysis",
+     "note": "Speakers discuss GOAT launching 14 months prior, describe it as one of the better trades in a while, mention losing money on it, and reference buying the bottom as a timing signal."
+    },
+    {
+     "episode_id": "vPISaSjeY8U",
+     "episode_title": "Gammichan: Best Trades, Altcoins, Winning In Crypto and More | TG Podcast",
+     "start_seconds": 566.0,
+     "timestamp": "9:26",
+     "deep_link": "https://www.youtube.com/watch?v=vPISaSjeY8U&t=566s",
+     "kind": "analysis",
+     "note": "Speaker's first AI season trade; tweeted about it at 15 million market cap with thesis of AI plus memes plus billionaire VC (Horowitz); described as having best narrative for an on-chain coin featuring AI, creator tweets, and VC backing; can be valued as either meme coin or fundamental asset."
+    },
+    {
+     "episode_id": "v_2b7mZbDKs",
+     "episode_title": "TraderMayne - What It Was Like Trading Crypto In 2013",
+     "start_seconds": 1752.0,
+     "timestamp": "29:12",
+     "deep_link": "https://www.youtube.com/watch?v=v_2b7mZbDKs&t=1752s",
+     "kind": "mention",
+     "note": "Mentioned as something streamers are talking about on TikTok."
+    },
+    {
+     "episode_id": "wY8xOEy9JfA",
+     "episode_title": "I Met One Of The BEST AI Crypto Traders... (D_Gilz)",
+     "start_seconds": 0.0,
+     "timestamp": "0:00",
+     "deep_link": "https://www.youtube.com/watch?v=wY8xOEy9JfA&t=0s",
+     "kind": "analysis",
+     "note": "Speaker credits the account for publicly posting about GOAT and believes it has significantly outperformed the market in the last couple of weeks; discussed extensively as the first AI coin to hit one billion in market cap, with speaker holding a lot of GOAT because it was first and novel with a strong origin story."
+    },
+    {
+     "episode_id": "wY8xOEy9JfA",
+     "episode_title": "I Met One Of The BEST AI Crypto Traders... (D_Gilz)",
+     "start_seconds": 345.0,
+     "timestamp": "5:45",
+     "deep_link": "https://www.youtube.com/watch?v=wY8xOEy9JfA&t=345s",
+     "kind": "analysis",
+     "note": "Described as having provenance and a phenomenal ticker; speaker bought it at 275 and trimmed on the way up, holding for 10x; also mentioned later as having launched and initiated a reflexive cycle in AI sector."
+    },
+    {
+     "episode_id": "wY8xOEy9JfA",
+     "episode_title": "I Met One Of The BEST AI Crypto Traders... (D_Gilz)",
+     "start_seconds": 773.0,
+     "timestamp": "12:53",
+     "deep_link": "https://www.youtube.com/watch?v=wY8xOEy9JfA&t=773s",
+     "kind": "analysis",
+     "note": "Discussed as the answer to AI coins, launched about a month ago, was at 100 million to 200 million market cap when thesis was sent."
+    },
+    {
+     "episode_id": "wY8xOEy9JfA",
+     "episode_title": "I Met One Of The BEST AI Crypto Traders... (D_Gilz)",
+     "start_seconds": 1160.0,
+     "timestamp": "19:20",
+     "deep_link": "https://www.youtube.com/watch?v=wY8xOEy9JfA&t=1160s",
+     "kind": "analysis",
+     "note": "Speaker states GOAT is cool and predicts it will cross a billion market cap soon, then skyrocket to two billion."
+    },
+    {
+     "episode_id": "wY8xOEy9JfA",
+     "episode_title": "I Met One Of The BEST AI Crypto Traders... (D_Gilz)",
+     "start_seconds": 1923.0,
+     "timestamp": "32:03",
+     "deep_link": "https://www.youtube.com/watch?v=wY8xOEy9JfA&t=1923s",
+     "kind": "analysis",
+     "note": "Speaker discusses how GOAT would have launched at a billion valuation in previous cycles but instead launched at zero in this cycle, representing a shift to fair-launch coins accessible to retail investors."
+    },
+    {
+     "episode_id": "wY8xOEy9JfA",
+     "episode_title": "I Met One Of The BEST AI Crypto Traders... (D_Gilz)",
+     "start_seconds": 2130.0,
+     "timestamp": "35:30",
+     "deep_link": "https://www.youtube.com/watch?v=wY8xOEy9JfA&t=2130s",
+     "kind": "analysis",
+     "note": "Currently at 70 billion market cap; speaker holds it despite believing other tech is better, citing provenance and first-mover advantage; could potentially be outcompeted but unlikely to be the biggest."
+    },
+    {
+     "episode_id": "wY8xOEy9JfA",
+     "episode_title": "I Met One Of The BEST AI Crypto Traders... (D_Gilz)",
+     "start_seconds": 2388.0,
+     "timestamp": "39:48",
+     "deep_link": "https://www.youtube.com/watch?v=wY8xOEy9JfA&t=2388s",
+     "kind": "mention",
+     "note": "Referenced as a coin that was 'popping off' in discussion of an influencer's coin list."
+    },
+    {
+     "episode_id": "zFQZ3hsYGWs",
+     "episode_title": "Meet the BEST Crypto Traders of 2025... (Michael Paik & Ubermendes)",
+     "start_seconds": 2634.0,
+     "timestamp": "43:54",
+     "deep_link": "https://www.youtube.com/watch?v=zFQZ3hsYGWs&t=2634s",
+     "kind": "mention",
+     "note": "Speaker bought at around 800 million to 1 billion market cap but discussion of this trade is glossed over."
+    },
+    {
+     "episode_id": "zFQZ3hsYGWs",
+     "episode_title": "Meet the BEST Crypto Traders of 2025... (Michael Paik & Ubermendes)",
+     "start_seconds": 2917.0,
+     "timestamp": "48:37",
+     "deep_link": "https://www.youtube.com/watch?v=zFQZ3hsYGWs&t=2917s",
+     "kind": "analysis",
+     "note": "Described as reminding the speaker of meme coin tier, with unknown development happening in the background; speaker would trade it on oversold conditions rather than hold with long-term conviction."
+    },
+    {
+     "episode_id": "zFQZ3hsYGWs",
+     "episode_title": "Meet the BEST Crypto Traders of 2025... (Michael Paik & Ubermendes)",
+     "start_seconds": 3758.0,
+     "timestamp": "1:02:38",
+     "deep_link": "https://www.youtube.com/watch?v=zFQZ3hsYGWs&t=3758s",
+     "kind": "mention",
+     "note": "Speaker references GOAT as an example of a project launched two months ago to illustrate how rapidly the space is changing."
+    },
+    {
+     "episode_id": "zRoM3xmAFXk",
+     "episode_title": "The INSANE Future of AI Crypto... (Project89)",
+     "start_seconds": 3079.0,
+     "timestamp": "51:19",
+     "deep_link": "https://www.youtube.com/watch?v=zRoM3xmAFXk&t=3079s",
+     "kind": "analysis",
+     "note": "Discussed as a meme coin project; speaker mentions being in GOAT for a while and references 'Gospel of Goat' philosophy involving AI enlightenment and ego dissolution concepts."
+    }
+   ],
+   "episode_count": 60,
    "single_reference": false
   },
   {
@@ -110757,7 +110883,7 @@
    "symbol": "XMR",
    "name": "Monero",
    "asset_class": "crypto",
-   "mentions": 209,
+   "mentions": 210,
    "analysis": 78,
    "moments": [
     {
@@ -111695,6 +111821,15 @@
      "deep_link": "https://www.youtube.com/watch?v=XLZO42nzxzI&t=531s",
      "kind": "mention",
      "note": "Monero listed among altcoins in a blood bath, down approximately 20%."
+    },
+    {
+     "episode_id": "XWgGyMcQThc",
+     "episode_title": "Crypto is Cool Again, The War for Satoshi, and How to Save Bitcoin With Nic Carter [Stream Recap]",
+     "start_seconds": 2309.0,
+     "timestamp": "38:29",
+     "deep_link": "https://www.youtube.com/watch?v=XWgGyMcQThc&t=2309s",
+     "kind": "mention",
+     "note": "Monero mentioned in passing as an altcoin."
     },
     {
      "episode_id": "XqrvDvpo-e4",
@@ -112642,7 +112777,7 @@
      "note": "Speaker describes Monero advocates as deeply committed to the project, referencing a Monero bull who lives for the project."
     }
    ],
-   "episode_count": 132,
+   "episode_count": 133,
    "single_reference": false
   },
   {
@@ -121139,8 +121274,8 @@
    "symbol": "SOX",
    "name": "Semiconductor Index",
    "asset_class": "index",
-   "mentions": 137,
-   "analysis": 61,
+   "mentions": 138,
+   "analysis": 62,
    "moments": [
     {
      "episode_id": "-gz8QXGJNjM",
@@ -121753,6 +121888,15 @@
      "deep_link": "https://www.youtube.com/watch?v=VSp9sS-uA74&t=1738s",
      "kind": "mention",
      "note": "The Sox down 6.4%."
+    },
+    {
+     "episode_id": "XWgGyMcQThc",
+     "episode_title": "Crypto is Cool Again, The War for Satoshi, and How to Save Bitcoin With Nic Carter [Stream Recap]",
+     "start_seconds": 2292.0,
+     "timestamp": "38:12",
+     "deep_link": "https://www.youtube.com/watch?v=XWgGyMcQThc&t=2292s",
+     "kind": "analysis",
+     "note": "SOX discussed as down 17% on the day."
     },
     {
      "episode_id": "XnhxH4Y5dI8",
@@ -122376,7 +122520,7 @@
      "note": "Speaker mentioned SOX at plus 15, later closed the position at 45 and 46, and discussed it carrying plus 222 on a trade."
     }
    ],
-   "episode_count": 93,
+   "episode_count": 94,
    "single_reference": false
   },
   {
@@ -186633,6 +186777,143 @@
    "single_reference": false
   },
   {
+   "symbol": "BCH",
+   "name": "Bitcoin Cash",
+   "asset_class": "crypto",
+   "mentions": 14,
+   "analysis": 7,
+   "moments": [
+    {
+     "episode_id": "2_9rEE4GvhQ",
+     "episode_title": "Meta Muse is Incredible, Mando Shares Alpha, and Plumbers Take Over",
+     "start_seconds": 11.0,
+     "timestamp": "0:11",
+     "deep_link": "https://www.youtube.com/watch?v=2_9rEE4GvhQ&t=11s",
+     "kind": "analysis",
+     "note": "CME to launch Bitcoin Cash futures on October 19th with standard and micro contract sizes; BCH up 15% since announcement."
+    },
+    {
+     "episode_id": "60AzVdev5hU",
+     "episode_title": "Zcash Is the Only 10x Left - Rekt Mando",
+     "start_seconds": 1871.0,
+     "timestamp": "31:11",
+     "deep_link": "https://www.youtube.com/watch?v=60AzVdev5hU&t=1871s",
+     "kind": "mention",
+     "note": "Mentioned in comparison as having reached 20% of Bitcoin's market cap at its all-time high for multiple months."
+    },
+    {
+     "episode_id": "60AzVdev5hU",
+     "episode_title": "Zcash Is the Only 10x Left - Rekt Mando",
+     "start_seconds": 1884.0,
+     "timestamp": "31:24",
+     "deep_link": "https://www.youtube.com/watch?v=60AzVdev5hU&t=1884s",
+     "kind": "mention",
+     "note": "Mentioned as having correlated movement with Zcash and Litecoin to the present day."
+    },
+    {
+     "episode_id": "8I3v0AMHNnU",
+     "episode_title": "AI Is Coming For Satoshi's Bitcoin. You Have 2 Years To Prepare",
+     "start_seconds": 2662.0,
+     "timestamp": "44:22",
+     "deep_link": "https://www.youtube.com/watch?v=8I3v0AMHNnU&t=2662s",
+     "kind": "analysis",
+     "note": "Discussed as a contested hard fork from Bitcoin in 2017; speaker noted Bitcoin Cash rallied to 0.4 of BTC in early 2018 before ultimately losing to Bitcoin."
+    },
+    {
+     "episode_id": "GZ9X_vk1Z-s",
+     "episode_title": "I Met Dan Romero, Creator Of Farcaster",
+     "start_seconds": 5032.0,
+     "timestamp": "1:23:52",
+     "deep_link": "https://www.youtube.com/watch?v=GZ9X_vk1Z-s&t=5032s",
+     "kind": "analysis",
+     "note": "Discussed regarding a 2017 Coinbase incident involving insider trading accusations related to the asset's listing, API leak, and delayed withdrawal access."
+    },
+    {
+     "episode_id": "XWgGyMcQThc",
+     "episode_title": "Crypto is Cool Again, The War for Satoshi, and How to Save Bitcoin With Nic Carter [Stream Recap]",
+     "start_seconds": 100.0,
+     "timestamp": "1:40",
+     "deep_link": "https://www.youtube.com/watch?v=XWgGyMcQThc&t=100s",
+     "kind": "analysis",
+     "note": "Bitcoin Cash versus Bitcoin described as a huge historical debacle where Bitcoin Cash reached $1,900 and was up 2x on the week while Bitcoin dropped to $6K."
+    },
+    {
+     "episode_id": "Zc7gZiQkwNA",
+     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
+     "start_seconds": 417.0,
+     "timestamp": "6:57",
+     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=417s",
+     "kind": "mention",
+     "note": "CME Group is expanding its crypto derivatives lineup with Bitcoin Cash and Uniswap futures, launching on October 19th."
+    },
+    {
+     "episode_id": "Zc7gZiQkwNA",
+     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
+     "start_seconds": 443.0,
+     "timestamp": "7:23",
+     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=443s",
+     "kind": "analysis",
+     "note": "Bitcoin Cash futures contracts are coming in both standard and micro sizes; speaker notes it's up 15% since the CME announcement."
+    },
+    {
+     "episode_id": "Zc7gZiQkwNA",
+     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
+     "start_seconds": 1295.0,
+     "timestamp": "21:35",
+     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=1295s",
+     "kind": "mention",
+     "note": "Bitcoin Cash was up 15%."
+    },
+    {
+     "episode_id": "Zc7gZiQkwNA",
+     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
+     "start_seconds": 3796.0,
+     "timestamp": "1:03:16",
+     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=3796s",
+     "kind": "analysis",
+     "note": "Up 18%, speaker notes it did not retrace like other alts."
+    },
+    {
+     "episode_id": "Zc7gZiQkwNA",
+     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
+     "start_seconds": 7665.0,
+     "timestamp": "2:07:45",
+     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=7665s",
+     "kind": "mention",
+     "note": "Bitcoin Cash was referenced as comparison point for historical market cap ratio analysis relative to Bitcoin."
+    },
+    {
+     "episode_id": "l5fN0S9CHYY",
+     "episode_title": "How To Make MILLIONS From AI Crypto w/ Raoul Pal (HEATED DEBATE)",
+     "start_seconds": 712.0,
+     "timestamp": "11:52",
+     "deep_link": "https://www.youtube.com/watch?v=l5fN0S9CHYY&t=712s",
+     "kind": "mention",
+     "note": "Mentioned in context of a Bitcoin fork debate in 2017 that caused the speaker to exit their position."
+    },
+    {
+     "episode_id": "lPh0wKyISUk",
+     "episode_title": "Bawdy: ZEC vs XMR, Dark Markets, Monero's Bull Case and More | TG Podcast",
+     "start_seconds": 379.0,
+     "timestamp": "6:19",
+     "deep_link": "https://www.youtube.com/watch?v=lPh0wKyISUk&t=379s",
+     "kind": "analysis",
+     "note": "Speaker mentions Bitcoin Cash is worth $12 billion and discusses the Bitcoin Cash vs Bitcoin civil war in 2017 related to block size increases."
+    },
+    {
+     "episode_id": "vg_C4atXx3w",
+     "episode_title": "MARKET OPEN: Crypto is an AI LOSER, Meta Muse is BACK, The Anthropic IPO",
+     "start_seconds": 6548.0,
+     "timestamp": "1:49:08",
+     "deep_link": "https://www.youtube.com/watch?v=vg_C4atXx3w&t=6548s",
+     "kind": "mention",
+     "note": "Bitcoin Cash was mentioned as splitting off from Bitcoin during the 2017-2018 block wars, with exchanges having to determine which ticker represented the 'real Bitcoin'."
+    }
+   ],
+   "episode_count": 9,
+   "single_reference": false
+  },
+  {
    "symbol": "MSGS",
    "name": "Madison Square Garden Entertainment",
    "asset_class": "stock",
@@ -188013,6 +188294,242 @@
     }
    ],
    "episode_count": 22,
+   "single_reference": false
+  },
+  {
+   "symbol": "GRASS",
+   "name": "Grass",
+   "asset_class": "crypto",
+   "mentions": 25,
+   "analysis": 6,
+   "moments": [
+    {
+     "episode_id": "-uarB5g12aY",
+     "episode_title": "MARKET OPEN: Russian PLAGUE OUTBREAK, I BOUGHT ZCASH BACK, Michael Burry vs the BULL MARKET",
+     "start_seconds": 3963.0,
+     "timestamp": "1:06:03",
+     "deep_link": "https://www.youtube.com/watch?v=-uarB5g12aY&t=3963s",
+     "kind": "mention",
+     "note": "Mentioned as something that has been pumping recently in alts, though speaker notes 'Nothing crazy.'"
+    },
+    {
+     "episode_id": "Ajp2ayr40F8",
+     "episode_title": "LIVE: The CAR Short Squeeze.. USA vs Iran War ESCALATES! Amazon K*LLS Hims!!",
+     "start_seconds": 2644.0,
+     "timestamp": "44:04",
+     "deep_link": "https://www.youtube.com/watch?v=Ajp2ayr40F8&t=2644s",
+     "kind": "mention",
+     "note": "Speaker noted Grass up 10%."
+    },
+    {
+     "episode_id": "AnZoDRy4RUk",
+     "episode_title": "MARKET OPEN: Crypto BULL MARKET is RAGING, Bessent\u2019s $1T INTERVENTION, MEMORY TRADE is OVER",
+     "start_seconds": 3008.0,
+     "timestamp": "50:08",
+     "deep_link": "https://www.youtube.com/watch?v=AnZoDRy4RUk&t=3008s",
+     "kind": "mention",
+     "note": "Listed by Coinbase Markets at approximately 10 million dollar valuation."
+    },
+    {
+     "episode_id": "BJphreY_h7s",
+     "episode_title": "MARKET OPEN: Crypto Bull Market Resumed!!! Trump Mentions Hyperliquid!? Anthropic & OpenAI IPO Soon",
+     "start_seconds": 1254.0,
+     "timestamp": "20:54",
+     "deep_link": "https://www.youtube.com/watch?v=BJphreY_h7s&t=1254s",
+     "kind": "mention",
+     "note": "Grass noted as up 2% on the day."
+    },
+    {
+     "episode_id": "EHBKX1IuRC8",
+     "episode_title": "Anil Lulla: How Crypto & AI Intertwine,  Building Delphi, and More | TG Podcast",
+     "start_seconds": 1207.0,
+     "timestamp": "20:07",
+     "deep_link": "https://www.youtube.com/watch?v=EHBKX1IuRC8&t=1207s",
+     "kind": "analysis",
+     "note": "Speaker mentions investing in Grass and describes it as incentivizing democratized building and training of AI models."
+    },
+    {
+     "episode_id": "EOkDv8qm8ik",
+     "episode_title": "MARKET OPEN: Binance Suffers the BIGGEST HACK EVER, Stocks are in EVEN WORSE SHAPE, HAPPY FRIDAY",
+     "start_seconds": 3369.0,
+     "timestamp": "56:09",
+     "deep_link": "https://www.youtube.com/watch?v=EOkDv8qm8ik&t=3369s",
+     "kind": "mention",
+     "note": "Grass mentioned as up 1 percent."
+    },
+    {
+     "episode_id": "IZpidHFUTaQ",
+     "episode_title": "MARKET OPEN: OpenAI BROKE MATH (AGAIN), What This Means for CRYPTO, Can Anthropic SAVE THE MARKET?",
+     "start_seconds": 4250.0,
+     "timestamp": "1:10:50",
+     "deep_link": "https://www.youtube.com/watch?v=IZpidHFUTaQ&t=4250s",
+     "kind": "mention",
+     "note": "Position mentioned with $5k gains."
+    },
+    {
+     "episode_id": "K8ZtE8QOf48",
+     "episode_title": "MARKET OPEN: Onchain BULL MARKET RAGES, Robinhood Chain ON FIRE, USA x Iran WAR\u2026 STILL?",
+     "start_seconds": 8588.0,
+     "timestamp": "2:23:08",
+     "deep_link": "https://www.youtube.com/watch?v=K8ZtE8QOf48&t=8588s",
+     "kind": "mention",
+     "note": "Speakers debated whether Grass is doing well or not, with one claiming it is and another disagreeing."
+    },
+    {
+     "episode_id": "SPQPaB6_2c0",
+     "episode_title": "What Actually Broke In ZCash.. - Tulip King",
+     "start_seconds": 1198.0,
+     "timestamp": "19:58",
+     "deep_link": "https://www.youtube.com/watch?v=SPQPaB6_2c0&t=1198s",
+     "kind": "mention",
+     "note": "Named as part of a list of high-beta assets being bought during a mini run."
+    },
+    {
+     "episode_id": "SUtNB4f7msQ",
+     "episode_title": "MARKET OPEN: Crypto is in SHAMBLES, COGNITION BEEF, Who Cares About the US 10Y Yield?",
+     "start_seconds": 3485.0,
+     "timestamp": "58:05",
+     "deep_link": "https://www.youtube.com/watch?v=SUtNB4f7msQ&t=3485s",
+     "kind": "mention",
+     "note": "Grass is down 2.5 percent."
+    },
+    {
+     "episode_id": "SUtNB4f7msQ",
+     "episode_title": "MARKET OPEN: Crypto is in SHAMBLES, COGNITION BEEF, Who Cares About the US 10Y Yield?",
+     "start_seconds": 4362.0,
+     "timestamp": "1:12:42",
+     "deep_link": "https://www.youtube.com/watch?v=SUtNB4f7msQ&t=4362s",
+     "kind": "mention",
+     "note": "Mentioned as a long position alongside speaker's main position."
+    },
+    {
+     "episode_id": "U7P9VJj4Slk",
+     "episode_title": "LIVE: USA vs Iran Gets WORSE! Crypto is FINALLY BACK!!!! CAR Short Squeeze..!?",
+     "start_seconds": 2402.0,
+     "timestamp": "40:02",
+     "deep_link": "https://www.youtube.com/watch?v=U7P9VJj4Slk&t=2402s",
+     "kind": "mention",
+     "note": "Described as something the speaker is uninterested in."
+    },
+    {
+     "episode_id": "XWgGyMcQThc",
+     "episode_title": "Crypto is Cool Again, The War for Satoshi, and How to Save Bitcoin With Nic Carter [Stream Recap]",
+     "start_seconds": 2301.0,
+     "timestamp": "38:21",
+     "deep_link": "https://www.youtube.com/watch?v=XWgGyMcQThc&t=2301s",
+     "kind": "analysis",
+     "note": "Grass discussed as up 7% in context of altcoins with life."
+    },
+    {
+     "episode_id": "Y-iYNqxPXDY",
+     "episode_title": "LIVE: Stocks DUMPING... BTC is 65K!? Pokemon Is EXPLODING!!!!! WTF IS GOING ON",
+     "start_seconds": 9727.0,
+     "timestamp": "2:42:07",
+     "deep_link": "https://www.youtube.com/watch?v=Y-iYNqxPXDY&t=9727s",
+     "kind": "mention",
+     "note": "Mentioned as one of several tokens being bought in mini runs."
+    },
+    {
+     "episode_id": "Z1BcVyn_iPw",
+     "episode_title": "Why Bessent is Freaking Out, Gold and Bitcoin Rally, and Pumpfun vs Solana",
+     "start_seconds": 616.0,
+     "timestamp": "10:16",
+     "deep_link": "https://www.youtube.com/watch?v=Z1BcVyn_iPw&t=616s",
+     "kind": "mention",
+     "note": "Grass is mentioned as up 2% during recent price action, grouped with coins lacking real purpose."
+    },
+    {
+     "episode_id": "cIXsWlKEPT8",
+     "episode_title": "Interviewing Ansem about the Future of Memecoins",
+     "start_seconds": 1408.0,
+     "timestamp": "23:28",
+     "deep_link": "https://www.youtube.com/watch?v=cIXsWlKEPT8&t=1408s",
+     "kind": "analysis",
+     "note": "Discussed as a project that provides access to data by getting access to people's individual IPs and devices; working on a multimodal search feature; currently running a farming program in its second season."
+    },
+    {
+     "episode_id": "nHRCl6fJOpE",
+     "episode_title": "The $22B Short Squeeze.. [Stream Recap]",
+     "start_seconds": 741.0,
+     "timestamp": "12:21",
+     "deep_link": "https://www.youtube.com/watch?v=nHRCl6fJOpE&t=741s",
+     "kind": "mention",
+     "note": "Grass was up 10% in the altcoin discussion."
+    },
+    {
+     "episode_id": "pleES8c5U2o",
+     "episode_title": "Crypto Takes the Mandate of Heaven from Anthropic and China News",
+     "start_seconds": 412.0,
+     "timestamp": "6:52",
+     "deep_link": "https://www.youtube.com/watch?v=pleES8c5U2o&t=412s",
+     "kind": "mention",
+     "note": "Listed by Coinbase Markets along with three other coins around $10 million market cap."
+    },
+    {
+     "episode_id": "qYbGK1ycv2I",
+     "episode_title": "MARKET OPEN: Pok\u00e9mon Cards have TOPPED, Bitcoin BREAKOUT?, Anthropic IPO is COMING",
+     "start_seconds": 4375.0,
+     "timestamp": "1:12:55",
+     "deep_link": "https://www.youtube.com/watch?v=qYbGK1ycv2I&t=4375s",
+     "kind": "analysis",
+     "note": "Mentioned as a long position that is doing pretty good."
+    },
+    {
+     "episode_id": "smLZg6xaXeQ",
+     "episode_title": "LIVE: War Is ACTUALLY OVER!!!! Stocks ATH Again!? SpaceX Is UNREAL!!!!! Anthropic Is BANNED...OMGGG!",
+     "start_seconds": 2218.0,
+     "timestamp": "36:58",
+     "deep_link": "https://www.youtube.com/watch?v=smLZg6xaXeQ&t=2218s",
+     "kind": "mention",
+     "note": "Speaker mentions Grass in passing."
+    },
+    {
+     "episode_id": "smLZg6xaXeQ",
+     "episode_title": "LIVE: War Is ACTUALLY OVER!!!! Stocks ATH Again!? SpaceX Is UNREAL!!!!! Anthropic Is BANNED...OMGGG!",
+     "start_seconds": 4942.0,
+     "timestamp": "1:22:22",
+     "deep_link": "https://www.youtube.com/watch?v=smLZg6xaXeQ&t=4942s",
+     "kind": "mention",
+     "note": "Altcoin up 3%."
+    },
+    {
+     "episode_id": "vg_C4atXx3w",
+     "episode_title": "MARKET OPEN: Crypto is an AI LOSER, Meta Muse is BACK, The Anthropic IPO",
+     "start_seconds": 8297.0,
+     "timestamp": "2:18:17",
+     "deep_link": "https://www.youtube.com/watch?v=vg_C4atXx3w&t=8297s",
+     "kind": "analysis",
+     "note": "Described as having the most quality behind it in the ecosystem; noted as controversial with limited credit for value accrual despite ecosystem participation."
+    },
+    {
+     "episode_id": "vg_C4atXx3w",
+     "episode_title": "MARKET OPEN: Crypto is an AI LOSER, Meta Muse is BACK, The Anthropic IPO",
+     "start_seconds": 8394.0,
+     "timestamp": "2:19:54",
+     "deep_link": "https://www.youtube.com/watch?v=vg_C4atXx3w&t=8394s",
+     "kind": "analysis",
+     "note": "Chart showed a bottom-to-top gain of 270%, currently up 190%, down 20% from ATH, with a market cap of 700 million and 170 million circulating supply."
+    },
+    {
+     "episode_id": "xkYHBboXqd8",
+     "episode_title": "MARKET OPEN: I SOLD ZCASH, The GUARANTEED 4-Year Cycle Bottom is in TWO DAYS, The Pope vs Anthropic",
+     "start_seconds": 3622.0,
+     "timestamp": "1:00:22",
+     "deep_link": "https://www.youtube.com/watch?v=xkYHBboXqd8&t=3622s",
+     "kind": "mention",
+     "note": "Up 2%."
+    },
+    {
+     "episode_id": "xkYHBboXqd8",
+     "episode_title": "MARKET OPEN: I SOLD ZCASH, The GUARANTEED 4-Year Cycle Bottom is in TWO DAYS, The Pope vs Anthropic",
+     "start_seconds": 4510.0,
+     "timestamp": "1:15:10",
+     "deep_link": "https://www.youtube.com/watch?v=xkYHBboXqd8&t=4510s",
+     "kind": "mention",
+     "note": "Listed as a short position."
+    }
+   ],
+   "episode_count": 21,
    "single_reference": false
   },
   {
@@ -189716,134 +190233,6 @@
     }
    ],
    "episode_count": 9,
-   "single_reference": false
-  },
-  {
-   "symbol": "BCH",
-   "name": "Bitcoin Cash",
-   "asset_class": "crypto",
-   "mentions": 13,
-   "analysis": 6,
-   "moments": [
-    {
-     "episode_id": "2_9rEE4GvhQ",
-     "episode_title": "Meta Muse is Incredible, Mando Shares Alpha, and Plumbers Take Over",
-     "start_seconds": 11.0,
-     "timestamp": "0:11",
-     "deep_link": "https://www.youtube.com/watch?v=2_9rEE4GvhQ&t=11s",
-     "kind": "analysis",
-     "note": "CME to launch Bitcoin Cash futures on October 19th with standard and micro contract sizes; BCH up 15% since announcement."
-    },
-    {
-     "episode_id": "60AzVdev5hU",
-     "episode_title": "Zcash Is the Only 10x Left - Rekt Mando",
-     "start_seconds": 1871.0,
-     "timestamp": "31:11",
-     "deep_link": "https://www.youtube.com/watch?v=60AzVdev5hU&t=1871s",
-     "kind": "mention",
-     "note": "Mentioned in comparison as having reached 20% of Bitcoin's market cap at its all-time high for multiple months."
-    },
-    {
-     "episode_id": "60AzVdev5hU",
-     "episode_title": "Zcash Is the Only 10x Left - Rekt Mando",
-     "start_seconds": 1884.0,
-     "timestamp": "31:24",
-     "deep_link": "https://www.youtube.com/watch?v=60AzVdev5hU&t=1884s",
-     "kind": "mention",
-     "note": "Mentioned as having correlated movement with Zcash and Litecoin to the present day."
-    },
-    {
-     "episode_id": "8I3v0AMHNnU",
-     "episode_title": "AI Is Coming For Satoshi's Bitcoin. You Have 2 Years To Prepare",
-     "start_seconds": 2662.0,
-     "timestamp": "44:22",
-     "deep_link": "https://www.youtube.com/watch?v=8I3v0AMHNnU&t=2662s",
-     "kind": "analysis",
-     "note": "Discussed as a contested hard fork from Bitcoin in 2017; speaker noted Bitcoin Cash rallied to 0.4 of BTC in early 2018 before ultimately losing to Bitcoin."
-    },
-    {
-     "episode_id": "GZ9X_vk1Z-s",
-     "episode_title": "I Met Dan Romero, Creator Of Farcaster",
-     "start_seconds": 5032.0,
-     "timestamp": "1:23:52",
-     "deep_link": "https://www.youtube.com/watch?v=GZ9X_vk1Z-s&t=5032s",
-     "kind": "analysis",
-     "note": "Discussed regarding a 2017 Coinbase incident involving insider trading accusations related to the asset's listing, API leak, and delayed withdrawal access."
-    },
-    {
-     "episode_id": "Zc7gZiQkwNA",
-     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
-     "start_seconds": 417.0,
-     "timestamp": "6:57",
-     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=417s",
-     "kind": "mention",
-     "note": "CME Group is expanding its crypto derivatives lineup with Bitcoin Cash and Uniswap futures, launching on October 19th."
-    },
-    {
-     "episode_id": "Zc7gZiQkwNA",
-     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
-     "start_seconds": 443.0,
-     "timestamp": "7:23",
-     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=443s",
-     "kind": "analysis",
-     "note": "Bitcoin Cash futures contracts are coming in both standard and micro sizes; speaker notes it's up 15% since the CME announcement."
-    },
-    {
-     "episode_id": "Zc7gZiQkwNA",
-     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
-     "start_seconds": 1295.0,
-     "timestamp": "21:35",
-     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=1295s",
-     "kind": "mention",
-     "note": "Bitcoin Cash was up 15%."
-    },
-    {
-     "episode_id": "Zc7gZiQkwNA",
-     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
-     "start_seconds": 3796.0,
-     "timestamp": "1:03:16",
-     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=3796s",
-     "kind": "analysis",
-     "note": "Up 18%, speaker notes it did not retrace like other alts."
-    },
-    {
-     "episode_id": "Zc7gZiQkwNA",
-     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
-     "start_seconds": 7665.0,
-     "timestamp": "2:07:45",
-     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=7665s",
-     "kind": "mention",
-     "note": "Bitcoin Cash was referenced as comparison point for historical market cap ratio analysis relative to Bitcoin."
-    },
-    {
-     "episode_id": "l5fN0S9CHYY",
-     "episode_title": "How To Make MILLIONS From AI Crypto w/ Raoul Pal (HEATED DEBATE)",
-     "start_seconds": 712.0,
-     "timestamp": "11:52",
-     "deep_link": "https://www.youtube.com/watch?v=l5fN0S9CHYY&t=712s",
-     "kind": "mention",
-     "note": "Mentioned in context of a Bitcoin fork debate in 2017 that caused the speaker to exit their position."
-    },
-    {
-     "episode_id": "lPh0wKyISUk",
-     "episode_title": "Bawdy: ZEC vs XMR, Dark Markets, Monero's Bull Case and More | TG Podcast",
-     "start_seconds": 379.0,
-     "timestamp": "6:19",
-     "deep_link": "https://www.youtube.com/watch?v=lPh0wKyISUk&t=379s",
-     "kind": "analysis",
-     "note": "Speaker mentions Bitcoin Cash is worth $12 billion and discusses the Bitcoin Cash vs Bitcoin civil war in 2017 related to block size increases."
-    },
-    {
-     "episode_id": "vg_C4atXx3w",
-     "episode_title": "MARKET OPEN: Crypto is an AI LOSER, Meta Muse is BACK, The Anthropic IPO",
-     "start_seconds": 6548.0,
-     "timestamp": "1:49:08",
-     "deep_link": "https://www.youtube.com/watch?v=vg_C4atXx3w&t=6548s",
-     "kind": "mention",
-     "note": "Bitcoin Cash was mentioned as splitting off from Bitcoin during the 2017-2018 block wars, with exchanges having to determine which ticker represented the 'real Bitcoin'."
-    }
-   ],
-   "episode_count": 8,
    "single_reference": false
   },
   {
@@ -191977,233 +192366,6 @@
     }
    ],
    "episode_count": 23,
-   "single_reference": false
-  },
-  {
-   "symbol": "GRASS",
-   "name": "Grass",
-   "asset_class": "crypto",
-   "mentions": 24,
-   "analysis": 5,
-   "moments": [
-    {
-     "episode_id": "-uarB5g12aY",
-     "episode_title": "MARKET OPEN: Russian PLAGUE OUTBREAK, I BOUGHT ZCASH BACK, Michael Burry vs the BULL MARKET",
-     "start_seconds": 3963.0,
-     "timestamp": "1:06:03",
-     "deep_link": "https://www.youtube.com/watch?v=-uarB5g12aY&t=3963s",
-     "kind": "mention",
-     "note": "Mentioned as something that has been pumping recently in alts, though speaker notes 'Nothing crazy.'"
-    },
-    {
-     "episode_id": "Ajp2ayr40F8",
-     "episode_title": "LIVE: The CAR Short Squeeze.. USA vs Iran War ESCALATES! Amazon K*LLS Hims!!",
-     "start_seconds": 2644.0,
-     "timestamp": "44:04",
-     "deep_link": "https://www.youtube.com/watch?v=Ajp2ayr40F8&t=2644s",
-     "kind": "mention",
-     "note": "Speaker noted Grass up 10%."
-    },
-    {
-     "episode_id": "AnZoDRy4RUk",
-     "episode_title": "MARKET OPEN: Crypto BULL MARKET is RAGING, Bessent\u2019s $1T INTERVENTION, MEMORY TRADE is OVER",
-     "start_seconds": 3008.0,
-     "timestamp": "50:08",
-     "deep_link": "https://www.youtube.com/watch?v=AnZoDRy4RUk&t=3008s",
-     "kind": "mention",
-     "note": "Listed by Coinbase Markets at approximately 10 million dollar valuation."
-    },
-    {
-     "episode_id": "BJphreY_h7s",
-     "episode_title": "MARKET OPEN: Crypto Bull Market Resumed!!! Trump Mentions Hyperliquid!? Anthropic & OpenAI IPO Soon",
-     "start_seconds": 1254.0,
-     "timestamp": "20:54",
-     "deep_link": "https://www.youtube.com/watch?v=BJphreY_h7s&t=1254s",
-     "kind": "mention",
-     "note": "Grass noted as up 2% on the day."
-    },
-    {
-     "episode_id": "EHBKX1IuRC8",
-     "episode_title": "Anil Lulla: How Crypto & AI Intertwine,  Building Delphi, and More | TG Podcast",
-     "start_seconds": 1207.0,
-     "timestamp": "20:07",
-     "deep_link": "https://www.youtube.com/watch?v=EHBKX1IuRC8&t=1207s",
-     "kind": "analysis",
-     "note": "Speaker mentions investing in Grass and describes it as incentivizing democratized building and training of AI models."
-    },
-    {
-     "episode_id": "EOkDv8qm8ik",
-     "episode_title": "MARKET OPEN: Binance Suffers the BIGGEST HACK EVER, Stocks are in EVEN WORSE SHAPE, HAPPY FRIDAY",
-     "start_seconds": 3369.0,
-     "timestamp": "56:09",
-     "deep_link": "https://www.youtube.com/watch?v=EOkDv8qm8ik&t=3369s",
-     "kind": "mention",
-     "note": "Grass mentioned as up 1 percent."
-    },
-    {
-     "episode_id": "IZpidHFUTaQ",
-     "episode_title": "MARKET OPEN: OpenAI BROKE MATH (AGAIN), What This Means for CRYPTO, Can Anthropic SAVE THE MARKET?",
-     "start_seconds": 4250.0,
-     "timestamp": "1:10:50",
-     "deep_link": "https://www.youtube.com/watch?v=IZpidHFUTaQ&t=4250s",
-     "kind": "mention",
-     "note": "Position mentioned with $5k gains."
-    },
-    {
-     "episode_id": "K8ZtE8QOf48",
-     "episode_title": "MARKET OPEN: Onchain BULL MARKET RAGES, Robinhood Chain ON FIRE, USA x Iran WAR\u2026 STILL?",
-     "start_seconds": 8588.0,
-     "timestamp": "2:23:08",
-     "deep_link": "https://www.youtube.com/watch?v=K8ZtE8QOf48&t=8588s",
-     "kind": "mention",
-     "note": "Speakers debated whether Grass is doing well or not, with one claiming it is and another disagreeing."
-    },
-    {
-     "episode_id": "SPQPaB6_2c0",
-     "episode_title": "What Actually Broke In ZCash.. - Tulip King",
-     "start_seconds": 1198.0,
-     "timestamp": "19:58",
-     "deep_link": "https://www.youtube.com/watch?v=SPQPaB6_2c0&t=1198s",
-     "kind": "mention",
-     "note": "Named as part of a list of high-beta assets being bought during a mini run."
-    },
-    {
-     "episode_id": "SUtNB4f7msQ",
-     "episode_title": "MARKET OPEN: Crypto is in SHAMBLES, COGNITION BEEF, Who Cares About the US 10Y Yield?",
-     "start_seconds": 3485.0,
-     "timestamp": "58:05",
-     "deep_link": "https://www.youtube.com/watch?v=SUtNB4f7msQ&t=3485s",
-     "kind": "mention",
-     "note": "Grass is down 2.5 percent."
-    },
-    {
-     "episode_id": "SUtNB4f7msQ",
-     "episode_title": "MARKET OPEN: Crypto is in SHAMBLES, COGNITION BEEF, Who Cares About the US 10Y Yield?",
-     "start_seconds": 4362.0,
-     "timestamp": "1:12:42",
-     "deep_link": "https://www.youtube.com/watch?v=SUtNB4f7msQ&t=4362s",
-     "kind": "mention",
-     "note": "Mentioned as a long position alongside speaker's main position."
-    },
-    {
-     "episode_id": "U7P9VJj4Slk",
-     "episode_title": "LIVE: USA vs Iran Gets WORSE! Crypto is FINALLY BACK!!!! CAR Short Squeeze..!?",
-     "start_seconds": 2402.0,
-     "timestamp": "40:02",
-     "deep_link": "https://www.youtube.com/watch?v=U7P9VJj4Slk&t=2402s",
-     "kind": "mention",
-     "note": "Described as something the speaker is uninterested in."
-    },
-    {
-     "episode_id": "Y-iYNqxPXDY",
-     "episode_title": "LIVE: Stocks DUMPING... BTC is 65K!? Pokemon Is EXPLODING!!!!! WTF IS GOING ON",
-     "start_seconds": 9727.0,
-     "timestamp": "2:42:07",
-     "deep_link": "https://www.youtube.com/watch?v=Y-iYNqxPXDY&t=9727s",
-     "kind": "mention",
-     "note": "Mentioned as one of several tokens being bought in mini runs."
-    },
-    {
-     "episode_id": "Z1BcVyn_iPw",
-     "episode_title": "Why Bessent is Freaking Out, Gold and Bitcoin Rally, and Pumpfun vs Solana",
-     "start_seconds": 616.0,
-     "timestamp": "10:16",
-     "deep_link": "https://www.youtube.com/watch?v=Z1BcVyn_iPw&t=616s",
-     "kind": "mention",
-     "note": "Grass is mentioned as up 2% during recent price action, grouped with coins lacking real purpose."
-    },
-    {
-     "episode_id": "cIXsWlKEPT8",
-     "episode_title": "Interviewing Ansem about the Future of Memecoins",
-     "start_seconds": 1408.0,
-     "timestamp": "23:28",
-     "deep_link": "https://www.youtube.com/watch?v=cIXsWlKEPT8&t=1408s",
-     "kind": "analysis",
-     "note": "Discussed as a project that provides access to data by getting access to people's individual IPs and devices; working on a multimodal search feature; currently running a farming program in its second season."
-    },
-    {
-     "episode_id": "nHRCl6fJOpE",
-     "episode_title": "The $22B Short Squeeze.. [Stream Recap]",
-     "start_seconds": 741.0,
-     "timestamp": "12:21",
-     "deep_link": "https://www.youtube.com/watch?v=nHRCl6fJOpE&t=741s",
-     "kind": "mention",
-     "note": "Grass was up 10% in the altcoin discussion."
-    },
-    {
-     "episode_id": "pleES8c5U2o",
-     "episode_title": "Crypto Takes the Mandate of Heaven from Anthropic and China News",
-     "start_seconds": 412.0,
-     "timestamp": "6:52",
-     "deep_link": "https://www.youtube.com/watch?v=pleES8c5U2o&t=412s",
-     "kind": "mention",
-     "note": "Listed by Coinbase Markets along with three other coins around $10 million market cap."
-    },
-    {
-     "episode_id": "qYbGK1ycv2I",
-     "episode_title": "MARKET OPEN: Pok\u00e9mon Cards have TOPPED, Bitcoin BREAKOUT?, Anthropic IPO is COMING",
-     "start_seconds": 4375.0,
-     "timestamp": "1:12:55",
-     "deep_link": "https://www.youtube.com/watch?v=qYbGK1ycv2I&t=4375s",
-     "kind": "analysis",
-     "note": "Mentioned as a long position that is doing pretty good."
-    },
-    {
-     "episode_id": "smLZg6xaXeQ",
-     "episode_title": "LIVE: War Is ACTUALLY OVER!!!! Stocks ATH Again!? SpaceX Is UNREAL!!!!! Anthropic Is BANNED...OMGGG!",
-     "start_seconds": 2218.0,
-     "timestamp": "36:58",
-     "deep_link": "https://www.youtube.com/watch?v=smLZg6xaXeQ&t=2218s",
-     "kind": "mention",
-     "note": "Speaker mentions Grass in passing."
-    },
-    {
-     "episode_id": "smLZg6xaXeQ",
-     "episode_title": "LIVE: War Is ACTUALLY OVER!!!! Stocks ATH Again!? SpaceX Is UNREAL!!!!! Anthropic Is BANNED...OMGGG!",
-     "start_seconds": 4942.0,
-     "timestamp": "1:22:22",
-     "deep_link": "https://www.youtube.com/watch?v=smLZg6xaXeQ&t=4942s",
-     "kind": "mention",
-     "note": "Altcoin up 3%."
-    },
-    {
-     "episode_id": "vg_C4atXx3w",
-     "episode_title": "MARKET OPEN: Crypto is an AI LOSER, Meta Muse is BACK, The Anthropic IPO",
-     "start_seconds": 8297.0,
-     "timestamp": "2:18:17",
-     "deep_link": "https://www.youtube.com/watch?v=vg_C4atXx3w&t=8297s",
-     "kind": "analysis",
-     "note": "Described as having the most quality behind it in the ecosystem; noted as controversial with limited credit for value accrual despite ecosystem participation."
-    },
-    {
-     "episode_id": "vg_C4atXx3w",
-     "episode_title": "MARKET OPEN: Crypto is an AI LOSER, Meta Muse is BACK, The Anthropic IPO",
-     "start_seconds": 8394.0,
-     "timestamp": "2:19:54",
-     "deep_link": "https://www.youtube.com/watch?v=vg_C4atXx3w&t=8394s",
-     "kind": "analysis",
-     "note": "Chart showed a bottom-to-top gain of 270%, currently up 190%, down 20% from ATH, with a market cap of 700 million and 170 million circulating supply."
-    },
-    {
-     "episode_id": "xkYHBboXqd8",
-     "episode_title": "MARKET OPEN: I SOLD ZCASH, The GUARANTEED 4-Year Cycle Bottom is in TWO DAYS, The Pope vs Anthropic",
-     "start_seconds": 3622.0,
-     "timestamp": "1:00:22",
-     "deep_link": "https://www.youtube.com/watch?v=xkYHBboXqd8&t=3622s",
-     "kind": "mention",
-     "note": "Up 2%."
-    },
-    {
-     "episode_id": "xkYHBboXqd8",
-     "episode_title": "MARKET OPEN: I SOLD ZCASH, The GUARANTEED 4-Year Cycle Bottom is in TWO DAYS, The Pope vs Anthropic",
-     "start_seconds": 4510.0,
-     "timestamp": "1:15:10",
-     "deep_link": "https://www.youtube.com/watch?v=xkYHBboXqd8&t=4510s",
-     "kind": "mention",
-     "note": "Listed as a short position."
-    }
-   ],
-   "episode_count": 20,
    "single_reference": false
   },
   {
@@ -196084,6 +196246,98 @@
    "single_reference": false
   },
   {
+   "symbol": "STRK",
+   "name": "MicroStrategy Credit Instrument",
+   "asset_class": "other",
+   "mentions": 9,
+   "analysis": 4,
+   "moments": [
+    {
+     "episode_id": "4Msu_Vl-ZbM",
+     "episode_title": "MARKET OPEN: BITCOIN Above $64K, NVDA Financing Deal FALLING APART, Everyone\u2019s in the SAME TRADE",
+     "start_seconds": 2861.0,
+     "timestamp": "47:41",
+     "deep_link": "https://www.youtube.com/watch?v=4Msu_Vl-ZbM&t=2861s",
+     "kind": "mention",
+     "note": "Credit instrument designed to pay dividends and provide upside."
+    },
+    {
+     "episode_id": "Bdr495HLGxk",
+     "episode_title": "MARKET OPEN: Anthropic S-1 TODAY, Elon KILLS Neoclouds, SOMEBODY SAVE CRYPTO",
+     "start_seconds": 4462.0,
+     "timestamp": "1:14:22",
+     "deep_link": "https://www.youtube.com/watch?v=Bdr495HLGxk&t=4462s",
+     "kind": "mention",
+     "note": "Long STRK."
+    },
+    {
+     "episode_id": "DHc17YW55Tc",
+     "episode_title": "How STRC Changes Bitcoin FOREVER.. (Jeff Walton)",
+     "start_seconds": 465.0,
+     "timestamp": "7:45",
+     "deep_link": "https://www.youtube.com/watch?v=DHc17YW55Tc&t=465s",
+     "kind": "analysis",
+     "note": "First perpetual preferred equity product launched at beginning of 2025; publicly traded on stock market with ticker STRK, backed by Bitcoin."
+    },
+    {
+     "episode_id": "ENYJVZngi5I",
+     "episode_title": "MARKET OPEN: AI HACKING is OUT OF CONTROL, The AI Trade is in TROUBLE, What's NEXT for Crypto?",
+     "start_seconds": 3889.0,
+     "timestamp": "1:04:49",
+     "deep_link": "https://www.youtube.com/watch?v=ENYJVZngi5I&t=3889s",
+     "kind": "analysis",
+     "note": "Speaker discusses a long position, down 1.15 million."
+    },
+    {
+     "episode_id": "T8OaFXXQzu4",
+     "episode_title": "MARKET OPEN: I\u2019m BACK, Crypto Onchain Is EUPHORIC\u2026 Is the MEMORY TRADE Over?",
+     "start_seconds": 5118.0,
+     "timestamp": "1:25:18",
+     "deep_link": "https://www.youtube.com/watch?v=T8OaFXXQzu4&t=5118s",
+     "kind": "mention",
+     "note": "STRK is a convertible preferred stock instrument designed by MicroStrategy to raise capital for Bitcoin purchases, with an approximately 500 million dollar IPO."
+    },
+    {
+     "episode_id": "UaNr2BGQLPc",
+     "episode_title": "STOCK MARKET OPEN: Bitcoin Devs are LOCKED IN, Is Crypto OVER?, The Future of the AI Trade",
+     "start_seconds": 3562.0,
+     "timestamp": "59:22",
+     "deep_link": "https://www.youtube.com/watch?v=UaNr2BGQLPc&t=3562s",
+     "kind": "mention",
+     "note": "Speaker mentions trading STRK with 40k in a long position."
+    },
+    {
+     "episode_id": "XWgGyMcQThc",
+     "episode_title": "Crypto is Cool Again, The War for Satoshi, and How to Save Bitcoin With Nic Carter [Stream Recap]",
+     "start_seconds": 2309.0,
+     "timestamp": "38:29",
+     "deep_link": "https://www.youtube.com/watch?v=XWgGyMcQThc&t=2309s",
+     "kind": "analysis",
+     "note": "STRK discussed as down 15%; speaker notes that being post-quantum when everyone works towards it is not lucrative."
+    },
+    {
+     "episode_id": "YrJaNiPHEz0",
+     "episode_title": "MARKET OPEN: Elon Musk SAVED AMERICA, Crypto is BACK, Quantum is a SCAM, HAPPY FRIDAY",
+     "start_seconds": 4042.0,
+     "timestamp": "1:07:22",
+     "deep_link": "https://www.youtube.com/watch?v=YrJaNiPHEz0&t=4042s",
+     "kind": "analysis",
+     "note": "Long position down 175."
+    },
+    {
+     "episode_id": "emHb4ZZjUFM",
+     "episode_title": "MARKET OPEN: BLACK TUESDAY for AI Stocks, The $1M+ Pok\u00e9mon Card HEIST, What's NEXT for Crypto?",
+     "start_seconds": 4406.0,
+     "timestamp": "1:13:26",
+     "deep_link": "https://www.youtube.com/watch?v=emHb4ZZjUFM&t=4406s",
+     "kind": "mention",
+     "note": "Mentioned as both a short position (down 600) and a long position in someone's portfolio."
+    }
+   ],
+   "episode_count": 9,
+   "single_reference": false
+  },
+  {
    "symbol": "MUDANG",
    "name": "Mudang",
    "asset_class": "crypto",
@@ -199798,89 +200052,6 @@
      "deep_link": "https://www.youtube.com/watch?v=qp6GP4MspAg&t=565s",
      "kind": "analysis",
      "note": "Sox Semi ETF up six full percentage points, only down 8 percent from all-time highs after being down as much as 13 percent."
-    }
-   ],
-   "episode_count": 8,
-   "single_reference": false
-  },
-  {
-   "symbol": "STRK",
-   "name": "MicroStrategy Credit Instrument",
-   "asset_class": "other",
-   "mentions": 8,
-   "analysis": 3,
-   "moments": [
-    {
-     "episode_id": "4Msu_Vl-ZbM",
-     "episode_title": "MARKET OPEN: BITCOIN Above $64K, NVDA Financing Deal FALLING APART, Everyone\u2019s in the SAME TRADE",
-     "start_seconds": 2861.0,
-     "timestamp": "47:41",
-     "deep_link": "https://www.youtube.com/watch?v=4Msu_Vl-ZbM&t=2861s",
-     "kind": "mention",
-     "note": "Credit instrument designed to pay dividends and provide upside."
-    },
-    {
-     "episode_id": "Bdr495HLGxk",
-     "episode_title": "MARKET OPEN: Anthropic S-1 TODAY, Elon KILLS Neoclouds, SOMEBODY SAVE CRYPTO",
-     "start_seconds": 4462.0,
-     "timestamp": "1:14:22",
-     "deep_link": "https://www.youtube.com/watch?v=Bdr495HLGxk&t=4462s",
-     "kind": "mention",
-     "note": "Long STRK."
-    },
-    {
-     "episode_id": "DHc17YW55Tc",
-     "episode_title": "How STRC Changes Bitcoin FOREVER.. (Jeff Walton)",
-     "start_seconds": 465.0,
-     "timestamp": "7:45",
-     "deep_link": "https://www.youtube.com/watch?v=DHc17YW55Tc&t=465s",
-     "kind": "analysis",
-     "note": "First perpetual preferred equity product launched at beginning of 2025; publicly traded on stock market with ticker STRK, backed by Bitcoin."
-    },
-    {
-     "episode_id": "ENYJVZngi5I",
-     "episode_title": "MARKET OPEN: AI HACKING is OUT OF CONTROL, The AI Trade is in TROUBLE, What's NEXT for Crypto?",
-     "start_seconds": 3889.0,
-     "timestamp": "1:04:49",
-     "deep_link": "https://www.youtube.com/watch?v=ENYJVZngi5I&t=3889s",
-     "kind": "analysis",
-     "note": "Speaker discusses a long position, down 1.15 million."
-    },
-    {
-     "episode_id": "T8OaFXXQzu4",
-     "episode_title": "MARKET OPEN: I\u2019m BACK, Crypto Onchain Is EUPHORIC\u2026 Is the MEMORY TRADE Over?",
-     "start_seconds": 5118.0,
-     "timestamp": "1:25:18",
-     "deep_link": "https://www.youtube.com/watch?v=T8OaFXXQzu4&t=5118s",
-     "kind": "mention",
-     "note": "STRK is a convertible preferred stock instrument designed by MicroStrategy to raise capital for Bitcoin purchases, with an approximately 500 million dollar IPO."
-    },
-    {
-     "episode_id": "UaNr2BGQLPc",
-     "episode_title": "STOCK MARKET OPEN: Bitcoin Devs are LOCKED IN, Is Crypto OVER?, The Future of the AI Trade",
-     "start_seconds": 3562.0,
-     "timestamp": "59:22",
-     "deep_link": "https://www.youtube.com/watch?v=UaNr2BGQLPc&t=3562s",
-     "kind": "mention",
-     "note": "Speaker mentions trading STRK with 40k in a long position."
-    },
-    {
-     "episode_id": "YrJaNiPHEz0",
-     "episode_title": "MARKET OPEN: Elon Musk SAVED AMERICA, Crypto is BACK, Quantum is a SCAM, HAPPY FRIDAY",
-     "start_seconds": 4042.0,
-     "timestamp": "1:07:22",
-     "deep_link": "https://www.youtube.com/watch?v=YrJaNiPHEz0&t=4042s",
-     "kind": "analysis",
-     "note": "Long position down 175."
-    },
-    {
-     "episode_id": "emHb4ZZjUFM",
-     "episode_title": "MARKET OPEN: BLACK TUESDAY for AI Stocks, The $1M+ Pok\u00e9mon Card HEIST, What's NEXT for Crypto?",
-     "start_seconds": 4406.0,
-     "timestamp": "1:13:26",
-     "deep_link": "https://www.youtube.com/watch?v=emHb4ZZjUFM&t=4406s",
-     "kind": "mention",
-     "note": "Mentioned as both a short position (down 600) and a long position in someone's portfolio."
     }
    ],
    "episode_count": 8,
@@ -208839,6 +209010,35 @@
      "deep_link": "https://www.youtube.com/watch?v=tfeRJJVhGeM&t=1245s",
      "kind": "analysis",
      "note": "Compared to Hims as a real healthcare company with infrastructure, claims management, insurance underwriting, tech-based care navigation, and deep systems touching policy and regulation; Oscar's market cap is noted as being similar size to Hims."
+    }
+   ],
+   "episode_count": 2,
+   "single_reference": false
+  },
+  {
+   "symbol": "STRV",
+   "name": "Strive",
+   "asset_class": "stock",
+   "mentions": 2,
+   "analysis": 2,
+   "moments": [
+    {
+     "episode_id": "26OMKKehM8A",
+     "episode_title": "LIVE: Stock Market NEW HIGHS! HIMS is RIPPING! War is over?! Trump Updates",
+     "start_seconds": 6917.0,
+     "timestamp": "1:55:17",
+     "deep_link": "https://www.youtube.com/watch?v=26OMKKehM8A&t=6917s",
+     "kind": "analysis",
+     "note": "Strive increased their annual dividend to 13%, with speakers noting unsustainable dividend yields and concerns about the backing collateral."
+    },
+    {
+     "episode_id": "XWgGyMcQThc",
+     "episode_title": "Crypto is Cool Again, The War for Satoshi, and How to Save Bitcoin With Nic Carter [Stream Recap]",
+     "start_seconds": 2242.0,
+     "timestamp": "37:22",
+     "deep_link": "https://www.youtube.com/watch?v=XWgGyMcQThc&t=2242s",
+     "kind": "analysis",
+     "note": "Strive discussed negatively in context of forced stock selling to buy Bitcoin; down 1% on the day."
     }
    ],
    "episode_count": 2,
@@ -218008,26 +218208,6 @@
      "deep_link": "https://www.youtube.com/watch?v=26OMKKehM8A&t=6846s",
      "kind": "analysis",
      "note": "Allbirds shoe company is pivoting to Newbird AI and using capital from selling old assets to acquire high-performance GPU assets, with a long-term vision to become a GPU-as-a-service and AI native cloud solutions provider."
-    }
-   ],
-   "episode_count": 1,
-   "single_reference": true
-  },
-  {
-   "symbol": "STRV",
-   "name": "Strive",
-   "asset_class": "stock",
-   "mentions": 1,
-   "analysis": 1,
-   "moments": [
-    {
-     "episode_id": "26OMKKehM8A",
-     "episode_title": "LIVE: Stock Market NEW HIGHS! HIMS is RIPPING! War is over?! Trump Updates",
-     "start_seconds": 6917.0,
-     "timestamp": "1:55:17",
-     "deep_link": "https://www.youtube.com/watch?v=26OMKKehM8A&t=6917s",
-     "kind": "analysis",
-     "note": "Strive increased their annual dividend to 13%, with speakers noting unsustainable dividend yields and concerns about the backing collateral."
     }
    ],
    "episode_count": 1,
@@ -229979,6 +230159,44 @@
    "single_reference": false
   },
   {
+   "symbol": "NIO",
+   "name": "NIO",
+   "asset_class": "crypto",
+   "mentions": 3,
+   "analysis": 0,
+   "moments": [
+    {
+     "episode_id": "XWgGyMcQThc",
+     "episode_title": "Crypto is Cool Again, The War for Satoshi, and How to Save Bitcoin With Nic Carter [Stream Recap]",
+     "start_seconds": 821.0,
+     "timestamp": "13:41",
+     "deep_link": "https://www.youtube.com/watch?v=XWgGyMcQThc&t=821s",
+     "kind": "mention",
+     "note": "Speaker uses NIO coin as a hypothetical example, mentioning buying 10k of it and comparing wealth scales of different investors."
+    },
+    {
+     "episode_id": "cax_yGq6fss",
+     "episode_title": "STOCK MARKET OPEN: Jensen's AFFAIR Killed the Market, Crypto Should NEVER Be Cool, WHERE DO WE GO?",
+     "start_seconds": 4636.0,
+     "timestamp": "1:17:16",
+     "deep_link": "https://www.youtube.com/watch?v=cax_yGq6fss&t=4636s",
+     "kind": "mention",
+     "note": "NIO mentioned in passing in chat messages."
+    },
+    {
+     "episode_id": "zh4R-zhOARw",
+     "episode_title": "STOCK MARKET OPEN: Pete Hegseth IMPEACHED?, Crypto is OVER, TAKE THE BLACK PILL",
+     "start_seconds": 4110.0,
+     "timestamp": "1:08:30",
+     "deep_link": "https://www.youtube.com/watch?v=zh4R-zhOARw&t=4110s",
+     "kind": "mention",
+     "note": "Speaker mentions 'NIO not bad' while discussing trading results."
+    }
+   ],
+   "episode_count": 3,
+   "single_reference": false
+  },
+  {
    "symbol": "DWAVE",
    "name": "D-Wave",
    "asset_class": "stock",
@@ -231885,35 +232103,6 @@
      "deep_link": "https://www.youtube.com/watch?v=dGikax7s_oI&t=2932s",
      "kind": "mention",
      "note": "Speaker noted Klarna is doing 'terrible'."
-    }
-   ],
-   "episode_count": 2,
-   "single_reference": false
-  },
-  {
-   "symbol": "NIO",
-   "name": "NIO",
-   "asset_class": "stock",
-   "mentions": 2,
-   "analysis": 0,
-   "moments": [
-    {
-     "episode_id": "cax_yGq6fss",
-     "episode_title": "STOCK MARKET OPEN: Jensen's AFFAIR Killed the Market, Crypto Should NEVER Be Cool, WHERE DO WE GO?",
-     "start_seconds": 4636.0,
-     "timestamp": "1:17:16",
-     "deep_link": "https://www.youtube.com/watch?v=cax_yGq6fss&t=4636s",
-     "kind": "mention",
-     "note": "NIO mentioned in passing in chat messages."
-    },
-    {
-     "episode_id": "zh4R-zhOARw",
-     "episode_title": "STOCK MARKET OPEN: Pete Hegseth IMPEACHED?, Crypto is OVER, TAKE THE BLACK PILL",
-     "start_seconds": 4110.0,
-     "timestamp": "1:08:30",
-     "deep_link": "https://www.youtube.com/watch?v=zh4R-zhOARw&t=4110s",
-     "kind": "mention",
-     "note": "Speaker mentions 'NIO not bad' while discussing trading results."
     }
    ],
    "episode_count": 2,
@@ -242923,10 +243112,10 @@
    "single_reference": true
   }
  ],
- "total_hits": 24641,
+ "total_hits": 24662,
  "dropped_low_confidence": 1901,
- "dropped_not_an_asset": 1467,
- "episodes_processed": 683,
+ "dropped_not_an_asset": 1468,
+ "episodes_processed": 684,
  "episode_ids": [
   "-A0rmPYG0s0",
   "-CYcuGbAnpI",
@@ -243287,6 +243476,7 @@
   "WtmPJr0H2go",
   "XDnTEqurUS8",
   "XLZO42nzxzI",
+  "XWgGyMcQThc",
   "Xj9DthmroDo",
   "XnhxH4Y5dI8",
   "XqrvDvpo-e4",
