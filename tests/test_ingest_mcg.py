@@ -401,6 +401,22 @@ def test_a_video_already_indexed_from_elsewhere_is_not_pending(monkeypatch, tmp_
     assert [t["id"] for t in ingest_mcg.pending(20)] == ["BrandNew001"]
 
 
+def test_a_second_upload_of_a_recording_on_the_shelf_is_not_pending(monkeypatch, tmp_path):
+    """Zach's 6 Oct 2026 stream is on his channel twice, as the live stream
+    and as a video with its own title. The row kept names the other one."""
+    shelf = tmp_path / "shelf.json"
+    shelf.write_text(json.dumps([
+        {"id": "LeSgTXvq0dw", "copies": ["km2hYrNcBzs"]},
+        {"id": "OnShelf0001"}]))
+    monkeypatch.setattr(ingest_mcg, "SHELF", shelf)
+    monkeypatch.setattr(ingest_mcg, "TABS", [("stream", "streams")])
+    monkeypatch.setattr(ingest_mcg, "enumerate_tab", lambda url, limit: [
+        {"id": "km2hYrNcBzs", "duration": 6510},
+        {"id": "LeSgTXvq0dw", "duration": 6513},
+        {"id": "BrandNew001", "duration": 7000}])
+    assert [t["id"] for t in ingest_mcg.pending(20)] == ["BrandNew001"]
+
+
 
 @pytest.mark.parametrize("printed, waiting", [
     ("post_live\n", True), ("was_live\n", False), ("not_live\n", False),

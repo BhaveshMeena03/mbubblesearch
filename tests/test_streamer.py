@@ -445,6 +445,19 @@ def test_the_lines_either_side_come_with_it_only_when_they_are_close(lines):
     assert near[130]["before"] == "the golden rule of investing"
 
 
+def test_a_second_the_transcriber_wrote_twice_is_listed_once(tmp_path):
+    """6 Oct 2026, 18:39: "Put fucking 50k into Magic Eden" is in the lines
+    twice, a word apart, where two pieces of the recording met."""
+    import gzip
+    path = tmp_path / "lines.json.gz"
+    path.write_bytes(gzip.compress(json.dumps({"one": [
+        [1119, "put 50k into Magic Eden and this rug the"],
+        [1119, "put 50k into Magic Eden and this rugged the"],
+        [1300, "50k again, a real second mention"]]}).encode()))
+    found = said.Lines(path).said("50k")["lines"]
+    assert [r["seconds"] for r in found] == [1119, 1300]
+
+
 def test_a_question_with_nothing_to_look_for_lists_nothing(lines):
     for question in ("", "what did i say", "when did i talk about bitcoin",
                      "a word that was never said: zzyzx"):
@@ -471,6 +484,36 @@ def test_the_lines_file_holds_every_stream_on_the_shelf_and_no_other(who):
         seconds = [t for t, _ in found]
         assert seconds == sorted(seconds), episode_id
         assert seconds[-1] <= rows[episode_id]["seconds"] + 60, episode_id
+
+
+def _runs_of_six(rows):
+    words = re.findall(r"[a-z0-9]+", " ".join(text for _, text in rows).lower())
+    return {" ".join(words[i:i + 6]) for i in range(len(words) - 5)}
+
+
+@pytest.mark.parametrize("who", WHO)
+def test_no_recording_is_on_the_shelf_under_two_uploads(who):
+    """Zach's channel keeps a live stream up and posts it again as a video
+    with its own title. Three were indexed both ways (9 Dec 2026), so "I put
+    80K into Jupiter" was listed twice under two names and the hours counted
+    4.5 that were not there. Two streams sharing most of their words are one
+    recording. Unrelated streams share under 5%, the copies shared 86%."""
+    import gzip
+    import itertools
+    held = json.loads(gzip.decompress(said.path_for(who).read_bytes()))
+    spoken = {episode_id: _runs_of_six(rows) for episode_id, rows in held.items()}
+    for one, other in itertools.combinations(sorted(spoken), 2):
+        shared = len(spoken[one] & spoken[other])
+        assert shared < 0.3 * min(len(spoken[one]), len(spoken[other])), (one, other)
+
+
+@pytest.mark.parametrize("who", WHO)
+def test_an_upload_named_as_a_copy_is_not_on_the_shelf_itself(who):
+    """The row kept names the other upload, which is what keeps the ingest
+    from adding it back on the next run."""
+    ids = {r["id"] for r in shelf(who)}
+    for row in shelf(who):
+        assert not ids & set(row.get("copies", ())), row["id"]
 
 
 @pytest.mark.parametrize("who", WHO)

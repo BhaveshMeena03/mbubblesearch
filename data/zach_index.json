@@ -37,15 +37,10 @@
   "url": "https://www.youtube.com/watch?v=4-fJgfCepwk",
   "published_at": "2026-10-20",
   "seconds": 5465,
-  "format": "interview"
- },
- {
-  "id": "gybDyKU_gQM",
-  "title": "Bitcoin TA Live: Golden Pocket, Bear Divs & Confluence | Live Trading with CryptoZachLA",
-  "url": "https://www.youtube.com/watch?v=gybDyKU_gQM",
-  "published_at": "2026-10-16",
-  "seconds": 4218,
-  "format": "interview"
+  "format": "interview",
+  "copies": [
+   "T11yfJpVGGQ"
+  ]
  },
  {
   "id": "DBH754hAUgI",
@@ -53,15 +48,10 @@
   "url": "https://www.youtube.com/watch?v=DBH754hAUgI",
   "published_at": "2026-10-15",
   "seconds": 5648,
-  "format": "stream"
- },
- {
-  "id": "km2hYrNcBzs",
-  "title": "LIVE TRADING CRYPTO MARKETS",
-  "url": "https://www.youtube.com/watch?v=km2hYrNcBzs",
-  "published_at": "2026-10-06",
-  "seconds": 6510,
-  "format": "stream"
+  "format": "stream",
+  "copies": [
+   "gybDyKU_gQM"
+  ]
  },
  {
   "id": "LeSgTXvq0dw",
@@ -69,7 +59,10 @@
   "url": "https://www.youtube.com/watch?v=LeSgTXvq0dw",
   "published_at": "2026-10-06",
   "seconds": 6513,
-  "format": "interview"
+  "format": "interview",
+  "copies": [
+   "km2hYrNcBzs"
+  ]
  },
  {
   "id": "LV5dHDdzuII",
@@ -77,6 +70,14 @@
   "url": "https://www.youtube.com/watch?v=LV5dHDdzuII",
   "published_at": "2026-10-03",
   "seconds": 4649,
+  "format": "interview"
+ },
+ {
+  "id": "Bm4sC4ZsEk0",
+  "title": "Crypto Live Trading VOD \u2014 AIFlow, Bonk & Solana Plays, Taking | Live Trading with CryptoZachLA",
+  "url": "https://www.youtube.com/watch?v=Bm4sC4ZsEk0",
+  "published_at": "2026-10-01",
+  "seconds": 3165,
   "format": "interview"
  },
  {

@@ -227,7 +227,15 @@ def pending(limit: int) -> list[dict]:
     # in for. rasmr's 12 Oct stream is age-gated on YouTube, so it went in
     # from its X broadcast; without this the morning run would fail on it
     # every day, and the day the gate lifted it would index the stream twice.
-    have = {key for row in shelf() for key in (row["id"], row.get("youtube")) if key}
+    #
+    # A channel can also carry one recording twice. Zach's live streams stay
+    # up as "LIVE TRADING CRYPTO MARKETS" and go up again as a video with a
+    # title of their own, and three of them were indexed both ways before
+    # anyone looked (9 Dec 2026). The row that was kept lists the other
+    # upload under "copies".
+    have = {key for row in shelf()
+            for key in (row["id"], row.get("youtube"), *row.get("copies", ()))
+            if key}
     found = []
     for fmt, url in TABS:
         for entry in enumerate_tab(url, limit):

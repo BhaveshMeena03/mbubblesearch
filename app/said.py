@@ -145,7 +145,12 @@ class Lines:
             return {"looked_for": [], "lines": []}
         found, most = [], 1
         for episode_id, rows in self._streams.items():
+            last = None
             for position, (second, text) in enumerate(rows):
+                # Where two pieces of the recording met, the transcriber
+                # wrote the same second twice. Once is enough.
+                if second == last:
+                    continue
                 if wanted:
                     count = len(wanted & levels(text))
                 else:
@@ -153,6 +158,7 @@ class Lines:
                 if not count:
                     continue
                 most = max(most, count)
+                last = second
                 before = then = ""
                 if position and second - rows[position - 1][0] <= 15:
                     before = rows[position - 1][1]
