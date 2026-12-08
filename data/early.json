@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-08T08:34:49+00:00",
+ "built_at": "2026-12-08T08:48:33+00:00",
  "source": "Coingecko API: /onchain/networks/solana/tokens/{address}/ohlcv/day and /ohlcv/minute",
  "checked": {
   "mentions_read": 865,
