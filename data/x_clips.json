@@ -6966,5 +6966,35 @@
   "copies": 1,
   "heard_from": "audio",
   "placed": "2026-12-08"
+ },
+ "2130294822686621773": {
+  "account": "Kaiz_294",
+  "archive": "threadguy",
+  "episode_id": "8I3v0AMHNnU",
+  "start": 715,
+  "end": 799,
+  "before": "to look like for a period of time is we're going to have legacy signatures, like Schnorr signatures, which rely on elliptic curves, riding alongside hash-based signatures, which are the safe ones. Got it. And so you'll be able to, over time, move your coins over, or your custodian will be able to do it. And so there will just be a period of time where we have a migration.",
+  "after": "um but yeah for bitcoin at least you're gonna have to make at least one transaction got it and is there like consensus agreement that this adam back proposal was the correct safe way to do this and the some of the details need to be ironed out like um the the scheme hash based signatures are really big by the way like huge so they're several kilobytes and uh you know ordinary signature is like a few hundred bytes oh jesus so they're way bigger um and so you can there's this idea that you can shrink the signature needed under hash based if you in exchange for some complexity at the signing level. So if if as if you're a Coinbase, if you can keep track of the order in which transactions are signed, the transactions can be small. But the problem is nobody wants to do that work of keeping track, because if you lose track, then you're leaking key material. So there is a trade-off with Shrinks, this hash-based signature scheme, which is that if you're basically accepting more complexity in exchange for smaller signatures, if you don't like the complexity, and none of the custodians will, the signatures are really, really big. So basically, we're just going to end up with huge signatures, and Bitcoin's going to have",
+  "after_at": 799,
+  "duration": 91.4,
+  "matches": 218,
+  "copies": 1,
+  "heard_from": "audio",
+  "placed": "2026-12-08"
+ },
+ "2130338108591722988": {
+  "account": "Kaiz_294",
+  "archive": "threadguy",
+  "episode_id": "8I3v0AMHNnU",
+  "start": 3284,
+  "end": 3309,
+  "before": "to make if you were doing an experiment but I think if you actually were going to today sit down and build a system you thought would last for 100 years you would totally bake in cryptographic mutability or crypto agility no you would not want a dependence on a single math problem a trillion dollars on a single math problem a single math problem Like, obviously, that's dumb. So",
+  "after": "too. So Nick Carter, we can wrap on this. What's your plan here? I mean it's time to go like politician mode, right? I don't know where you ranked yourself on the influence over Bitcoin list, but I would argue you have a lot of influence over Bitcoin, at least from what I know. And I know I'm a little bit far bird's eye view maybe. I'm not nearly as in the weeds as you are, but what is your plan? Are you preparing to lobby? How are you going to go? I mean you've got to go like president mode here. What's your plan? I went wartime mode a year ago because I thought the Bitcoin developers weren't doing enough. That was a warm-up, dude. And so now, ironically, I don't have to do as much because everybody agrees with me now, right? So they don't agree with me because I was really persuasive. They agree because the NSA did their thing right So now that everybody converged to my point of view on the urgency I feel like I can relax a little But you know a lot of people have asked me you know have I lost faith in Bitcoin Have I sold Bitcoin? I'll just like very clearly settle that here. I've not sold, I've never sold Bitcoin since I first bought it, first of all.",
+  "after_at": 3309,
+  "duration": 31.6,
+  "matches": 85,
+  "copies": 1,
+  "heard_from": "audio",
+  "placed": "2026-12-08"
  }
 }
