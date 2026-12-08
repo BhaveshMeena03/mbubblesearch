@@ -19,7 +19,10 @@ PAGE = (ROOT / "demo" / "threadguy.html").read_text()
 
 @pytest.fixture
 def episode_id():
-    rows = main_module._threadguy_episodes()
+    # Not one that went out on X: those are cut from the replay
+    # (test_clips_from_x).
+    rows = [r for r in main_module._threadguy_episodes()
+            if not main_module.mcg_on_x.has_twin(r["id"])]
     if not rows:
         pytest.skip("no ThreadGuy shelf in this checkout")
     return rows[0]["id"]

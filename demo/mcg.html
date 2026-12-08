@@ -674,6 +674,15 @@
   // One card per passage, kept so the final order can move them without
   // rebuilding one that is playing.
   var cards = [];
+  // Recordings that also went out on X, from the shelf. A clip is cut from
+  // that replay (YouTube refuses the server since 9 Dec 2026), so the
+  // button shows only on those, and on none until the shelf arrives.
+  var ON_X = null;
+  function clipsShown(){
+    cards.forEach(function(c){
+      c.el.querySelector(".clipbtn").hidden = !(ON_X && ON_X[c.hit.episode_id]);
+    });
+  }
   function cardFor(h){
     for (var i = 0; i < cards.length; i++) if (cards[i].hit === h) return cards[i].el;
     var el = document.createElement("div");
@@ -701,6 +710,7 @@
     cb.setAttribute("aria-label", "Make a clip from " + tc.textContent
                     + (h.title ? ", " + h.title : ""));
     cb.onclick = function(){ clipPicker(h, el, cb); };
+    cb.hidden = !(ON_X && ON_X[h.episode_id]);
     cards.push({hit: h, el: el});
     return el;
   }
@@ -1050,6 +1060,9 @@
         return;
       }
       eps = list;
+      ON_X = {};
+      list.forEach(function(e){ if (e.on_x) ON_X[e.episode_id] = true; });
+      clipsShown();
       drawDays(list);
       drawTo(SHOW);
     })

@@ -50,6 +50,7 @@ from . import (
     longtail,
     longtail_prices,
     market,
+    mcg_on_x,
     mcg_transcript,
     og_card,
     quotes,
@@ -3569,7 +3570,9 @@ async def threadguy_episodes() -> list[dict]:
           "url": e.get("url", ""),
           "published_at": e.get("published_at", ""),
           "seconds": int(float(e.get("seconds") or 0)),
-          "format": e.get("format", "")}
+          "format": e.get("format", ""),
+          # Clips are cut from the X replay (_cut_from_x).
+          "on_x": mcg_on_x.has_twin(e.get("id", ""))}
          for e in _threadguy_episodes()),
         key=lambda e: e["published_at"], reverse=True)
 
@@ -4101,6 +4104,8 @@ async def mcg_episodes() -> list[dict]:
           "seconds": int(float(e.get("seconds") or 0)),
           # Interview or stream: the shelf labels each row with it.
           "format": e.get("format", ""),
+          # Clips are cut from the X replay (_cut_from_x).
+          "on_x": mcg_on_x.has_twin(e.get("id", "")),
           # Who was on it and what it was about. Two different strengths of
           # claim and they stay separate here: `guests` were introduced out
           # loud and checked against the transcript, `subject` is read off
@@ -4567,14 +4572,37 @@ def _queue_clip(request: Request, episode: dict | None, start: float,
             "queue_position": service.queued_count()}
 
 
+def _cut_from_x(episode: dict | None, start: float,
+                end: float) -> tuple[dict | None, float, float]:
+    """The same clip cut from the X replay, when the recording went out on
+    X and the whole clip sits where the two clocks are known.
+
+    On 9 Dec 2026 YouTube refused every section fetch, from the Mac and
+    through CLIP_PROXY alike, while X served the same seconds. The page
+    asks in YouTube seconds, so the url, the captions and the times all
+    move to X's clock together. Anything else goes to YouTube as before.
+    """
+    if not episode:
+        return episode, start, end
+    pair = mcg_on_x.twin(episode["episode_id"], float(start), float(end))
+    if pair is None:
+        return episode, start, end
+    broadcast, offset = pair
+    # Same length; a clip from 0:00 must not ask X for a second before 0.
+    at = max(0.0, float(start) + offset)
+    moved = [{**seg, "t": float(seg.get("t", 0.0)) + offset}
+             for seg in episode.get("segments", [])]
+    return ({**episode, "url": broadcast, "platform": "x", "segments": moved},
+            at, at + float(end) - float(start))
+
+
 @app.post("/v1/mcg/clip", dependencies=[Depends(clip_rate_limit)])
 async def mcg_clip(req: ClipRequest, request: Request) -> dict:
     """Queue a clip from the MCG archive. Same queue, same renderer.
 
-    Note for production: MCG is entirely YouTube, and YouTube refuses a
-    datacentre IP. Market Bubble's clips are mostly X broadcast replays,
-    which is why they work without one, so this path needs CLIP_PROXY set
-    or it fails the bot check rather than the render.
+    Cut from the X replay where the show went out on X (_cut_from_x).
+    The rest is YouTube, which refuses a datacentre IP, so it needs
+    CLIP_PROXY and, since 9 Dec 2026, fails even with it.
     """
     service = getattr(request.app.state, "clips", None)
     if service is None or not ffmpeg_available():
@@ -4582,8 +4610,8 @@ async def mcg_clip(req: ClipRequest, request: Request) -> dict:
             status_code=503,
             detail="Clipping is not available on this server.")
     episode = await _mcg_clip_episode(request, req.episode_id)
-    return _queue_clip(request, episode, req.start, req.end,
-                       "mcg_clips_requested")
+    episode, start, end = _cut_from_x(episode, req.start, req.end)
+    return _queue_clip(request, episode, start, end, "mcg_clips_requested")
 
 
 @app.get("/v1/mcg/clip/{job_id}")
@@ -4604,8 +4632,8 @@ async def mcg_clip_file(job_id: str, request: Request):
 @app.post("/v1/threadguy/clip", dependencies=[Depends(clip_rate_limit)])
 async def threadguy_clip(req: ClipRequest, request: Request) -> dict:
     """Queue a clip from the ThreadGuy archive. Same queue, same renderer
-    as MCG, captions rebuilt from the vectors the same way. YouTube, so it
-    goes through CLIP_PROXY like MCG does."""
+    as MCG, captions rebuilt from the vectors the same way, and cut from
+    the X replay the same way where there is one."""
     service = getattr(request.app.state, "clips", None)
     if service is None or not ffmpeg_available():
         raise HTTPException(
@@ -4614,7 +4642,8 @@ async def threadguy_clip(req: ClipRequest, request: Request) -> dict:
     episode = await _vector_clip_episode(
         request, "threadguy", _threadguy_episodes(),
         get_settings().threadguy_namespace, req.episode_id)
-    return _queue_clip(request, episode, req.start, req.end,
+    episode, start, end = _cut_from_x(episode, req.start, req.end)
+    return _queue_clip(request, episode, start, end,
                        "threadguy_clips_requested")
 
 

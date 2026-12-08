@@ -96,6 +96,61 @@ def on_x(link: str) -> str:
     return f"{pair['broadcast']}?t={max(0, given + gap)}"
 
 
+_THREADGUY_PATH = Path(__file__).resolve().parent.parent / "data" / "threadguy_broadcast_links.json"
+_BROADCAST = re.compile(r"https://x\.com/i/broadcasts/[A-Za-z0-9]+")
+
+
+@lru_cache(maxsize=1)
+def _clip_pairs() -> dict[str, dict]:
+    """Every pair a clip can be cut from: the ones replies link through
+    on_x, and ThreadGuy's (data/threadguy_broadcast_links.json)."""
+    return {**_read(_THREADGUY_PATH), **_pairs()}
+
+
+def _seconds(value) -> int | None:
+    # A bool is an int to Python and never an offset.
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        return None
+    return int(round(value))
+
+
+def has_twin(video_id: str) -> bool:
+    """Did this YouTube recording also go out on X, with clocks we know?"""
+    pair = _clip_pairs().get(video_id) or {}
+    return bool(_BROADCAST.fullmatch(str(pair.get("broadcast") or ""))
+                and (pair.get("sections")
+                     or _seconds(pair.get("offset")) is not None))
+
+
+def twin(video_id: str, start: float, end: float) -> tuple[str, int] | None:
+    """The X broadcast that holds this stretch of a YouTube recording, and
+    the one offset that holds across all of it.
+
+    For clips. On 9 Dec 2026 YouTube refused every section fetch, from the
+    Mac and through the server's proxy, while X served the same seconds.
+    None when the recording did not go out on X, or when the stretch is
+    not inside one section: a clip across the minutes where the clocks
+    moved would cut the wrong words on one side of the jump.
+    """
+    pair = _clip_pairs().get(video_id) or {}
+    broadcast = str(pair.get("broadcast") or "")
+    if not _BROADCAST.fullmatch(broadcast):
+        return None
+    sections = pair.get("sections")
+    if not sections:
+        gap = _seconds(pair.get("offset"))
+        return None if gap is None else (broadcast, gap)
+    try:
+        for stretch in sections:
+            ends = stretch.get("to")
+            if stretch["from"] <= start and (ends is None or end <= ends):
+                gap = _seconds(stretch.get("offset"))
+                return None if gap is None else (broadcast, gap)
+    except (KeyError, TypeError, AttributeError):
+        logger.warning("unreadable sections for %s", video_id)
+    return None
+
+
 def _offset(pair: dict, second: int) -> int | None:
     """How far X's clock is from YouTube's at this second of the show, or
     None where it is not known."""

@@ -47,8 +47,10 @@ class FakeIndexHolder:
 
 @pytest.fixture
 def episode_id():
-    """A real MCG episode id, so the shelf lookup is genuine."""
-    rows = main_module._mcg_episodes()
+    """A real MCG episode id, so the shelf lookup is genuine. One that did
+    not go out on X: those are cut from the replay (test_clips_from_x)."""
+    rows = [r for r in main_module._mcg_episodes()
+            if not main_module.mcg_on_x.has_twin(r["id"])]
     assert rows, "no MCG shelf to test against"
     return rows[0]["id"]
 
