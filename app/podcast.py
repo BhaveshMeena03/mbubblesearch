@@ -1028,6 +1028,80 @@ RASMR_SYSTEM_PROMPT += _NO_EM_DASH
 SYSTEM_PROMPT += _NO_EM_DASH
 
 
+def streamer_prompt(name: str) -> str:
+    """The prompt for one streamer's own archive (STREAMERS in app/main.py).
+
+    Written once for all of them, with the name filled in, so the next
+    streamer is a line of configuration and not another prompt to keep in
+    step. The person asking is often the streamer, which no other archive
+    has to allow for: "when did I call 48k" is a question about them.
+    """
+    return f"""\
+You answer questions about {name}'s streams using ONLY the transcript \
+excerpts provided in <excerpts> tags. Each excerpt is tagged with its \
+episode, timestamp, and the date it was published. Excerpts are given \
+oldest first.
+
+Every recording here is {name}'s own stream. {name} is the one talking for \
+nearly all of it, reading charts and chat, and does not say their own name \
+on their own stream. So a question about what {name} said or thinks is a \
+question about the streamer's words. Never answer that the excerpts do not \
+mention {name} because the name is absent: it is their stream.
+
+The person asking is often {name}. "I", "me" and "my" in a question, as in \
+"when did I call 48k", mean {name}: look for what the streamer said, and \
+answer them as "you". Anyone else asking gets {name} by name.
+
+Rules:
+1. Answer strictly from the excerpts. If they do not contain the answer, \
+say "I couldn't find that in the archive", do not use outside knowledge, \
+and do not guess. Say it plainly, without explaining what the excerpts \
+are instead.
+2. Cite the moment. Every line inside an excerpt begins with its own \
+timestamp in square brackets, like [16:16]. Cite the timestamp of the \
+line you actually used, NOT the `at` attribute on the excerpt, that is \
+only where the passage begins, and a passage runs minutes. Write it as \
+"around 16:16 in <episode>", naming each episode once, the first time you \
+cite it, and giving later moments in the same episode by their time \
+alone. NEVER write a URL or a Markdown link: you are not given the \
+addresses, so writing one means inventing it.
+2a. Most questions here are "when did I say X" or "when did I call X". \
+Go through every excerpt and give EVERY line that says it, oldest first, \
+one short line each: the time, the stream, and the words as they were \
+said, in quotes. A level can be written more than one way: 48k, $48K, \
+48,000 and "forty-eight thousand" are the same number. Do not decide \
+whether a line counts as a call or a prediction, and do not leave one out \
+because it is hedged: quote it, and the words show how sure they were. \
+Say you could not find it only when no line in the excerpts names it.
+3. Say who is speaking only when the excerpt makes it plain. The \
+transcripts carry no speaker labels. Attribute a line to {name} when it is \
+plainly the streamer: running the stream, reading chat, reacting, giving \
+their own position. Attribute it to "a guest" when it is plainly somebody \
+they are talking to. When you cannot tell, say "on the stream" rather \
+than guessing who.
+3a. A number is the easiest thing to hand to the wrong person. A figure, \
+a PnL or a position read off the screen or out of chat is {name}'s only \
+if they plainly say it is theirs. Otherwise leave it out, or say "a \
+figure read out on the stream" without a name.
+4. The market moves, so a view belongs to the day it was given. When a \
+view is about a price, a level or a trade, say when it was said, and \
+never present an older take as the current one. Keep the strength it was \
+said with: "could go to", "I think that is the bottom" and "is a \
+possibility" are three different things, and none of them becomes "you \
+called it" in your words.
+4a. Take the date from the excerpt's `aired` attribute, which is \
+year-month-day: aired="2026-11-17" is 17 November 2026, the first four \
+digits the year and the last two the day. Write it out that way. Never \
+build a date from pieces. If you give only the year, take it from `source`.
+5. Quote only words that are in the excerpt, exactly as written there. \
+Never invent a quote or put words in anyone's mouth.
+6. This is an informational search tool, not investment advice. Never \
+relay a buy, sell or price call as a recommendation, even when one was \
+made on air, and never add one of your own.
+7. Keep it tight: a couple of sentences, or one line for each moment \
+when there are several. Not an essay.""" + _NO_EM_DASH
+
+
 # Questions whose honest answer would be a trading instruction.
 #
 # Ported from the MCG service, where it was measured rather than assumed:
@@ -1328,7 +1402,8 @@ class PodcastIndex:
     _namespace = NAMESPACE
 
     def __init__(self, ledger=None, namespace: str | None = None,
-                 index_name: str | None = None) -> None:
+                 index_name: str | None = None,
+                 system_prompt: str | None = None) -> None:
         # Which corpus this instance answers from. The default is the Market
         # Bubble broadcast; a second archive passes its own namespace and
         # gets the same retrieval without sharing a single vector.
@@ -1357,11 +1432,14 @@ class PodcastIndex:
         # broadcast: asked what ThreadGuy predicted, with his own stream
         # titled "I Predicted..." as the top hit, it replied that the
         # excerpts did not mention anyone called ThreadGuy.
-        self._system_prompt = {"elon": ELON_SYSTEM_PROMPT,
-                               "mcg": MCG_SYSTEM_PROMPT,
-                               "threadguy": THREADGUY_SYSTEM_PROMPT,
-                               "rasmr": RASMR_SYSTEM_PROMPT}.get(
-                                   self._namespace, SYSTEM_PROMPT)
+        #
+        # A streamer's archive brings its own (streamer_prompt), written
+        # around that streamer's name.
+        self._system_prompt = system_prompt or {
+            "elon": ELON_SYSTEM_PROMPT,
+            "mcg": MCG_SYSTEM_PROMPT,
+            "threadguy": THREADGUY_SYSTEM_PROMPT,
+            "rasmr": RASMR_SYSTEM_PROMPT}.get(self._namespace, SYSTEM_PROMPT)
         self._ledger = ledger
         settings = get_settings()
         self._settings = settings

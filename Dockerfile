@@ -136,6 +136,16 @@ COPY data/polymarket_verdicts.json ./data/polymarket_verdicts.json
 # and the bot links his paired streams on YouTube instead of on X.
 COPY data/rasmr_index.json ./data/rasmr_index.json
 COPY data/rasmr_broadcast_links.json ./data/rasmr_broadcast_links.json
+# A streamer's own archive (STREAMERS in app/main.py): the shelf is all it
+# needs. Without it the archive is not started and its page says there is
+# none here.
+COPY data/zach_index.json ./data/zach_index.json
+# Its exact-word index. "48k" is one token in a three-minute passage, and
+# without this the passage that says it is not found by asking for it.
+COPY data/terms_zach.json.gz ./data/terms_zach.json.gz
+# And its lines, each with its second, for the list under the answer
+# (app/said.py). Without them the page shows the answer alone.
+COPY data/zach_lines.json.gz ./data/zach_lines.json.gz
 # Who was on each MCG episode. Read at runtime by /v1/mcg/episodes, so it
 # has to be in the image or every episode deploys with an empty guest list
 # and nothing anywhere says why.

@@ -91,6 +91,17 @@ ARCHIVES = {
         "namespace": lambda s: "rasmr",
         "index": lambda s: s.pinecone_index,
     },
+    # CryptoZachLA's trading streams. The first streamer archive: his own
+    # streams, searchable by him, on a page of its own (see STREAMERS in
+    # app/main.py). His channel has the streams from October 2026 on and a
+    # handful of older ones he uploaded himself.
+    "zach": {
+        "shelf": ROOT / "data" / "zach_index.json",
+        "audio": Path("/tmp/zach_audio"),
+        "handle": "@CryptoZachLA",
+        "namespace": lambda s: "zach",
+        "index": lambda s: s.pinecone_index,
+    },
 }
 ARCHIVE = "mcg"
 

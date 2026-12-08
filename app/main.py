@@ -26,7 +26,7 @@ from urllib.parse import quote_plus
 
 import anthropic
 import httpx
-from fastapi import Depends, FastAPI, HTTPException, Request
+from fastapi import Depends, FastAPI, HTTPException, Query, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import (
@@ -54,6 +54,7 @@ from . import (
     og_card,
     quotes,
     recency,
+    said,
     seo,
     sources,
     x_posts,
@@ -80,7 +81,7 @@ from .config import get_settings, redact
 from .dedupe import canonical_episode_ids, episode_number, group_by_show
 from .ingest import IngestionPipeline
 from .podcast import REFUSAL_ANSWER as PODCAST_REFUSAL
-from .podcast import PodcastIndex, inference_routes
+from .podcast import PodcastIndex, _timestamp, inference_routes, streamer_prompt
 from .posts import PostsIndex
 from .questions import QuestionLog
 from .retriever import Retriever
@@ -486,6 +487,18 @@ async def lifespan(app: FastAPI):
         logger.warning("the rasmr archive did not start: %s", exc)
         app.state.rasmr = None
 
+    # Streamers' own archives (STREAMERS). Each one only when its shelf
+    # has rows, and one failing to start does not take the others down.
+    app.state.streamers = {}
+    for _who, _spec in STREAMERS.items():
+        try:
+            if _streamer_episodes(_who):
+                app.state.streamers[_who] = PodcastIndex(
+                    ledger=app.state.usage, namespace=_spec["namespace"],
+                    system_prompt=streamer_prompt(_spec["name"]))
+        except Exception as exc:                                # noqa: BLE001
+            logger.warning("the %s archive did not start: %s", _who, exc)
+
     # What Ansem wrote on X, as a source of its own. Built only when the
     # index has been filled, which the coverage file is the record of.
     # Not given to the front door or to the bot: see app/posts.py.
@@ -515,6 +528,10 @@ async def lifespan(app: FastAPI):
         _follow = getattr(getattr(app.state, _name, None), "follow", None)
         if _follow is not None:
             _follow(_shelf)
+    for _who, _index in app.state.streamers.items():
+        _follow = getattr(_index, "follow", None)
+        if _follow is not None:
+            _follow(_shelf_of(lambda _w=_who: _streamer_episodes(_w)))
     app.state.assets = AssetStore()
     _s = get_settings()
     # The MCG archive keeps its assets beside its passages, in its own
@@ -1689,7 +1706,10 @@ _DEFAULT_LANDING = "/demo/podcast.html"
 def _shortcut(path: str, target: str) -> None:
     async def go(request: Request) -> RedirectResponse:
         query = request.url.query
-        return RedirectResponse(url=f"{target}?{query}" if query else target,
+        # A target that already carries a query (a streamer's page is
+        # told whose it is that way) takes the visitor's after it.
+        joined = f"{target}{'&' if '?' in target else '?'}{query}"
+        return RedirectResponse(url=joined if query else target,
                                 status_code=301)
     app.get(path, include_in_schema=False)(go)
 
@@ -3796,6 +3816,222 @@ def _rasmr_payload(question: str, result) -> dict:
         data.update(_rasmr_on_x(data.get("episode_id", "")))
         hits.append(data)
     return {"question": question, "answer": result.answer, "hits": hits}
+
+
+# --- streamers' own archives ---------------------------------------------------
+#
+# One streamer's streams, searchable by the streamer: "when did I call 48k"
+# and the second it was said. The first is CryptoZachLA's, who asked for it
+# on stream on 8 December 2026. Adding one is an entry here and one in
+# scripts/ingest_mcg.py ARCHIVES, which writes the shelf and the passages.
+# After every ingest, two files are rebuilt from what it kept on the Mac:
+#
+#     scripts/build_term_index.py --archive <name>    exact words
+#     scripts/build_streamer_lines.py <name>          every line, timed
+#
+# and all three are named in the Dockerfile and .dockerignore.
+#
+# One page serves all of them (demo/streamer.html), told whose it is by the
+# address. They are not rooms on the front door and the bot does not answer
+# from them: each is made for its streamer and stays unlinked and out of
+# search until they want it shown.
+STREAMERS: dict[str, dict] = {
+    "zach": {
+        "name": "CryptoZachLA",
+        "shelf": _ROOT / "data" / "zach_index.json",
+        "namespace": "zach",
+        # Each asked of the archive before it went here, and each answered.
+        "tries": [
+            "when did i mention bitcoin at 48k",
+            "what is my playbook for buying solana",
+            "when did i talk about the golden pocket",
+        ],
+    },
+}
+_STREAMER_SHELVES: dict[str, list[dict]] = {}
+# The page's own reads: the readout, the shelf and the exact scan. None of
+# them calls a model. They are kept off the limiter the questions use (five
+# at once, then one every five seconds), because a link that carries a
+# question makes all of them and the question in the same moment, and the
+# second question would have been refused.
+_streamer_reads = RateLimiter(rpm=60)
+
+
+def _streamer(who: str) -> dict:
+    """The streamer an address names, or a 404 for one that is not here."""
+    spec = STREAMERS.get(who)
+    if spec is None:
+        raise HTTPException(status_code=404, detail="No such archive.")
+    return spec
+
+
+def _streamer_episodes(who: str) -> list[dict]:
+    """One streamer's shelf: titles, dates, runtimes."""
+    if who in _STREAMER_SHELVES:
+        return _STREAMER_SHELVES[who]
+    try:
+        rows = json.loads(STREAMERS[who]["shelf"].read_text())
+        rows = rows if isinstance(rows, list) else list(rows.values())
+    except Exception as exc:                                    # noqa: BLE001
+        logger.warning("could not load the %s shelf: %s", who, exc)
+        rows = []
+    _STREAMER_SHELVES[who] = rows
+    return rows
+
+
+def _streamer_index(request: Request, who: str):
+    _streamer(who)
+    index = (getattr(request.app.state, "streamers", None) or {}).get(who)
+    if index is None:
+        raise HTTPException(status_code=503, detail="The archive is not loaded.")
+    return index
+
+
+@app.get("/v1/streamer/{who}/archive", dependencies=[Depends(_streamer_reads)])
+async def streamer_archive(who: str) -> dict:
+    """Whose archive this is and what it holds, for the page's readout."""
+    spec = _streamer(who)
+    episodes = _streamer_episodes(who)
+    if not episodes:
+        raise HTTPException(status_code=503, detail="unavailable")
+    dates = sorted(e.get("published_at", "") for e in episodes
+                   if e.get("published_at"))
+    return {
+        "name": spec["name"],
+        "tries": list(spec.get("tries") or []),
+        "episodes": len(episodes),
+        "hours": round(sum(float(e.get("seconds") or 0)
+                           for e in episodes) / 3600, 1),
+        "first": dates[0] if dates else "",
+        "last": dates[-1] if dates else "",
+    }
+
+
+@app.get("/v1/streamer/{who}/episodes", dependencies=[Depends(_streamer_reads)])
+async def streamer_episodes(who: str) -> list[dict]:
+    """The shelf, newest first."""
+    _streamer(who)
+    return sorted(
+        ({"episode_id": e.get("id", ""), "title": e.get("title", ""),
+          "url": e.get("url", ""),
+          "published_at": e.get("published_at", ""),
+          "seconds": int(float(e.get("seconds") or 0)),
+          # The ingest files an upload that was not live on YouTube as an
+          # interview. Here every row is one of the streamer's own streams.
+          "format": "stream"}
+         for e in _streamer_episodes(who)),
+        key=lambda e: e["published_at"], reverse=True)
+
+
+@app.get("/v1/streamer/{who}/summaries", dependencies=[Depends(_streamer_reads)])
+async def streamer_summaries(who: str) -> dict:
+    """None written yet. The page asks, and draws its shelf either way."""
+    _streamer(who)
+    return {"count": 0, "summaries": {}}
+
+
+@app.post("/v1/streamer/{who}/search",
+          dependencies=[Depends(public_rate_limit), Depends(global_rate_limit),
+                        Depends(per_client_daily), Depends(daily_budget)])
+async def streamer_search(
+    who: str,
+    body: PodcastSearchRequest,
+    request: Request,
+    answers: AnswerCache = Depends(get_answers),
+) -> dict:
+    """Ask one streamer's archive."""
+    index = _streamer_index(request, who)
+    _track("streamer_searches", who=who, q=body.query[:120])
+    key = make_key(_timed(body.query), surface=f"streamer-{who}-v1",
+                   top_k=body.top_k)
+    cached = answers.get(key)
+    if cached is not None:
+        _refund_budgets(request)
+        return _streamer_payload(who, body.query, cached)
+    try:
+        result = await index.search(body.query, top_k=body.top_k)
+    except anthropic.RateLimitError as exc:
+        raise HTTPException(status_code=429,
+                            detail="Rate limited; retry shortly.") from exc
+    except anthropic.APIError as exc:
+        logger.error("Anthropic error on the %s archive: %s",
+                     who, type(exc).__name__)
+        raise HTTPException(status_code=502,
+                            detail="Model provider error.") from exc
+    answers.put(key, result)
+    return _streamer_payload(who, body.query, result)
+
+
+@app.post("/v1/streamer/{who}/search/stream",
+          dependencies=[Depends(public_rate_limit), Depends(global_rate_limit),
+                        Depends(per_client_daily), Depends(daily_budget)])
+async def streamer_search_stream(
+    who: str, body: PodcastSearchRequest, request: Request,
+    answers: AnswerCache = Depends(get_answers),
+) -> StreamingResponse:
+    """Passages first, answer after, like the other archives."""
+    index = _streamer_index(request, who)
+    _track("streamer_searches", who=who, q=body.query[:120], stream=True)
+    shelf = _streamer_episodes(who)
+    lengths = {e.get("id"): int(float(e.get("seconds") or 0)) for e in shelf}
+    urls = {e.get("id"): e.get("url", "") for e in shelf}
+    return _archive_stream(index, body.query, body.top_k, lengths, answers,
+                           surface=f"streamer-{who}-stream-v1", urls=urls)
+
+
+_STREAMER_LINES: dict[str, said.Lines] = {}
+
+
+def _streamer_lines(who: str) -> said.Lines:
+    if who not in _STREAMER_LINES:
+        _STREAMER_LINES[who] = said.Lines(said.path_for(who))
+    return _STREAMER_LINES[who]
+
+
+@app.get("/v1/streamer/{who}/said", dependencies=[Depends(_streamer_reads)])
+async def streamer_said(who: str, q: str = Query("", max_length=300)) -> dict:
+    """Every line that names what the question asks about, oldest first.
+
+    Read straight off the transcript, so each time is the line's own: no
+    model wrote it. See app/said.py for what is looked for and why.
+    """
+    _streamer(who)
+    shelf = {e.get("id", ""): e for e in _streamer_episodes(who)}
+    found = _streamer_lines(who).said(q)
+    rows = []
+    for line in found["lines"]:
+        row = shelf.get(line["episode_id"])
+        if row is None:
+            continue
+        rows.append({
+            "episode_id": line["episode_id"], "title": row.get("title", ""),
+            "url": row.get("url", ""),
+            "published_at": row.get("published_at", ""),
+            "seconds": line["seconds"],
+            "timestamp": _timestamp(line["seconds"]),
+            "before": line["before"], "text": line["text"],
+            "then": line["then"]})
+    rows.sort(key=lambda r: (r["published_at"], r["episode_id"], r["seconds"]))
+    return {"looked_for": found["looked_for"], "count": len(rows),
+            "lines": rows[:said.LIMIT]}
+
+
+def _streamer_payload(who: str, question: str, result) -> dict:
+    """The page's shape: each hit with its stream's length and address."""
+    shelf = {e.get("id", ""): e for e in _streamer_episodes(who)}
+    hits = []
+    for hit in (result.hits or []):
+        data = hit.model_dump() if hasattr(hit, "model_dump") else dict(hit)
+        row = shelf.get(data.get("episode_id")) or {}
+        data["episode_seconds"] = int(float(row.get("seconds") or 0))
+        data["url"] = row.get("url", "")
+        hits.append(data)
+    return {"question": question, "answer": result.answer, "hits": hits}
+
+
+# Each streamer's page at a short address of its own.
+for _who in STREAMERS:
+    _shortcut(f"/{_who}", f"/demo/streamer.html?s={_who}")
 
 
 @app.get("/v1/mcg/archive", dependencies=[Depends(public_rate_limit)])

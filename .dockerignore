@@ -73,6 +73,10 @@ data/
 # rasmr's shelf and his X pairs.
 !data/rasmr_index.json
 !data/rasmr_broadcast_links.json
+# Each streamer's shelf, exact-word index and transcript lines.
+!data/zach_index.json
+!data/terms_zach.json.gz
+!data/zach_lines.json.gz
 # The extension's placed clips.
 !data/x_clips.json
 !data/x_links.json
