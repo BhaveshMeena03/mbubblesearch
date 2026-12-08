@@ -77,6 +77,7 @@ data/
 !data/zach_index.json
 !data/terms_zach.json.gz
 !data/zach_lines.json.gz
+!data/zach_broadcast_links.json
 # The extension's placed clips.
 !data/x_clips.json
 !data/x_links.json

@@ -3840,6 +3840,9 @@ STREAMERS: dict[str, dict] = {
         "name": "CryptoZachLA",
         "shelf": _ROOT / "data" / "zach_index.json",
         "namespace": "zach",
+        # His YouTube streams that also went out on X (from 6 Oct 2026), and
+        # how far apart the two run: X second = YouTube second + offset.
+        "links": _ROOT / "data" / "zach_broadcast_links.json",
         # Each asked of the archive before it went here, and each answered.
         "tries": [
             "when did i mention bitcoin at 48k",
@@ -3849,6 +3852,7 @@ STREAMERS: dict[str, dict] = {
     },
 }
 _STREAMER_SHELVES: dict[str, list[dict]] = {}
+_STREAMER_LINKS: dict[str, dict] = {}
 # The page's own reads: the readout, the shelf and the exact scan. None of
 # them calls a model. They are kept off the limiter the questions use (five
 # at once, then one every five seconds), because a link that carries a
@@ -3877,6 +3881,28 @@ def _streamer_episodes(who: str) -> list[dict]:
         rows = []
     _STREAMER_SHELVES[who] = rows
     return rows
+
+
+def _streamer_on_x(who: str, episode_id: str) -> dict:
+    """The X broadcast a streamer's YouTube stream is the same as, and the
+    offset between them, or nothing. Read the way rasmr's pairs are: a pair
+    without a whole-number offset is not used, because reading it as 0
+    would open X at the wrong second."""
+    if who not in _STREAMER_LINKS:
+        path = STREAMERS[who].get("links")
+        try:
+            _STREAMER_LINKS[who] = json.loads(path.read_text()) if path else {}
+        except Exception as exc:                                # noqa: BLE001
+            logger.warning("could not load the %s X pairs: %s", who, exc)
+            _STREAMER_LINKS[who] = {}
+    pair = _STREAMER_LINKS[who].get(episode_id) or {}
+    broadcast = str(pair.get("broadcast") or "")
+    if not re.fullmatch(r"https://x\.com/i/broadcasts/[A-Za-z0-9]+", broadcast):
+        return {}
+    offset = pair.get("offset")
+    if not isinstance(offset, int) or isinstance(offset, bool):
+        return {}
+    return {"x_broadcast": broadcast, "x_offset": offset}
 
 
 def _streamer_index(request: Request, who: str):
@@ -3918,7 +3944,8 @@ async def streamer_episodes(who: str) -> list[dict]:
           "seconds": int(float(e.get("seconds") or 0)),
           # The ingest files an upload that was not live on YouTube as an
           # interview. Here every row is one of the streamer's own streams.
-          "format": "stream"}
+          "format": "stream",
+          **_streamer_on_x(who, e.get("id", ""))}
          for e in _streamer_episodes(who)),
         key=lambda e: e["published_at"], reverse=True)
 
@@ -4010,7 +4037,8 @@ async def streamer_said(who: str, q: str = Query("", max_length=300)) -> dict:
             "seconds": line["seconds"],
             "timestamp": _timestamp(line["seconds"]),
             "before": line["before"], "text": line["text"],
-            "then": line["then"]})
+            "then": line["then"],
+            **_streamer_on_x(who, line["episode_id"])})
     rows.sort(key=lambda r: (r["published_at"], r["episode_id"], r["seconds"]))
     return {"looked_for": found["looked_for"], "count": len(rows),
             "lines": rows[:said.LIMIT]}
@@ -4025,6 +4053,7 @@ def _streamer_payload(who: str, question: str, result) -> dict:
         row = shelf.get(data.get("episode_id")) or {}
         data["episode_seconds"] = int(float(row.get("seconds") or 0))
         data["url"] = row.get("url", "")
+        data.update(_streamer_on_x(who, data.get("episode_id") or ""))
         hits.append(data)
     return {"question": question, "answer": result.answer, "hits": hits}
 
@@ -4590,6 +4619,67 @@ async def threadguy_clip_status(job_id: str, request: Request) -> dict:
 @app.get("/v1/threadguy/clip/{job_id}/file")
 async def threadguy_clip_file(job_id: str, request: Request):
     return _clip_file(job_id, request, "threadguy")
+
+
+# A streamer's own archive (STREAMERS). Same queue, same renderer, same
+# limits. The captions come from the streamer's lines file, the one the
+# "every line that says it" list is read from, so a clip reads nothing
+# back out of the index. Zach's tweet promised "the timestamp and clip".
+#
+# Cut from the X replay when the stream went out on X. On 9 Dec 2026
+# YouTube refused every section fetch, from the Mac and through the
+# server's proxy alike ("The page needs to be reloaded", a 403 on the
+# video itself), while X served the same 12 seconds in 7. The page asks in
+# YouTube seconds; the clip is cut at the X second the pair gives.
+def _streamer_clip_episode(who: str, episode_id: str) -> tuple[dict | None, int]:
+    row = next((e for e in _streamer_episodes(who)
+                if e.get("id") == episode_id), None)
+    lines = _streamer_lines(who).stream(episode_id) if row else []
+    if not lines:
+        return None, 0
+    twin = _streamer_on_x(who, episode_id)
+    offset = twin.get("x_offset", 0)
+    return {"episode_id": episode_id, "title": row.get("title", ""),
+            "url": twin.get("x_broadcast") or row.get("url", ""),
+            "platform": "x" if twin else "youtube",
+            "segments": [{"t": float(t + offset), "text": text}
+                         for t, text in lines]}, offset
+
+
+@app.post("/v1/streamer/{who}/clip", dependencies=[Depends(clip_rate_limit)])
+async def streamer_clip(who: str, req: ClipRequest, request: Request) -> dict:
+    """Queue a clip from a streamer's archive. YouTube, so in production
+    it goes through CLIP_PROXY like MCG and ThreadGuy do."""
+    _streamer(who)
+    service = getattr(request.app.state, "clips", None)
+    if service is None or not ffmpeg_available():
+        raise HTTPException(
+            status_code=503,
+            detail="Clipping is not available on this server.")
+    episode, offset = _streamer_clip_episode(who, req.episode_id)
+    # Same length either way; a clip from 0:00 on a stream X starts four
+    # seconds earlier must not ask X for second -4.
+    start = max(0.0, float(req.start) + offset)
+    return _queue_clip(request, episode, start,
+                       start + float(req.end) - float(req.start),
+                       "streamer_clips_requested")
+
+
+@app.get("/v1/streamer/{who}/clip/{job_id}")
+async def streamer_clip_status(who: str, job_id: str, request: Request) -> dict:
+    _streamer(who)
+    body = await podcast_clip_status(job_id, request)
+    if body.get("url"):
+        body["url"] = f"/v1/streamer/{who}/clip/{job_id}/file"
+    return body
+
+
+@app.get("/v1/streamer/{who}/clip/{job_id}/file")
+async def streamer_clip_file(who: str, job_id: str, request: Request):
+    # The file is named after the streamer the route names, and that has to
+    # be one of ours: _streamer is a 404 for anything else.
+    _streamer(who)
+    return _clip_file(job_id, request, who)
 
 
 # ─── the browser extension ────────────────────────────────────────────────

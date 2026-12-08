@@ -114,6 +114,11 @@ class Lines:
     def __len__(self) -> int:
         return sum(len(rows) for rows in self._streams.values())
 
+    def stream(self, episode_id: str) -> list[tuple[int, str]]:
+        """Every line of one stream, in order, or nothing for one not here.
+        The clip captions are read from this."""
+        return list(self._streams.get(episode_id, ()))
+
     def looked_for(self, question: str) -> tuple[set[int], list[str]]:
         """What to scan for: the question's levels, or else its rare words.
 

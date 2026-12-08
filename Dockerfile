@@ -146,6 +146,10 @@ COPY data/terms_zach.json.gz ./data/terms_zach.json.gz
 # And its lines, each with its second, for the list under the answer
 # (app/said.py). Without them the page shows the answer alone.
 COPY data/zach_lines.json.gz ./data/zach_lines.json.gz
+# Which of its streams also went out on X, and the offset. Clips are cut
+# from the X replay (YouTube refuses the server), and the page links X at
+# the second. Without it there is no clip button.
+COPY data/zach_broadcast_links.json ./data/zach_broadcast_links.json
 # Who was on each MCG episode. Read at runtime by /v1/mcg/episodes, so it
 # has to be in the image or every episode deploys with an empty guest list
 # and nothing anywhere says why.

@@ -244,6 +244,41 @@
     border:1px solid var(--edge-2);border-radius:2px;padding:3px 8px}
   .onx:hover,.onx:focus-visible{color:var(--sky);border-color:var(--sky)}
 
+  /* The clip picker, the same control as on the ThreadGuy and MCG pages:
+     same renderer, same queue, only the archive differs. On a line of the
+     list and on a passage card. */
+  .clipbtn{margin-left:auto;flex:none;font-family:var(--mono);font-size:10.5px;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);
+    background:transparent;cursor:pointer;
+    border:1px solid var(--edge-2);border-radius:99px;padding:3px 10px;
+    transition:color var(--quick) var(--ease),border-color var(--quick) var(--ease)}
+  .clipbtn:hover,.clipbtn:focus-visible{color:var(--sky);border-color:var(--sky)}
+  .clipbtn:disabled{opacity:.5;cursor:default}
+  /* Beside "on X" when a card has both, not pushed apart from it. */
+  .onx:not([hidden]) + .clipbtn{margin-left:0}
+  .clipbox:empty{display:none}
+  .clipbox{margin-top:12px;padding:14px 16px;border:1px solid var(--edge);border-radius:3px;
+    background:rgba(255,255,255,.02)}
+  .said .clipbox{margin:2px 18px 10px}
+  .clip-row{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+  .clip-row label{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--ink-3);min-width:56px}
+  .clip-row input[type=range]{flex:1;min-width:0;accent-color:var(--sky)}
+  .c-lab{font-family:var(--mono);font-size:12px;color:var(--ink-2);min-width:190px;
+    text-align:right;font-variant-numeric:tabular-nums}
+  .c-hint{font-size:12.5px;color:var(--ink-3);margin:0 0 10px}
+  .c-hint:empty{display:none}
+  .clip-go{display:flex;align-items:center;gap:12px}
+  .clip-go .clipbtn{margin-left:0}
+  .c-status{font-family:var(--mono);font-size:12px;color:var(--ink-3)}
+  .c-out:not(:empty){margin-top:12px}
+  .c-out video{width:100%;border-radius:3px;display:block;background:#000}
+  .c-dl{display:inline-block;margin-top:10px;text-decoration:none}
+  @media(max-width:620px){
+    .clip-row{flex-wrap:wrap}
+    .c-lab{min-width:0;text-align:left;width:100%}
+  }
+
   /* ── the shelf ────────────────────────────────────────────────── */
   .sect{margin:64px 0 0;border-top:1px solid var(--edge);padding-top:22px}
   /* The section's name in the headline face, not a 10px label over the
@@ -682,7 +717,7 @@
     el.innerHTML = '<div class="row"><span class="ttl"></span>'
                  + '<span class="tc"></span><span class="dt"></span>'
                  + '<a class="onx" target="_blank" rel="noopener" hidden>on X</a></div>'
-                 + '<p></p>';
+                 + '<p></p><div class="clipbox"></div>';
     var sec = Number(h.start_seconds) || 0;
     el.querySelector(".ttl").textContent = h.title || "";
     var tc = el.querySelector(".tc");
@@ -706,6 +741,11 @@
       ox.setAttribute("aria-label", "Open on X at " + tc.textContent
                       + (h.title ? ", " + h.title : ""));
       ox.hidden = false;
+      // Clips are cut from the X replay, so only a stream that has one
+      // offers them: YouTube refuses the server (9 Dec 2026).
+      el.querySelector(".row").appendChild(clipButton(
+        {episode_id: h.episode_id, seconds: sec, title: h.title},
+        el.querySelector(".clipbox")));
     }
     cards.push({hit: h, el: el});
     return el;
@@ -722,6 +762,120 @@
       var listed = list.some(function(h){ return cardFor(h) === el; });
       if (!listed && el !== playing) el.remove();
     });
+  }
+
+  // ---- clips ---------------------------------------------------------
+  // The picker from the ThreadGuy and MCG pages: same defaults, same wait
+  // estimate, same queue on the server. The captions come from the
+  // streamer's own lines, the ones the list above is read from.
+  var CLIP_MIN = 5, CLIP_MAX = 120, RENDER_RATE = 4.5;
+
+  function clipButton(at, box){
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "clipbtn opener";
+    b.textContent = "make clip";
+    b.setAttribute("aria-label", "Make a clip from " + stamp(at.seconds)
+                   + (at.title ? ", " + at.title : ""));
+    b.onclick = function(){ clipPicker(at, box, b); };
+    return b;
+  }
+
+  function clipPicker(at, box, btn){
+    if (box.firstChild){ box.textContent = ""; btn.textContent = "make clip"; return; }
+    // One picker open at a time, in the list or on a card.
+    document.querySelectorAll("#out .clipbox").forEach(function(o){ o.textContent = ""; });
+    document.querySelectorAll("#out .clipbtn.opener").forEach(
+      function(o){ o.textContent = "make clip"; });
+    btn.textContent = "close";
+
+    // Three seconds of run-up by default, so it does not open mid-word.
+    box.innerHTML =
+      '<div class="clip-row"><label>begin</label>'
+      + '<input type="range" class="c-start" min="-30" max="15" step="1" value="-3"'
+      + ' aria-label="Seconds before or after the moment">'
+      + '<span class="c-lab c-slab"></span></div>'
+      + '<div class="clip-row"><label>length</label>'
+      + '<input type="range" class="c-len" min="' + CLIP_MIN + '" max="' + CLIP_MAX
+      + '" step="1" value="30" aria-label="Clip length in seconds">'
+      + '<span class="c-lab c-llab"></span></div>'
+      + '<div class="c-hint"></div>'
+      + '<div class="clip-go"><button type="button" class="clipbtn c-render">render</button>'
+      + '<span class="c-status" role="status"></span></div>'
+      + '<div class="c-out"></div>';
+
+    var st0 = box.querySelector(".c-start"), len = box.querySelector(".c-len"),
+        sl = box.querySelector(".c-slab"), ll = box.querySelector(".c-llab"),
+        go = box.querySelector(".c-render"), st = box.querySelector(".c-status"),
+        hint = box.querySelector(".c-hint"), out = box.querySelector(".c-out");
+
+    function begin(){
+      return Math.max(0, Math.floor(Number(at.seconds) || 0) + parseInt(st0.value, 10));
+    }
+    function label(){
+      var n = parseInt(len.value, 10), off = parseInt(st0.value, 10);
+      var rel = off === 0 ? "at the moment"
+              : off < 0 ? (-off + "s before") : (off + "s after");
+      sl.textContent = rel + " · " + stamp(begin());
+      ll.textContent = n + "s · ends " + stamp(begin() + n);
+      var mins = n * RENDER_RATE / 60;
+      hint.textContent = n > 30 ? (mins < 1.5 ? "about a minute"
+                                  : "about " + Math.ceil(mins) + " minutes") + " to render" : "";
+    }
+    st0.addEventListener("input", label);
+    len.addEventListener("input", label);
+    label();
+
+    go.addEventListener("click", function(){
+      go.disabled = true; out.textContent = ""; st.textContent = "queued…";
+      fetch(API + "/clip", {
+        method: "POST", headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({episode_id: at.episode_id, start: begin(),
+                              end: begin() + parseInt(len.value, 10)})
+      }).then(function(r){
+        return r.json().catch(function(){ return {}; }).then(function(d){
+          if (!r.ok) throw new Error(typeof d.detail === "string" ? d.detail
+                                     : "That clip could not be started.");
+          return d;
+        });
+      }).then(function(d){ poll(d.job_id); })
+        .catch(function(e){ st.textContent = e.message; go.disabled = false; });
+    });
+
+    function poll(id){
+      var began = Date.now();
+      (function tick(){
+        if (!st.isConnected) return;            // this picker closed or replaced
+        fetch(API + "/clip/" + encodeURIComponent(id))
+          // A clip the server no longer has is an end, not another wait.
+          .then(function(r){ if (!r.ok) throw new Error(); return r.json(); })
+          .then(function(d){
+            var secs = Math.round((Date.now() - began) / 1000);
+            // Only a file of this archive's own: the address is the
+            // server's, but nothing else belongs in a video's src.
+            if (d.status === "done" && typeof d.url === "string"
+                && d.url.indexOf(API + "/clip/") === 0){
+              st.textContent = "done in " + secs + "s";
+              var v = document.createElement("video");
+              v.controls = true; v.preload = "metadata"; v.src = d.url;
+              var a = document.createElement("a");
+              a.className = "clipbtn c-dl"; a.href = d.url; a.textContent = "download";
+              a.setAttribute("download", "");
+              out.textContent = ""; out.append(v, a);
+              go.disabled = false; return;
+            }
+            if (d.status === "failed" || d.status === "done"){
+              st.textContent = (typeof d.error === "string" && d.error)
+                               || "That clip could not be made.";
+              go.disabled = false; return;
+            }
+            st.textContent = (d.status === "working" ? "rendering" : "queued")
+                             + "… " + secs + "s";
+            setTimeout(tick, 2000);
+          })
+          .catch(function(){ st.textContent = "Lost track of that render. Try again.";
+                             go.disabled = false; });
+      })();
+    }
   }
 
   function showHits(list){
@@ -840,7 +994,21 @@
         l.appendChild(after);
       }
       row.append(tc, l);
-      host.appendChild(row);
+      var box = document.createElement("div");
+      box.className = "clipbox";
+      // The same second on X, and a clip cut from it, for a stream that
+      // went out there. The rest are YouTube only and get neither.
+      var twin = onX(r.episode_id, r);
+      if (twin) {
+        var ox = document.createElement("a");
+        ox.className = "onx"; ox.target = "_blank"; ox.rel = "noopener";
+        ox.textContent = "on X";
+        ox.href = twin.base + "?t=" + Math.max(0, Math.floor(r.seconds - 1 + twin.offset));
+        ox.setAttribute("aria-label", "Open on X at " + r.timestamp + ", " + r.title);
+        row.append(ox, clipButton(
+          {episode_id: r.episode_id, seconds: r.seconds, title: r.title}, box));
+      }
+      host.append(row, box);
     });
     if (d.count > d.lines.length) {
       var more = document.createElement("div");
