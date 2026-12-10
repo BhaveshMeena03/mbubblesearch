@@ -4,8 +4,8 @@
    "symbol": "BTC",
    "name": "Bitcoin",
    "asset_class": "crypto",
-   "mentions": 1646,
-   "analysis": 923,
+   "mentions": 1649,
+   "analysis": 925,
    "moments": [
     {
      "episode_id": "-8z0M77EVZg",
@@ -14066,6 +14066,33 @@
      "note": "Mentioned as looking 'pretty good' in price action."
     },
     {
+     "episode_id": "vvYNSlRwsjc",
+     "episode_title": "40 Years in Crypto & Quantum: Meet Adrian \u2018The OG\u2019 Neal | Expect Something \"BAD\" in the NEXT Week",
+     "start_seconds": 325.0,
+     "timestamp": "5:25",
+     "deep_link": "https://www.youtube.com/watch?v=vvYNSlRwsjc&t=325s",
+     "kind": "analysis",
+     "note": "Discussed as vulnerable to quantum computing threats and lacking post-quantum cryptography solutions; speakers debate whether Bitcoin is non-quantum resistant and if everything gets hacked, Bitcoin goes to zero."
+    },
+    {
+     "episode_id": "vvYNSlRwsjc",
+     "episode_title": "40 Years in Crypto & Quantum: Meet Adrian \u2018The OG\u2019 Neal | Expect Something \"BAD\" in the NEXT Week",
+     "start_seconds": 716.0,
+     "timestamp": "11:56",
+     "deep_link": "https://www.youtube.com/watch?v=vvYNSlRwsjc&t=716s",
+     "kind": "analysis",
+     "note": "Discussed whether Bitcoin can be agile enough to switch to post-quantum cryptography and whether a fork is feasible given decentralization challenges."
+    },
+    {
+     "episode_id": "vvYNSlRwsjc",
+     "episode_title": "40 Years in Crypto & Quantum: Meet Adrian \u2018The OG\u2019 Neal | Expect Something \"BAD\" in the NEXT Week",
+     "start_seconds": 1413.0,
+     "timestamp": "23:33",
+     "deep_link": "https://www.youtube.com/watch?v=vvYNSlRwsjc&t=1413s",
+     "kind": "mention",
+     "note": "Mentioned in a question about whether Bitcoin's ECC (Elliptic Curve Cryptography) is cracked."
+    },
+    {
      "episode_id": "w3ey6tWDu4I",
      "episode_title": "HUGE H&S ON $BTC FORMING WITH DECREASING VOLUME. Ft. @loyal_hq on @MCGLive X @AssetDash",
      "start_seconds": 2561.0,
@@ -14822,7 +14849,7 @@
      "note": "Speaker mentions companies using treasuries to buy Bitcoin."
     }
    ],
-   "episode_count": 415,
+   "episode_count": 416,
    "single_reference": false
   },
   {
@@ -40427,7 +40454,7 @@
    "symbol": "ETH",
    "name": "Ethereum",
    "asset_class": "crypto",
-   "mentions": 1092,
+   "mentions": 1093,
    "analysis": 389,
    "moments": [
     {
@@ -49728,6 +49755,15 @@
      "note": "Speaker mentions DATs owning ETH on their balance sheet and using it for staking and yield generation."
     },
     {
+     "episode_id": "vvYNSlRwsjc",
+     "episode_title": "40 Years in Crypto & Quantum: Meet Adrian \u2018The OG\u2019 Neal | Expect Something \"BAD\" in the NEXT Week",
+     "start_seconds": 333.0,
+     "timestamp": "5:33",
+     "deep_link": "https://www.youtube.com/watch?v=vvYNSlRwsjc&t=333s",
+     "kind": "mention",
+     "note": "Named in passing as one of several blockchain projects mentioned alongside Bitcoin in context of quantum computing solutions."
+    },
+    {
      "episode_id": "w3ey6tWDu4I",
      "episode_title": "HUGE H&S ON $BTC FORMING WITH DECREASING VOLUME. Ft. @loyal_hq on @MCGLive X @AssetDash",
      "start_seconds": 2036.0,
@@ -50259,7 +50295,7 @@
      "note": "Speaker mentions Solana DATs and companies using treasuries to buy ETH."
     }
    ],
-   "episode_count": 393,
+   "episode_count": 394,
    "single_reference": false
   },
   {
@@ -99663,8 +99699,8 @@
    "symbol": "GOLD",
    "name": "Gold",
    "asset_class": "commodity",
-   "mentions": 75,
-   "analysis": 48,
+   "mentions": 76,
+   "analysis": 49,
    "moments": [
     {
      "episode_id": "-iilkByxBa8",
@@ -100306,6 +100342,15 @@
      "note": "Referenced as an example of real-world assets (RWAs) that will be available on-chain for building diverse portfolios on Solana."
     },
     {
+     "episode_id": "vvYNSlRwsjc",
+     "episode_title": "40 Years in Crypto & Quantum: Meet Adrian \u2018The OG\u2019 Neal | Expect Something \"BAD\" in the NEXT Week",
+     "start_seconds": 1864.0,
+     "timestamp": "31:04",
+     "deep_link": "https://www.youtube.com/watch?v=vvYNSlRwsjc&t=1864s",
+     "kind": "analysis",
+     "note": "Speaker states their only trade is physical gold at this point; later mentions their call on gold was correct and considers going all-in on gold."
+    },
+    {
      "episode_id": "wOhwEX3hpPg",
      "episode_title": "Dominion: Tokenized Silver, Raising $500K, Flywheel With 8-10% Yield Paid In Silver | MCG Show",
      "start_seconds": 967.0,
@@ -100342,7 +100387,7 @@
      "note": "Gold mentioned as an example commodity asset that could be included in a custom ETF."
     }
    ],
-   "episode_count": 50,
+   "episode_count": 51,
    "single_reference": false
   },
   {
@@ -126306,7 +126351,7 @@
    "symbol": "SILVER",
    "name": "Silver",
    "asset_class": "commodity",
-   "mentions": 39,
+   "mentions": 40,
    "analysis": 22,
    "moments": [
     {
@@ -126625,6 +126670,15 @@
      "note": "Speaker mentions silver as an example of traditional finance assets that Hyperliquid has taken market share from."
     },
     {
+     "episode_id": "vvYNSlRwsjc",
+     "episode_title": "40 Years in Crypto & Quantum: Meet Adrian \u2018The OG\u2019 Neal | Expect Something \"BAD\" in the NEXT Week",
+     "start_seconds": 1911.0,
+     "timestamp": "31:51",
+     "deep_link": "https://www.youtube.com/watch?v=vvYNSlRwsjc&t=1911s",
+     "kind": "mention",
+     "note": "Silver mentioned as a physical commodity option alongside gold and copper."
+    },
+    {
      "episode_id": "wOhwEX3hpPg",
      "episode_title": "Dominion: Tokenized Silver, Raising $500K, Flywheel With 8-10% Yield Paid In Silver | MCG Show",
      "start_seconds": 974.0,
@@ -126661,7 +126715,7 @@
      "note": "Discussed as a safe-haven asset that failed to perform as expected; speakers noted a 67% decline from $120 to $40 over recent months, with the entire historic run-up being reversed."
     }
    ],
-   "episode_count": 33,
+   "episode_count": 34,
    "single_reference": false
   },
   {
@@ -138088,7 +138142,7 @@
    "symbol": "COPPER",
    "name": "Copper",
    "asset_class": "commodity",
-   "mentions": 20,
+   "mentions": 21,
    "analysis": 16,
    "moments": [
     {
@@ -138270,9 +138324,18 @@
      "deep_link": "https://www.youtube.com/watch?v=rLNCBcSArEA&t=1975s",
      "kind": "analysis",
      "note": "Speaker states they have a copper thesis and plan to trade a large amount of copper."
+    },
+    {
+     "episode_id": "vvYNSlRwsjc",
+     "episode_title": "40 Years in Crypto & Quantum: Meet Adrian \u2018The OG\u2019 Neal | Expect Something \"BAD\" in the NEXT Week",
+     "start_seconds": 1911.0,
+     "timestamp": "31:51",
+     "deep_link": "https://www.youtube.com/watch?v=vvYNSlRwsjc&t=1911s",
+     "kind": "mention",
+     "note": "Copper mentioned as a physical commodity option alongside gold and silver."
     }
    ],
-   "episode_count": 16,
+   "episode_count": 17,
    "single_reference": false
   },
   {
@@ -165185,6 +165248,89 @@
    "single_reference": false
   },
   {
+   "symbol": "QST",
+   "name": "Quantum State Token",
+   "asset_class": "crypto",
+   "mentions": 8,
+   "analysis": 5,
+   "moments": [
+    {
+     "episode_id": "eRJMVXqeC6Q",
+     "episode_title": "\ud83d\udd34 LIVE: The Singularity Is Here | AI Fears Crash Bitcoin + Stocks | Is It Over? (Presented by fomo)",
+     "start_seconds": 6688.0,
+     "timestamp": "1:51:28",
+     "deep_link": "https://www.youtube.com/watch?v=eRJMVXqeC6Q&t=6688s",
+     "kind": "analysis",
+     "note": "Discussed as a quantum project; speaker noted they had the team on stream about a year prior, it was inactive for a long time, then moved from 800K to 5.2 million market cap with recent quantum narrative, with the team coming back on stream."
+    },
+    {
+     "episode_id": "lE8izwY7wSA",
+     "episode_title": "\ud83d\udd34 LIVE: Did AI Labs Tell Staff to Exit Crypto? | State of Bitcoin & AI Stocks (Presented by @fomo)",
+     "start_seconds": 2977.0,
+     "timestamp": "49:37",
+     "deep_link": "https://www.youtube.com/watch?v=lE8izwY7wSA&t=2977s",
+     "kind": "mention",
+     "note": "Mentioned as having had a notable price movement; guest Adrian from QStream is brought on to discuss quantum-related developments."
+    },
+    {
+     "episode_id": "lE8izwY7wSA",
+     "episode_title": "\ud83d\udd34 LIVE: Did AI Labs Tell Staff to Exit Crypto? | State of Bitcoin & AI Stocks (Presented by @fomo)",
+     "start_seconds": 4494.0,
+     "timestamp": "1:14:54",
+     "deep_link": "https://www.youtube.com/watch?v=lE8izwY7wSA&t=4494s",
+     "kind": "analysis",
+     "note": "Qstream's focus is on defense work and cryptographic security; it is not a replacement for NIST algorithms but serves defense organizations."
+    },
+    {
+     "episode_id": "q1uWRv-0Bio",
+     "episode_title": "\ud83d\udd34 LIVE: $SPCX moon mission | P2E SZN | Live Market Updates + Onchain Positioning",
+     "start_seconds": 1247.0,
+     "timestamp": "20:47",
+     "deep_link": "https://www.youtube.com/watch?v=q1uWRv-0Bio&t=1247s",
+     "kind": "analysis",
+     "note": "Chart showed price at 4.1 million; positioned as the team addressing quantum computing threats to Bitcoin; discussed as a recurring guest when quantum computing conversations become prominent."
+    },
+    {
+     "episode_id": "q1uWRv-0Bio",
+     "episode_title": "\ud83d\udd34 LIVE: $SPCX moon mission | P2E SZN | Live Market Updates + Onchain Positioning",
+     "start_seconds": 3626.0,
+     "timestamp": "1:00:26",
+     "deep_link": "https://www.youtube.com/watch?v=q1uWRv-0Bio&t=3626s",
+     "kind": "analysis",
+     "note": "QST is the token used to stake for node operators and receive rewards; currently deployed on Solana, with plans to move to the company's own layer one blockchain when the service goes live."
+    },
+    {
+     "episode_id": "rjFVr6torTA",
+     "episode_title": "\ud83d\udd34 LIVE: Are The Trenches Back? | Market Updates + Onchain Alpha",
+     "start_seconds": 562.0,
+     "timestamp": "9:22",
+     "deep_link": "https://www.youtube.com/watch?v=rjFVr6torTA&t=562s",
+     "kind": "mention",
+     "note": "QST is scheduled to come on the show Tuesday; previously interviewed late last year with deep regulatory ties to governments and top banks."
+    },
+    {
+     "episode_id": "sx4XO5IjYQ0",
+     "episode_title": "Everyone leave for BNB? Talking quantum ft @qu_stream and prediction markets with @polyfactual",
+     "start_seconds": 564.0,
+     "timestamp": "9:24",
+     "deep_link": "https://www.youtube.com/watch?v=sx4XO5IjYQ0&t=564s",
+     "kind": "analysis",
+     "note": "Discussed as a high-IQ project involving quantum compute security; chart analysis noted it trended sideways before candles up, described as a really good looking chart."
+    },
+    {
+     "episode_id": "vvYNSlRwsjc",
+     "episode_title": "40 Years in Crypto & Quantum: Meet Adrian \u2018The OG\u2019 Neal | Expect Something \"BAD\" in the NEXT Week",
+     "start_seconds": 54.0,
+     "timestamp": "0:54",
+     "deep_link": "https://www.youtube.com/watch?v=vvYNSlRwsjc&t=54s",
+     "kind": "mention",
+     "note": "Host notes that QST has had quite the pump in price."
+    }
+   ],
+   "episode_count": 6,
+   "single_reference": false
+  },
+  {
    "symbol": "TREE",
    "name": "Tree Stonks",
    "asset_class": "crypto",
@@ -165922,80 +166068,6 @@
     }
    ],
    "episode_count": 3,
-   "single_reference": false
-  },
-  {
-   "symbol": "QST",
-   "name": "Quantum State Token",
-   "asset_class": "crypto",
-   "mentions": 7,
-   "analysis": 5,
-   "moments": [
-    {
-     "episode_id": "eRJMVXqeC6Q",
-     "episode_title": "\ud83d\udd34 LIVE: The Singularity Is Here | AI Fears Crash Bitcoin + Stocks | Is It Over? (Presented by fomo)",
-     "start_seconds": 6688.0,
-     "timestamp": "1:51:28",
-     "deep_link": "https://www.youtube.com/watch?v=eRJMVXqeC6Q&t=6688s",
-     "kind": "analysis",
-     "note": "Discussed as a quantum project; speaker noted they had the team on stream about a year prior, it was inactive for a long time, then moved from 800K to 5.2 million market cap with recent quantum narrative, with the team coming back on stream."
-    },
-    {
-     "episode_id": "lE8izwY7wSA",
-     "episode_title": "\ud83d\udd34 LIVE: Did AI Labs Tell Staff to Exit Crypto? | State of Bitcoin & AI Stocks (Presented by @fomo)",
-     "start_seconds": 2977.0,
-     "timestamp": "49:37",
-     "deep_link": "https://www.youtube.com/watch?v=lE8izwY7wSA&t=2977s",
-     "kind": "mention",
-     "note": "Mentioned as having had a notable price movement; guest Adrian from QStream is brought on to discuss quantum-related developments."
-    },
-    {
-     "episode_id": "lE8izwY7wSA",
-     "episode_title": "\ud83d\udd34 LIVE: Did AI Labs Tell Staff to Exit Crypto? | State of Bitcoin & AI Stocks (Presented by @fomo)",
-     "start_seconds": 4494.0,
-     "timestamp": "1:14:54",
-     "deep_link": "https://www.youtube.com/watch?v=lE8izwY7wSA&t=4494s",
-     "kind": "analysis",
-     "note": "Qstream's focus is on defense work and cryptographic security; it is not a replacement for NIST algorithms but serves defense organizations."
-    },
-    {
-     "episode_id": "q1uWRv-0Bio",
-     "episode_title": "\ud83d\udd34 LIVE: $SPCX moon mission | P2E SZN | Live Market Updates + Onchain Positioning",
-     "start_seconds": 1247.0,
-     "timestamp": "20:47",
-     "deep_link": "https://www.youtube.com/watch?v=q1uWRv-0Bio&t=1247s",
-     "kind": "analysis",
-     "note": "Chart showed price at 4.1 million; positioned as the team addressing quantum computing threats to Bitcoin; discussed as a recurring guest when quantum computing conversations become prominent."
-    },
-    {
-     "episode_id": "q1uWRv-0Bio",
-     "episode_title": "\ud83d\udd34 LIVE: $SPCX moon mission | P2E SZN | Live Market Updates + Onchain Positioning",
-     "start_seconds": 3626.0,
-     "timestamp": "1:00:26",
-     "deep_link": "https://www.youtube.com/watch?v=q1uWRv-0Bio&t=3626s",
-     "kind": "analysis",
-     "note": "QST is the token used to stake for node operators and receive rewards; currently deployed on Solana, with plans to move to the company's own layer one blockchain when the service goes live."
-    },
-    {
-     "episode_id": "rjFVr6torTA",
-     "episode_title": "\ud83d\udd34 LIVE: Are The Trenches Back? | Market Updates + Onchain Alpha",
-     "start_seconds": 562.0,
-     "timestamp": "9:22",
-     "deep_link": "https://www.youtube.com/watch?v=rjFVr6torTA&t=562s",
-     "kind": "mention",
-     "note": "QST is scheduled to come on the show Tuesday; previously interviewed late last year with deep regulatory ties to governments and top banks."
-    },
-    {
-     "episode_id": "sx4XO5IjYQ0",
-     "episode_title": "Everyone leave for BNB? Talking quantum ft @qu_stream and prediction markets with @polyfactual",
-     "start_seconds": 564.0,
-     "timestamp": "9:24",
-     "deep_link": "https://www.youtube.com/watch?v=sx4XO5IjYQ0&t=564s",
-     "kind": "analysis",
-     "note": "Discussed as a high-IQ project involving quantum compute security; chart analysis noted it trended sideways before candles up, described as a really good looking chart."
-    }
-   ],
-   "episode_count": 5,
    "single_reference": false
   },
   {
@@ -227097,10 +227169,10 @@
    "single_reference": true
   }
  ],
- "total_hits": 22203,
- "dropped_low_confidence": 2624,
- "dropped_not_an_asset": 2476,
- "episodes_processed": 729,
+ "total_hits": 22211,
+ "dropped_low_confidence": 2625,
+ "dropped_not_an_asset": 2477,
+ "episodes_processed": 730,
  "episode_ids": [
   "-6Sccmoz7RQ",
   "-8z0M77EVZg",
@@ -227785,6 +227857,7 @@
   "vpOPBLHmtrA",
   "vqOeJKpQ61E",
   "vtjLReYCARY",
+  "vvYNSlRwsjc",
   "w3ey6tWDu4I",
   "wIXObCJ-INA",
   "wJVIpoVLTsk",

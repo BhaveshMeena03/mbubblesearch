@@ -1,5 +1,21 @@
 [
  {
+  "id": "ehuWtu-4Dng",
+  "title": "Confronting Clavicular on Bitcoin, Satoshi's Identity & Post-Quantum Cryptography",
+  "url": "https://www.youtube.com/watch?v=ehuWtu-4Dng",
+  "published_at": "2026-12-09",
+  "seconds": 1127,
+  "format": "interview"
+ },
+ {
+  "id": "3rmuTiaDwTk",
+  "title": "LIVE: Another Day in Paradise | Reacting to FOMC | Talkin Coins & Markets | Best Takes on CT",
+  "url": "https://www.youtube.com/watch?v=3rmuTiaDwTk",
+  "published_at": "2026-12-09",
+  "seconds": 7859,
+  "format": "stream"
+ },
+ {
   "id": "sKrgIYK6H3Q",
   "title": "BITCOIN IS OVER? Friday Vibes. Good Vibes stream in the peak BEAR MARKET",
   "url": "https://www.youtube.com/watch?v=sKrgIYK6H3Q",
@@ -93,6 +109,14 @@
   "url": "https://www.youtube.com/watch?v=s9avGhJ__HE",
   "published_at": "2026-11-20",
   "seconds": 8901,
+  "format": "stream"
+ },
+ {
+  "id": "81P9lnhVpnk",
+  "title": "LIVE: Yeah, It's Officially Over | What Do We Do Now? | !fomo",
+  "url": "https://www.youtube.com/watch?v=81P9lnhVpnk",
+  "published_at": "2026-11-20",
+  "seconds": 15032,
   "format": "stream"
  },
  {
@@ -1330,21 +1354,5 @@
   "published_at": "2024-12-16",
   "seconds": 2500,
   "format": "interview"
- },
- {
-  "id": "81P9lnhVpnk",
-  "title": "LIVE: Yeah, It's Officially Over | What Do We Do Now? | !fomo",
-  "url": "https://www.youtube.com/watch?v=81P9lnhVpnk",
-  "published_at": "",
-  "seconds": 15032,
-  "format": "stream"
- },
- {
-  "id": "3rmuTiaDwTk",
-  "title": "LIVE: Another Day in Paradise | Reacting to FOMC | Talkin Coins & Markets | Best Takes on CT",
-  "url": "https://www.youtube.com/watch?v=3rmuTiaDwTk",
-  "published_at": "",
-  "seconds": 7859,
-  "format": "stream"
  }
 ]
