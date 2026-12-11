@@ -1,5 +1,5 @@
 {
- "newest": "2130156641987567815",
+ "newest": "2131250469729415335",
  "posts": {
   "2052486417465627019": {
    "account": "blknoiz06",
@@ -625,6 +625,62 @@
   "2130156641987567815": {
    "account": "blknoiz06",
    "at": "2026-12-08",
+   "what": "leave",
+   "why": "a clip, placed by place_x_clips.py"
+  },
+  "2131140083499593773": {
+   "account": "blknoiz06",
+   "at": "2026-12-11",
+   "tries": 1,
+   "what": "wait",
+   "why": "a copy of Market Bubble's 2131140091695276341, which is not indexed yet"
+  },
+  "2131140091695276341": {
+   "account": "MarketBubble",
+   "at": "2026-12-11",
+   "tries": 1,
+   "what": "wait",
+   "why": "the Friday watcher is running"
+  },
+  "2131174991899312199": {
+   "account": "blknoiz06",
+   "at": "2026-12-11",
+   "what": "leave",
+   "why": "a clip, placed by place_x_clips.py"
+  },
+  "2131178901854630143": {
+   "account": "blknoiz06",
+   "at": "2026-12-11",
+   "what": "leave",
+   "why": "a clip, placed by place_x_clips.py"
+  },
+  "2131183486375731580": {
+   "account": "blknoiz06",
+   "at": "2026-12-11",
+   "what": "leave",
+   "why": "a clip, placed by place_x_clips.py"
+  },
+  "2131188464767123894": {
+   "account": "blknoiz06",
+   "at": "2026-12-11",
+   "what": "leave",
+   "why": "a clip, placed by place_x_clips.py"
+  },
+  "2131194252948549639": {
+   "account": "blknoiz06",
+   "at": "2026-12-11",
+   "what": "leave",
+   "why": "a clip, placed by place_x_clips.py"
+  },
+  "2131204513470242920": {
+   "account": "blknoiz06",
+   "at": "2026-12-11",
+   "what": "leave",
+   "why": "a clip, placed by place_x_clips.py"
+  },
+  "2131250469729415335": {
+   "account": "blknoiz06",
+   "at": "2026-12-11",
    "what": "leave",
    "why": "a clip, placed by place_x_clips.py"
   }
