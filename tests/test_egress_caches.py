@@ -196,8 +196,9 @@ def test_the_term_index_reads_cached_passages_and_nothing_else(caches, monkeypat
     def no_index(*a, **k):
         raise AssertionError("the index was read although every episode was cached")
     monkeypatch.setattr("app.podcast.PodcastIndex.__init__", no_index)
-    ids, docs = b.from_cache("rasmr")
+    ids, docs, episodes = b.from_cache("rasmr")
     assert ids == ["v1a", "v2a"] and docs[1] == ("T", "hello v2")
+    assert episodes == ["v1", "v2"]
 
 
 def test_the_ids_in_the_cache_are_the_ids_in_the_index():

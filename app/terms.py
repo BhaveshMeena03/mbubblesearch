@@ -149,6 +149,12 @@ def worth_indexing(word: str) -> bool:
 # the word.
 _IN_TITLE = 0.4
 
+# How many of the windows that say an asked-for price level one recording
+# may take before the others get theirs. Zach said "48k" in six windows of
+# his 3 Dec 2026 stream, and once it was on the shelf those took the eight
+# slots ahead of 17 Nov, the stream where he actually made the call.
+_PER_EPISODE = 2
+
 
 class TermIndex:
     """Vector ids for the rare tokens in a query.
@@ -169,11 +175,17 @@ class TermIndex:
         # Papertrade episode and never the one that says "bucket shop".
         # Absent in an older index, which then behaves as it always did.
         self._title: dict[str, list[int]] = {}
+        # Which recording each window is from, in the same order as the
+        # ids. Absent in an older index, which then ranks as it always did.
+        self._episodes: list[str] = []
         try:
             raw = read(path)
             self._ids = raw.get("ids") or []
             self._terms = raw.get("terms") or {}
             self._title = raw.get("title_terms") or {}
+            episodes = raw.get("episodes") or []
+            if len(episodes) == len(self._ids):
+                self._episodes = episodes
         except FileNotFoundError:
             logger.info("no term index at %s — exact matching is off", path)
         except (OSError, EOFError, ValueError) as exc:
@@ -247,5 +259,21 @@ class TermIndex:
                   for p in self._terms.get(form, ())}
         ranked = sorted((p for p in score if p < total),
                         key=lambda p: (p not in sayers, -score[p], p))
+        ranked = self._spread(ranked, sayers)
         logger.debug("term index matched %s", terms[:3])
         return [self._ids[p] for p in ranked[:limit]]
+
+    def _spread(self, ranked: list[int], sayers: set[int]) -> list[int]:
+        """The windows that say the level, at most _PER_EPISODE from any
+        one recording first, then the rest of them, then everything else.
+        Each group keeps its order."""
+        if not self._episodes or not sayers:
+            return ranked
+        taken: dict[str, int] = defaultdict(int)
+        first, over = [], []
+        for p in ranked:
+            if p not in sayers:
+                continue
+            taken[self._episodes[p]] += 1
+            (first if taken[self._episodes[p]] <= _PER_EPISODE else over).append(p)
+        return first + over + [p for p in ranked if p not in sayers]

@@ -130,7 +130,7 @@ LOCAL = {"podcast": ROOT / "data" / "episodes.json",
          "tradfi": ROOT / "data" / "tradfi_episodes.json"}
 
 
-def from_episodes(settings, path: Path = EPISODES) -> tuple[list[str], list[tuple[str, str]]]:
+def from_episodes(settings, path: Path = EPISODES) -> tuple[list[str], list[tuple[str, str]], list[str]]:
     """An archive whose transcripts are on disk: windows rebuilt from them.
 
     The ids are recomputed exactly as ingest computes them, from the same
@@ -139,7 +139,7 @@ def from_episodes(settings, path: Path = EPISODES) -> tuple[list[str], list[tupl
     raw = path.read_text() if path.exists() else gzip.decompress(
         path.with_suffix(path.suffix + ".gz").read_bytes()).decode()
     episodes = [Episode(**e) for e in json.loads(raw)]
-    ids, docs = [], []
+    ids, docs, of = [], [], []
     for episode in episodes:
         for start_t, text, _stamped in _windows(
             episode.segments, settings.chunk_max_chars, overlap_segments=2
@@ -148,7 +148,8 @@ def from_episodes(settings, path: Path = EPISODES) -> tuple[list[str], list[tupl
                 f"{episode.episode_id}:{start_t}".encode()
             ).hexdigest()[:32])
             docs.append((episode.title, text))
-    return ids, docs
+            of.append(episode.episode_id)
+    return ids, docs, of
 
 
 def _fetch(index, batch: list[str], namespace: str, tries: int = 5) -> dict:
@@ -171,7 +172,7 @@ def _fetch(index, batch: list[str], namespace: str, tries: int = 5) -> dict:
     return {}
 
 
-def from_pinecone(namespace: str) -> tuple[list[str], list[tuple[str, str]]]:
+def from_pinecone(namespace: str) -> tuple[list[str], list[tuple[str, str]], list[str]]:
     """Any archive whose transcripts live only in Pinecone.
 
     ThreadGuy and MCG keep no transcripts on disk by design: the shelf holds
@@ -187,7 +188,7 @@ def from_pinecone(namespace: str) -> tuple[list[str], list[tuple[str, str]]]:
     # Newer clients yield items carrying .id; older ones yield the id.
     every = [getattr(item, "id", item)
              for page in index.list(namespace=namespace) for item in page]
-    ids, docs = [], []
+    ids, docs, of = [], [], []
     for at in range(0, len(every), FETCH_BATCH):
         batch = every[at:at + FETCH_BATCH]
         records = _fetch(index, batch, namespace)
@@ -197,13 +198,14 @@ def from_pinecone(namespace: str) -> tuple[list[str], list[tuple[str, str]]]:
             if md.get("text"):
                 ids.append(vector_id)
                 docs.append((md.get("title", ""), md["text"]))
+                of.append(md.get("episode_id", ""))
         print(f"  read {min(at + FETCH_BATCH, len(every)):,} of {len(every):,}",
               end="\r", flush=True)
     print()
-    return ids, docs
+    return ids, docs, of
 
 
-def from_cache(archive: str) -> tuple[list[str], list[tuple[str, str]]]:
+def from_cache(archive: str) -> tuple[list[str], list[tuple[str, str]], list[str]]:
     """The ingest archives, from the passages the ingest kept on this Mac.
 
     An episode on the shelf with no cached passages is read from the index
@@ -218,7 +220,7 @@ def from_cache(archive: str) -> tuple[list[str], list[tuple[str, str]]]:
     spec = ingest_mcg.ARCHIVES[archive]
     ingest_mcg.use(archive)
     rows = ingest_mcg.shelf()
-    ids, docs, fetched = [], [], 0
+    ids, docs, of, fetched = [], [], [], 0
     index = probe = None
     for row in rows:
         windows = local_cache.load_windows(archive, row["id"])
@@ -243,9 +245,10 @@ def from_cache(archive: str) -> tuple[list[str], list[tuple[str, str]]]:
             if w.get("text"):
                 ids.append(w["id"])
                 docs.append((w.get("title", ""), w["text"]))
+                of.append(row["id"])
     print(f"  {len(rows)} episodes on the shelf, {fetched} read from the index, "
           f"{len(ids):,} passages")
-    return ids, docs
+    return ids, docs, of
 
 
 def main() -> int:
@@ -265,11 +268,11 @@ def main() -> int:
     out = path_for(args.archive)
     from scripts import ingest_mcg
     if args.archive in LOCAL:
-        ids, docs = from_episodes(get_settings(), LOCAL[args.archive])
+        ids, docs, episodes = from_episodes(get_settings(), LOCAL[args.archive])
     elif args.archive in ingest_mcg.ARCHIVES:
-        ids, docs = from_cache(args.archive)
+        ids, docs, episodes = from_cache(args.archive)
     else:
-        ids, docs = from_pinecone(args.archive)
+        ids, docs, episodes = from_pinecone(args.archive)
 
     # Two maps: where a token was SAID, and where it is only in the
     # episode title. The title is embedded with every window at ingest, so
@@ -341,6 +344,9 @@ def main() -> int:
 
     body = json.dumps(
         {"ids": ids,
+         # Which recording each window is from, so a lookup can keep one
+         # recording from taking every slot (app/terms.py, _PER_EPISODE).
+         "episodes": episodes,
          "terms": {t: said_in[t] for t in kept if said_in.get(t)},
          "title_terms": {t: titled[t] for t in kept if titled.get(t)}},
         separators=(",", ":")).encode()

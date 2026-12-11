@@ -382,3 +382,38 @@ def test_only_market_bubble_gets_the_higher_title_limit():
     import build_term_index as b
     assert b.NAME_TITLES == {"podcast": 4}
     assert "sec" in b.NOT_NAMES
+
+
+# --- one recording cannot take every slot for a level ------------------------
+
+def _level_index(tmp_path, episodes):
+    """Ten windows. 0-4 are one stream that says "48k" over and over (twice
+    in 0-2), 5 is another stream that says it once."""
+    body = {"ids": [f"id{i}" for i in range(10)],
+            "terms": {"48k": [0, 0, 1, 1, 2, 2, 3, 4, 5],
+                      "blurr": [0, 0, 1, 1, 2, 2, 5]}}
+    if episodes is not None:
+        body["episodes"] = episodes
+    path = tmp_path / "levels.json"
+    path.write_text(json.dumps(body))
+    return TermIndex(path)
+
+
+def test_a_stream_that_says_the_level_six_times_leaves_room_for_the_others(tmp_path):
+    """Zach's 3 Dec 2026 stream said 48k in six windows and took the
+    slots ahead of 17 Nov, where he made the call."""
+    terms = _level_index(tmp_path, ["a"] * 5 + ["b"] * 5)
+    assert terms.lookup("what did i say about 48k", limit=3) == ["id0", "id1", "id5"]
+    # The rest still come, after.
+    assert terms.lookup("what did i say about 48k") == [f"id{i}" for i in (0, 1, 5, 2, 3, 4)]
+
+
+def test_an_index_without_recordings_ranks_a_level_as_before(tmp_path):
+    for episodes in (None, ["a", "b"]):    # absent, or not one per window
+        terms = _level_index(tmp_path, episodes)
+        assert terms.lookup("what did i say about 48k", limit=3) == ["id0", "id1", "id2"]
+
+
+def test_a_question_with_no_level_is_not_spread(tmp_path):
+    terms = _level_index(tmp_path, ["a"] * 5 + ["b"] * 5)
+    assert terms.lookup("what did blurr say", limit=3) == ["id0", "id1", "id2"]
