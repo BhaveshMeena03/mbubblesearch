@@ -228,6 +228,26 @@
   "offset": -2,
   "post": "2117301468357177471"
  },
+ "a3pd6S_aNXk": {
+  "broadcast": "https://x.com/i/broadcasts/2mdXjoWYEKNBRL",
+  "sections": [
+   {
+    "from": 0,
+    "offset": -2,
+    "to": 7754
+   },
+   {
+    "from": 7754,
+    "offset": 0,
+    "to": 11027
+   },
+   {
+    "from": 11027,
+    "offset": 2,
+    "to": null
+   }
+  ]
+ },
  "ayJIM0WPyHs": {
   "broadcast": "https://x.com/i/broadcasts/1oKMvNPQyEdGQ",
   "post": "2115474426590531719",
