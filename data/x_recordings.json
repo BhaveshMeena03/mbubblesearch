@@ -632,15 +632,15 @@
    "account": "blknoiz06",
    "at": "2026-12-11",
    "tries": 1,
-   "what": "wait",
-   "why": "a copy of Market Bubble's 2131140091695276341, which is not indexed yet"
+   "what": "copy",
+   "why": "the same feed as x-2131140091695276341, offset 2s"
   },
   "2131140091695276341": {
    "account": "MarketBubble",
    "at": "2026-12-11",
    "tries": 1,
-   "what": "wait",
-   "why": "the Friday watcher is running"
+   "what": "leave",
+   "why": "already indexed"
   },
   "2131174991899312199": {
    "account": "blknoiz06",
