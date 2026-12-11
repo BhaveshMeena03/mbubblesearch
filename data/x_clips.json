@@ -7476,5 +7476,20 @@
   "copies": 1,
   "heard_from": "captions",
   "placed": "2026-12-11"
+ },
+ "2131375794647920934": {
+  "account": "MCGlive",
+  "archive": "mcg",
+  "episode_id": "JFV93ziQqns",
+  "start": 2433,
+  "end": 2572,
+  "before": "coins etc uh what what kind of key market themes maybe which get you most excited out of um this video that people should should watch and start thinking about yeah i i think it's if you haven't watched it. I highly recommend it. I think it's a good primer on how to think about store value assets and moneyness in crypto. And I think the key point here is",
+  "after": "and Tulip King's video is kind of a great primer in that. I don't agree with everything he said, right? Like, for example, he's anti proof of stake money. So like he thinks ETH and Solana are bad monetary plays. I agree in the sense that proof of stake is not ideal as a distribution mechanism to start. But I think something in the case of like ETH where it starts a proof of work to distribute and then transitions to proof of stake can work as money. Can I jump in here real quick on proof of stake? And remind me why he didn't like proof of stake. Was it because the nodes are the ones with the most economic upside? Hence, there's some incentive alignment there. Yeah. So basically, think about this. I own ETH. I stake ETH. I start making more ETH without having to do anything. Versus proof of work is like, if I want to mine Bitcoin, I have to continually put in electric costs. I have to maintain facilities. And like, I actually have to spend money to get my Bitcoin. Typically, it might not even be that profitable versus like proof of stake. Like you're really not risking anything. I've already made all this money. Let's say I own $100 million of ETH. I can just go stake that. There's no continued cost",
+  "after_at": 2580,
+  "duration": 142.7,
+  "matches": 327,
+  "copies": 1,
+  "heard_from": "audio",
+  "placed": "2026-12-11"
  }
 }
