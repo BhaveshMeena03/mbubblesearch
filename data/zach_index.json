@@ -1,5 +1,21 @@
 [
  {
+  "id": "h4gcY39tI0Y",
+  "title": "ANTHROPIC IS LIVE",
+  "url": "https://www.youtube.com/watch?v=h4gcY39tI0Y",
+  "published_at": "2026-12-08",
+  "seconds": 5129,
+  "format": "stream"
+ },
+ {
+  "id": "mVfQ1FCCQRw",
+  "title": "IS THE END OF THE WORLD HAPPENING?",
+  "url": "https://www.youtube.com/watch?v=mVfQ1FCCQRw",
+  "published_at": "2026-12-03",
+  "seconds": 6270,
+  "format": "stream"
+ },
+ {
   "id": "OsRxyy3ll-c",
   "title": "NVDA to $0?",
   "url": "https://www.youtube.com/watch?v=OsRxyy3ll-c",
@@ -16,6 +32,14 @@
   "format": "stream"
  },
  {
+  "id": "z17dT_XuXqU",
+  "title": "GET YOURS FUNDS OFF BINANCE",
+  "url": "https://www.youtube.com/watch?v=z17dT_XuXqU",
+  "published_at": "2026-11-12",
+  "seconds": 5535,
+  "format": "stream"
+ },
+ {
   "id": "hdWdNDte9Ak",
   "title": "HYPERLIQUID IS THE FUTURE OF CRYPTO",
   "url": "https://www.youtube.com/watch?v=hdWdNDte9Ak",
@@ -29,7 +53,10 @@
   "url": "https://www.youtube.com/watch?v=hxAigjqqF50",
   "published_at": "2026-10-31",
   "seconds": 6131,
-  "format": "interview"
+  "format": "interview",
+  "copies": [
+   "XSVvZQ-Ws9U"
+  ]
  },
  {
   "id": "4-fJgfCepwk",
