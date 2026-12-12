@@ -10,67 +10,12 @@
   "sections": [
    {
     "from": 0,
-    "offset": -128,
-    "to": 1418
+    "offset": -2,
+    "to": 238
    },
    {
-    "from": 1961,
-    "offset": -161,
-    "to": 2051
-   },
-   {
-    "from": 2582,
-    "offset": -182,
-    "to": 2672
-   },
-   {
-    "from": 3157,
-    "offset": -157,
-    "to": 3247
-   },
-   {
-    "from": 3844,
-    "offset": -244,
-    "to": 3934
-   },
-   {
-    "from": 4308,
-    "offset": -108,
-    "to": 4398
-   },
-   {
-    "from": 4980,
-    "offset": -180,
-    "to": 5070
-   },
-   {
-    "from": 5612,
-    "offset": -212,
-    "to": 5702
-   },
-   {
-    "from": 6147,
-    "offset": -147,
-    "to": 6837
-   },
-   {
-    "from": 7026,
-    "offset": -126,
-    "to": 7116
-   },
-   {
-    "from": 7300,
-    "offset": -100,
-    "to": 7390
-   },
-   {
-    "from": 7990,
-    "offset": -190,
-    "to": 8080
-   },
-   {
-    "from": 8506,
-    "offset": -106,
+    "from": 308,
+    "offset": -71,
     "to": null
    }
   ]
@@ -82,11 +27,11 @@
    {
     "from": 0,
     "offset": -2,
-    "to": 1592
+    "to": 1630
    },
    {
-    "from": 1679,
-    "offset": -29,
+    "from": 1660,
+    "offset": -32,
     "to": null
    }
   ]
@@ -98,11 +43,11 @@
    {
     "from": 0,
     "offset": -2,
-    "to": 9392
+    "to": 9513
    },
    {
-    "from": 9620,
-    "offset": -20,
+    "from": 9534,
+    "offset": -22,
     "to": null
    }
   ]
@@ -154,16 +99,16 @@
    {
     "from": 0,
     "offset": -2,
-    "to": 4292
+    "to": 4531
    },
    {
-    "from": 4813,
-    "offset": -13,
-    "to": 7003
+    "from": 4547,
+    "offset": -16,
+    "to": 7039
    },
    {
-    "from": 7091,
-    "offset": -41,
+    "from": 7087,
+    "offset": -43,
     "to": null
    }
   ]
@@ -303,17 +248,22 @@
   "sections": [
    {
     "from": 0,
-    "offset": -1,
-    "to": 1741
+    "offset": -2,
+    "to": 1767
    },
    {
-    "from": 1829,
-    "offset": -29,
-    "to": 2519
+    "from": 1797,
+    "offset": -30,
+    "to": 2598
    },
    {
-    "from": 2757,
-    "offset": -57,
+    "from": 2627,
+    "offset": -58,
+    "to": 9517
+   },
+   {
+    "from": 9580,
+    "offset": -96,
     "to": null
    }
   ]
@@ -364,8 +314,19 @@
  },
  "oyJMOrxUlLI": {
   "broadcast": "https://x.com/i/broadcasts/2mdVogOnQgjVMy",
-  "offset": -483,
-  "post": "2125275669357584594"
+  "post": "2125275669357584594",
+  "sections": [
+   {
+    "from": 0,
+    "offset": -2,
+    "to": 480
+   },
+   {
+    "from": 484,
+    "offset": -6,
+    "to": null
+   }
+  ]
  },
  "qHavUGBG56A": {
   "broadcast": "https://x.com/i/broadcasts/1pKdRDkvPAvJW",
