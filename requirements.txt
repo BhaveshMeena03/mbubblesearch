@@ -14,4 +14,7 @@ pillow==13.0.0
 # The clip renderer downloads just the requested seconds of an episode.
 # Was dev-only while clipping was a local script; it is a runtime
 # dependency now that the site can ask for a clip.
-yt-dlp==2026.7.4
+yt-dlp==2026.12.6
+# The scripts yt-dlp runs to answer YouTube's player check. Each yt-dlp
+# release names the version it wants, so bump the two together.
+yt-dlp-ejs==0.9.0
