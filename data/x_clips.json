@@ -7686,5 +7686,20 @@
   "copies": 1,
   "heard_from": "audio",
   "placed": "2026-12-13"
+ },
+ "2132135455671951734": {
+  "account": "blknoiz06",
+  "archive": "podcast",
+  "episode_id": "x-2131140091695276341",
+  "start": 227,
+  "end": 338,
+  "before": "57K, brother. It's so fucked, bro. That's brutal. It's fucked. I actually looked up like how much legal trouble I would get in for doing it the other day. It was like, it's a fine and some other shit. It's very illegal, though. Like, you're not allowed to do it. For sure. We might need you to get fucking ass naked. 250K, bro? That's crazy. That's insane. It's so fucked.",
+  "after": "combinations. It's just crazy amount of times it's not possible to do. The issue with this is with a quantum computer, it reduces the amount of time that you would need to do this. But the real, I think, concern, and we don't know exactly what Anthropics models or OpenAI models discovered. But this is also all in theory, right? This is something that doesn't exist yet. Yes, I'll explain it. It's twofold. It's two parts. It's two parts. So it's like the quantum part of it. It's if they figure out how to get to whatever a quantum computer faster than expected, then obviously that's bad. And they'll be able to crack this cryptography sooner than we imagine. Because the quantum computers can break it faster than your traditional computers. The other main issue, though, is we don't know if it's a classical attack or like a quantum attack. If it's a classical attack, that means that they'll be able to break this form of cryptography without a quantum computer. And we don't know if that's actual attack or some form of that attack on elliptic curves yet. There was something like leaked that said it was an attack on like elliptic curves. But obviously it's not out in the public yet because all hell would be breaking loose if that was the case. But if it is one",
+  "after_at": 338,
+  "duration": 121.1,
+  "matches": 271,
+  "copies": 1,
+  "heard_from": "captions",
+  "placed": "2026-12-13"
  }
 }
