@@ -7746,5 +7746,36 @@
   "copies": 1,
   "heard_from": "audio",
   "placed": "2026-12-14"
+ },
+ "2132440361360605447": {
+  "account": "blknoiz06",
+  "archive": "podcast",
+  "episode_id": "x-2131140091695276341",
+  "start": 181,
+  "end": 11638,
+  "before": "next hour, we should just, I think we should just go back and forth on Bitcoin and kind of unpack kind of everything from your view. I really want to get into it. Yeah. Obviously, Bitcoin, we just experienced a crash worse than FTX. I don't know how that's possible. They said, when am I swimming through Central Park? Have you seen that tweet? No. What did you say? At",
+  "after": "you guys survive the bearish periods all right y'all i'm out of here you Thank you.",
+  "after_at": 11643,
+  "duration": 6423.8,
+  "matches": 12616,
+  "copies": 1,
+  "heard_from": "captions",
+  "stitched": true,
+  "placed": "2026-12-14"
+ },
+ "2132442606215033186": {
+  "account": "MCGlive",
+  "archive": "mcg",
+  "episode_id": "lE8izwY7wSA",
+  "start": 5944,
+  "end": 6186,
+  "before": "was a trader at Nascent, mostly trading perps. That's an electric career. here. All right, boys, let's jump into the product here, which you guys are building. Of course, I think you gave us a lot of good information on your thoughts on quantum AI even more so. But let's talk about Qubit and what's actually being built at Qubit.org here. Yeah, yeah, yeah. So Qubit is a store value",
+  "after": "I want to kind of get into your heads a little bit more on how you're thinking about Qubit, because I feel like only this cycle uniquely have we started to see other tokens pop up as, hey, this is an alternative store of value token. In the past, we've had like, okay, Ethereum, well, this is for the institutions. Solana is for the retail. It's faster. XRP is maybe for banks and transactions. But Bitcoin is the store of value. There will never be another Bitcoin. And then we saw things like Perl pop up for useful proof of work mining. And they also do merge mining with other useful proof of work networks where it's like, okay, AI is already solving these multiplications, these math equations. So it can also mine Perl now. So this is a coin of the future. right uh and then you know there's zcash well this is a store of value it's got the privacy angle it seems like you guys are kind of taking this store value angle as well do you think there can ever be another store value like bitcoin or like just generally what are your thoughts on that yeah definitely i mean i think like if you use the analogy of like stocks or or a lot of other things where something did something for the first time",
+  "after_at": 6198,
+  "duration": 251.1,
+  "matches": 531,
+  "copies": 1,
+  "heard_from": "audio",
+  "placed": "2026-12-14"
  }
 }
