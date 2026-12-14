@@ -23,15 +23,20 @@ HIT = PodcastHit(episode_id="ep1", title="Papertrade Launch", start_seconds=553,
 
 class StubIndex:
     retrieves = 0
+    looks = 0
     streams = 0
     mode = "ok"
 
     def __init__(self, *a, **k):
         pass
 
-    async def retrieve(self, query, top_k=None):
+    async def retrieve(self, query, top_k=None, newer=True):
         type(self).retrieves += 1
         return [] if self.mode == "empty" else [HIT]
+
+    async def with_newer(self, query, hits):
+        type(self).looks += 1
+        return hits
 
     async def search(self, *a, **k):
         raise AssertionError("a stream must not call search(): it re-retrieves")
@@ -64,7 +69,7 @@ def client(monkeypatch):
     for name in ("Retriever", "ConciergeAgent", "IngestionPipeline", "SummaryStore"):
         monkeypatch.setattr(main_module, name, _Stub)
     monkeypatch.setattr(main_module, "PodcastIndex", StubIndex)
-    StubIndex.retrieves = StubIndex.streams = 0
+    StubIndex.retrieves = StubIndex.looks = StubIndex.streams = 0
     StubIndex.mode = "ok"
     with TestClient(main_module.app) as c:
         yield c
@@ -119,6 +124,12 @@ def test_the_winner_is_searched_once_not_twice(client):
     client.post("/v1/search/stream", json={"query": "searched once"})
     assert StubIndex.retrieves == len(rooms_loaded(client))
     assert StubIndex.streams == 1
+
+
+def test_only_the_winner_is_asked_what_was_said_since(client):
+    """Six archives asked twice would double what a question reads."""
+    client.post("/v1/search/stream", json={"query": "asked about since"})
+    assert StubIndex.looks == 1
 
 
 def test_a_repeat_is_replayed_without_another_model_call(client):

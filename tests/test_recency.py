@@ -543,10 +543,10 @@ async def test_a_subject_the_newest_streams_never_mention_goes_to_the_last_one_t
 
 
 @pytest.mark.anyio
-async def test_the_reranker_is_read_once_and_only_for_questions_about_now(monkeypatch):
+async def test_the_reranker_is_read_once_for_now_and_never_for_a_named_past(monkeypatch):
     index = record_index(ON_THE_RECORD, monkeypatch)
     seen = reading({"cz-sep": .65, "powell-apr": .66}, monkeypatch)
-    await index._retrieve("what did jamie dimon say about private credit", 6)
+    await index._retrieve("what did jamie dimon say about private credit in 2025", 6)
     assert seen == []
     await index._retrieve("what did cz say on the latest interview", 6)
     assert len(seen) == 1

@@ -776,6 +776,57 @@ class _Now:
     scope: tuple[str, ...]      # every recording of a named person, or ()
 
 
+@dataclass(frozen=True)
+class _BySubject:
+    """A search that picked its passages by subject, with no say in when
+    they are from, and what it added because it was said since."""
+
+    subject: tuple[str, ...] = ()
+    since: tuple[tuple[str, float], ...] = ()   # (recording id, where it starts)
+
+
+# Set by every search and read with its results, like _ABOUT_NOW. None when
+# the question was about now, or about one episode.
+_BY_SUBJECT: contextvars.ContextVar[_BySubject | None] = (
+    contextvars.ContextVar("by_subject", default=None))
+
+# The time a line of a passage starts with: "[0:03:08] Ansem: ..."
+_LINE_AT = re.compile(r"^\[(\d{1,2}:\d{2}(?::\d{2})?)\]")
+
+
+def when_found() -> recency.Recent | None:
+    """What the search in this task found out about "now", to hand on.
+
+    A search run as a task of its own sets its context and takes it along
+    when it ends. The front door runs one per archive, so its streamed
+    answer to "what did he say last night" was never told that its
+    excerpts were last night's.
+    """
+    return _ABOUT_NOW.get()
+
+
+def recall(found: recency.Recent | None) -> None:
+    """Take up, in this task, what another one's search found."""
+    _ABOUT_NOW.set(found)
+
+
+def _dates_note(hits: list[PodcastHit]) -> str | None:
+    """What the model is told about when its excerpts are from."""
+    if note := _recent_note(hits):
+        return note
+    found = _BY_SUBJECT.get()
+    if not hits or found is None:
+        return None
+    moments = []
+    for h in hits:
+        if (h.episode_id, h.start_seconds) not in found.since:
+            continue
+        lines = recency.around(h.text_ts or "", list(found.subject), 0)
+        at = _LINE_AT.match(lines)
+        moments.append((h.published_at or "", at.group(1) if at else h.timestamp))
+    return recency.since_note(sorted(moments, reverse=True))
+
+
 def _recent_note(hits: list[PodcastHit]) -> str | None:
     """The line telling the model its excerpts are the newest ones.
 
@@ -1391,6 +1442,34 @@ def _prefer_seekable(hits: list[PodcastHit]) -> list[PodcastHit]:
     return kept
 
 
+def _hit(match) -> PodcastHit:
+    """One vector match as the passage the rest of this file works with."""
+    md = match.metadata or {}
+    start = float(md.get("start_seconds", 0))
+    return PodcastHit(
+        episode_id=md.get("episode_id", ""),
+        title=md.get("title", ""),
+        start_seconds=start,
+        timestamp=_timestamp(start),
+        deep_link=_deep_link(
+            md.get("url", ""), md.get("platform", "youtube"),
+            start, md.get("episode_id", "")
+        ),
+        text=md.get("text", ""),
+        # Only the model reads this. It falls back to the plain text so
+        # vectors written before this existed still answer correctly, just
+        # with the old coarse citation.
+        text_ts=_stamped(md),
+        # Pinecone gives back whatever was stored; a list is what this
+        # writes, but a malformed row must not take a search down, so
+        # anything else becomes empty.
+        speakers=[str(x) for x in (md.get("speakers") or [])
+                  if isinstance(x, str)],
+        published_at=md.get("published_at"),
+        score=match.score,
+    )
+
+
 class PodcastIndex:
     SURFACE = "market-bubble-search"
     # A class-level default so an instance built without __init__ -- which
@@ -1828,50 +1907,13 @@ class PodcastIndex:
                         added, query[:60])
         return hits
 
-    async def _retrieve(self, query: str, top_k: int,
-                        only_episode: str | None = None) -> list[PodcastHit]:
-        # `only_episode` is one episode's id: the browser extension asks about
-        # the recording the reader is watching, and an answer from a
-        # different show is no answer to that. Every search below is
-        # filtered to it, and the pool is checked again before ranking.
-        scope = (only_episode,) if only_episode else ()
-        # If the question names a host, search what that host actually
-        # said. Without this the ranking is decided by topic alone, and
-        # for "what did banks say about solana" the six best Solana
-        # passages are all Ansem's — he has 361 Solana segments to Banks's
-        # 117. The model then reports, correctly and uselessly, that it
-        # cannot find Banks discussing Solana. It was reading the wrong
-        # six passages.
-        #
-        # A metadata filter, not a re-ranking trick: the embeddings are
-        # untouched and the same vector search runs, over the subset of
-        # passages where that person speaks.
-        speaker = host_named_in(query)
-        # And if it is about now, search now. Cleared first, so a question
-        # that is not about now never inherits the last one's dates.
-        _ABOUT_NOW.set(None)
-        now = None if only_episode else await self._about_now(query)
-        # Cached, retry-on-rate-limit query embedding — repeat queries are
-        # free and a rate-limited one backs off instead of hard-failing.
-        vector = await embed_query(
-            self._voyage,
-            query,
-            model=self._settings.voyage_model,
-            dimension=self._settings.embedding_dimension,
-        )
-
-        # Pull a wider candidate set when reranking is on; the reranker
-        # narrows it back down to top_k by actual relevance.
-        fetch_k = (
-            max(self._settings.rerank_candidates, top_k)
-            if self._settings.rerank_model
-            else top_k
-        )
-
+    def _asker(self, vector: list[float], depth: int):
+        """One question's vector, as a search that can be narrowed to a
+        speaker and to some recordings."""
         def _query(restrict: str | None, only: tuple[str, ...] = ()):
             kwargs = {
                 "vector": vector,
-                "top_k": fetch_k,
+                "top_k": depth,
                 "namespace": self._namespace,
                 "include_metadata": True,
             }
@@ -1905,6 +1947,54 @@ class PodcastIndex:
                 asyncio.to_thread(_query, restrict, only),
                 timeout=min(within, limit) if within else limit,
             )
+
+        return ask
+
+    async def _retrieve(self, query: str, top_k: int,
+                        only_episode: str | None = None) -> list[PodcastHit]:
+        # `only_episode` is one episode's id: the browser extension asks about
+        # the recording the reader is watching, and an answer from a
+        # different show is no answer to that. Every search below is
+        # filtered to it, and the pool is checked again before ranking.
+        scope = (only_episode,) if only_episode else ()
+        # If the question names a host, search what that host actually
+        # said. Without this the ranking is decided by topic alone, and
+        # for "what did banks say about solana" the six best Solana
+        # passages are all Ansem's — he has 361 Solana segments to Banks's
+        # 117. The model then reports, correctly and uselessly, that it
+        # cannot find Banks discussing Solana. It was reading the wrong
+        # six passages.
+        #
+        # A metadata filter, not a re-ranking trick: the embeddings are
+        # untouched and the same vector search runs, over the subset of
+        # passages where that person speaks.
+        speaker = host_named_in(query)
+        # And if it is about now, search now. Cleared first, so a question
+        # that is not about now never inherits the last one's dates.
+        _ABOUT_NOW.set(None)
+        # One episode is one date, so there is nothing to be newer than.
+        _BY_SUBJECT.set(None if only_episode
+                        or recency.window_days(query) is not None
+                        else _BySubject())
+        now = None if only_episode else await self._about_now(query)
+        # Cached, retry-on-rate-limit query embedding — repeat queries are
+        # free and a rate-limited one backs off instead of hard-failing.
+        vector = await embed_query(
+            self._voyage,
+            query,
+            model=self._settings.voyage_model,
+            dimension=self._settings.embedding_dimension,
+        )
+
+        # Pull a wider candidate set when reranking is on; the reranker
+        # narrows it back down to top_k by actual relevance.
+        fetch_k = (
+            max(self._settings.rerank_candidates, top_k)
+            if self._settings.rerank_model
+            else top_k
+        )
+
+        ask = self._asker(vector, fetch_k)
 
         fresh, response = None, None
         if now:
@@ -1943,32 +2033,7 @@ class PodcastIndex:
         for match in response.matches:
             if match.score < self._settings.retrieval_min_score:
                 continue
-            md = match.metadata or {}
-            start = float(md.get("start_seconds", 0))
-            hits.append(
-                PodcastHit(
-                    episode_id=md.get("episode_id", ""),
-                    title=md.get("title", ""),
-                    start_seconds=start,
-                    timestamp=_timestamp(start),
-                    deep_link=_deep_link(
-                        md.get("url", ""), md.get("platform", "youtube"),
-                        start, md.get("episode_id", "")
-                    ),
-                    text=md.get("text", ""),
-                    # Only the model reads this. It falls back to the plain
-                    # text so vectors written before this existed still
-                    # answer correctly, just with the old coarse citation.
-                    text_ts=_stamped(md),
-                    # Pinecone gives back whatever was stored; a list is
-                    # what this writes, but a malformed row must not take
-                    # a search down, so anything else becomes empty.
-                    speakers=[str(x) for x in (md.get("speakers") or [])
-                              if isinstance(x, str)],
-                    published_at=md.get("published_at"),
-                    score=match.score,
-                )
-            )
+            hits.append(_hit(match))
 
         # Exact-token candidates, added to the pool the reranker scores.
         #
@@ -2054,6 +2119,116 @@ class PodcastIndex:
                         keep = len(deep) + len(extra)
         final = _prefer_seekable(hits)[:keep]
         return final + self._said_it(query, exact, final)
+
+    async def with_newer(self, query: str,
+                         hits: list[PodcastHit]) -> list[PodcastHit]:
+        """These passages, and what was said about it since the last of them.
+
+        A step of its own because the front door searches every archive to
+        find the one that knows, and only that one is worth asking again:
+        done in all of them, each question would read twice as much.
+        """
+        about_now = recency.window_days(query) is not None
+        _BY_SUBJECT.set(None if about_now else _BySubject())
+        try:
+            newer = await self._newer_word(query, hits)
+        except Exception as exc:                                # noqa: BLE001
+            # The answer is already in hand. Failing to look for a newer
+            # one must not cost it.
+            logger.warning("could not look for anything newer in %r (%s)",
+                           self._namespace, type(exc).__name__)
+            return hits
+        return self._own_view(query, hits + newer) if newer else hits
+
+    # How many newer passages that never say the word are read anyway, for
+    # the ones the captions got wrong.
+    _UNSAID = 20
+
+    async def _newer_word(self, query: str,
+                          have: list[PodcastHit]) -> list[PodcastHit]:
+        """What was said about it after the newest passage already found.
+
+        A search by meaning has no idea when anything was said. Asked what
+        Ansem said about NVIDIA, it returned May and October, and the two
+        shows since were never mentioned (14 Dec 2026). So the recordings
+        newer than everything found are asked the same question, and at
+        most recency.NEWER of their passages are added.
+
+        In the named host's own voice, when one is named. Never without
+        his label: a newer line nobody has put a name to is how a guest's
+        words end up as his.
+
+        Costs one search and one reranker call, on questions a newer
+        recording could change.
+        """
+        find_shelf = getattr(self, "_shelf", None)
+        if not have or find_shelf is None or not self._settings.rerank_model:
+            return []
+        newest = max((h.published_at or "" for h in have), default="")
+        if not newest:
+            return []
+        shelf = await find_shelf()
+        people = tuple({str(r.get("subject") or "") for r in shelf} - {""})
+        if not recency.wants_newer(query, people):
+            return []
+        ids = recency.newer_than(recency.named(shelf, query), newest)
+        if not ids:
+            return []
+        # The same vector the first search used; it is kept.
+        vector = await embed_query(
+            self._voyage, query, model=self._settings.voyage_model,
+            dimension=self._settings.embedding_dimension)
+        ask = self._asker(vector, self._settings.rerank_candidates)
+        response = await ask(host_named_in(query), ids, self._NOW_WITHIN)
+        subject = recency.subject_of(query, people)
+        newer, rest = [], 0
+        for hit in (_hit(m) for m in getattr(response, "matches", []) or []
+                    if m.score >= self._settings.retrieval_min_score):
+            # All that say the word, however far down: one line about
+            # NVIDIA in a minute about the market came 27th. Of the ones
+            # that do not, only the nearest few can be near enough.
+            if not recency.says(hit.text, subject):
+                rest += 1
+                if rest > self._UNSAID:
+                    continue
+            newer.append(hit)
+        if not newer:
+            return []
+
+        # Each passage read whole, then the lines around the subject read
+        # on their own, in one call. Like is compared with like.
+        pool = have + newer
+        whole = [f"{h.title}\n\n{names.fix(h.text)[0]}" for h in pool]
+        lines = [names.fix(recency.around(h.text, subject))[0] for h in pool]
+        near = [i for i, text in enumerate(lines) if text]
+        read = await rerank_scores(
+            self._voyage, query, whole + [lines[i] for i in near],
+            model=self._settings.rerank_model)
+        if not read:
+            return []
+        close = dict(zip(near, read[len(pool):], strict=True))
+        best = max(read[:len(have)])
+        if best < recency.ON_SUBJECT:
+            return []
+        best_lines = max((s for i, s in close.items() if i < len(have)),
+                         default=0.0) or best
+
+        def share(i: int) -> float:
+            return max(read[i] / best, close.get(i, 0.0) / best_lines)
+
+        picked = recency.newer_word(
+            [(h.episode_id, (h.published_at or "")[:10],
+              recency.says(h.text, subject), share(len(have) + n))
+             for n, h in enumerate(newer)])
+        if picked:
+            logger.info("%r was also talked about since %s — adding %s",
+                        query[:60], newest[:10],
+                        ", ".join(f"{newer[i].published_at} "
+                                  f"{newer[i].timestamp}" for i in picked))
+        added = [newer[i] for i in picked]
+        _BY_SUBJECT.set(_BySubject(tuple(subject), tuple(
+            (h.episode_id, h.start_seconds) for h in added)))
+        return added
 
     # How many passages that literally say a rare word from the question are
     # kept even when the reranker would cut them. Two: enough for the line
@@ -2189,11 +2364,12 @@ class PodcastIndex:
                         # across every caller.
                         *([{"type": "text", "text": instruction}]
                           if instruction else []),
-                        # Last, and only when these very excerpts are the
-                        # recent ones: the note says they are, and it is
-                        # read off the search that produced them.
+                        # Last: whether these very excerpts are the recent
+                        # ones, or were picked by subject and prove
+                        # nothing about what is newest. Read off the
+                        # search that produced them.
                         *([{"type": "text", "text": note}]
-                          if (note := _recent_note(hits)) else []),
+                          if (note := _dates_note(hits)) else []),
                     ],
                 }
             ],
@@ -2227,11 +2403,23 @@ class PodcastIndex:
             logger.warning("usage accounting failed: %s", exc)
 
     async def retrieve(self, query: str, top_k: int | None = None,
-                       episode_id: str | None = None) -> list[PodcastHit]:
-        hits = await self._retrieve(query, top_k or self._settings.retrieval_top_k,
-                                    only_episode=episode_id)
+                       episode_id: str | None = None,
+                       newer: bool = True) -> list[PodcastHit]:
+        """The passages an answer is written from.
+
+        `newer=False` leaves out the look for what was said since, for a
+        caller comparing archives; it calls with_newer on the one it picks.
+        """
+        hits = self._own_view(query, await self._retrieve(
+            query, top_k or self._settings.retrieval_top_k,
+            only_episode=episode_id))
+        if newer and not episode_id:
+            hits = await self.with_newer(query, hits)
+        return hits
+
+    def _own_view(self, query: str, hits: list[PodcastHit]) -> list[PodcastHit]:
         if self._namespace in HOSTED_CHANNELS:
-            hits = host_view_only(query, hits, HOSTED_CHANNELS[self._namespace])
+            return host_view_only(query, hits, HOSTED_CHANNELS[self._namespace])
         return hits
 
     async def search(
@@ -2289,6 +2477,13 @@ class PodcastIndex:
         if removed:
             logger.info("dropped a denial the answer contradicts: %r",
                         removed[:80])
+        # "On the most recent one (Oct 28, 2026)", about a subject two later
+        # shows had covered. Only when the passages were picked by subject.
+        if _BY_SUBJECT.get() is not None:
+            answer, claims = recency.plain_dates(answer)
+            if claims:
+                logger.info("dropped a claim to be the newest: %s",
+                            "; ".join(claims)[:120])
         # A trading question gets its decline from here, not from the
         # prompt. Measured on the MCG service: told not to relay a buy or
         # sell call, the model complied five times in six. The answer

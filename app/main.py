@@ -82,7 +82,14 @@ from .config import get_settings, redact
 from .dedupe import canonical_episode_ids, episode_number, group_by_show
 from .ingest import IngestionPipeline
 from .podcast import REFUSAL_ANSWER as PODCAST_REFUSAL
-from .podcast import PodcastIndex, _timestamp, inference_routes, streamer_prompt
+from .podcast import (
+    PodcastIndex,
+    _timestamp,
+    inference_routes,
+    recall,
+    streamer_prompt,
+    when_found,
+)
 from .posts import PostsIndex
 from .questions import QuestionLog
 from .retriever import Retriever
@@ -1861,7 +1868,7 @@ async def _probe_rooms(live: list, query: str, top_k) -> list[dict]:
     async def probe(entry):
         name, label, href, idx = entry
         try:
-            hits = await idx.retrieve(query, top_k=top_k)
+            hits = await idx.retrieve(query, top_k=top_k, newer=False)
         except pinecone_error.RateLimitError:
             # The store itself is paused, so every room is, and "nothing
             # scored" would be a false answer: the handler above says
@@ -1873,7 +1880,7 @@ async def _probe_rooms(live: list, query: str, top_k) -> list[dict]:
                     "score": 0.0, "hits": []}
         top = max((getattr(h, "score", 0.0) or 0.0) for h in hits) if hits else 0.0
         return {"key": name, "label": label, "href": href,
-                "score": top, "hits": hits}
+                "score": top, "hits": hits, "when": when_found()}
 
     probes = await asyncio.gather(*(probe(e) for e in live))
     return _prefer_named(sorted(probes, key=lambda p: -p["score"]), query)
@@ -1987,11 +1994,13 @@ async def search_everything_stream(
         archive = {"key": best["key"], "label": best["label"],
                    "href": best["href"]}
         yield _frame({"archive": archive, "considered": considered}, "rooms")
-        hits = best["hits"]
+        index = dict((k, i) for k, _, _, i in live)[best["key"]]
+        # The winner alone is asked what was said since.
+        recall(best["when"])
+        hits = await index.with_newer(body.query, best["hits"])
         enriched = [h.model_dump() if hasattr(h, "model_dump") else dict(h)
                     for h in hits]
         yield _frame(enriched, "hits")
-        index = dict((k, i) for k, _, _, i in live)[best["key"]]
         whole = []
         try:
             async for delta in index.answer_stream(body.query, hits):

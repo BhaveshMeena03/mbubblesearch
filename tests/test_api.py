@@ -209,7 +209,7 @@ class TestVoyageErrorHandling:
         from pinecone.errors import exceptions as pinecone_error
 
         class Paused:
-            async def retrieve(self, query, top_k=None):
+            async def retrieve(self, query, top_k=None, newer=True):
                 raise pinecone_error.RateLimitError("egress limit", status_code=429)
 
         for key, _label, _href in main_module._ROOMS:

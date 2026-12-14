@@ -336,6 +336,7 @@ class PostsIndex(PodcastIndex):
         # The show archives leave their own note about recency in the same
         # task. Nothing of theirs belongs on an answer about posts.
         podcast._ABOUT_NOW.set(None)
+        podcast._BY_SUBJECT.set(None)
         vector = await embed_query(
             self._voyage, query, model=self._settings.voyage_model,
             dimension=self._settings.embedding_dimension)

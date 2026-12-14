@@ -116,6 +116,8 @@ class TestCitationSafety:
         # appended to that same list, so the model reads them and the
         # response returns them: a citation into one still resolves.
         assert "return final + self._said_it(query, exact, final)" in text
+        # And so are the ones added because they were said since.
+        assert "self._own_view(query, hits + newer)" in text
 
 
 @pytest.mark.parametrize("narrow,expected", [(0, False), (12, True)])
