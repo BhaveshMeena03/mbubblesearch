@@ -4,8 +4,8 @@
    "symbol": "BTC",
    "name": "Bitcoin",
    "asset_class": "crypto",
-   "mentions": 3138,
-   "analysis": 1817,
+   "mentions": 3145,
+   "analysis": 1824,
    "moments": [
     {
      "episode_id": "-A0rmPYG0s0",
@@ -24173,6 +24173,69 @@
      "note": "Discussed quantum proofing of Bitcoin and the problem of managing Satoshi's lost coins."
     },
     {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 306.0,
+     "timestamp": "5:06",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=306s",
+     "kind": "analysis",
+     "note": "Evans heard about Bitcoin around 2012 at $20-25, considered buying but passed due to concerns about security and hacking, later checked back and found it at $100-125, and eventually bought some through a Bitcoin-only poker coaching payment arrangement."
+    },
+    {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 383.0,
+     "timestamp": "6:23",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=383s",
+     "kind": "analysis",
+     "note": "Speaker discusses getting paid Bitcoin for tutoring early on, keeping it as a small portion of assets, and later selling between September 2025 and January, then starting to buy back over the weekend."
+    },
+    {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 1826.0,
+     "timestamp": "30:26",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=1826s",
+     "kind": "analysis",
+     "note": "Speaker cited BTC going from $3 to $69 as an example of massive returns no longer achievable in current market conditions."
+    },
+    {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 2274.0,
+     "timestamp": "37:54",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=2274s",
+     "kind": "analysis",
+     "note": "Speaker sold some Bitcoin on the way up in 2018, then held the rest through the bear market where Bitcoin declined approximately 85%."
+    },
+    {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 2835.0,
+     "timestamp": "47:15",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=2835s",
+     "kind": "analysis",
+     "note": "Speaker was shorting Bitcoin around the time of the Fed chair appointment announcement and noted that Bitcoin price movements were connected to Fed policy perceptions."
+    },
+    {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 3269.0,
+     "timestamp": "54:29",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=3269s",
+     "kind": "analysis",
+     "note": "Bitcoin price dropped approximately 5% during a fast money sell-off following a major exchange hack news event that reached 100,000 views."
+    },
+    {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 3479.0,
+     "timestamp": "57:59",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=3479s",
+     "kind": "analysis",
+     "note": "Bitcoin was up 35-40% in a day into a high time frame level; speaker noted the outsized move would likely revert from profit-taking."
+    },
+    {
      "episode_id": "rBw5a_iRHNs",
      "episode_title": "FULL Davos 2026 Recap & News + Why Crypto Is About To PUMP (LIVE)",
      "start_seconds": 363.0,
@@ -28250,7 +28313,7 @@
      "note": "Speaker describes Bitcoin as being in free fall and characterizes the price action over 295 days as extremely painful."
     }
    ],
-   "episode_count": 573,
+   "episode_count": 574,
    "single_reference": false
   },
   {
@@ -48853,7 +48916,7 @@
    "symbol": "HYPE",
    "name": "Hyperliquid",
    "asset_class": "crypto",
-   "mentions": 785,
+   "mentions": 786,
    "analysis": 509,
    "moments": [
     {
@@ -55031,6 +55094,15 @@
      "note": "Speaker discusses Hyperliquid as an important on-chain equities perps platform for attracting institutional capital."
     },
     {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 1685.0,
+     "timestamp": "28:05",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=1685s",
+     "kind": "mention",
+     "note": "Speaker identified Hyperliquid as the highlight of the current cycle."
+    },
+    {
      "episode_id": "rBw5a_iRHNs",
      "episode_title": "FULL Davos 2026 Recap & News + Why Crypto Is About To PUMP (LIVE)",
      "start_seconds": 6771.0,
@@ -55922,15 +55994,15 @@
      "note": "Speaker references going to hyperliquid and questions whether there is much volume there."
     }
    ],
-   "episode_count": 334,
+   "episode_count": 335,
    "single_reference": false
   },
   {
    "symbol": "ETH",
    "name": "Ethereum",
    "asset_class": "crypto",
-   "mentions": 1098,
-   "analysis": 500,
+   "mentions": 1102,
+   "analysis": 503,
    "moments": [
     {
      "episode_id": "-A0rmPYG0s0",
@@ -64285,6 +64357,42 @@
      "note": "Speaker describes a hypothetical scenario of someone being bullish on Ethereum and buying an alternative instead, missing Ethereum's upside to 10k."
     },
     {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 1812.0,
+     "timestamp": "30:12",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=1812s",
+     "kind": "analysis",
+     "note": "Speaker noted that ETH was $80 at the bottom of the bear market and went to $4800, illustrating a 60x return as an example of easier opportunities in earlier cycles."
+    },
+    {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 2274.0,
+     "timestamp": "37:54",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=2274s",
+     "kind": "analysis",
+     "note": "Speaker sold some ETH on the way up in 2018, then held the rest through the bear market where ETH declined approximately 93%."
+    },
+    {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 2391.0,
+     "timestamp": "39:51",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=2391s",
+     "kind": "mention",
+     "note": "Mentioned in passing as something the speaker saw tweeted about alongside ICOs when first becoming interested in markets."
+    },
+    {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 2835.0,
+     "timestamp": "47:15",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=2835s",
+     "kind": "analysis",
+     "note": "Speaker was shorting ETH around the time of the Fed chair appointment announcement."
+    },
+    {
      "episode_id": "rBw5a_iRHNs",
      "episode_title": "FULL Davos 2026 Recap & News + Why Crypto Is About To PUMP (LIVE)",
      "start_seconds": 1369.0,
@@ -65815,7 +65923,7 @@
      "note": "Ethereum price quoted at 1750 (implied dollars)."
     }
    ],
-   "episode_count": 428,
+   "episode_count": 429,
    "single_reference": false
   },
   {
@@ -70522,7 +70630,7 @@
    "symbol": "NVDA",
    "name": "NVIDIA",
    "asset_class": "stock",
-   "mentions": 773,
+   "mentions": 774,
    "analysis": 351,
    "moments": [
     {
@@ -76754,6 +76862,15 @@
      "note": "NVIDIA was named as one of 18 U.S. technology companies that Iran's IRGC warned they would target if the U.S. continues targeted assassinations of Iranian leaders."
     },
     {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 1497.0,
+     "timestamp": "24:57",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=1497s",
+     "kind": "mention",
+     "note": "Speaker mentions wanting to short Nvidia in relation to a weekend scandal involving Jensen."
+    },
+    {
      "episode_id": "rBw5a_iRHNs",
      "episode_title": "FULL Davos 2026 Recap & News + Why Crypto Is About To PUMP (LIVE)",
      "start_seconds": 6812.0,
@@ -77483,7 +77600,7 @@
      "note": "Speaker discusses NVIDIA as an important chart and references where people step in, indicating price action analysis."
     }
    ],
-   "episode_count": 300,
+   "episode_count": 301,
    "single_reference": false
   },
   {
@@ -83857,8 +83974,8 @@
    "symbol": "MU",
    "name": "Micron",
    "asset_class": "stock",
-   "mentions": 347,
-   "analysis": 144,
+   "mentions": 348,
+   "analysis": 145,
    "moments": [
     {
      "episode_id": "-goMJvTOlqE",
@@ -86687,6 +86804,15 @@
      "note": "Chart discussed as example of vertical parabolic move, showing extreme upward movement that demonstrates pattern recognition across assets."
     },
     {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 1085.0,
+     "timestamp": "18:05",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=1085s",
+     "kind": "analysis",
+     "note": "Speaker discusses trading Micron based on narrative and chart strength related to AI memory demand, noting it was part of an oligopoly with longer context windows requiring more memory, describing it as a good trade for about a quarter before declining."
+    },
+    {
      "episode_id": "sES8ycW9Z2s",
      "episode_title": "The Mormon Hedge Fund, The SEC Loves Crypto, & Tulip King Shares Alpha",
      "start_seconds": 1012.0,
@@ -86984,7 +87110,7 @@
      "note": "Speaker mentioned Micron USD plus 170 and plus 176 as a sick trade, and noted it back above 800."
     }
    ],
-   "episode_count": 165,
+   "episode_count": 166,
    "single_reference": false
   },
   {
@@ -96611,8 +96737,8 @@
    "symbol": "PLTR",
    "name": "Palantir",
    "asset_class": "stock",
-   "mentions": 246,
-   "analysis": 103,
+   "mentions": 247,
+   "analysis": 104,
    "moments": [
     {
      "episode_id": "-N2lQXilxUI",
@@ -98559,6 +98685,15 @@
      "note": "Palantir noted as the only defense stock in green, up 0.69%, with a gross-looking chart."
     },
     {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 1056.0,
+     "timestamp": "17:36",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=1056s",
+     "kind": "analysis",
+     "note": "Speaker notes that Palantir had a similarly high forward PE ratio (around 300-400x) at its peak and defied traditional valuation metrics due to narrative-driven buying."
+    },
+    {
      "episode_id": "rXJ2IfbP4y4",
      "episode_title": "The Economy is COOKED.. [Stream Recap]",
      "start_seconds": 572.0,
@@ -98829,7 +98964,7 @@
      "note": "Palantir mentioned as down 2 percent, noted as exception in otherwise green defense sector."
     }
    ],
-   "episode_count": 157,
+   "episode_count": 158,
    "single_reference": false
   },
   {
@@ -101088,7 +101223,7 @@
    "symbol": "GOOGL",
    "name": "Google",
    "asset_class": "stock",
-   "mentions": 294,
+   "mentions": 295,
    "analysis": 99,
    "moments": [
     {
@@ -103522,6 +103657,15 @@
      "note": "Iranian government threatened Google along with Apple, according to a question posed to the President."
     },
     {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 278.0,
+     "timestamp": "4:38",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=278s",
+     "kind": "mention",
+     "note": "Evans stated he bought Google around 2010-2012."
+    },
+    {
      "episode_id": "seP-cbLnSvU",
      "episode_title": "MARKET OPEN: The AI Trade is FINISHED, PRIVACY is the ONLY WAY OUT, MIDTERMS UPDATE",
      "start_seconds": 5641.0,
@@ -103738,7 +103882,7 @@
      "note": "Speaker mentioned Google as flat."
     }
    ],
-   "episode_count": 167,
+   "episode_count": 168,
    "single_reference": false
   },
   {
@@ -126678,7 +126822,7 @@
    "symbol": "AMZN",
    "name": "Amazon",
    "asset_class": "stock",
-   "mentions": 217,
+   "mentions": 218,
    "analysis": 59,
    "moments": [
     {
@@ -128392,6 +128536,15 @@
      "note": "Amazon mentioned as flat on the year alongside Google."
     },
     {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 279.0,
+     "timestamp": "4:39",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=279s",
+     "kind": "mention",
+     "note": "Evans stated he bought Amazon around 2010-2012."
+    },
+    {
      "episode_id": "sc2M-0Ei8gU",
      "episode_title": "GTA 6 Is About To Make BILLIONS... [Stream Recap]",
      "start_seconds": 2032.0,
@@ -128635,7 +128788,7 @@
      "note": "Speaker mentioned Amazon down 0.75 percent."
     }
    ],
-   "episode_count": 142,
+   "episode_count": 143,
    "single_reference": false
   },
   {
@@ -136999,8 +137152,8 @@
    "symbol": "BNB",
    "name": "Binance Coin",
    "asset_class": "crypto",
-   "mentions": 112,
-   "analysis": 50,
+   "mentions": 113,
+   "analysis": 51,
    "moments": [
     {
      "episode_id": "0cocnhGklPs",
@@ -137786,6 +137939,15 @@
      "note": "Named in passing as an example of speculation platforms that produced tremendous upside in past cycles."
     },
     {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 3366.0,
+     "timestamp": "56:06",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=3366s",
+     "kind": "analysis",
+     "note": "BNB was shorted heavily on perpetual futures with high leverage after a Binance hack; the speaker took losses when it wicked up, then saw it drop 55% in a straight line following the exploit announcement."
+    },
+    {
      "episode_id": "rPSJiD5jSvk",
      "episode_title": "TraderMayne: Bitcoin Price Targets, BEST Trading Advice, Altseason and More | TG Podcast",
      "start_seconds": 616.0,
@@ -138011,7 +138173,7 @@
      "note": "Mentioned as a comparison for the trade structure of Hyperliquid."
     }
    ],
-   "episode_count": 73,
+   "episode_count": 74,
    "single_reference": false
   },
   {
@@ -150374,7 +150536,7 @@
    "symbol": "NET",
    "name": "Cloudflare",
    "asset_class": "stock",
-   "mentions": 92,
+   "mentions": 93,
    "analysis": 39,
    "moments": [
     {
@@ -151204,9 +151366,18 @@
      "deep_link": "https://www.youtube.com/watch?v=qbpw_xCObdQ&t=1043s",
      "kind": "mention",
      "note": "Up half percent."
+    },
+    {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 1002.0,
+     "timestamp": "16:42",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=1002s",
+     "kind": "mention",
+     "note": "Speaker references Cloudflare in context of a failed takeover attempt."
     }
    ],
-   "episode_count": 47,
+   "episode_count": 48,
    "single_reference": false
   },
   {
@@ -168677,6 +168848,269 @@
    "single_reference": false
   },
   {
+   "symbol": "FOMO",
+   "name": "FOMO",
+   "asset_class": "other",
+   "mentions": 28,
+   "analysis": 20,
+   "moments": [
+    {
+     "episode_id": "1ahQTWKI5XM",
+     "episode_title": "Zora: Taking Over Crypto, MrBeast's Investment, Creator Coins and More | TG Podcast",
+     "start_seconds": 1728.0,
+     "timestamp": "28:48",
+     "deep_link": "https://www.youtube.com/watch?v=1ahQTWKI5XM&t=1728s",
+     "kind": "mention",
+     "note": "Mentioned as one of the top apps in the app store in crypto."
+    },
+    {
+     "episode_id": "3In1m6tg9Fk",
+     "episode_title": "MARKET OPEN: Crypto Onchain BULL MARKET, AI PSYCHOSIS, Is the US Going BACK TO WAR?",
+     "start_seconds": 1559.0,
+     "timestamp": "25:59",
+     "deep_link": "https://www.youtube.com/watch?v=3In1m6tg9Fk&t=1559s",
+     "kind": "analysis",
+     "note": "On-chain social game platform with $850K in revenue; discussed in context of viral trading stories and leaderboards."
+    },
+    {
+     "episode_id": "6-igMd6Bzyw",
+     "episode_title": "STOCK MARKET OPEN: Anthropic IPO is TODAY, TomorrowX Summit RECAP, What's NEXT?",
+     "start_seconds": 3977.0,
+     "timestamp": "1:06:17",
+     "deep_link": "https://www.youtube.com/watch?v=6-igMd6Bzyw&t=3977s",
+     "kind": "analysis",
+     "note": "Discussion of positioning on FOMO with mentions of investments at various price levels and positions."
+    },
+    {
+     "episode_id": "7ya40HG342s",
+     "episode_title": "MARKET OPEN: SOLANA IS BACK, CPI TODAY, The USA is in a PICKLE!",
+     "start_seconds": 2155.0,
+     "timestamp": "35:55",
+     "deep_link": "https://www.youtube.com/watch?v=7ya40HG342s&t=2155s",
+     "kind": "mention",
+     "note": "FOMO mentioned as a competitor to Pump on the social side."
+    },
+    {
+     "episode_id": "8ePuL0cxNnA",
+     "episode_title": "MARKET OPEN: AI DOOM, Stocks are PANICKING, Dario Has LOST IT, Crypto CLARITY Coming Soon",
+     "start_seconds": 6708.0,
+     "timestamp": "1:51:48",
+     "deep_link": "https://www.youtube.com/watch?v=8ePuL0cxNnA&t=6708s",
+     "kind": "mention",
+     "note": "Mentioned as attacking PumpFun's social trading business model directly."
+    },
+    {
+     "episode_id": "A0CG85wTeVc",
+     "episode_title": "LIVE: Trading Trump Headlines, USA vs IRAN War Gets WORSE... + Is Crypto Back!?",
+     "start_seconds": 788.0,
+     "timestamp": "13:08",
+     "deep_link": "https://www.youtube.com/watch?v=A0CG85wTeVc&t=788s",
+     "kind": "analysis",
+     "note": "Speaker discusses FOMO holder list quality and mentions checking holder positions, indicating FOMO appears to be a platform or asset with visible holder tracking."
+    },
+    {
+     "episode_id": "AfpZSSx5hMg",
+     "episode_title": "Market Open: AMC tokenized stock, crypto is EUPHORIA, we done with ai.",
+     "start_seconds": 900.0,
+     "timestamp": "15:00",
+     "deep_link": "https://www.youtube.com/watch?v=AfpZSSx5hMg&t=900s",
+     "kind": "analysis",
+     "note": "Speaker discussed FOMO as being in direct competition with PUMP for top spot in social trading, with FOMO revenue going strong, and both projects locked in intense competition on-chain."
+    },
+    {
+     "episode_id": "AfpZSSx5hMg",
+     "episode_title": "Market Open: AMC tokenized stock, crypto is EUPHORIA, we done with ai.",
+     "start_seconds": 4172.0,
+     "timestamp": "1:09:32",
+     "deep_link": "https://www.youtube.com/watch?v=AfpZSSx5hMg&t=4172s",
+     "kind": "analysis",
+     "note": "Discussed 24-hour P&L leaderboard data showing top performers and conversion difficulty for call-out rewards."
+    },
+    {
+     "episode_id": "BaTTwIc82kI",
+     "episode_title": "How Social Trading Will Create The Future of Crypto",
+     "start_seconds": 10.0,
+     "timestamp": "0:10",
+     "deep_link": "https://www.youtube.com/watch?v=BaTTwIc82kI&t=10s",
+     "kind": "mention",
+     "note": "FOMO has 10x weekly traders in the last couple of months."
+    },
+    {
+     "episode_id": "ISJOX1zIk_w",
+     "episode_title": "MARKET OPEN: The AI Trade is FINISHED, Elon vs SoftBank, CRYPTO IS BACK, LGW",
+     "start_seconds": 444.0,
+     "timestamp": "7:24",
+     "deep_link": "https://www.youtube.com/watch?v=ISJOX1zIk_w&t=444s",
+     "kind": "analysis",
+     "note": "Speaker discussed FOMO as a consumer trading product that has become the fastest growing trading product in crypto, noting it dominates on-chain and mentioning its social trading features; speaker also mentioned firing up a FOMO account and planning to use it on stream."
+    },
+    {
+     "episode_id": "K8ZtE8QOf48",
+     "episode_title": "MARKET OPEN: Onchain BULL MARKET RAGES, Robinhood Chain ON FIRE, USA x Iran WAR\u2026 STILL?",
+     "start_seconds": 6319.0,
+     "timestamp": "1:45:19",
+     "deep_link": "https://www.youtube.com/watch?v=K8ZtE8QOf48&t=6319s",
+     "kind": "analysis",
+     "note": "Discussed in context of trader Frank's 30-day P&L of $2.3 million."
+    },
+    {
+     "episode_id": "RBJyIBbu_gY",
+     "episode_title": "MARKET OPEN: Memecoins Are BACK. Google's HUGE CapEx Bet. TSLA/SPCX in TROUBLE...",
+     "start_seconds": 1328.0,
+     "timestamp": "22:08",
+     "deep_link": "https://www.youtube.com/watch?v=RBJyIBbu_gY&t=1328s",
+     "kind": "analysis",
+     "note": "A meme coin where speakers observed extreme activity and thesis posting, describing it as an intriguing and unsolved game involving on-chain minting and potential short squeeze mechanics; most holders were described as being in FOMO (80-90%)."
+    },
+    {
+     "episode_id": "SUtNB4f7msQ",
+     "episode_title": "MARKET OPEN: Crypto is in SHAMBLES, COGNITION BEEF, Who Cares About the US 10Y Yield?",
+     "start_seconds": 1079.0,
+     "timestamp": "17:59",
+     "deep_link": "https://www.youtube.com/watch?v=SUtNB4f7msQ&t=1079s",
+     "kind": "mention",
+     "note": "Referenced in hypothetical example about someone named UniPCS being up 15 million on it."
+    },
+    {
+     "episode_id": "T8OaFXXQzu4",
+     "episode_title": "MARKET OPEN: I\u2019m BACK, Crypto Onchain Is EUPHORIC\u2026 Is the MEMORY TRADE Over?",
+     "start_seconds": 1800.0,
+     "timestamp": "30:00",
+     "deep_link": "https://www.youtube.com/watch?v=T8OaFXXQzu4&t=1800s",
+     "kind": "analysis",
+     "note": "Speaker identified FOMO as a social trading platform competing in a war on mobile trading, noting it has 10X'd weekly traders in the last couple months."
+    },
+    {
+     "episode_id": "T8OaFXXQzu4",
+     "episode_title": "MARKET OPEN: I\u2019m BACK, Crypto Onchain Is EUPHORIC\u2026 Is the MEMORY TRADE Over?",
+     "start_seconds": 1859.0,
+     "timestamp": "30:59",
+     "deep_link": "https://www.youtube.com/watch?v=T8OaFXXQzu4&t=1859s",
+     "kind": "mention",
+     "note": "FOMO is mentioned as having 10x weekly traders in the last couple of months."
+    },
+    {
+     "episode_id": "Tx-smNdAO5k",
+     "episode_title": "FIRST TIME: Live call-ins, Crypto is Electric, and Private AI",
+     "start_seconds": 1427.0,
+     "timestamp": "23:47",
+     "deep_link": "https://www.youtube.com/watch?v=Tx-smNdAO5k&t=1427s",
+     "kind": "analysis",
+     "note": "Guest described starting with $150 entry, hitting it early, then returning to it later with $200K profit; guest also mentioned $200K P&L on FOMO."
+    },
+    {
+     "episode_id": "YnTrO3p-Jkk",
+     "episode_title": "MARKET OPEN: FOMC TODAY, Crypto CLARITY FAILED, Kevin Warsh Has the WORLD AT HIS MERCY",
+     "start_seconds": 5699.0,
+     "timestamp": "1:34:59",
+     "deep_link": "https://www.youtube.com/watch?v=YnTrO3p-Jkk&t=5699s",
+     "kind": "analysis",
+     "note": "Speaker reports a P&L of 200K on FOMO from an initial investment of a couple hundred dollars, and notes it can be seen on the chart."
+    },
+    {
+     "episode_id": "Z8PbXmkpyPI",
+     "episode_title": "MARKET OPEN: Robinhood Chain is ON FIRE, WAR & RATE HIKES, BITCOIN is in TROUBLE",
+     "start_seconds": 4322.0,
+     "timestamp": "1:12:02",
+     "deep_link": "https://www.youtube.com/watch?v=Z8PbXmkpyPI&t=4322s",
+     "kind": "analysis",
+     "note": "Speaker discussed that 'bonk guy' got on FOMO in public and ran it back, generating a 7 million dollar 30-day PNL on the coin."
+    },
+    {
+     "episode_id": "Z8PbXmkpyPI",
+     "episode_title": "MARKET OPEN: Robinhood Chain is ON FIRE, WAR & RATE HIKES, BITCOIN is in TROUBLE",
+     "start_seconds": 5904.0,
+     "timestamp": "1:38:24",
+     "deep_link": "https://www.youtube.com/watch?v=Z8PbXmkpyPI&t=5904s",
+     "kind": "mention",
+     "note": "Guest AJC is reported to be up $2.8 million on FOMO in the last 30 days."
+    },
+    {
+     "episode_id": "al1M7HzuL_k",
+     "episode_title": "MARKET OPEN: Crypto REFUSES to Die... The Memory Trade is Back. AI Took Over Runescape..!?",
+     "start_seconds": 5314.0,
+     "timestamp": "1:28:34",
+     "deep_link": "https://www.youtube.com/watch?v=al1M7HzuL_k&t=5314s",
+     "kind": "analysis",
+     "note": "The speaker claims to be up $285,000 in the last 30 days on FOMO and discusses it as part of learning to trade meme coins."
+    },
+    {
+     "episode_id": "e-78NJfON10",
+     "episode_title": "STOCK MARKET OPEN: The JENSEN FILES Continue, Crypto Might NOT SURVIVE, WTF DO WE DO NOW?",
+     "start_seconds": 1436.0,
+     "timestamp": "23:56",
+     "deep_link": "https://www.youtube.com/watch?v=e-78NJfON10&t=1436s",
+     "kind": "analysis",
+     "note": "Speaker states they have a long position entry on FOMO from 777 and describes it as a good entry."
+    },
+    {
+     "episode_id": "e-78NJfON10",
+     "episode_title": "STOCK MARKET OPEN: The JENSEN FILES Continue, Crypto Might NOT SURVIVE, WTF DO WE DO NOW?",
+     "start_seconds": 8824.0,
+     "timestamp": "2:27:04",
+     "deep_link": "https://www.youtube.com/watch?v=e-78NJfON10&t=8824s",
+     "kind": "analysis",
+     "note": "Speaker asks 'Is anyone long on FOMO?' and discusses position considerations for the asset."
+    },
+    {
+     "episode_id": "g3sOjMh2gMs",
+     "episode_title": "MARKET OPEN: Crypto RETURNS to a RAGING BULL MARKET, BITCOIN is BACK, Memory Bros BUYING OUR COINS",
+     "start_seconds": 6208.0,
+     "timestamp": "1:43:28",
+     "deep_link": "https://www.youtube.com/watch?v=g3sOjMh2gMs&t=6208s",
+     "kind": "analysis",
+     "note": "Speaker states they joined the company behind FOMO and watched it grow."
+    },
+    {
+     "episode_id": "iXz21nHx7Cc",
+     "episode_title": "LIVE: The WAR on Cloudflare, TAX THE RICH Rally, MLB Lockout & Crypto\u2019s RESURGENCE",
+     "start_seconds": 7641.0,
+     "timestamp": "2:07:21",
+     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=7641s",
+     "kind": "analysis",
+     "note": "FOMO is described as an on-chain trading app that resembles what Slingshot became; speaker is interested in it and considers on-chain trading as gambling."
+    },
+    {
+     "episode_id": "ma5DVQEZNXI",
+     "episode_title": "MARKET OPEN: Anthropic Has LOST IT, Crypto is BATTLE TESTED, Day 2 of the SECURITY PANIC,",
+     "start_seconds": 7700.0,
+     "timestamp": "2:08:20",
+     "deep_link": "https://www.youtube.com/watch?v=ma5DVQEZNXI&t=7700s",
+     "kind": "mention",
+     "note": "Referenced as comparison point for Pump app daily fees and in context of a liquidation event."
+    },
+    {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 1960.0,
+     "timestamp": "32:40",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=1960s",
+     "kind": "analysis",
+     "note": "Discussed as a consumer app for on-chain trading that people were paying attention to; speaker notes FOMO had perps pivot and was similar to what Slingshot was building."
+    },
+    {
+     "episode_id": "v-HZM9Ei7KI",
+     "episode_title": "HDF: Fixing Memecoin Launchpads, The State of Crypto, Innovating and More | TG Podcast",
+     "start_seconds": 1754.0,
+     "timestamp": "29:14",
+     "deep_link": "https://www.youtube.com/watch?v=v-HZM9Ei7KI&t=1754s",
+     "kind": "analysis",
+     "note": "Speaker identifies FOMO as a good example of a really cool product that has been building relentlessly in a dead market with up-and-to-the-right metrics and unique features."
+    },
+    {
+     "episode_id": "v2wEYM8z3tM",
+     "episode_title": "LIVE: Bubble Boi INTERVIEW (5PM EST)! Stock Market DOWN\u2026 Sam Altman vs Elon?! OpenAI in Trouble?",
+     "start_seconds": 9005.0,
+     "timestamp": "2:30:05",
+     "deep_link": "https://www.youtube.com/watch?v=v2wEYM8z3tM&t=9005s",
+     "kind": "analysis",
+     "note": "Described as 'the greatest crypto app of all time' and stated to be 'a thousand times better than the PumpFun app.'"
+    }
+   ],
+   "episode_count": 24,
+   "single_reference": false
+  },
+  {
    "symbol": "AVAX",
    "name": "Avalanche",
    "asset_class": "crypto",
@@ -170039,260 +170473,6 @@
     }
    ],
    "episode_count": 29,
-   "single_reference": false
-  },
-  {
-   "symbol": "FOMO",
-   "name": "FOMO",
-   "asset_class": "other",
-   "mentions": 27,
-   "analysis": 19,
-   "moments": [
-    {
-     "episode_id": "1ahQTWKI5XM",
-     "episode_title": "Zora: Taking Over Crypto, MrBeast's Investment, Creator Coins and More | TG Podcast",
-     "start_seconds": 1728.0,
-     "timestamp": "28:48",
-     "deep_link": "https://www.youtube.com/watch?v=1ahQTWKI5XM&t=1728s",
-     "kind": "mention",
-     "note": "Mentioned as one of the top apps in the app store in crypto."
-    },
-    {
-     "episode_id": "3In1m6tg9Fk",
-     "episode_title": "MARKET OPEN: Crypto Onchain BULL MARKET, AI PSYCHOSIS, Is the US Going BACK TO WAR?",
-     "start_seconds": 1559.0,
-     "timestamp": "25:59",
-     "deep_link": "https://www.youtube.com/watch?v=3In1m6tg9Fk&t=1559s",
-     "kind": "analysis",
-     "note": "On-chain social game platform with $850K in revenue; discussed in context of viral trading stories and leaderboards."
-    },
-    {
-     "episode_id": "6-igMd6Bzyw",
-     "episode_title": "STOCK MARKET OPEN: Anthropic IPO is TODAY, TomorrowX Summit RECAP, What's NEXT?",
-     "start_seconds": 3977.0,
-     "timestamp": "1:06:17",
-     "deep_link": "https://www.youtube.com/watch?v=6-igMd6Bzyw&t=3977s",
-     "kind": "analysis",
-     "note": "Discussion of positioning on FOMO with mentions of investments at various price levels and positions."
-    },
-    {
-     "episode_id": "7ya40HG342s",
-     "episode_title": "MARKET OPEN: SOLANA IS BACK, CPI TODAY, The USA is in a PICKLE!",
-     "start_seconds": 2155.0,
-     "timestamp": "35:55",
-     "deep_link": "https://www.youtube.com/watch?v=7ya40HG342s&t=2155s",
-     "kind": "mention",
-     "note": "FOMO mentioned as a competitor to Pump on the social side."
-    },
-    {
-     "episode_id": "8ePuL0cxNnA",
-     "episode_title": "MARKET OPEN: AI DOOM, Stocks are PANICKING, Dario Has LOST IT, Crypto CLARITY Coming Soon",
-     "start_seconds": 6708.0,
-     "timestamp": "1:51:48",
-     "deep_link": "https://www.youtube.com/watch?v=8ePuL0cxNnA&t=6708s",
-     "kind": "mention",
-     "note": "Mentioned as attacking PumpFun's social trading business model directly."
-    },
-    {
-     "episode_id": "A0CG85wTeVc",
-     "episode_title": "LIVE: Trading Trump Headlines, USA vs IRAN War Gets WORSE... + Is Crypto Back!?",
-     "start_seconds": 788.0,
-     "timestamp": "13:08",
-     "deep_link": "https://www.youtube.com/watch?v=A0CG85wTeVc&t=788s",
-     "kind": "analysis",
-     "note": "Speaker discusses FOMO holder list quality and mentions checking holder positions, indicating FOMO appears to be a platform or asset with visible holder tracking."
-    },
-    {
-     "episode_id": "AfpZSSx5hMg",
-     "episode_title": "Market Open: AMC tokenized stock, crypto is EUPHORIA, we done with ai.",
-     "start_seconds": 900.0,
-     "timestamp": "15:00",
-     "deep_link": "https://www.youtube.com/watch?v=AfpZSSx5hMg&t=900s",
-     "kind": "analysis",
-     "note": "Speaker discussed FOMO as being in direct competition with PUMP for top spot in social trading, with FOMO revenue going strong, and both projects locked in intense competition on-chain."
-    },
-    {
-     "episode_id": "AfpZSSx5hMg",
-     "episode_title": "Market Open: AMC tokenized stock, crypto is EUPHORIA, we done with ai.",
-     "start_seconds": 4172.0,
-     "timestamp": "1:09:32",
-     "deep_link": "https://www.youtube.com/watch?v=AfpZSSx5hMg&t=4172s",
-     "kind": "analysis",
-     "note": "Discussed 24-hour P&L leaderboard data showing top performers and conversion difficulty for call-out rewards."
-    },
-    {
-     "episode_id": "BaTTwIc82kI",
-     "episode_title": "How Social Trading Will Create The Future of Crypto",
-     "start_seconds": 10.0,
-     "timestamp": "0:10",
-     "deep_link": "https://www.youtube.com/watch?v=BaTTwIc82kI&t=10s",
-     "kind": "mention",
-     "note": "FOMO has 10x weekly traders in the last couple of months."
-    },
-    {
-     "episode_id": "ISJOX1zIk_w",
-     "episode_title": "MARKET OPEN: The AI Trade is FINISHED, Elon vs SoftBank, CRYPTO IS BACK, LGW",
-     "start_seconds": 444.0,
-     "timestamp": "7:24",
-     "deep_link": "https://www.youtube.com/watch?v=ISJOX1zIk_w&t=444s",
-     "kind": "analysis",
-     "note": "Speaker discussed FOMO as a consumer trading product that has become the fastest growing trading product in crypto, noting it dominates on-chain and mentioning its social trading features; speaker also mentioned firing up a FOMO account and planning to use it on stream."
-    },
-    {
-     "episode_id": "K8ZtE8QOf48",
-     "episode_title": "MARKET OPEN: Onchain BULL MARKET RAGES, Robinhood Chain ON FIRE, USA x Iran WAR\u2026 STILL?",
-     "start_seconds": 6319.0,
-     "timestamp": "1:45:19",
-     "deep_link": "https://www.youtube.com/watch?v=K8ZtE8QOf48&t=6319s",
-     "kind": "analysis",
-     "note": "Discussed in context of trader Frank's 30-day P&L of $2.3 million."
-    },
-    {
-     "episode_id": "RBJyIBbu_gY",
-     "episode_title": "MARKET OPEN: Memecoins Are BACK. Google's HUGE CapEx Bet. TSLA/SPCX in TROUBLE...",
-     "start_seconds": 1328.0,
-     "timestamp": "22:08",
-     "deep_link": "https://www.youtube.com/watch?v=RBJyIBbu_gY&t=1328s",
-     "kind": "analysis",
-     "note": "A meme coin where speakers observed extreme activity and thesis posting, describing it as an intriguing and unsolved game involving on-chain minting and potential short squeeze mechanics; most holders were described as being in FOMO (80-90%)."
-    },
-    {
-     "episode_id": "SUtNB4f7msQ",
-     "episode_title": "MARKET OPEN: Crypto is in SHAMBLES, COGNITION BEEF, Who Cares About the US 10Y Yield?",
-     "start_seconds": 1079.0,
-     "timestamp": "17:59",
-     "deep_link": "https://www.youtube.com/watch?v=SUtNB4f7msQ&t=1079s",
-     "kind": "mention",
-     "note": "Referenced in hypothetical example about someone named UniPCS being up 15 million on it."
-    },
-    {
-     "episode_id": "T8OaFXXQzu4",
-     "episode_title": "MARKET OPEN: I\u2019m BACK, Crypto Onchain Is EUPHORIC\u2026 Is the MEMORY TRADE Over?",
-     "start_seconds": 1800.0,
-     "timestamp": "30:00",
-     "deep_link": "https://www.youtube.com/watch?v=T8OaFXXQzu4&t=1800s",
-     "kind": "analysis",
-     "note": "Speaker identified FOMO as a social trading platform competing in a war on mobile trading, noting it has 10X'd weekly traders in the last couple months."
-    },
-    {
-     "episode_id": "T8OaFXXQzu4",
-     "episode_title": "MARKET OPEN: I\u2019m BACK, Crypto Onchain Is EUPHORIC\u2026 Is the MEMORY TRADE Over?",
-     "start_seconds": 1859.0,
-     "timestamp": "30:59",
-     "deep_link": "https://www.youtube.com/watch?v=T8OaFXXQzu4&t=1859s",
-     "kind": "mention",
-     "note": "FOMO is mentioned as having 10x weekly traders in the last couple of months."
-    },
-    {
-     "episode_id": "Tx-smNdAO5k",
-     "episode_title": "FIRST TIME: Live call-ins, Crypto is Electric, and Private AI",
-     "start_seconds": 1427.0,
-     "timestamp": "23:47",
-     "deep_link": "https://www.youtube.com/watch?v=Tx-smNdAO5k&t=1427s",
-     "kind": "analysis",
-     "note": "Guest described starting with $150 entry, hitting it early, then returning to it later with $200K profit; guest also mentioned $200K P&L on FOMO."
-    },
-    {
-     "episode_id": "YnTrO3p-Jkk",
-     "episode_title": "MARKET OPEN: FOMC TODAY, Crypto CLARITY FAILED, Kevin Warsh Has the WORLD AT HIS MERCY",
-     "start_seconds": 5699.0,
-     "timestamp": "1:34:59",
-     "deep_link": "https://www.youtube.com/watch?v=YnTrO3p-Jkk&t=5699s",
-     "kind": "analysis",
-     "note": "Speaker reports a P&L of 200K on FOMO from an initial investment of a couple hundred dollars, and notes it can be seen on the chart."
-    },
-    {
-     "episode_id": "Z8PbXmkpyPI",
-     "episode_title": "MARKET OPEN: Robinhood Chain is ON FIRE, WAR & RATE HIKES, BITCOIN is in TROUBLE",
-     "start_seconds": 4322.0,
-     "timestamp": "1:12:02",
-     "deep_link": "https://www.youtube.com/watch?v=Z8PbXmkpyPI&t=4322s",
-     "kind": "analysis",
-     "note": "Speaker discussed that 'bonk guy' got on FOMO in public and ran it back, generating a 7 million dollar 30-day PNL on the coin."
-    },
-    {
-     "episode_id": "Z8PbXmkpyPI",
-     "episode_title": "MARKET OPEN: Robinhood Chain is ON FIRE, WAR & RATE HIKES, BITCOIN is in TROUBLE",
-     "start_seconds": 5904.0,
-     "timestamp": "1:38:24",
-     "deep_link": "https://www.youtube.com/watch?v=Z8PbXmkpyPI&t=5904s",
-     "kind": "mention",
-     "note": "Guest AJC is reported to be up $2.8 million on FOMO in the last 30 days."
-    },
-    {
-     "episode_id": "al1M7HzuL_k",
-     "episode_title": "MARKET OPEN: Crypto REFUSES to Die... The Memory Trade is Back. AI Took Over Runescape..!?",
-     "start_seconds": 5314.0,
-     "timestamp": "1:28:34",
-     "deep_link": "https://www.youtube.com/watch?v=al1M7HzuL_k&t=5314s",
-     "kind": "analysis",
-     "note": "The speaker claims to be up $285,000 in the last 30 days on FOMO and discusses it as part of learning to trade meme coins."
-    },
-    {
-     "episode_id": "e-78NJfON10",
-     "episode_title": "STOCK MARKET OPEN: The JENSEN FILES Continue, Crypto Might NOT SURVIVE, WTF DO WE DO NOW?",
-     "start_seconds": 1436.0,
-     "timestamp": "23:56",
-     "deep_link": "https://www.youtube.com/watch?v=e-78NJfON10&t=1436s",
-     "kind": "analysis",
-     "note": "Speaker states they have a long position entry on FOMO from 777 and describes it as a good entry."
-    },
-    {
-     "episode_id": "e-78NJfON10",
-     "episode_title": "STOCK MARKET OPEN: The JENSEN FILES Continue, Crypto Might NOT SURVIVE, WTF DO WE DO NOW?",
-     "start_seconds": 8824.0,
-     "timestamp": "2:27:04",
-     "deep_link": "https://www.youtube.com/watch?v=e-78NJfON10&t=8824s",
-     "kind": "analysis",
-     "note": "Speaker asks 'Is anyone long on FOMO?' and discusses position considerations for the asset."
-    },
-    {
-     "episode_id": "g3sOjMh2gMs",
-     "episode_title": "MARKET OPEN: Crypto RETURNS to a RAGING BULL MARKET, BITCOIN is BACK, Memory Bros BUYING OUR COINS",
-     "start_seconds": 6208.0,
-     "timestamp": "1:43:28",
-     "deep_link": "https://www.youtube.com/watch?v=g3sOjMh2gMs&t=6208s",
-     "kind": "analysis",
-     "note": "Speaker states they joined the company behind FOMO and watched it grow."
-    },
-    {
-     "episode_id": "iXz21nHx7Cc",
-     "episode_title": "LIVE: The WAR on Cloudflare, TAX THE RICH Rally, MLB Lockout & Crypto\u2019s RESURGENCE",
-     "start_seconds": 7641.0,
-     "timestamp": "2:07:21",
-     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=7641s",
-     "kind": "analysis",
-     "note": "FOMO is described as an on-chain trading app that resembles what Slingshot became; speaker is interested in it and considers on-chain trading as gambling."
-    },
-    {
-     "episode_id": "ma5DVQEZNXI",
-     "episode_title": "MARKET OPEN: Anthropic Has LOST IT, Crypto is BATTLE TESTED, Day 2 of the SECURITY PANIC,",
-     "start_seconds": 7700.0,
-     "timestamp": "2:08:20",
-     "deep_link": "https://www.youtube.com/watch?v=ma5DVQEZNXI&t=7700s",
-     "kind": "mention",
-     "note": "Referenced as comparison point for Pump app daily fees and in context of a liquidation event."
-    },
-    {
-     "episode_id": "v-HZM9Ei7KI",
-     "episode_title": "HDF: Fixing Memecoin Launchpads, The State of Crypto, Innovating and More | TG Podcast",
-     "start_seconds": 1754.0,
-     "timestamp": "29:14",
-     "deep_link": "https://www.youtube.com/watch?v=v-HZM9Ei7KI&t=1754s",
-     "kind": "analysis",
-     "note": "Speaker identifies FOMO as a good example of a really cool product that has been building relentlessly in a dead market with up-and-to-the-right metrics and unique features."
-    },
-    {
-     "episode_id": "v2wEYM8z3tM",
-     "episode_title": "LIVE: Bubble Boi INTERVIEW (5PM EST)! Stock Market DOWN\u2026 Sam Altman vs Elon?! OpenAI in Trouble?",
-     "start_seconds": 9005.0,
-     "timestamp": "2:30:05",
-     "deep_link": "https://www.youtube.com/watch?v=v2wEYM8z3tM&t=9005s",
-     "kind": "analysis",
-     "note": "Described as 'the greatest crypto app of all time' and stated to be 'a thousand times better than the PumpFun app.'"
-    }
-   ],
-   "episode_count": 23,
    "single_reference": false
   },
   {
@@ -181918,6 +182098,233 @@
    "single_reference": false
   },
   {
+   "symbol": "COMP",
+   "name": "Compound",
+   "asset_class": "crypto",
+   "mentions": 24,
+   "analysis": 11,
+   "moments": [
+    {
+     "episode_id": "1IyrmA7UyZU",
+     "episode_title": "MARKET OPEN: Crypto is ON FIRE, ROBINHOOD CHAIN is Coming, NVIDIA EARNINGS TODAY",
+     "start_seconds": 7914.0,
+     "timestamp": "2:11:54",
+     "deep_link": "https://www.youtube.com/watch?v=1IyrmA7UyZU&t=7914s",
+     "kind": "analysis",
+     "note": "Speaker expressed desire for Compound to go to zero, criticizing it as an overvalued token with toxic lab equity split that has extracted value from the DAO."
+    },
+    {
+     "episode_id": "1PbYRDLVKvk",
+     "episode_title": "Smac: How To Make It, AI Girlfriends, Market Uncertainty | TG Podcast",
+     "start_seconds": 217.0,
+     "timestamp": "3:37",
+     "deep_link": "https://www.youtube.com/watch?v=1PbYRDLVKvk&t=217s",
+     "kind": "mention",
+     "note": "Speaker mentions Compound VC as their employer/fund affiliation and discusses their role there."
+    },
+    {
+     "episode_id": "2tMMfjBqgvo",
+     "episode_title": "Papertrade Launch, 1000x Leverage & Onchain War Stories - blurr",
+     "start_seconds": 2714.0,
+     "timestamp": "45:14",
+     "deep_link": "https://www.youtube.com/watch?v=2tMMfjBqgvo&t=2714s",
+     "kind": "analysis",
+     "note": "Speaker described being one of the first deposits into Compound when it launched around late 2018, observing the 18 decimal place ticker incrementing and recognizing it as a significant signal for DeFi development."
+    },
+    {
+     "episode_id": "3mbHm1CJVho",
+     "episode_title": "How Crypto Came Back From The Dead... [Stream Recap]",
+     "start_seconds": 267.0,
+     "timestamp": "4:27",
+     "deep_link": "https://www.youtube.com/watch?v=3mbHm1CJVho&t=267s",
+     "kind": "analysis",
+     "note": "NASDAQ flat."
+    },
+    {
+     "episode_id": "8Xdyla5sLF8",
+     "episode_title": "Why Bitcoin Is One Headline Away From Going Parabolic - Robert Leshner",
+     "start_seconds": 218.0,
+     "timestamp": "3:38",
+     "deep_link": "https://www.youtube.com/watch?v=8Xdyla5sLF8&t=218s",
+     "kind": "analysis",
+     "note": "Robert Leshner discusses his work building the Compound protocol starting in 2017, and describes a historical bug in an upgrade where a missing character in contract code caused miscalculation of reward token distribution."
+    },
+    {
+     "episode_id": "8Xdyla5sLF8",
+     "episode_title": "Why Bitcoin Is One Headline Away From Going Parabolic - Robert Leshner",
+     "start_seconds": 2335.0,
+     "timestamp": "38:55",
+     "deep_link": "https://www.youtube.com/watch?v=8Xdyla5sLF8&t=2335s",
+     "kind": "mention",
+     "note": "Named as a borrowing protocol alongside Aave that will be affected by protocol improvements."
+    },
+    {
+     "episode_id": "EHBKX1IuRC8",
+     "episode_title": "Anil Lulla: How Crypto & AI Intertwine,  Building Delphi, and More | TG Podcast",
+     "start_seconds": 341.0,
+     "timestamp": "5:41",
+     "deep_link": "https://www.youtube.com/watch?v=EHBKX1IuRC8&t=341s",
+     "kind": "mention",
+     "note": "Founders did consulting work with Compound as one of the early DeFi protocols."
+    },
+    {
+     "episode_id": "EqC_yRXn8Qk",
+     "episode_title": "Why Prediction Markets Are Taking Over... (Tulip King)",
+     "start_seconds": 4447.0,
+     "timestamp": "1:14:07",
+     "deep_link": "https://www.youtube.com/watch?v=EqC_yRXn8Qk&t=4447s",
+     "kind": "mention",
+     "note": "Named among projects relying on ability to liquidate positions on-chain following Uniswap launch."
+    },
+    {
+     "episode_id": "HcTbyMPG8V0",
+     "episode_title": "Ansem\u2019s Secret To Getting 10x Richer In Crypto NOW",
+     "start_seconds": 2469.0,
+     "timestamp": "41:09",
+     "deep_link": "https://www.youtube.com/watch?v=HcTbyMPG8V0&t=2469s",
+     "kind": "mention",
+     "note": "Speaker mentioned missing Compound and other early DeFi activities in 2019-2020 while checked out from crypto markets."
+    },
+    {
+     "episode_id": "LDykU1HsoZI",
+     "episode_title": "MARKET OPEN: FOMC TODAY, Crypto CLARITY FAILED, Kevin Warsh Has the WORLD AT HIS MERCY",
+     "start_seconds": 9623.0,
+     "timestamp": "2:40:23",
+     "deep_link": "https://www.youtube.com/watch?v=LDykU1HsoZI&t=9623s",
+     "kind": "mention",
+     "note": "Referenced as an example of a project that treats token holders poorly."
+    },
+    {
+     "episode_id": "MyyHbO_3sds",
+     "episode_title": "Magus: Longing $BTC, Losing 65% of Portfolio, Best Trades, and More | TG Podcast",
+     "start_seconds": 470.0,
+     "timestamp": "7:50",
+     "deep_link": "https://www.youtube.com/watch?v=MyyHbO_3sds&t=470s",
+     "kind": "mention",
+     "note": "Friend recommended getting into Compound during DeFi summer 2020."
+    },
+    {
+     "episode_id": "VwzVPobrVdQ",
+     "episode_title": "LIVE: Bitcoin & Saylor Are TUMBLING... Micron Earnings Today (HUGE)!! Fear Is Rising... oh no.",
+     "start_seconds": 5608.0,
+     "timestamp": "1:33:28",
+     "deep_link": "https://www.youtube.com/watch?v=VwzVPobrVdQ&t=5608s",
+     "kind": "mention",
+     "note": "Cosby (Nasdaq Composite) rebounded after a circuit breaker day with a +3.3% gain."
+    },
+    {
+     "episode_id": "cfaX5Toj6NQ",
+     "episode_title": "Tulip King - Zcash to a Trillion, Onchain Options & AI-Secured Bitcoin",
+     "start_seconds": 1893.0,
+     "timestamp": "31:33",
+     "deep_link": "https://www.youtube.com/watch?v=cfaX5Toj6NQ&t=1893s",
+     "kind": "mention",
+     "note": "Compound is mentioned in passing as an example of a project that treats its token holders poorly, in contrast to dYdX's approach."
+    },
+    {
+     "episode_id": "iXz21nHx7Cc",
+     "episode_title": "LIVE: The WAR on Cloudflare, TAX THE RICH Rally, MLB Lockout & Crypto\u2019s RESURGENCE",
+     "start_seconds": 7388.0,
+     "timestamp": "2:03:08",
+     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=7388s",
+     "kind": "analysis",
+     "note": "Compound launched around June 2020 with liquidity mining and 130% APY; speaker threw money into it after calculating the yields."
+    },
+    {
+     "episode_id": "iXz21nHx7Cc",
+     "episode_title": "LIVE: The WAR on Cloudflare, TAX THE RICH Rally, MLB Lockout & Crypto\u2019s RESURGENCE",
+     "start_seconds": 8149.0,
+     "timestamp": "2:15:49",
+     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=8149s",
+     "kind": "analysis",
+     "note": "Discussed as a yield farm token with 3,000% APY; speaker bought it and farmed it, achieving over 20% portfolio gain in a single day."
+    },
+    {
+     "episode_id": "j6XD4YtbLTk",
+     "episode_title": "STOCK MARKET OPEN: The JENSEN FILES Continue, Crypto Might NOT SURVIVE, WTF DO WE DO NOW?",
+     "start_seconds": 8086.0,
+     "timestamp": "2:14:46",
+     "deep_link": "https://www.youtube.com/watch?v=j6XD4YtbLTk&t=8086s",
+     "kind": "mention",
+     "note": "Nasdaq is down 2.5 percent."
+    },
+    {
+     "episode_id": "lthyBAEo69c",
+     "episode_title": "Stocks & Crypto Are About To Change Forever... [Stream Recap]",
+     "start_seconds": 1368.0,
+     "timestamp": "22:48",
+     "deep_link": "https://www.youtube.com/watch?v=lthyBAEo69c&t=1368s",
+     "kind": "analysis",
+     "note": "Protocol discussed in detail regarding a 2020-2021 upgrade exploit involving a missing character in a contract that caused miscalculation of reward token distribution, resulting in some users receiving zero tokens while others received large amounts."
+    },
+    {
+     "episode_id": "lthyBAEo69c",
+     "episode_title": "Stocks & Crypto Are About To Change Forever... [Stream Recap]",
+     "start_seconds": 1864.0,
+     "timestamp": "31:04",
+     "deep_link": "https://www.youtube.com/watch?v=lthyBAEo69c&t=1864s",
+     "kind": "mention",
+     "note": "Mentioned as an early DeFi protocol (Compound V1) that early adopters used in 2018."
+    },
+    {
+     "episode_id": "qMZrZYUrRYg",
+     "episode_title": "Tarun Chitra: Analyzing The Market, The Issue With Creator Coins, Launchcoin and More | TG Podcast",
+     "start_seconds": 278.0,
+     "timestamp": "4:38",
+     "deep_link": "https://www.youtube.com/watch?v=qMZrZYUrRYg&t=278s",
+     "kind": "mention",
+     "note": "Mentioned as having grown a lot alongside Uniswap, contributing to recognition that DeFi was real."
+    },
+    {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 1706.0,
+     "timestamp": "28:26",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=1706s",
+     "kind": "analysis",
+     "note": "Speaker described Compound as an early DeFi project that launched around June 2020 with liquidity mining, offering 130% APY and was one of the original DeFi projects with a white paper."
+    },
+    {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 2467.0,
+     "timestamp": "41:07",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=2467s",
+     "kind": "analysis",
+     "note": "Speaker discussed buying Compound tokens that were offering high APY (3,000%) in a yield farming setup, which he farmed and then sold for over 20% portfolio gains in a single day."
+    },
+    {
+     "episode_id": "rRrmPdsJWEM",
+     "episode_title": "Tulip King - Why Memecoins Stopped Being Easy",
+     "start_seconds": 1264.0,
+     "timestamp": "21:04",
+     "deep_link": "https://www.youtube.com/watch?v=rRrmPdsJWEM&t=1264s",
+     "kind": "analysis",
+     "note": "Speaker criticizes Compound as an overvalued token with toxic DAO equity split, stating it extracted value from the DAO and comparing unfavorably to other projects; speaker expresses desire to see it go to zero."
+    },
+    {
+     "episode_id": "rRrmPdsJWEM",
+     "episode_title": "Tulip King - Why Memecoins Stopped Being Easy",
+     "start_seconds": 1419.0,
+     "timestamp": "23:39",
+     "deep_link": "https://www.youtube.com/watch?v=rRrmPdsJWEM&t=1419s",
+     "kind": "analysis",
+     "note": "Discussed as a DeFi protocol example where investors made no money; Robert Leshner (founder) is given a pass for early DeFi era while current team faces criticism."
+    },
+    {
+     "episode_id": "zFQZ3hsYGWs",
+     "episode_title": "Meet the BEST Crypto Traders of 2025... (Michael Paik & Ubermendes)",
+     "start_seconds": 896.0,
+     "timestamp": "14:56",
+     "deep_link": "https://www.youtube.com/watch?v=zFQZ3hsYGWs&t=896s",
+     "kind": "mention",
+     "note": "Speaker mentions Compound as an example of DeFi protocol built in the last cycle."
+    }
+   ],
+   "episode_count": 19,
+   "single_reference": false
+  },
+  {
    "symbol": "AXS",
    "name": "Axie Infinity",
    "asset_class": "crypto",
@@ -186732,215 +187139,6 @@
    "single_reference": false
   },
   {
-   "symbol": "COMP",
-   "name": "Compound",
-   "asset_class": "crypto",
-   "mentions": 22,
-   "analysis": 9,
-   "moments": [
-    {
-     "episode_id": "1IyrmA7UyZU",
-     "episode_title": "MARKET OPEN: Crypto is ON FIRE, ROBINHOOD CHAIN is Coming, NVIDIA EARNINGS TODAY",
-     "start_seconds": 7914.0,
-     "timestamp": "2:11:54",
-     "deep_link": "https://www.youtube.com/watch?v=1IyrmA7UyZU&t=7914s",
-     "kind": "analysis",
-     "note": "Speaker expressed desire for Compound to go to zero, criticizing it as an overvalued token with toxic lab equity split that has extracted value from the DAO."
-    },
-    {
-     "episode_id": "1PbYRDLVKvk",
-     "episode_title": "Smac: How To Make It, AI Girlfriends, Market Uncertainty | TG Podcast",
-     "start_seconds": 217.0,
-     "timestamp": "3:37",
-     "deep_link": "https://www.youtube.com/watch?v=1PbYRDLVKvk&t=217s",
-     "kind": "mention",
-     "note": "Speaker mentions Compound VC as their employer/fund affiliation and discusses their role there."
-    },
-    {
-     "episode_id": "2tMMfjBqgvo",
-     "episode_title": "Papertrade Launch, 1000x Leverage & Onchain War Stories - blurr",
-     "start_seconds": 2714.0,
-     "timestamp": "45:14",
-     "deep_link": "https://www.youtube.com/watch?v=2tMMfjBqgvo&t=2714s",
-     "kind": "analysis",
-     "note": "Speaker described being one of the first deposits into Compound when it launched around late 2018, observing the 18 decimal place ticker incrementing and recognizing it as a significant signal for DeFi development."
-    },
-    {
-     "episode_id": "3mbHm1CJVho",
-     "episode_title": "How Crypto Came Back From The Dead... [Stream Recap]",
-     "start_seconds": 267.0,
-     "timestamp": "4:27",
-     "deep_link": "https://www.youtube.com/watch?v=3mbHm1CJVho&t=267s",
-     "kind": "analysis",
-     "note": "NASDAQ flat."
-    },
-    {
-     "episode_id": "8Xdyla5sLF8",
-     "episode_title": "Why Bitcoin Is One Headline Away From Going Parabolic - Robert Leshner",
-     "start_seconds": 218.0,
-     "timestamp": "3:38",
-     "deep_link": "https://www.youtube.com/watch?v=8Xdyla5sLF8&t=218s",
-     "kind": "analysis",
-     "note": "Robert Leshner discusses his work building the Compound protocol starting in 2017, and describes a historical bug in an upgrade where a missing character in contract code caused miscalculation of reward token distribution."
-    },
-    {
-     "episode_id": "8Xdyla5sLF8",
-     "episode_title": "Why Bitcoin Is One Headline Away From Going Parabolic - Robert Leshner",
-     "start_seconds": 2335.0,
-     "timestamp": "38:55",
-     "deep_link": "https://www.youtube.com/watch?v=8Xdyla5sLF8&t=2335s",
-     "kind": "mention",
-     "note": "Named as a borrowing protocol alongside Aave that will be affected by protocol improvements."
-    },
-    {
-     "episode_id": "EHBKX1IuRC8",
-     "episode_title": "Anil Lulla: How Crypto & AI Intertwine,  Building Delphi, and More | TG Podcast",
-     "start_seconds": 341.0,
-     "timestamp": "5:41",
-     "deep_link": "https://www.youtube.com/watch?v=EHBKX1IuRC8&t=341s",
-     "kind": "mention",
-     "note": "Founders did consulting work with Compound as one of the early DeFi protocols."
-    },
-    {
-     "episode_id": "EqC_yRXn8Qk",
-     "episode_title": "Why Prediction Markets Are Taking Over... (Tulip King)",
-     "start_seconds": 4447.0,
-     "timestamp": "1:14:07",
-     "deep_link": "https://www.youtube.com/watch?v=EqC_yRXn8Qk&t=4447s",
-     "kind": "mention",
-     "note": "Named among projects relying on ability to liquidate positions on-chain following Uniswap launch."
-    },
-    {
-     "episode_id": "HcTbyMPG8V0",
-     "episode_title": "Ansem\u2019s Secret To Getting 10x Richer In Crypto NOW",
-     "start_seconds": 2469.0,
-     "timestamp": "41:09",
-     "deep_link": "https://www.youtube.com/watch?v=HcTbyMPG8V0&t=2469s",
-     "kind": "mention",
-     "note": "Speaker mentioned missing Compound and other early DeFi activities in 2019-2020 while checked out from crypto markets."
-    },
-    {
-     "episode_id": "LDykU1HsoZI",
-     "episode_title": "MARKET OPEN: FOMC TODAY, Crypto CLARITY FAILED, Kevin Warsh Has the WORLD AT HIS MERCY",
-     "start_seconds": 9623.0,
-     "timestamp": "2:40:23",
-     "deep_link": "https://www.youtube.com/watch?v=LDykU1HsoZI&t=9623s",
-     "kind": "mention",
-     "note": "Referenced as an example of a project that treats token holders poorly."
-    },
-    {
-     "episode_id": "MyyHbO_3sds",
-     "episode_title": "Magus: Longing $BTC, Losing 65% of Portfolio, Best Trades, and More | TG Podcast",
-     "start_seconds": 470.0,
-     "timestamp": "7:50",
-     "deep_link": "https://www.youtube.com/watch?v=MyyHbO_3sds&t=470s",
-     "kind": "mention",
-     "note": "Friend recommended getting into Compound during DeFi summer 2020."
-    },
-    {
-     "episode_id": "VwzVPobrVdQ",
-     "episode_title": "LIVE: Bitcoin & Saylor Are TUMBLING... Micron Earnings Today (HUGE)!! Fear Is Rising... oh no.",
-     "start_seconds": 5608.0,
-     "timestamp": "1:33:28",
-     "deep_link": "https://www.youtube.com/watch?v=VwzVPobrVdQ&t=5608s",
-     "kind": "mention",
-     "note": "Cosby (Nasdaq Composite) rebounded after a circuit breaker day with a +3.3% gain."
-    },
-    {
-     "episode_id": "cfaX5Toj6NQ",
-     "episode_title": "Tulip King - Zcash to a Trillion, Onchain Options & AI-Secured Bitcoin",
-     "start_seconds": 1893.0,
-     "timestamp": "31:33",
-     "deep_link": "https://www.youtube.com/watch?v=cfaX5Toj6NQ&t=1893s",
-     "kind": "mention",
-     "note": "Compound is mentioned in passing as an example of a project that treats its token holders poorly, in contrast to dYdX's approach."
-    },
-    {
-     "episode_id": "iXz21nHx7Cc",
-     "episode_title": "LIVE: The WAR on Cloudflare, TAX THE RICH Rally, MLB Lockout & Crypto\u2019s RESURGENCE",
-     "start_seconds": 7388.0,
-     "timestamp": "2:03:08",
-     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=7388s",
-     "kind": "analysis",
-     "note": "Compound launched around June 2020 with liquidity mining and 130% APY; speaker threw money into it after calculating the yields."
-    },
-    {
-     "episode_id": "iXz21nHx7Cc",
-     "episode_title": "LIVE: The WAR on Cloudflare, TAX THE RICH Rally, MLB Lockout & Crypto\u2019s RESURGENCE",
-     "start_seconds": 8149.0,
-     "timestamp": "2:15:49",
-     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=8149s",
-     "kind": "analysis",
-     "note": "Discussed as a yield farm token with 3,000% APY; speaker bought it and farmed it, achieving over 20% portfolio gain in a single day."
-    },
-    {
-     "episode_id": "j6XD4YtbLTk",
-     "episode_title": "STOCK MARKET OPEN: The JENSEN FILES Continue, Crypto Might NOT SURVIVE, WTF DO WE DO NOW?",
-     "start_seconds": 8086.0,
-     "timestamp": "2:14:46",
-     "deep_link": "https://www.youtube.com/watch?v=j6XD4YtbLTk&t=8086s",
-     "kind": "mention",
-     "note": "Nasdaq is down 2.5 percent."
-    },
-    {
-     "episode_id": "lthyBAEo69c",
-     "episode_title": "Stocks & Crypto Are About To Change Forever... [Stream Recap]",
-     "start_seconds": 1368.0,
-     "timestamp": "22:48",
-     "deep_link": "https://www.youtube.com/watch?v=lthyBAEo69c&t=1368s",
-     "kind": "analysis",
-     "note": "Protocol discussed in detail regarding a 2020-2021 upgrade exploit involving a missing character in a contract that caused miscalculation of reward token distribution, resulting in some users receiving zero tokens while others received large amounts."
-    },
-    {
-     "episode_id": "lthyBAEo69c",
-     "episode_title": "Stocks & Crypto Are About To Change Forever... [Stream Recap]",
-     "start_seconds": 1864.0,
-     "timestamp": "31:04",
-     "deep_link": "https://www.youtube.com/watch?v=lthyBAEo69c&t=1864s",
-     "kind": "mention",
-     "note": "Mentioned as an early DeFi protocol (Compound V1) that early adopters used in 2018."
-    },
-    {
-     "episode_id": "qMZrZYUrRYg",
-     "episode_title": "Tarun Chitra: Analyzing The Market, The Issue With Creator Coins, Launchcoin and More | TG Podcast",
-     "start_seconds": 278.0,
-     "timestamp": "4:38",
-     "deep_link": "https://www.youtube.com/watch?v=qMZrZYUrRYg&t=278s",
-     "kind": "mention",
-     "note": "Mentioned as having grown a lot alongside Uniswap, contributing to recognition that DeFi was real."
-    },
-    {
-     "episode_id": "rRrmPdsJWEM",
-     "episode_title": "Tulip King - Why Memecoins Stopped Being Easy",
-     "start_seconds": 1264.0,
-     "timestamp": "21:04",
-     "deep_link": "https://www.youtube.com/watch?v=rRrmPdsJWEM&t=1264s",
-     "kind": "analysis",
-     "note": "Speaker criticizes Compound as an overvalued token with toxic DAO equity split, stating it extracted value from the DAO and comparing unfavorably to other projects; speaker expresses desire to see it go to zero."
-    },
-    {
-     "episode_id": "rRrmPdsJWEM",
-     "episode_title": "Tulip King - Why Memecoins Stopped Being Easy",
-     "start_seconds": 1419.0,
-     "timestamp": "23:39",
-     "deep_link": "https://www.youtube.com/watch?v=rRrmPdsJWEM&t=1419s",
-     "kind": "analysis",
-     "note": "Discussed as a DeFi protocol example where investors made no money; Robert Leshner (founder) is given a pass for early DeFi era while current team faces criticism."
-    },
-    {
-     "episode_id": "zFQZ3hsYGWs",
-     "episode_title": "Meet the BEST Crypto Traders of 2025... (Michael Paik & Ubermendes)",
-     "start_seconds": 896.0,
-     "timestamp": "14:56",
-     "deep_link": "https://www.youtube.com/watch?v=zFQZ3hsYGWs&t=896s",
-     "kind": "mention",
-     "note": "Speaker mentions Compound as an example of DeFi protocol built in the last cycle."
-    }
-   ],
-   "episode_count": 18,
-   "single_reference": false
-  },
-  {
    "symbol": "CAT",
    "name": "Caterpillar",
    "asset_class": "stock",
@@ -189773,6 +189971,332 @@
     }
    ],
    "episode_count": 37,
+   "single_reference": false
+  },
+  {
+   "symbol": "LTC",
+   "name": "Litecoin",
+   "asset_class": "crypto",
+   "mentions": 35,
+   "analysis": 7,
+   "moments": [
+    {
+     "episode_id": "1IyrmA7UyZU",
+     "episode_title": "MARKET OPEN: Crypto is ON FIRE, ROBINHOOD CHAIN is Coming, NVIDIA EARNINGS TODAY",
+     "start_seconds": 6864.0,
+     "timestamp": "1:54:24",
+     "deep_link": "https://www.youtube.com/watch?v=1IyrmA7UyZU&t=6864s",
+     "kind": "mention",
+     "note": "Litecoin is mentioned as a top 100 coin that the speaker considers low quality and losing allocation."
+    },
+    {
+     "episode_id": "28UU8BO_ta4",
+     "episode_title": "I Love Rare Books, The SEC Legalizes Crypto, and Why Price Targets Are Too Low",
+     "start_seconds": 2265.0,
+     "timestamp": "37:45",
+     "deep_link": "https://www.youtube.com/watch?v=28UU8BO_ta4&t=2265s",
+     "kind": "analysis",
+     "note": "Speaker discusses litecoin, characterizing it as 'fast bitcoin' but argues 'nobody needs fast bitcoin' and that it 'serves no purpose'."
+    },
+    {
+     "episode_id": "5pAri1RMHrU",
+     "episode_title": "Sokio: Surviving in Crypto, Bear vs Bull, ZCash and More | TG Podcast",
+     "start_seconds": 469.0,
+     "timestamp": "7:49",
+     "deep_link": "https://www.youtube.com/watch?v=5pAri1RMHrU&t=469s",
+     "kind": "mention",
+     "note": "Named as one of the 'dino coins' that pumps when narratives are exhausted."
+    },
+    {
+     "episode_id": "5pHRLKS-UqA",
+     "episode_title": "LIVE: Korean Stocks Are F**KED!!! Anthropic WON..? Trump's FAVORITE Stock (oh no)",
+     "start_seconds": 3759.0,
+     "timestamp": "1:02:39",
+     "deep_link": "https://www.youtube.com/watch?v=5pHRLKS-UqA&t=3759s",
+     "kind": "mention",
+     "note": "Litecoin mentioned alongside Dogecoin as among tokens that are really fried."
+    },
+    {
+     "episode_id": "60AzVdev5hU",
+     "episode_title": "Zcash Is the Only 10x Left - Rekt Mando",
+     "start_seconds": 1864.0,
+     "timestamp": "31:04",
+     "deep_link": "https://www.youtube.com/watch?v=60AzVdev5hU&t=1864s",
+     "kind": "mention",
+     "note": "Mentioned in comparison as having reached 8% of Bitcoin's market cap at its all-time high for multiple months."
+    },
+    {
+     "episode_id": "60AzVdev5hU",
+     "episode_title": "Zcash Is the Only 10x Left - Rekt Mando",
+     "start_seconds": 1882.0,
+     "timestamp": "31:22",
+     "deep_link": "https://www.youtube.com/watch?v=60AzVdev5hU&t=1882s",
+     "kind": "mention",
+     "note": "Mentioned as having correlated movement with Zcash and Bitcoin Cash according to crypto OGs."
+    },
+    {
+     "episode_id": "6Esd0pkRuS4",
+     "episode_title": "Anthropic\u2019s Revenue Leaked, Kelxyz Stops By Stream, and Pumpfun Makes a Comeback",
+     "start_seconds": 978.0,
+     "timestamp": "16:18",
+     "deep_link": "https://www.youtube.com/watch?v=6Esd0pkRuS4&t=978s",
+     "kind": "analysis",
+     "note": "Litecoin's down 1; speaker received angry responses for a Litecoin comment made the previous day."
+    },
+    {
+     "episode_id": "EOkDv8qm8ik",
+     "episode_title": "MARKET OPEN: Binance Suffers the BIGGEST HACK EVER, Stocks are in EVEN WORSE SHAPE, HAPPY FRIDAY",
+     "start_seconds": 1290.0,
+     "timestamp": "21:30",
+     "deep_link": "https://www.youtube.com/watch?v=EOkDv8qm8ik&t=1290s",
+     "kind": "mention",
+     "note": "Litecoin is trading at 276."
+    },
+    {
+     "episode_id": "GZ9X_vk1Z-s",
+     "episode_title": "I Met Dan Romero, Creator Of Farcaster",
+     "start_seconds": 594.0,
+     "timestamp": "9:54",
+     "deep_link": "https://www.youtube.com/watch?v=GZ9X_vk1Z-s&t=594s",
+     "kind": "mention",
+     "note": "Speaker states they added Litecoin as the third asset."
+    },
+    {
+     "episode_id": "ISJOX1zIk_w",
+     "episode_title": "MARKET OPEN: The AI Trade is FINISHED, Elon vs SoftBank, CRYPTO IS BACK, LGW",
+     "start_seconds": 4892.0,
+     "timestamp": "1:21:32",
+     "deep_link": "https://www.youtube.com/watch?v=ISJOX1zIk_w&t=4892s",
+     "kind": "mention",
+     "note": "Litecoin was mentioned in passing."
+    },
+    {
+     "episode_id": "L8LTj8db8qA",
+     "episode_title": "Sam Kazemian: Changing Stablecoins Forever, Government Crypto Adoption and More | TG Podcast",
+     "start_seconds": 20.0,
+     "timestamp": "0:20",
+     "deep_link": "https://www.youtube.com/watch?v=L8LTj8db8qA&t=20s",
+     "kind": "mention",
+     "note": "Speaker mentions mining Litecoin as one of the OG coins."
+    },
+    {
+     "episode_id": "LYHkHj7VPjg",
+     "episode_title": "The GTA 6 Leaker Won and Everything Depends On NVDA",
+     "start_seconds": 1824.0,
+     "timestamp": "30:24",
+     "deep_link": "https://www.youtube.com/watch?v=LYHkHj7VPjg&t=1824s",
+     "kind": "mention",
+     "note": "Speaker notes Litecoin is still ranked in top 100 coins, used as an example of outdated holdings."
+    },
+    {
+     "episode_id": "O8emx084UIg",
+     "episode_title": "David Hoffman: Changing Ethereum Forever, ETH Treasuries, and More | TG Podcast",
+     "start_seconds": 864.0,
+     "timestamp": "14:24",
+     "deep_link": "https://www.youtube.com/watch?v=O8emx084UIg&t=864s",
+     "kind": "mention",
+     "note": "Mentioned as recently launching a treasury company as part of the emerging 'treasury company meta' trend."
+    },
+    {
+     "episode_id": "SN73iG5AhGk",
+     "episode_title": "LIVE: What Do We Do With SATOSHI\u2019S COINS? OpenAI & Anthropic BREAK Cryptography, Is Bitcoin DOOMED?",
+     "start_seconds": 5638.0,
+     "timestamp": "1:33:58",
+     "deep_link": "https://www.youtube.com/watch?v=SN73iG5AhGk&t=5638s",
+     "kind": "mention",
+     "note": "Mentioned as a testnet where the big blocks upgrade was planned to be shipped before mainnet deployment."
+    },
+    {
+     "episode_id": "XLZO42nzxzI",
+     "episode_title": "Bitcoin is 63K!? Crypto is FINISHED? - Market Updates & News (LIVE)",
+     "start_seconds": 539.0,
+     "timestamp": "8:59",
+     "deep_link": "https://www.youtube.com/watch?v=XLZO42nzxzI&t=539s",
+     "kind": "mention",
+     "note": "Litecoin listed among altcoins down approximately 15%."
+    },
+    {
+     "episode_id": "Zc7gZiQkwNA",
+     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
+     "start_seconds": 7655.0,
+     "timestamp": "2:07:35",
+     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=7655s",
+     "kind": "mention",
+     "note": "Litecoin was referenced as comparison point for historical market cap ratio analysis relative to Bitcoin."
+    },
+    {
+     "episode_id": "hZRD_jmfTig",
+     "episode_title": "Capital Flows: BEST Trading Advice, LONG or SHORT, Gold vs Bitcoin and More | TG Podcast",
+     "start_seconds": 471.0,
+     "timestamp": "7:51",
+     "deep_link": "https://www.youtube.com/watch?v=hZRD_jmfTig&t=471s",
+     "kind": "mention",
+     "note": "Listed as an example of lower-tier assets receiving capital as money moves further out the risk curve."
+    },
+    {
+     "episode_id": "i1EN4GMnRz8",
+     "episode_title": "Gwart & Robert Chang: Trenching, BNB, Buybacks and More | TG Podcast",
+     "start_seconds": 1757.0,
+     "timestamp": "29:17",
+     "deep_link": "https://www.youtube.com/watch?v=i1EN4GMnRz8&t=1757s",
+     "kind": "analysis",
+     "note": "Ranked number 20 on CoinMarketCap; discussed as a top-25 coin that would signal mainstream adoption if it announced a DAT, and mentioned as a boomer-friendly coin that needs to break out to 2021 highs to regain attention."
+    },
+    {
+     "episode_id": "iSxUEEab1ig",
+     "episode_title": "Luke Belmar Reveals How To Get RICH With Memecoins in 2026",
+     "start_seconds": 2682.0,
+     "timestamp": "44:42",
+     "deep_link": "https://www.youtube.com/watch?v=iSxUEEab1ig&t=2682s",
+     "kind": "analysis",
+     "note": "Speaker discussed Litecoin as a fork of Bitcoin from 2013, in the same asset class as Bitcoin, without pre-sale or baggage, and predicted it could get an ETF."
+    },
+    {
+     "episode_id": "iXz21nHx7Cc",
+     "episode_title": "LIVE: The WAR on Cloudflare, TAX THE RICH Rally, MLB Lockout & Crypto\u2019s RESURGENCE",
+     "start_seconds": 5783.0,
+     "timestamp": "1:36:23",
+     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=5783s",
+     "kind": "analysis",
+     "note": "Mr Evans says he was vocally bullish on Litecoin and other coins during Q2, noting it was a good trade but not going as well now."
+    },
+    {
+     "episode_id": "lPh0wKyISUk",
+     "episode_title": "Bawdy: ZEC vs XMR, Dark Markets, Monero's Bull Case and More | TG Podcast",
+     "start_seconds": 983.0,
+     "timestamp": "16:23",
+     "deep_link": "https://www.youtube.com/watch?v=lPh0wKyISUk&t=983s",
+     "kind": "mention",
+     "note": "Named as one of several cryptocurrencies alongside which Monero is offered."
+    },
+    {
+     "episode_id": "n-0DqhJmUNY",
+     "episode_title": "OpenAI is About to Crack Bitcoin (here's what happens next)",
+     "start_seconds": 262.0,
+     "timestamp": "4:22",
+     "deep_link": "https://www.youtube.com/watch?v=n-0DqhJmUNY&t=262s",
+     "kind": "mention",
+     "note": "Mentioned as being used by the Chinese mining cartel to test an upgrade before deploying it to Bitcoin mainnet."
+    },
+    {
+     "episode_id": "pVYFgn3_OC4",
+     "episode_title": "GoPro Goes to the Moon, Togi is a Trader Now, and What's up with Bitcoin",
+     "start_seconds": 1161.0,
+     "timestamp": "19:21",
+     "deep_link": "https://www.youtube.com/watch?v=pVYFgn3_OC4&t=1161s",
+     "kind": "mention",
+     "note": "Litecoin up 1.5."
+    },
+    {
+     "episode_id": "qYbGK1ycv2I",
+     "episode_title": "MARKET OPEN: Pok\u00e9mon Cards have TOPPED, Bitcoin BREAKOUT?, Anthropic IPO is COMING",
+     "start_seconds": 4329.0,
+     "timestamp": "1:12:09",
+     "deep_link": "https://www.youtube.com/watch?v=qYbGK1ycv2I&t=4329s",
+     "kind": "mention",
+     "note": "Mentioned as a long position."
+    },
+    {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 103.0,
+     "timestamp": "1:43",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=103s",
+     "kind": "analysis",
+     "note": "Evans mentioned being pretty vocally bullish on Litecoin during quarter two of the year as part of an all-season push, though he notes the trade is unfortunately not going as well now."
+    },
+    {
+     "episode_id": "rRrmPdsJWEM",
+     "episode_title": "Tulip King - Why Memecoins Stopped Being Easy",
+     "start_seconds": 219.0,
+     "timestamp": "3:39",
+     "deep_link": "https://www.youtube.com/watch?v=rRrmPdsJWEM&t=219s",
+     "kind": "mention",
+     "note": "Speaker mentions Litecoin as still being a top 100 coin despite being considered low-quality."
+    },
+    {
+     "episode_id": "rnZ-z5d6QSs",
+     "episode_title": "Path: Best Trading Advice, Biggest Regrets, ZORA and More | TG Podcast",
+     "start_seconds": 95.0,
+     "timestamp": "1:35",
+     "deep_link": "https://www.youtube.com/watch?v=rnZ-z5d6QSs&t=95s",
+     "kind": "mention",
+     "note": "Litecoin was available for trading alongside Bitcoin on early exchanges in 2013."
+    },
+    {
+     "episode_id": "rnZ-z5d6QSs",
+     "episode_title": "Path: Best Trading Advice, Biggest Regrets, ZORA and More | TG Podcast",
+     "start_seconds": 1621.0,
+     "timestamp": "27:01",
+     "deep_link": "https://www.youtube.com/watch?v=rnZ-z5d6QSs&t=1621s",
+     "kind": "mention",
+     "note": "Referenced as a coin where another whale named Fontas operated similar market manipulation activities."
+    },
+    {
+     "episode_id": "uTKzjtnyc0s",
+     "episode_title": "Clouted: \"The Bull Run Has Barely Started\", ETH Strategy, TradFI, and More | TG Podcast",
+     "start_seconds": 25.0,
+     "timestamp": "0:25",
+     "deep_link": "https://www.youtube.com/watch?v=uTKzjtnyc0s&t=25s",
+     "kind": "mention",
+     "note": "Clouded's first crypto purchase in 2016 was Litecoin, which he described as not going well."
+    },
+    {
+     "episode_id": "ueHPzqkrtkA",
+     "episode_title": "My Muse AI Is So Cute, Don't Buy Your Wife Diamonds, and $1M Pokemon Cards",
+     "start_seconds": 1566.0,
+     "timestamp": "26:06",
+     "deep_link": "https://www.youtube.com/watch?v=ueHPzqkrtkA&t=1566s",
+     "kind": "analysis",
+     "note": "Identified as biggest gainer among coins, up 12%; speaker expresses skepticism about the move and contrasts it unfavorably with Avalanche."
+    },
+    {
+     "episode_id": "ulemuU9TCSI",
+     "episode_title": "Exposing the TRUTH of the $50B Roblox Economy (LIVE)",
+     "start_seconds": 3349.0,
+     "timestamp": "55:49",
+     "deep_link": "https://www.youtube.com/watch?v=ulemuU9TCSI&t=3349s",
+     "kind": "mention",
+     "note": "Speaker references a $300 million hack involving stolen Litecoin and Bitcoin due to hardware wallet social engineering scam that was converted through Monero."
+    },
+    {
+     "episode_id": "v_2b7mZbDKs",
+     "episode_title": "TraderMayne - What It Was Like Trading Crypto In 2013",
+     "start_seconds": 2051.0,
+     "timestamp": "34:11",
+     "deep_link": "https://www.youtube.com/watch?v=v_2b7mZbDKs&t=2051s",
+     "kind": "mention",
+     "note": "Named as one of the altcoins that received inflows when Bitcoin rose in 2017."
+    },
+    {
+     "episode_id": "weiW2b21H1M",
+     "episode_title": "Bitcoin is in TROUBLE. Here\u2019s what we can do about it (LIVE)",
+     "start_seconds": 5791.0,
+     "timestamp": "1:36:31",
+     "deep_link": "https://www.youtube.com/watch?v=weiW2b21H1M&t=5791s",
+     "kind": "mention",
+     "note": "Named as a UTXO-based cryptocurrency similar to Bitcoin."
+    },
+    {
+     "episode_id": "xkYHBboXqd8",
+     "episode_title": "MARKET OPEN: I SOLD ZCASH, The GUARANTEED 4-Year Cycle Bottom is in TWO DAYS, The Pope vs Anthropic",
+     "start_seconds": 4091.0,
+     "timestamp": "1:08:11",
+     "deep_link": "https://www.youtube.com/watch?v=xkYHBboXqd8&t=4091s",
+     "kind": "mention",
+     "note": "Named in a list of cryptocurrencies alongside XRP, Ether and Bitcoin."
+    },
+    {
+     "episode_id": "zJALUEwRrWo",
+     "episode_title": "MARKET OPEN: PumpFun Revenue is SURGING, NBIS CRUSHES Earnings, CPI TODAY",
+     "start_seconds": 9024.0,
+     "timestamp": "2:30:24",
+     "deep_link": "https://www.youtube.com/watch?v=zJALUEwRrWo&t=9024s",
+     "kind": "mention",
+     "note": "Named as one of the altcoins that benefited from money flowing downstream after Bitcoin's 2017 bull run."
+    }
+   ],
+   "episode_count": 33,
    "single_reference": false
   },
   {
@@ -192911,323 +193435,6 @@
     }
    ],
    "episode_count": 2,
-   "single_reference": false
-  },
-  {
-   "symbol": "LTC",
-   "name": "Litecoin",
-   "asset_class": "crypto",
-   "mentions": 34,
-   "analysis": 6,
-   "moments": [
-    {
-     "episode_id": "1IyrmA7UyZU",
-     "episode_title": "MARKET OPEN: Crypto is ON FIRE, ROBINHOOD CHAIN is Coming, NVIDIA EARNINGS TODAY",
-     "start_seconds": 6864.0,
-     "timestamp": "1:54:24",
-     "deep_link": "https://www.youtube.com/watch?v=1IyrmA7UyZU&t=6864s",
-     "kind": "mention",
-     "note": "Litecoin is mentioned as a top 100 coin that the speaker considers low quality and losing allocation."
-    },
-    {
-     "episode_id": "28UU8BO_ta4",
-     "episode_title": "I Love Rare Books, The SEC Legalizes Crypto, and Why Price Targets Are Too Low",
-     "start_seconds": 2265.0,
-     "timestamp": "37:45",
-     "deep_link": "https://www.youtube.com/watch?v=28UU8BO_ta4&t=2265s",
-     "kind": "analysis",
-     "note": "Speaker discusses litecoin, characterizing it as 'fast bitcoin' but argues 'nobody needs fast bitcoin' and that it 'serves no purpose'."
-    },
-    {
-     "episode_id": "5pAri1RMHrU",
-     "episode_title": "Sokio: Surviving in Crypto, Bear vs Bull, ZCash and More | TG Podcast",
-     "start_seconds": 469.0,
-     "timestamp": "7:49",
-     "deep_link": "https://www.youtube.com/watch?v=5pAri1RMHrU&t=469s",
-     "kind": "mention",
-     "note": "Named as one of the 'dino coins' that pumps when narratives are exhausted."
-    },
-    {
-     "episode_id": "5pHRLKS-UqA",
-     "episode_title": "LIVE: Korean Stocks Are F**KED!!! Anthropic WON..? Trump's FAVORITE Stock (oh no)",
-     "start_seconds": 3759.0,
-     "timestamp": "1:02:39",
-     "deep_link": "https://www.youtube.com/watch?v=5pHRLKS-UqA&t=3759s",
-     "kind": "mention",
-     "note": "Litecoin mentioned alongside Dogecoin as among tokens that are really fried."
-    },
-    {
-     "episode_id": "60AzVdev5hU",
-     "episode_title": "Zcash Is the Only 10x Left - Rekt Mando",
-     "start_seconds": 1864.0,
-     "timestamp": "31:04",
-     "deep_link": "https://www.youtube.com/watch?v=60AzVdev5hU&t=1864s",
-     "kind": "mention",
-     "note": "Mentioned in comparison as having reached 8% of Bitcoin's market cap at its all-time high for multiple months."
-    },
-    {
-     "episode_id": "60AzVdev5hU",
-     "episode_title": "Zcash Is the Only 10x Left - Rekt Mando",
-     "start_seconds": 1882.0,
-     "timestamp": "31:22",
-     "deep_link": "https://www.youtube.com/watch?v=60AzVdev5hU&t=1882s",
-     "kind": "mention",
-     "note": "Mentioned as having correlated movement with Zcash and Bitcoin Cash according to crypto OGs."
-    },
-    {
-     "episode_id": "6Esd0pkRuS4",
-     "episode_title": "Anthropic\u2019s Revenue Leaked, Kelxyz Stops By Stream, and Pumpfun Makes a Comeback",
-     "start_seconds": 978.0,
-     "timestamp": "16:18",
-     "deep_link": "https://www.youtube.com/watch?v=6Esd0pkRuS4&t=978s",
-     "kind": "analysis",
-     "note": "Litecoin's down 1; speaker received angry responses for a Litecoin comment made the previous day."
-    },
-    {
-     "episode_id": "EOkDv8qm8ik",
-     "episode_title": "MARKET OPEN: Binance Suffers the BIGGEST HACK EVER, Stocks are in EVEN WORSE SHAPE, HAPPY FRIDAY",
-     "start_seconds": 1290.0,
-     "timestamp": "21:30",
-     "deep_link": "https://www.youtube.com/watch?v=EOkDv8qm8ik&t=1290s",
-     "kind": "mention",
-     "note": "Litecoin is trading at 276."
-    },
-    {
-     "episode_id": "GZ9X_vk1Z-s",
-     "episode_title": "I Met Dan Romero, Creator Of Farcaster",
-     "start_seconds": 594.0,
-     "timestamp": "9:54",
-     "deep_link": "https://www.youtube.com/watch?v=GZ9X_vk1Z-s&t=594s",
-     "kind": "mention",
-     "note": "Speaker states they added Litecoin as the third asset."
-    },
-    {
-     "episode_id": "ISJOX1zIk_w",
-     "episode_title": "MARKET OPEN: The AI Trade is FINISHED, Elon vs SoftBank, CRYPTO IS BACK, LGW",
-     "start_seconds": 4892.0,
-     "timestamp": "1:21:32",
-     "deep_link": "https://www.youtube.com/watch?v=ISJOX1zIk_w&t=4892s",
-     "kind": "mention",
-     "note": "Litecoin was mentioned in passing."
-    },
-    {
-     "episode_id": "L8LTj8db8qA",
-     "episode_title": "Sam Kazemian: Changing Stablecoins Forever, Government Crypto Adoption and More | TG Podcast",
-     "start_seconds": 20.0,
-     "timestamp": "0:20",
-     "deep_link": "https://www.youtube.com/watch?v=L8LTj8db8qA&t=20s",
-     "kind": "mention",
-     "note": "Speaker mentions mining Litecoin as one of the OG coins."
-    },
-    {
-     "episode_id": "LYHkHj7VPjg",
-     "episode_title": "The GTA 6 Leaker Won and Everything Depends On NVDA",
-     "start_seconds": 1824.0,
-     "timestamp": "30:24",
-     "deep_link": "https://www.youtube.com/watch?v=LYHkHj7VPjg&t=1824s",
-     "kind": "mention",
-     "note": "Speaker notes Litecoin is still ranked in top 100 coins, used as an example of outdated holdings."
-    },
-    {
-     "episode_id": "O8emx084UIg",
-     "episode_title": "David Hoffman: Changing Ethereum Forever, ETH Treasuries, and More | TG Podcast",
-     "start_seconds": 864.0,
-     "timestamp": "14:24",
-     "deep_link": "https://www.youtube.com/watch?v=O8emx084UIg&t=864s",
-     "kind": "mention",
-     "note": "Mentioned as recently launching a treasury company as part of the emerging 'treasury company meta' trend."
-    },
-    {
-     "episode_id": "SN73iG5AhGk",
-     "episode_title": "LIVE: What Do We Do With SATOSHI\u2019S COINS? OpenAI & Anthropic BREAK Cryptography, Is Bitcoin DOOMED?",
-     "start_seconds": 5638.0,
-     "timestamp": "1:33:58",
-     "deep_link": "https://www.youtube.com/watch?v=SN73iG5AhGk&t=5638s",
-     "kind": "mention",
-     "note": "Mentioned as a testnet where the big blocks upgrade was planned to be shipped before mainnet deployment."
-    },
-    {
-     "episode_id": "XLZO42nzxzI",
-     "episode_title": "Bitcoin is 63K!? Crypto is FINISHED? - Market Updates & News (LIVE)",
-     "start_seconds": 539.0,
-     "timestamp": "8:59",
-     "deep_link": "https://www.youtube.com/watch?v=XLZO42nzxzI&t=539s",
-     "kind": "mention",
-     "note": "Litecoin listed among altcoins down approximately 15%."
-    },
-    {
-     "episode_id": "Zc7gZiQkwNA",
-     "episode_title": "MARKET OPEN: Meta Muse SAVED AI, Crypto is in a BULL MARKET, Bitcoin BREAKS $86K",
-     "start_seconds": 7655.0,
-     "timestamp": "2:07:35",
-     "deep_link": "https://www.youtube.com/watch?v=Zc7gZiQkwNA&t=7655s",
-     "kind": "mention",
-     "note": "Litecoin was referenced as comparison point for historical market cap ratio analysis relative to Bitcoin."
-    },
-    {
-     "episode_id": "hZRD_jmfTig",
-     "episode_title": "Capital Flows: BEST Trading Advice, LONG or SHORT, Gold vs Bitcoin and More | TG Podcast",
-     "start_seconds": 471.0,
-     "timestamp": "7:51",
-     "deep_link": "https://www.youtube.com/watch?v=hZRD_jmfTig&t=471s",
-     "kind": "mention",
-     "note": "Listed as an example of lower-tier assets receiving capital as money moves further out the risk curve."
-    },
-    {
-     "episode_id": "i1EN4GMnRz8",
-     "episode_title": "Gwart & Robert Chang: Trenching, BNB, Buybacks and More | TG Podcast",
-     "start_seconds": 1757.0,
-     "timestamp": "29:17",
-     "deep_link": "https://www.youtube.com/watch?v=i1EN4GMnRz8&t=1757s",
-     "kind": "analysis",
-     "note": "Ranked number 20 on CoinMarketCap; discussed as a top-25 coin that would signal mainstream adoption if it announced a DAT, and mentioned as a boomer-friendly coin that needs to break out to 2021 highs to regain attention."
-    },
-    {
-     "episode_id": "iSxUEEab1ig",
-     "episode_title": "Luke Belmar Reveals How To Get RICH With Memecoins in 2026",
-     "start_seconds": 2682.0,
-     "timestamp": "44:42",
-     "deep_link": "https://www.youtube.com/watch?v=iSxUEEab1ig&t=2682s",
-     "kind": "analysis",
-     "note": "Speaker discussed Litecoin as a fork of Bitcoin from 2013, in the same asset class as Bitcoin, without pre-sale or baggage, and predicted it could get an ETF."
-    },
-    {
-     "episode_id": "iXz21nHx7Cc",
-     "episode_title": "LIVE: The WAR on Cloudflare, TAX THE RICH Rally, MLB Lockout & Crypto\u2019s RESURGENCE",
-     "start_seconds": 5783.0,
-     "timestamp": "1:36:23",
-     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=5783s",
-     "kind": "analysis",
-     "note": "Mr Evans says he was vocally bullish on Litecoin and other coins during Q2, noting it was a good trade but not going as well now."
-    },
-    {
-     "episode_id": "lPh0wKyISUk",
-     "episode_title": "Bawdy: ZEC vs XMR, Dark Markets, Monero's Bull Case and More | TG Podcast",
-     "start_seconds": 983.0,
-     "timestamp": "16:23",
-     "deep_link": "https://www.youtube.com/watch?v=lPh0wKyISUk&t=983s",
-     "kind": "mention",
-     "note": "Named as one of several cryptocurrencies alongside which Monero is offered."
-    },
-    {
-     "episode_id": "n-0DqhJmUNY",
-     "episode_title": "OpenAI is About to Crack Bitcoin (here's what happens next)",
-     "start_seconds": 262.0,
-     "timestamp": "4:22",
-     "deep_link": "https://www.youtube.com/watch?v=n-0DqhJmUNY&t=262s",
-     "kind": "mention",
-     "note": "Mentioned as being used by the Chinese mining cartel to test an upgrade before deploying it to Bitcoin mainnet."
-    },
-    {
-     "episode_id": "pVYFgn3_OC4",
-     "episode_title": "GoPro Goes to the Moon, Togi is a Trader Now, and What's up with Bitcoin",
-     "start_seconds": 1161.0,
-     "timestamp": "19:21",
-     "deep_link": "https://www.youtube.com/watch?v=pVYFgn3_OC4&t=1161s",
-     "kind": "mention",
-     "note": "Litecoin up 1.5."
-    },
-    {
-     "episode_id": "qYbGK1ycv2I",
-     "episode_title": "MARKET OPEN: Pok\u00e9mon Cards have TOPPED, Bitcoin BREAKOUT?, Anthropic IPO is COMING",
-     "start_seconds": 4329.0,
-     "timestamp": "1:12:09",
-     "deep_link": "https://www.youtube.com/watch?v=qYbGK1ycv2I&t=4329s",
-     "kind": "mention",
-     "note": "Mentioned as a long position."
-    },
-    {
-     "episode_id": "rRrmPdsJWEM",
-     "episode_title": "Tulip King - Why Memecoins Stopped Being Easy",
-     "start_seconds": 219.0,
-     "timestamp": "3:39",
-     "deep_link": "https://www.youtube.com/watch?v=rRrmPdsJWEM&t=219s",
-     "kind": "mention",
-     "note": "Speaker mentions Litecoin as still being a top 100 coin despite being considered low-quality."
-    },
-    {
-     "episode_id": "rnZ-z5d6QSs",
-     "episode_title": "Path: Best Trading Advice, Biggest Regrets, ZORA and More | TG Podcast",
-     "start_seconds": 95.0,
-     "timestamp": "1:35",
-     "deep_link": "https://www.youtube.com/watch?v=rnZ-z5d6QSs&t=95s",
-     "kind": "mention",
-     "note": "Litecoin was available for trading alongside Bitcoin on early exchanges in 2013."
-    },
-    {
-     "episode_id": "rnZ-z5d6QSs",
-     "episode_title": "Path: Best Trading Advice, Biggest Regrets, ZORA and More | TG Podcast",
-     "start_seconds": 1621.0,
-     "timestamp": "27:01",
-     "deep_link": "https://www.youtube.com/watch?v=rnZ-z5d6QSs&t=1621s",
-     "kind": "mention",
-     "note": "Referenced as a coin where another whale named Fontas operated similar market manipulation activities."
-    },
-    {
-     "episode_id": "uTKzjtnyc0s",
-     "episode_title": "Clouted: \"The Bull Run Has Barely Started\", ETH Strategy, TradFI, and More | TG Podcast",
-     "start_seconds": 25.0,
-     "timestamp": "0:25",
-     "deep_link": "https://www.youtube.com/watch?v=uTKzjtnyc0s&t=25s",
-     "kind": "mention",
-     "note": "Clouded's first crypto purchase in 2016 was Litecoin, which he described as not going well."
-    },
-    {
-     "episode_id": "ueHPzqkrtkA",
-     "episode_title": "My Muse AI Is So Cute, Don't Buy Your Wife Diamonds, and $1M Pokemon Cards",
-     "start_seconds": 1566.0,
-     "timestamp": "26:06",
-     "deep_link": "https://www.youtube.com/watch?v=ueHPzqkrtkA&t=1566s",
-     "kind": "analysis",
-     "note": "Identified as biggest gainer among coins, up 12%; speaker expresses skepticism about the move and contrasts it unfavorably with Avalanche."
-    },
-    {
-     "episode_id": "ulemuU9TCSI",
-     "episode_title": "Exposing the TRUTH of the $50B Roblox Economy (LIVE)",
-     "start_seconds": 3349.0,
-     "timestamp": "55:49",
-     "deep_link": "https://www.youtube.com/watch?v=ulemuU9TCSI&t=3349s",
-     "kind": "mention",
-     "note": "Speaker references a $300 million hack involving stolen Litecoin and Bitcoin due to hardware wallet social engineering scam that was converted through Monero."
-    },
-    {
-     "episode_id": "v_2b7mZbDKs",
-     "episode_title": "TraderMayne - What It Was Like Trading Crypto In 2013",
-     "start_seconds": 2051.0,
-     "timestamp": "34:11",
-     "deep_link": "https://www.youtube.com/watch?v=v_2b7mZbDKs&t=2051s",
-     "kind": "mention",
-     "note": "Named as one of the altcoins that received inflows when Bitcoin rose in 2017."
-    },
-    {
-     "episode_id": "weiW2b21H1M",
-     "episode_title": "Bitcoin is in TROUBLE. Here\u2019s what we can do about it (LIVE)",
-     "start_seconds": 5791.0,
-     "timestamp": "1:36:31",
-     "deep_link": "https://www.youtube.com/watch?v=weiW2b21H1M&t=5791s",
-     "kind": "mention",
-     "note": "Named as a UTXO-based cryptocurrency similar to Bitcoin."
-    },
-    {
-     "episode_id": "xkYHBboXqd8",
-     "episode_title": "MARKET OPEN: I SOLD ZCASH, The GUARANTEED 4-Year Cycle Bottom is in TWO DAYS, The Pope vs Anthropic",
-     "start_seconds": 4091.0,
-     "timestamp": "1:08:11",
-     "deep_link": "https://www.youtube.com/watch?v=xkYHBboXqd8&t=4091s",
-     "kind": "mention",
-     "note": "Named in a list of cryptocurrencies alongside XRP, Ether and Bitcoin."
-    },
-    {
-     "episode_id": "zJALUEwRrWo",
-     "episode_title": "MARKET OPEN: PumpFun Revenue is SURGING, NBIS CRUSHES Earnings, CPI TODAY",
-     "start_seconds": 9024.0,
-     "timestamp": "2:30:24",
-     "deep_link": "https://www.youtube.com/watch?v=zJALUEwRrWo&t=9024s",
-     "kind": "mention",
-     "note": "Named as one of the altcoins that benefited from money flowing downstream after Bitcoin's 2017 bull run."
-    }
-   ],
-   "episode_count": 32,
    "single_reference": false
   },
   {
@@ -200866,6 +201073,107 @@
    "single_reference": false
   },
   {
+   "symbol": "NDAQ",
+   "name": "Nasdaq",
+   "asset_class": "index",
+   "mentions": 10,
+   "analysis": 4,
+   "moments": [
+    {
+     "episode_id": "2oMv5OFqRCg",
+     "episode_title": "MARKET OPEN: Memory stocks are back. ChatGPT bottomed the market. Robinhood chain & Crypto.",
+     "start_seconds": 6969.0,
+     "timestamp": "1:56:09",
+     "deep_link": "https://www.youtube.com/watch?v=2oMv5OFqRCg&t=6969s",
+     "kind": "mention",
+     "note": "Speaker mentions NASDAQ looks interesting in passing."
+    },
+    {
+     "episode_id": "6WP7HN3NYIg",
+     "episode_title": "MARKET OPEN: Did PumpFun SAVE ONCHAIN?, I BOUGHT CRYPTO BACK, Citrini, BIO & the Future of BALDING",
+     "start_seconds": 7070.0,
+     "timestamp": "1:57:50",
+     "deep_link": "https://www.youtube.com/watch?v=6WP7HN3NYIg&t=7070s",
+     "kind": "mention",
+     "note": "Speaker references 'correlation to nasdaq' while discussing a chart or price action showing upward movement."
+    },
+    {
+     "episode_id": "9rndQ7jb76s",
+     "episode_title": "LIVE: Elon Is EVEN RICHER!? + SpaceX Buys Cursor, HYPE is COOKING, Kevin Warsh TOMORROW!!!!!!",
+     "start_seconds": 5663.0,
+     "timestamp": "1:34:23",
+     "deep_link": "https://www.youtube.com/watch?v=9rndQ7jb76s&t=5663s",
+     "kind": "analysis",
+     "note": "NASDAQ down 1.66 percent; described as the real story of market close."
+    },
+    {
+     "episode_id": "D4EcOvcFoD0",
+     "episode_title": "LIVE: The Data Center Buildout is OVER, MLB LOCKOUT, Bitcoin\u2019s Road to $100K",
+     "start_seconds": 4078.0,
+     "timestamp": "1:07:58",
+     "deep_link": "https://www.youtube.com/watch?v=D4EcOvcFoD0&t=4078s",
+     "kind": "mention",
+     "note": "NASDAQ mentioned as going red."
+    },
+    {
+     "episode_id": "EqC_yRXn8Qk",
+     "episode_title": "Why Prediction Markets Are Taking Over... (Tulip King)",
+     "start_seconds": 2562.0,
+     "timestamp": "42:42",
+     "deep_link": "https://www.youtube.com/watch?v=EqC_yRXn8Qk&t=2562s",
+     "kind": "mention",
+     "note": "NASDAQ was up 20% for the year."
+    },
+    {
+     "episode_id": "eciXnEh0gMQ",
+     "episode_title": "GoodAlexander - Why Anthropic Isn\u2019t Worth $1.5 Trillion",
+     "start_seconds": 1875.0,
+     "timestamp": "31:15",
+     "deep_link": "https://www.youtube.com/watch?v=eciXnEh0gMQ&t=1875s",
+     "kind": "mention",
+     "note": "Referenced as having broken 30,000 level in February 2026 during a period of euphoria."
+    },
+    {
+     "episode_id": "mhlj7R97I8w",
+     "episode_title": "MARKET OPEN: AI BROKE THE INTERNET, Interviewing a Cybersecurity EXPERT, TAP IN",
+     "start_seconds": 3776.0,
+     "timestamp": "1:02:56",
+     "deep_link": "https://www.youtube.com/watch?v=mhlj7R97I8w&t=3776s",
+     "kind": "mention",
+     "note": "Speaker references NASDAQ level at 1, described as 'not great'."
+    },
+    {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 2840.0,
+     "timestamp": "47:20",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=2840s",
+     "kind": "analysis",
+     "note": "Speaker was shorting NASDAQ around the time of the Fed chair appointment announcement, and the markets crashed the next day."
+    },
+    {
+     "episode_id": "xyvr_WlgnSw",
+     "episode_title": "Crypto is BOTTOMED. Is the Bear Market OVER? - Market Updates & News (LIVE)",
+     "start_seconds": 8641.0,
+     "timestamp": "2:24:01",
+     "deep_link": "https://www.youtube.com/watch?v=xyvr_WlgnSw&t=8641s",
+     "kind": "analysis",
+     "note": "The NASDAQ composite index quadrupled in value from 1995 to early 2000, then plunged nearly 80% from its peak over two years following the dot-com bubble burst in March 2000."
+    },
+    {
+     "episode_id": "xyvr_WlgnSw",
+     "episode_title": "Crypto is BOTTOMED. Is the Bear Market OVER? - Market Updates & News (LIVE)",
+     "start_seconds": 10134.0,
+     "timestamp": "2:48:54",
+     "deep_link": "https://www.youtube.com/watch?v=xyvr_WlgnSw&t=10134s",
+     "kind": "analysis",
+     "note": "Speaker discusses NASDAQ PE ratio at 103X in November 2001 versus 24.8X in February 2026, noting potential for 4X upside with zero revenue growth without reaching 2001 mania levels."
+    }
+   ],
+   "episode_count": 9,
+   "single_reference": false
+  },
+  {
    "symbol": "CSCO",
    "name": "Cisco",
    "asset_class": "stock",
@@ -204644,6 +204952,125 @@
    "single_reference": false
   },
   {
+   "symbol": "SUSHI",
+   "name": "Sushi",
+   "asset_class": "crypto",
+   "mentions": 12,
+   "analysis": 3,
+   "moments": [
+    {
+     "episode_id": "8Xdyla5sLF8",
+     "episode_title": "Why Bitcoin Is One Headline Away From Going Parabolic - Robert Leshner",
+     "start_seconds": 1941.0,
+     "timestamp": "32:21",
+     "deep_link": "https://www.youtube.com/watch?v=8Xdyla5sLF8&t=1941s",
+     "kind": "mention",
+     "note": "Mentioned as a food farm token that kicked off the trend during DeFi summer."
+    },
+    {
+     "episode_id": "F9YVIjlD6TI",
+     "episode_title": "It\u2019s NOT over!? Crypto is bouncing? - Market Updates & News (LIVE)",
+     "start_seconds": 1911.0,
+     "timestamp": "31:51",
+     "deep_link": "https://www.youtube.com/watch?v=F9YVIjlD6TI&t=1911s",
+     "kind": "analysis",
+     "note": "Described as vampire fork of Uniswap that launched the same product with better tokenomics and no fees."
+    },
+    {
+     "episode_id": "KHzjOlNzXqo",
+     "episode_title": "Why Crypto Will Reach New Highs in 2025... w/ Ansem",
+     "start_seconds": 3241.0,
+     "timestamp": "54:01",
+     "deep_link": "https://www.youtube.com/watch?v=KHzjOlNzXqo&t=3241s",
+     "kind": "mention",
+     "note": "Mentioned as maybe the best performer alongside Uniswap from DeFi summer period."
+    },
+    {
+     "episode_id": "KHzjOlNzXqo",
+     "episode_title": "Why Crypto Will Reach New Highs in 2025... w/ Ansem",
+     "start_seconds": 4797.0,
+     "timestamp": "1:19:57",
+     "deep_link": "https://www.youtube.com/watch?v=KHzjOlNzXqo&t=4797s",
+     "kind": "analysis",
+     "note": "Used as a comparison chart for Tia; noted it has been sideways for approximately 1,000 days at the same price as May 2022, and criticized the lack of innovation."
+    },
+    {
+     "episode_id": "MyyHbO_3sds",
+     "episode_title": "Magus: Longing $BTC, Losing 65% of Portfolio, Best Trades, and More | TG Podcast",
+     "start_seconds": 511.0,
+     "timestamp": "8:31",
+     "deep_link": "https://www.youtube.com/watch?v=MyyHbO_3sds&t=511s",
+     "kind": "analysis",
+     "note": "Speaker states he claimed SushiSwap would be worth more than PayPal after being up 1700% on the position, acknowledging the statement was overconfident."
+    },
+    {
+     "episode_id": "_prP4lltd30",
+     "episode_title": "LIVE: Zcash is BACK! Stocks & Crypto are COOKING?! Korean Stocks TAKEOVER & Robert Leshner Interview",
+     "start_seconds": 7863.0,
+     "timestamp": "2:11:03",
+     "deep_link": "https://www.youtube.com/watch?v=_prP4lltd30&t=7863s",
+     "kind": "mention",
+     "note": "Sushi was mentioned as one of the food-themed farm tokens that kicked off during DeFi summer."
+    },
+    {
+     "episode_id": "eNMf4bZBSMQ",
+     "episode_title": "We Predicted Crypto's FUTURE in 2026 (The Giver)",
+     "start_seconds": 3295.0,
+     "timestamp": "54:55",
+     "deep_link": "https://www.youtube.com/watch?v=eNMf4bZBSMQ&t=3295s",
+     "kind": "mention",
+     "note": "Referenced alongside Uniswap as an example of competitive dynamics in crypto where one project lost to another."
+    },
+    {
+     "episode_id": "i1EN4GMnRz8",
+     "episode_title": "Gwart & Robert Chang: Trenching, BNB, Buybacks and More | TG Podcast",
+     "start_seconds": 4232.0,
+     "timestamp": "1:10:32",
+     "deep_link": "https://www.youtube.com/watch?v=i1EN4GMnRz8&t=4232s",
+     "kind": "mention",
+     "note": "Named in passing when discussing DeFi protocols and governance drama involving VCs."
+    },
+    {
+     "episode_id": "iXz21nHx7Cc",
+     "episode_title": "LIVE: The WAR on Cloudflare, TAX THE RICH Rally, MLB Lockout & Crypto\u2019s RESURGENCE",
+     "start_seconds": 10014.0,
+     "timestamp": "2:46:54",
+     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=10014s",
+     "kind": "mention",
+     "note": "Speaker mentioned Sushi as one of the tokens listed alongside Ritual on Upbit, describing it dismissively."
+    },
+    {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 4330.0,
+     "timestamp": "1:12:10",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=4330s",
+     "kind": "mention",
+     "note": "Mentioned as one of several tokens listed on Upbit alongside Ritual, characterized as low-quality."
+    },
+    {
+     "episode_id": "wXqDBYa8o6U",
+     "episode_title": "The Financial Market Is About To Change FOREVER. Exposing Everything. - Market Updates & News (LIVE)",
+     "start_seconds": 8171.0,
+     "timestamp": "2:16:11",
+     "deep_link": "https://www.youtube.com/watch?v=wXqDBYa8o6U&t=8171s",
+     "kind": "mention",
+     "note": "Mentioned as the competitor that forked Uniswap's code, launched a one-to-one product with fees turned off, and captured Uniswap's market."
+    },
+    {
+     "episode_id": "zFQZ3hsYGWs",
+     "episode_title": "Meet the BEST Crypto Traders of 2025... (Michael Paik & Ubermendes)",
+     "start_seconds": 894.0,
+     "timestamp": "14:54",
+     "deep_link": "https://www.youtube.com/watch?v=zFQZ3hsYGWs&t=894s",
+     "kind": "mention",
+     "note": "Speaker mentions SushiSwap as an example of DeFi protocol built in the last cycle."
+    }
+   ],
+   "episode_count": 11,
+   "single_reference": false
+  },
+  {
    "symbol": "BAC",
    "name": "Bank of America",
    "asset_class": "stock",
@@ -205081,208 +205508,6 @@
     }
    ],
    "episode_count": 10,
-   "single_reference": false
-  },
-  {
-   "symbol": "SUSHI",
-   "name": "Sushi",
-   "asset_class": "crypto",
-   "mentions": 11,
-   "analysis": 3,
-   "moments": [
-    {
-     "episode_id": "8Xdyla5sLF8",
-     "episode_title": "Why Bitcoin Is One Headline Away From Going Parabolic - Robert Leshner",
-     "start_seconds": 1941.0,
-     "timestamp": "32:21",
-     "deep_link": "https://www.youtube.com/watch?v=8Xdyla5sLF8&t=1941s",
-     "kind": "mention",
-     "note": "Mentioned as a food farm token that kicked off the trend during DeFi summer."
-    },
-    {
-     "episode_id": "F9YVIjlD6TI",
-     "episode_title": "It\u2019s NOT over!? Crypto is bouncing? - Market Updates & News (LIVE)",
-     "start_seconds": 1911.0,
-     "timestamp": "31:51",
-     "deep_link": "https://www.youtube.com/watch?v=F9YVIjlD6TI&t=1911s",
-     "kind": "analysis",
-     "note": "Described as vampire fork of Uniswap that launched the same product with better tokenomics and no fees."
-    },
-    {
-     "episode_id": "KHzjOlNzXqo",
-     "episode_title": "Why Crypto Will Reach New Highs in 2025... w/ Ansem",
-     "start_seconds": 3241.0,
-     "timestamp": "54:01",
-     "deep_link": "https://www.youtube.com/watch?v=KHzjOlNzXqo&t=3241s",
-     "kind": "mention",
-     "note": "Mentioned as maybe the best performer alongside Uniswap from DeFi summer period."
-    },
-    {
-     "episode_id": "KHzjOlNzXqo",
-     "episode_title": "Why Crypto Will Reach New Highs in 2025... w/ Ansem",
-     "start_seconds": 4797.0,
-     "timestamp": "1:19:57",
-     "deep_link": "https://www.youtube.com/watch?v=KHzjOlNzXqo&t=4797s",
-     "kind": "analysis",
-     "note": "Used as a comparison chart for Tia; noted it has been sideways for approximately 1,000 days at the same price as May 2022, and criticized the lack of innovation."
-    },
-    {
-     "episode_id": "MyyHbO_3sds",
-     "episode_title": "Magus: Longing $BTC, Losing 65% of Portfolio, Best Trades, and More | TG Podcast",
-     "start_seconds": 511.0,
-     "timestamp": "8:31",
-     "deep_link": "https://www.youtube.com/watch?v=MyyHbO_3sds&t=511s",
-     "kind": "analysis",
-     "note": "Speaker states he claimed SushiSwap would be worth more than PayPal after being up 1700% on the position, acknowledging the statement was overconfident."
-    },
-    {
-     "episode_id": "_prP4lltd30",
-     "episode_title": "LIVE: Zcash is BACK! Stocks & Crypto are COOKING?! Korean Stocks TAKEOVER & Robert Leshner Interview",
-     "start_seconds": 7863.0,
-     "timestamp": "2:11:03",
-     "deep_link": "https://www.youtube.com/watch?v=_prP4lltd30&t=7863s",
-     "kind": "mention",
-     "note": "Sushi was mentioned as one of the food-themed farm tokens that kicked off during DeFi summer."
-    },
-    {
-     "episode_id": "eNMf4bZBSMQ",
-     "episode_title": "We Predicted Crypto's FUTURE in 2026 (The Giver)",
-     "start_seconds": 3295.0,
-     "timestamp": "54:55",
-     "deep_link": "https://www.youtube.com/watch?v=eNMf4bZBSMQ&t=3295s",
-     "kind": "mention",
-     "note": "Referenced alongside Uniswap as an example of competitive dynamics in crypto where one project lost to another."
-    },
-    {
-     "episode_id": "i1EN4GMnRz8",
-     "episode_title": "Gwart & Robert Chang: Trenching, BNB, Buybacks and More | TG Podcast",
-     "start_seconds": 4232.0,
-     "timestamp": "1:10:32",
-     "deep_link": "https://www.youtube.com/watch?v=i1EN4GMnRz8&t=4232s",
-     "kind": "mention",
-     "note": "Named in passing when discussing DeFi protocols and governance drama involving VCs."
-    },
-    {
-     "episode_id": "iXz21nHx7Cc",
-     "episode_title": "LIVE: The WAR on Cloudflare, TAX THE RICH Rally, MLB Lockout & Crypto\u2019s RESURGENCE",
-     "start_seconds": 10014.0,
-     "timestamp": "2:46:54",
-     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=10014s",
-     "kind": "mention",
-     "note": "Speaker mentioned Sushi as one of the tokens listed alongside Ritual on Upbit, describing it dismissively."
-    },
-    {
-     "episode_id": "wXqDBYa8o6U",
-     "episode_title": "The Financial Market Is About To Change FOREVER. Exposing Everything. - Market Updates & News (LIVE)",
-     "start_seconds": 8171.0,
-     "timestamp": "2:16:11",
-     "deep_link": "https://www.youtube.com/watch?v=wXqDBYa8o6U&t=8171s",
-     "kind": "mention",
-     "note": "Mentioned as the competitor that forked Uniswap's code, launched a one-to-one product with fees turned off, and captured Uniswap's market."
-    },
-    {
-     "episode_id": "zFQZ3hsYGWs",
-     "episode_title": "Meet the BEST Crypto Traders of 2025... (Michael Paik & Ubermendes)",
-     "start_seconds": 894.0,
-     "timestamp": "14:54",
-     "deep_link": "https://www.youtube.com/watch?v=zFQZ3hsYGWs&t=894s",
-     "kind": "mention",
-     "note": "Speaker mentions SushiSwap as an example of DeFi protocol built in the last cycle."
-    }
-   ],
-   "episode_count": 10,
-   "single_reference": false
-  },
-  {
-   "symbol": "NDAQ",
-   "name": "Nasdaq",
-   "asset_class": "index",
-   "mentions": 9,
-   "analysis": 3,
-   "moments": [
-    {
-     "episode_id": "2oMv5OFqRCg",
-     "episode_title": "MARKET OPEN: Memory stocks are back. ChatGPT bottomed the market. Robinhood chain & Crypto.",
-     "start_seconds": 6969.0,
-     "timestamp": "1:56:09",
-     "deep_link": "https://www.youtube.com/watch?v=2oMv5OFqRCg&t=6969s",
-     "kind": "mention",
-     "note": "Speaker mentions NASDAQ looks interesting in passing."
-    },
-    {
-     "episode_id": "6WP7HN3NYIg",
-     "episode_title": "MARKET OPEN: Did PumpFun SAVE ONCHAIN?, I BOUGHT CRYPTO BACK, Citrini, BIO & the Future of BALDING",
-     "start_seconds": 7070.0,
-     "timestamp": "1:57:50",
-     "deep_link": "https://www.youtube.com/watch?v=6WP7HN3NYIg&t=7070s",
-     "kind": "mention",
-     "note": "Speaker references 'correlation to nasdaq' while discussing a chart or price action showing upward movement."
-    },
-    {
-     "episode_id": "9rndQ7jb76s",
-     "episode_title": "LIVE: Elon Is EVEN RICHER!? + SpaceX Buys Cursor, HYPE is COOKING, Kevin Warsh TOMORROW!!!!!!",
-     "start_seconds": 5663.0,
-     "timestamp": "1:34:23",
-     "deep_link": "https://www.youtube.com/watch?v=9rndQ7jb76s&t=5663s",
-     "kind": "analysis",
-     "note": "NASDAQ down 1.66 percent; described as the real story of market close."
-    },
-    {
-     "episode_id": "D4EcOvcFoD0",
-     "episode_title": "LIVE: The Data Center Buildout is OVER, MLB LOCKOUT, Bitcoin\u2019s Road to $100K",
-     "start_seconds": 4078.0,
-     "timestamp": "1:07:58",
-     "deep_link": "https://www.youtube.com/watch?v=D4EcOvcFoD0&t=4078s",
-     "kind": "mention",
-     "note": "NASDAQ mentioned as going red."
-    },
-    {
-     "episode_id": "EqC_yRXn8Qk",
-     "episode_title": "Why Prediction Markets Are Taking Over... (Tulip King)",
-     "start_seconds": 2562.0,
-     "timestamp": "42:42",
-     "deep_link": "https://www.youtube.com/watch?v=EqC_yRXn8Qk&t=2562s",
-     "kind": "mention",
-     "note": "NASDAQ was up 20% for the year."
-    },
-    {
-     "episode_id": "eciXnEh0gMQ",
-     "episode_title": "GoodAlexander - Why Anthropic Isn\u2019t Worth $1.5 Trillion",
-     "start_seconds": 1875.0,
-     "timestamp": "31:15",
-     "deep_link": "https://www.youtube.com/watch?v=eciXnEh0gMQ&t=1875s",
-     "kind": "mention",
-     "note": "Referenced as having broken 30,000 level in February 2026 during a period of euphoria."
-    },
-    {
-     "episode_id": "mhlj7R97I8w",
-     "episode_title": "MARKET OPEN: AI BROKE THE INTERNET, Interviewing a Cybersecurity EXPERT, TAP IN",
-     "start_seconds": 3776.0,
-     "timestamp": "1:02:56",
-     "deep_link": "https://www.youtube.com/watch?v=mhlj7R97I8w&t=3776s",
-     "kind": "mention",
-     "note": "Speaker references NASDAQ level at 1, described as 'not great'."
-    },
-    {
-     "episode_id": "xyvr_WlgnSw",
-     "episode_title": "Crypto is BOTTOMED. Is the Bear Market OVER? - Market Updates & News (LIVE)",
-     "start_seconds": 8641.0,
-     "timestamp": "2:24:01",
-     "deep_link": "https://www.youtube.com/watch?v=xyvr_WlgnSw&t=8641s",
-     "kind": "analysis",
-     "note": "The NASDAQ composite index quadrupled in value from 1995 to early 2000, then plunged nearly 80% from its peak over two years following the dot-com bubble burst in March 2000."
-    },
-    {
-     "episode_id": "xyvr_WlgnSw",
-     "episode_title": "Crypto is BOTTOMED. Is the Bear Market OVER? - Market Updates & News (LIVE)",
-     "start_seconds": 10134.0,
-     "timestamp": "2:48:54",
-     "deep_link": "https://www.youtube.com/watch?v=xyvr_WlgnSw&t=10134s",
-     "kind": "analysis",
-     "note": "Speaker discusses NASDAQ PE ratio at 103X in November 2001 versus 24.8X in February 2026, noting potential for 4X upside with zero revenue growth without reaching 2001 mania levels."
-    }
-   ],
-   "episode_count": 8,
    "single_reference": false
   },
   {
@@ -206021,6 +206246,80 @@
     }
    ],
    "episode_count": 7,
+   "single_reference": false
+  },
+  {
+   "symbol": "WETH",
+   "name": "Wrapped Ether",
+   "asset_class": "crypto",
+   "mentions": 7,
+   "analysis": 3,
+   "moments": [
+    {
+     "episode_id": "VyaMBvTj7Cw",
+     "episode_title": "President Xi Mogs, Crypto Predictions, and Yields Pump",
+     "start_seconds": 2283.0,
+     "timestamp": "38:03",
+     "deep_link": "https://www.youtube.com/watch?v=VyaMBvTj7Cw&t=2283s",
+     "kind": "analysis",
+     "note": "660 WETH was at risk from a reverse exploit on Magic Eden and could not be recovered in time."
+    },
+    {
+     "episode_id": "dQhM3bgv-SI",
+     "episode_title": "LIVE: Micron x Anthropic!? Google Is Getting CRUSHED, Chinese AI Is TAKING OVER! SpaceX CRASHING!?",
+     "start_seconds": 4481.0,
+     "timestamp": "1:14:41",
+     "deep_link": "https://www.youtube.com/watch?v=dQhM3bgv-SI&t=4481s",
+     "kind": "mention",
+     "note": "Mentioned as one of the real assets that Jared's sandwich bot had to approve during the exploit."
+    },
+    {
+     "episode_id": "iXz21nHx7Cc",
+     "episode_title": "LIVE: The WAR on Cloudflare, TAX THE RICH Rally, MLB Lockout & Crypto\u2019s RESURGENCE",
+     "start_seconds": 8246.0,
+     "timestamp": "2:17:26",
+     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=8246s",
+     "kind": "analysis",
+     "note": "Yield farm token paying 200% APY; speaker noted it was crowded due to high ETH whale participation."
+    },
+    {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 2566.0,
+     "timestamp": "42:46",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=2566s",
+     "kind": "analysis",
+     "note": "Speaker noted WETH was paying 200% APY but was crowded in the farm due to the DeFi-native community's participation."
+    },
+    {
+     "episode_id": "siFlsU1e_2M",
+     "episode_title": "China's Open-Source AI Surge and Why Keeping Money Is Harder Than Making It [Stream Recap]",
+     "start_seconds": 1800.0,
+     "timestamp": "30:00",
+     "deep_link": "https://www.youtube.com/watch?v=siFlsU1e_2M&t=1800s",
+     "kind": "mention",
+     "note": "Listed as one of the real assets that Jared's bot had to approve across fake token routes during the exploit."
+    },
+    {
+     "episode_id": "siFlsU1e_2M",
+     "episode_title": "China's Open-Source AI Surge and Why Keeping Money Is Harder Than Making It [Stream Recap]",
+     "start_seconds": 1821.0,
+     "timestamp": "30:21",
+     "deep_link": "https://www.youtube.com/watch?v=siFlsU1e_2M&t=1821s",
+     "kind": "mention",
+     "note": "Attacker drained 47.59 weath in exploit."
+    },
+    {
+     "episode_id": "xl5iN1U2yN4",
+     "episode_title": "MARKET OPEN: onchain is HOT, Korean Stocks CRASHING Still, Kevin Warsh was a Mistake...",
+     "start_seconds": 8041.0,
+     "timestamp": "2:14:01",
+     "deep_link": "https://www.youtube.com/watch?v=xl5iN1U2yN4&t=8041s",
+     "kind": "mention",
+     "note": "Speaker mentioned taking a Weth offer on a Fidenza NFT trade."
+    }
+   ],
+   "episode_count": 6,
    "single_reference": false
   },
   {
@@ -211046,68 +211345,68 @@
    "single_reference": false
   },
   {
-   "symbol": "WETH",
-   "name": "Wrapped Ether",
-   "asset_class": "crypto",
+   "symbol": "FB",
+   "name": "Facebook",
+   "asset_class": "stock",
    "mentions": 6,
    "analysis": 2,
    "moments": [
     {
-     "episode_id": "VyaMBvTj7Cw",
-     "episode_title": "President Xi Mogs, Crypto Predictions, and Yields Pump",
-     "start_seconds": 2283.0,
-     "timestamp": "38:03",
-     "deep_link": "https://www.youtube.com/watch?v=VyaMBvTj7Cw&t=2283s",
+     "episode_id": "ZEsn_hhFrgI",
+     "episode_title": "Why Robotics Is The Next Trillion Dollar Industry - Andrew Kang",
+     "start_seconds": 939.0,
+     "timestamp": "15:39",
+     "deep_link": "https://www.youtube.com/watch?v=ZEsn_hhFrgI&t=939s",
      "kind": "analysis",
-     "note": "660 WETH was at risk from a reverse exploit on Magic Eden and could not be recovered in time."
+     "note": "Speaker discusses Facebook as an early investment example where Peter Thiel and Dustin Moskovitz sold their positions at IPO and likely would have outperformed by holding the stock."
     },
     {
-     "episode_id": "dQhM3bgv-SI",
-     "episode_title": "LIVE: Micron x Anthropic!? Google Is Getting CRUSHED, Chinese AI Is TAKING OVER! SpaceX CRASHING!?",
-     "start_seconds": 4481.0,
-     "timestamp": "1:14:41",
-     "deep_link": "https://www.youtube.com/watch?v=dQhM3bgv-SI&t=4481s",
+     "episode_id": "i1EN4GMnRz8",
+     "episode_title": "Gwart & Robert Chang: Trenching, BNB, Buybacks and More | TG Podcast",
+     "start_seconds": 3064.0,
+     "timestamp": "51:04",
+     "deep_link": "https://www.youtube.com/watch?v=i1EN4GMnRz8&t=3064s",
      "kind": "mention",
-     "note": "Mentioned as one of the real assets that Jared's sandwich bot had to approve during the exploit."
+     "note": "Facebook was mentioned as an example of what people were thinking about instead of Ethereum in 2015-2016."
     },
     {
      "episode_id": "iXz21nHx7Cc",
      "episode_title": "LIVE: The WAR on Cloudflare, TAX THE RICH Rally, MLB Lockout & Crypto\u2019s RESURGENCE",
-     "start_seconds": 8246.0,
-     "timestamp": "2:17:26",
-     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=8246s",
+     "start_seconds": 5957.0,
+     "timestamp": "1:39:17",
+     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=5957s",
+     "kind": "mention",
+     "note": "Speaker recalled buying Facebook shortly after its IPO as part of early tech stock investments around 2010-2012."
+    },
+    {
+     "episode_id": "io4mCuX12ms",
+     "episode_title": "Crypto Just Changed Forever (FT. Thiccy)",
+     "start_seconds": 3065.0,
+     "timestamp": "51:05",
+     "deep_link": "https://www.youtube.com/watch?v=io4mCuX12ms&t=3065s",
+     "kind": "mention",
+     "note": "Peter Thiel mentioned as someone who sold all Facebook on day one, used as an example of early investors lacking historical context to understand scale potential."
+    },
+    {
+     "episode_id": "qdNT1PbcWcI",
+     "episode_title": "MARKET OPEN: Will STOCKS finally recover? The KOSPI is LIMIT DOWN again. FOMC today. What is PipeDog",
+     "start_seconds": 7033.0,
+     "timestamp": "1:57:13",
+     "deep_link": "https://www.youtube.com/watch?v=qdNT1PbcWcI&t=7033s",
      "kind": "analysis",
-     "note": "Yield farm token paying 200% APY; speaker noted it was crowded due to high ETH whale participation."
+     "note": "Teal made a half-million-dollar angel investment into The Facebook, bought Zuckerberg a car, and provided personal mentorship."
     },
     {
-     "episode_id": "siFlsU1e_2M",
-     "episode_title": "China's Open-Source AI Surge and Why Keeping Money Is Harder Than Making It [Stream Recap]",
-     "start_seconds": 1800.0,
-     "timestamp": "30:00",
-     "deep_link": "https://www.youtube.com/watch?v=siFlsU1e_2M&t=1800s",
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 275.0,
+     "timestamp": "4:35",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=275s",
      "kind": "mention",
-     "note": "Listed as one of the real assets that Jared's bot had to approve across fake token routes during the exploit."
-    },
-    {
-     "episode_id": "siFlsU1e_2M",
-     "episode_title": "China's Open-Source AI Surge and Why Keeping Money Is Harder Than Making It [Stream Recap]",
-     "start_seconds": 1821.0,
-     "timestamp": "30:21",
-     "deep_link": "https://www.youtube.com/watch?v=siFlsU1e_2M&t=1821s",
-     "kind": "mention",
-     "note": "Attacker drained 47.59 weath in exploit."
-    },
-    {
-     "episode_id": "xl5iN1U2yN4",
-     "episode_title": "MARKET OPEN: onchain is HOT, Korean Stocks CRASHING Still, Kevin Warsh was a Mistake...",
-     "start_seconds": 8041.0,
-     "timestamp": "2:14:01",
-     "deep_link": "https://www.youtube.com/watch?v=xl5iN1U2yN4&t=8041s",
-     "kind": "mention",
-     "note": "Speaker mentioned taking a Weth offer on a Fidenza NFT trade."
+     "note": "Evans stated he bought Facebook pretty shortly after the IPO around 2010-2012."
     }
    ],
-   "episode_count": 5,
+   "episode_count": 6,
    "single_reference": false
   },
   {
@@ -211665,62 +211964,6 @@
      "deep_link": "https://www.youtube.com/watch?v=qp6GP4MspAg&t=576s",
      "kind": "analysis",
      "note": "IGV down 0.2 percent, described as the worst coin of all time."
-    }
-   ],
-   "episode_count": 5,
-   "single_reference": false
-  },
-  {
-   "symbol": "FB",
-   "name": "Facebook",
-   "asset_class": "stock",
-   "mentions": 5,
-   "analysis": 2,
-   "moments": [
-    {
-     "episode_id": "ZEsn_hhFrgI",
-     "episode_title": "Why Robotics Is The Next Trillion Dollar Industry - Andrew Kang",
-     "start_seconds": 939.0,
-     "timestamp": "15:39",
-     "deep_link": "https://www.youtube.com/watch?v=ZEsn_hhFrgI&t=939s",
-     "kind": "analysis",
-     "note": "Speaker discusses Facebook as an early investment example where Peter Thiel and Dustin Moskovitz sold their positions at IPO and likely would have outperformed by holding the stock."
-    },
-    {
-     "episode_id": "i1EN4GMnRz8",
-     "episode_title": "Gwart & Robert Chang: Trenching, BNB, Buybacks and More | TG Podcast",
-     "start_seconds": 3064.0,
-     "timestamp": "51:04",
-     "deep_link": "https://www.youtube.com/watch?v=i1EN4GMnRz8&t=3064s",
-     "kind": "mention",
-     "note": "Facebook was mentioned as an example of what people were thinking about instead of Ethereum in 2015-2016."
-    },
-    {
-     "episode_id": "iXz21nHx7Cc",
-     "episode_title": "LIVE: The WAR on Cloudflare, TAX THE RICH Rally, MLB Lockout & Crypto\u2019s RESURGENCE",
-     "start_seconds": 5957.0,
-     "timestamp": "1:39:17",
-     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=5957s",
-     "kind": "mention",
-     "note": "Speaker recalled buying Facebook shortly after its IPO as part of early tech stock investments around 2010-2012."
-    },
-    {
-     "episode_id": "io4mCuX12ms",
-     "episode_title": "Crypto Just Changed Forever (FT. Thiccy)",
-     "start_seconds": 3065.0,
-     "timestamp": "51:05",
-     "deep_link": "https://www.youtube.com/watch?v=io4mCuX12ms&t=3065s",
-     "kind": "mention",
-     "note": "Peter Thiel mentioned as someone who sold all Facebook on day one, used as an example of early investors lacking historical context to understand scale potential."
-    },
-    {
-     "episode_id": "qdNT1PbcWcI",
-     "episode_title": "MARKET OPEN: Will STOCKS finally recover? The KOSPI is LIMIT DOWN again. FOMC today. What is PipeDog",
-     "start_seconds": 7033.0,
-     "timestamp": "1:57:13",
-     "deep_link": "https://www.youtube.com/watch?v=qdNT1PbcWcI&t=7033s",
-     "kind": "analysis",
-     "note": "Teal made a half-million-dollar angel investment into The Facebook, bought Zuckerberg a car, and provided personal mentorship."
     }
    ],
    "episode_count": 5,
@@ -213904,6 +214147,44 @@
      "deep_link": "https://www.youtube.com/watch?v=zWSWfKVAcVQ&t=10667s",
      "kind": "analysis",
      "note": "A meme coin discussed extensively; speaker mentions locking $13 million worth of supply, distributing millions to charities, and accumulating supply structure for the project."
+    }
+   ],
+   "episode_count": 3,
+   "single_reference": false
+  },
+  {
+   "symbol": "RITUAL",
+   "name": "Ritual",
+   "asset_class": "crypto",
+   "mentions": 3,
+   "analysis": 2,
+   "moments": [
+    {
+     "episode_id": "cIXsWlKEPT8",
+     "episode_title": "Interviewing Ansem about the Future of Memecoins",
+     "start_seconds": 2081.0,
+     "timestamp": "34:41",
+     "deep_link": "https://www.youtube.com/watch?v=cIXsWlKEPT8&t=2081s",
+     "kind": "mention",
+     "note": "Named as an AI crypto company that hasn't dropped yet."
+    },
+    {
+     "episode_id": "iXz21nHx7Cc",
+     "episode_title": "LIVE: The WAR on Cloudflare, TAX THE RICH Rally, MLB Lockout & Crypto\u2019s RESURGENCE",
+     "start_seconds": 9857.0,
+     "timestamp": "2:44:17",
+     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=9857s",
+     "kind": "analysis",
+     "note": "Speaker described a successful trade in a protocol he followed for four+ years; it launched day one with Quantity listing on Q coin and Gate exchange. Speaker analyzed tokenomics, found minimal float from a 0.5% airdrop with foundation control, and saw it trading below the last raise with no flow before Upbit listing."
+    },
+    {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 4212.0,
+     "timestamp": "1:10:12",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=4212s",
+     "kind": "analysis",
+     "note": "Speaker followed this AI-chain protocol for 4+ years, analyzed its tokenomics and airdrop, identified minimal float with only 0.5% airdropped supply, observed it trading below previous raise for weeks, accumulated position, and sold into an Upbit listing for approximately 8x return."
     }
    ],
    "episode_count": 3,
@@ -216531,6 +216812,64 @@
     }
    ],
    "episode_count": 1,
+   "single_reference": false
+  },
+  {
+   "symbol": "YAM",
+   "name": "Yam",
+   "asset_class": "crypto",
+   "mentions": 2,
+   "analysis": 2,
+   "moments": [
+    {
+     "episode_id": "iXz21nHx7Cc",
+     "episode_title": "LIVE: The WAR on Cloudflare, TAX THE RICH Rally, MLB Lockout & Crypto\u2019s RESURGENCE",
+     "start_seconds": 8156.0,
+     "timestamp": "2:15:56",
+     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=8156s",
+     "kind": "analysis",
+     "note": "Farming launch introduced speaker to yield farming strategy; Pool2 token yield was monitored as a timing indicator for exiting positions."
+    },
+    {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 2467.0,
+     "timestamp": "41:07",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=2467s",
+     "kind": "analysis",
+     "note": "Speaker discussed farming YAM and used it as an indicator to know when to exit positions, noting that pool two token would top alongside other farmed assets."
+    }
+   ],
+   "episode_count": 2,
+   "single_reference": false
+  },
+  {
+   "symbol": "AMPL",
+   "name": "Ampleforth",
+   "asset_class": "crypto",
+   "mentions": 2,
+   "analysis": 2,
+   "moments": [
+    {
+     "episode_id": "iXz21nHx7Cc",
+     "episode_title": "LIVE: The WAR on Cloudflare, TAX THE RICH Rally, MLB Lockout & Crypto\u2019s RESURGENCE",
+     "start_seconds": 8238.0,
+     "timestamp": "2:17:18",
+     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=8238s",
+     "kind": "analysis",
+     "note": "Yield farm token paying 5,000% APY; speaker bought it and farmed with it as part of the strategy, profiting from low float and low native participation."
+    },
+    {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 2467.0,
+     "timestamp": "41:07",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=2467s",
+     "kind": "analysis",
+     "note": "Speaker bought and farmed Ampleforth, which was paying high APY (5,000%) and had low native participation in the farm, noting it wasn't as connected to the DeFi-native community."
+    }
+   ],
+   "episode_count": 2,
    "single_reference": false
   },
   {
@@ -222546,35 +222885,6 @@
    "single_reference": false
   },
   {
-   "symbol": "RITUAL",
-   "name": "Ritual",
-   "asset_class": "crypto",
-   "mentions": 2,
-   "analysis": 1,
-   "moments": [
-    {
-     "episode_id": "cIXsWlKEPT8",
-     "episode_title": "Interviewing Ansem about the Future of Memecoins",
-     "start_seconds": 2081.0,
-     "timestamp": "34:41",
-     "deep_link": "https://www.youtube.com/watch?v=cIXsWlKEPT8&t=2081s",
-     "kind": "mention",
-     "note": "Named as an AI crypto company that hasn't dropped yet."
-    },
-    {
-     "episode_id": "iXz21nHx7Cc",
-     "episode_title": "LIVE: The WAR on Cloudflare, TAX THE RICH Rally, MLB Lockout & Crypto\u2019s RESURGENCE",
-     "start_seconds": 9857.0,
-     "timestamp": "2:44:17",
-     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=9857s",
-     "kind": "analysis",
-     "note": "Speaker described a successful trade in a protocol he followed for four+ years; it launched day one with Quantity listing on Q coin and Gate exchange. Speaker analyzed tokenomics, found minimal float from a 0.5% airdrop with foundation control, and saw it trading below the last raise with no flow before Upbit listing."
-    }
-   ],
-   "episode_count": 2,
-   "single_reference": false
-  },
-  {
    "symbol": "BX",
    "name": "Blackstone",
    "asset_class": "stock",
@@ -222859,6 +223169,35 @@
      "deep_link": "https://www.youtube.com/watch?v=jZvTL-5L_24&t=1204s",
      "kind": "mention",
      "note": "Hilton listed as a top holding in Pershing Square portfolio."
+    }
+   ],
+   "episode_count": 2,
+   "single_reference": false
+  },
+  {
+   "symbol": "YFI",
+   "name": "Yearn Finance",
+   "asset_class": "crypto",
+   "mentions": 2,
+   "analysis": 1,
+   "moments": [
+    {
+     "episode_id": "iXz21nHx7Cc",
+     "episode_title": "LIVE: The WAR on Cloudflare, TAX THE RICH Rally, MLB Lockout & Crypto\u2019s RESURGENCE",
+     "start_seconds": 8149.0,
+     "timestamp": "2:15:49",
+     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=8149s",
+     "kind": "analysis",
+     "note": "Mentioned as launching around the time speaker first understood yield farming opportunities."
+    },
+    {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 2467.0,
+     "timestamp": "41:07",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=2467s",
+     "kind": "mention",
+     "note": "Mentioned as launching around the time speaker first understood yield farming opportunities."
     }
    ],
    "episode_count": 2,
@@ -231144,66 +231483,6 @@
    "single_reference": true
   },
   {
-   "symbol": "YFI",
-   "name": "Yearn Finance",
-   "asset_class": "crypto",
-   "mentions": 1,
-   "analysis": 1,
-   "moments": [
-    {
-     "episode_id": "iXz21nHx7Cc",
-     "episode_title": "LIVE: The WAR on Cloudflare, TAX THE RICH Rally, MLB Lockout & Crypto\u2019s RESURGENCE",
-     "start_seconds": 8149.0,
-     "timestamp": "2:15:49",
-     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=8149s",
-     "kind": "analysis",
-     "note": "Mentioned as launching around the time speaker first understood yield farming opportunities."
-    }
-   ],
-   "episode_count": 1,
-   "single_reference": true
-  },
-  {
-   "symbol": "YAM",
-   "name": "Yam",
-   "asset_class": "crypto",
-   "mentions": 1,
-   "analysis": 1,
-   "moments": [
-    {
-     "episode_id": "iXz21nHx7Cc",
-     "episode_title": "LIVE: The WAR on Cloudflare, TAX THE RICH Rally, MLB Lockout & Crypto\u2019s RESURGENCE",
-     "start_seconds": 8156.0,
-     "timestamp": "2:15:56",
-     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=8156s",
-     "kind": "analysis",
-     "note": "Farming launch introduced speaker to yield farming strategy; Pool2 token yield was monitored as a timing indicator for exiting positions."
-    }
-   ],
-   "episode_count": 1,
-   "single_reference": true
-  },
-  {
-   "symbol": "AMPL",
-   "name": "Ampleforth",
-   "asset_class": "crypto",
-   "mentions": 1,
-   "analysis": 1,
-   "moments": [
-    {
-     "episode_id": "iXz21nHx7Cc",
-     "episode_title": "LIVE: The WAR on Cloudflare, TAX THE RICH Rally, MLB Lockout & Crypto\u2019s RESURGENCE",
-     "start_seconds": 8238.0,
-     "timestamp": "2:17:18",
-     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=8238s",
-     "kind": "analysis",
-     "note": "Yield farm token paying 5,000% APY; speaker bought it and farmed with it as part of the strategy, profiting from low float and low native participation."
-    }
-   ],
-   "episode_count": 1,
-   "single_reference": true
-  },
-  {
    "symbol": "ESPT",
    "name": "Sharp Link Gaming / Ethereum Treasury Strategy",
    "asset_class": "stock",
@@ -237865,6 +238144,35 @@
      "deep_link": "https://www.youtube.com/watch?v=hiqxjZJnAZI&t=8921s",
      "kind": "mention",
      "note": "Listed as an example of a digital tool token classified as not a security."
+    }
+   ],
+   "episode_count": 2,
+   "single_reference": false
+  },
+  {
+   "symbol": "UNIV2",
+   "name": "Uniswap V2",
+   "asset_class": "crypto",
+   "mentions": 2,
+   "analysis": 0,
+   "moments": [
+    {
+     "episode_id": "iXz21nHx7Cc",
+     "episode_title": "LIVE: The WAR on Cloudflare, TAX THE RICH Rally, MLB Lockout & Crypto\u2019s RESURGENCE",
+     "start_seconds": 8239.0,
+     "timestamp": "2:17:19",
+     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=8239s",
+     "kind": "mention",
+     "note": "Referenced as part of a farm token pair (Ample ETH UNIV2 token)."
+    },
+    {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 2559.0,
+     "timestamp": "42:39",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=2559s",
+     "kind": "mention",
+     "note": "Referenced as a token available in the yield farm with 5,000% APY alongside Ampleforth and ETH."
     }
    ],
    "episode_count": 2,
@@ -245800,26 +246108,6 @@
    "single_reference": true
   },
   {
-   "symbol": "UNIV2",
-   "name": "Uniswap V2",
-   "asset_class": "crypto",
-   "mentions": 1,
-   "analysis": 0,
-   "moments": [
-    {
-     "episode_id": "iXz21nHx7Cc",
-     "episode_title": "LIVE: The WAR on Cloudflare, TAX THE RICH Rally, MLB Lockout & Crypto\u2019s RESURGENCE",
-     "start_seconds": 8239.0,
-     "timestamp": "2:17:19",
-     "deep_link": "https://www.youtube.com/watch?v=iXz21nHx7Cc&t=8239s",
-     "kind": "mention",
-     "note": "Referenced as part of a farm token pair (Ample ETH UNIV2 token)."
-    }
-   ],
-   "episode_count": 1,
-   "single_reference": true
-  },
-  {
    "symbol": "ETHE",
    "name": "Enhanced Games",
    "asset_class": "stock",
@@ -247600,6 +247888,26 @@
    "single_reference": true
   },
   {
+   "symbol": "AXIE",
+   "name": "Axie Infinity",
+   "asset_class": "crypto",
+   "mentions": 1,
+   "analysis": 0,
+   "moments": [
+    {
+     "episode_id": "r4z8YgEbnFI",
+     "episode_title": "He Made Millions Playing Poker. Now He's a Top Crypto Trader",
+     "start_seconds": 2914.0,
+     "timestamp": "48:34",
+     "deep_link": "https://www.youtube.com/watch?v=r4z8YgEbnFI&t=2914s",
+     "kind": "mention",
+     "note": "Mentioned as a metaverse coin that reached very high FDV valuations in late 2021."
+    }
+   ],
+   "episode_count": 1,
+   "single_reference": true
+  },
+  {
    "symbol": "KITTY",
    "name": "CryptoKitties",
    "asset_class": "crypto",
@@ -248800,10 +249108,10 @@
    "single_reference": true
   }
  ],
- "total_hits": 25272,
- "dropped_low_confidence": 1919,
- "dropped_not_an_asset": 1492,
- "episodes_processed": 696,
+ "total_hits": 25305,
+ "dropped_low_confidence": 1922,
+ "dropped_not_an_asset": 1493,
+ "episodes_processed": 697,
  "episode_ids": [
   "-A0rmPYG0s0",
   "-CYcuGbAnpI",
@@ -249401,6 +249709,7 @@
   "r1IDxga6RM0",
   "r1dkV28CCcw",
   "r2PpyxtHVMc",
+  "r4z8YgEbnFI",
   "rBw5a_iRHNs",
   "rPSJiD5jSvk",
   "rRrmPdsJWEM",
