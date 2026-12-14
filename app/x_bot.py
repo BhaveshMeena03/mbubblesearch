@@ -5038,15 +5038,23 @@ class MentionBot:
         # it answers fine on the next call, and nothing reads as a
         # deflection to the gates below, so the bot went quiet: one of
         # three asks of "what did threadguy say about hyperliquid".
+        # An answer with no timestamp is the third kind. The gate below
+        # throws it away, rightly, and what went out instead was "I
+        # couldn't find that", over an answer that had it: two of fourteen
+        # asks of "what did ansem say about NVIDIA" (14 Dec 2026) gave the
+        # dates and left the times out.
         empty = not (result.answer or "").strip()
-        if ((empty or (is_a_miss(result.answer) and not salvage(result.answer)))
-                and len(result.hits) >= 3):
+        missed = is_a_miss(result.answer) and not salvage(result.answer)
+        uncited = not empty and not missed and not _CITES_A_TIME.search(result.answer)
+        if (empty or missed or uncited) and len(result.hits) >= 3:
             logger.info("%s %s on the first pass — asking again", mention.id,
-                        "came back empty" if empty else "missed")
+                        "came back empty" if empty else
+                        "missed" if missed else "cited no moment")
             retry = await index.search(
                 asked, instruction=reply_style(self._post_limit),
                 model=self._search_model)
-            if (retry.answer or "").strip() and not is_a_miss(retry.answer):
+            better = (retry.answer or "").strip() and not is_a_miss(retry.answer)
+            if better and (not uncited or _CITES_A_TIME.search(retry.answer)):
                 result = retry
 
         # Still nothing, and nothing in the question chose this archive.

@@ -412,9 +412,11 @@ def newer_word(found: list[tuple[str, str, bool, float]]) -> list[int]:
 NOT_BY_DATE = (
     "The excerpts above were picked by subject from the whole archive, not "
     "by date, and you cannot see what was left out. Give the date of what "
-    "you use. Do not call any excerpt, show, take or remark the most recent, "
-    "the latest, the last or the newest, and do not write \"most recently\": "
-    "write \"on 5 Nov\" instead.")
+    "you use beside its timestamp, never in place of it: every point still "
+    "needs the timestamp of its line, like 16:16. Do not call any excerpt, "
+    "show, take or remark the most recent, the latest, the last or the "
+    "newest, and do not write \"most recently\": write \"on 5 Nov, around "
+    "16:16\" instead.")
 
 
 def since_note(moments: list[tuple[str, str]]) -> str:

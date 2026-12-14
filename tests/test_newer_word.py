@@ -271,6 +271,15 @@ async def test_the_next_question_does_not_inherit_the_newer_lines(monkeypatch):
     assert _dates_note(hits) == recency.NOT_BY_DATE
 
 
+def test_a_date_does_not_stand_in_for_the_timestamp():
+    """Told to write "on 5 Nov", it wrote that and left 3:08 out: eight of
+    174 answers, against none of 130 before the note. The bot will not post
+    an answer nobody can check, so each of those went out as a miss."""
+    for note in (recency.NOT_BY_DATE, recency.since_note([("2026-11-05", "3:08")])):
+        assert "never in place of it" in note
+        assert "on 5 Nov, around 16:16" in note
+
+
 # --- the finished answer ------------------------------------------------------
 
 @pytest.mark.parametrize("wrote,reads", [

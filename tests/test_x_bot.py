@@ -2579,6 +2579,50 @@ async def test_a_miss_with_nothing_retrieved_is_not_retried(tmp_path):
     assert len(index.asked) == 1, "no point asking twice"
 
 
+DATED = ("On 5 Nov he said Nvidia had gone negative on the year, which he "
+         "called pretty crazy. That was a turn from a week earlier.")
+
+
+@pytest.mark.anyio
+async def test_an_answer_with_no_timestamp_is_asked_for_again(tmp_path):
+    """It had the answer and left the times out, so the citation gate threw
+    it away and "I couldn't find that in the archive" was posted over it:
+    two of fourteen asks on 14 December 2026."""
+    index = FakeIndex(answer=DATED, hits=[FakeHit(), FakeHit(), FakeHit()],
+                      then="On 5 Nov, around 3:08, he said it was negative on the year.")
+    client = FakeClient([[mention("1")], [mention("2")]])
+    bot = MentionBot(client, index, state_path=tmp_path / "s.json")
+    await bot.tick("2026-12-14")
+    assert await bot.tick("2026-12-14") == 1
+    assert len(index.asked) == 2
+    assert "3:08" in client.posted[0][1]
+
+
+@pytest.mark.anyio
+@pytest.mark.parametrize("second", [DATED, "", "I couldn't find that in the archive."])
+async def test_a_second_answer_no_better_than_the_first_posts_nothing_uncited(
+        tmp_path, second):
+    """Asked twice and no more, and what cannot be checked still stays home."""
+    index = FakeIndex(answer=DATED, hits=[FakeHit(), FakeHit(), FakeHit()],
+                      then=second)
+    client = FakeClient([[mention("1")], [mention("2")]])
+    bot = MentionBot(client, index, state_path=tmp_path / "s.json")
+    await bot.tick("2026-12-14")
+    await bot.tick("2026-12-14")
+    assert len(index.asked) == 2
+    assert not any("negative on the year" in text for _, text in client.posted)
+
+
+@pytest.mark.anyio
+async def test_a_cited_answer_is_not_paid_for_twice(tmp_path):
+    index = FakeIndex(hits=[FakeHit(), FakeHit(), FakeHit()])
+    client = FakeClient([[mention("1")], [mention("2")]])
+    bot = MentionBot(client, index, state_path=tmp_path / "s.json")
+    await bot.tick("2026-12-14")
+    assert await bot.tick("2026-12-14") == 1
+    assert len(index.asked) == 1
+
+
 def test_a_trimmed_title_does_not_end_on_a_dangling_joiner():
     """"Market Bubble Ep 10 -…" reads as a typo rather than a cut.
 
