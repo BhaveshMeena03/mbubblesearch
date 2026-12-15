@@ -209,6 +209,22 @@
    }
   ]
  },
+ "b43yjzjvw-c": {
+  "broadcast": "https://x.com/i/broadcasts/2gqYQXVENJKlPR",
+  "post": "2132524625347084646",
+  "sections": [
+   {
+    "from": 0,
+    "offset": -1,
+    "to": 7141
+   },
+   {
+    "from": 7651,
+    "offset": -1,
+    "to": null
+   }
+  ]
+ },
  "c-dQtmlJZxw": {
   "broadcast": "https://x.com/i/broadcasts/2vyAWNRjeNlqVv",
   "offset": 1,
