@@ -67,6 +67,8 @@ data/
 !data/early_charts.json
 # Coverage of the posts index, read by /v1/posts/archive.
 !data/posts_index.json
+# Who said it first, built by scripts/build_first.py.
+!data/first_said.json
 # The guest pages, built by scripts/build_guests.py.
 !data/guests.json
 # The Polymarket board and the verdicts that keep its rows.

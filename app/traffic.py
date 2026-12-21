@@ -52,13 +52,16 @@ READER_CHARS = 8
 # Pages a person opens. API calls are counted by what they do, through
 # _track, not here.
 PAGES = re.compile(r"^/(?:home|mcg|elon|musk|finance|record|threadguy|rasmr|method"
-                   r"|threadguy/(?:tokens|assets)|mcg/(?:assets|tokens)|episodes"
+                   r"|threadguy/(?:tokens|assets)|mcg/(?:assets|tokens)|episodes|first"
                    r"|demo/[\w-]+\.html)?/?$")
 # One row for all of the episode pages. There are hundreds, a day's pages
 # are kept in a single small record, and a count per episode would grow
 # that record with every one somebody opened.
 EPISODE = re.compile(r"^/episodes/[\w-]+/?$")
 EPISODE_PAGES = "/episodes/*"
+# The same for the pages of who said a thing first.
+FIRST = re.compile(r"^/first/[\w-]+/?$")
+FIRST_PAGES = "/first/*"
 # Link previews fetch the page too. Counting X's card fetcher as a visitor
 # would make every post look like it brought people in.
 BOTS = re.compile(r"bot|crawl|spider|slurp|preview|facebookexternalhit|embedly"
@@ -191,6 +194,8 @@ class Traffic:
              referer: str | None) -> None:
         if EPISODE.match(path):
             path = EPISODE_PAGES
+        elif FIRST.match(path):
+            path = FIRST_PAGES
         elif not PAGES.match(path):
             return
         day = self._day()
@@ -211,6 +216,8 @@ class Traffic:
         """
         if EPISODE.match(path):
             path = EPISODE_PAGES
+        elif FIRST.match(path):
+            path = FIRST_PAGES
         elif not PAGES.match(path):
             return False
         if not user_agent or BOTS.search(user_agent):

@@ -166,6 +166,13 @@ nothing is written and the board on file stays.
   put a number on it, plus the same from Ansem's posts. Quoted word for
   word, linked to the second, priced from that day to today. Misses
   included; hedges and short-term trades are left off on purpose.
+- **Who said it first** ([/first](https://search.lexthedev.com/first)). For
+  each coin, stock and idea on the list, every show's earliest recording
+  that names it, in one dated line: the words, the second, the price that
+  day and since. `scripts/build_first.py` reads every transcript for the
+  names in `data/first_subjects.json`, and a person reads each first
+  mention before it ships. The front door answers "who first talked about
+  Hyperliquid" from the same file, with no search and no model.
 - **Token dashboards** for
   [Market Bubble](https://search.lexthedev.com/demo/assets.html),
   [MCG Live](https://search.lexthedev.com/mcg/assets) and

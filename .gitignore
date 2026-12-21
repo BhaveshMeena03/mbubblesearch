@@ -18,6 +18,8 @@ data/.lines_cache/
 data/.calls_cache/
 data/.levels_cache/
 data/.longtail_cache/
+data/.first_scan.json
+data/.captions_cache/
 data/.levels_seen.json
 
 # Raw eval answers — regenerable, and large. REPORT.md is the artifact.

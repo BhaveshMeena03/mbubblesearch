@@ -615,7 +615,8 @@ def test_the_sitemap_lists_the_list_and_every_episode(client):
     assert f"{seo.SITE}/episodes" in found
     for e in main._episode_catalog():
         assert found[f"{seo.SITE}/episodes/{e['id']}"] == e["date"]
-    assert len(found) == len(seo.PAGES) + 1 + len(main._episode_catalog())
+    others = [a for a in found if a.startswith(f"{seo.SITE}/first")]
+    assert len(found) - len(others) == len(seo.PAGES) + 1 + len(main._episode_catalog())
 
 
 def test_the_front_door_and_the_broadcast_page_link_the_list():

@@ -739,7 +739,7 @@
       <a href="/marketbubble">Market Bubble</a><a href="/mcg">MCG Live</a>
       <a href="/elon">Elon Musk</a><a href="/finance">The Record</a><a href="/threadguy">ThreadGuy</a>
       <a href="/rasmr">rasmr</a>
-      <a href="/calls">Calls board</a><a href="/early">Who was early</a><a href="/episodes">Every episode</a><a href="/llms.txt">llms.txt</a>
+      <a href="/calls">Calls board</a><a href="/early">Who was early</a><a href="/first">Who said it first</a><a href="/episodes">Every episode</a><a href="/llms.txt">llms.txt</a>
     </nav>
   </footer>
 </div>
@@ -779,7 +779,7 @@
   var TRIES = [
     {k:"tradfi",  q:"When did Fink change his mind on Bitcoin?"},
     {k:"podcast", q:"Why does Ansem think Ethereum is done?"},
-    {k:"elon",    q:"What did Elon say about heat shield tiles?"},
+    {k:"first",   q:"Who first talked about Hyperliquid?"},
     {k:"mcg",     q:"Who is building encrypted mesh networks?"},
     {k:"threadguy", q:"What is the Sweetgreen chud wrap thesis?"},
     {k:"rasmr",   q:"Why did rasmr sell all his HYPE?"}
@@ -828,7 +828,7 @@
     var b = document.createElement("button");
     b.type = "button"; b.className = "try";
     b.innerHTML = '<i></i><span></span>';
-    b.querySelector("i").style.background = css(VAR[t.k]);
+    b.querySelector("i").style.background = css(VAR[t.k] || "--signal");
     b.querySelector("span").textContent = t.q;
     b.onclick = function(){ $("q").value = t.q; ask(t.q); };
     $("tries").appendChild(b);
@@ -1066,6 +1066,16 @@
   // Who scored what, and which archive is answering.
   function rooms(d){
     var room = d.archive;
+    // Who said a thing first is read out of all of them at once: nothing
+    // was scored, and the page with the whole timeline is one tap away.
+    if (room && room.key === "first") {
+      idle();
+      $("verdict").textContent = "read out of every show ";
+      var all = document.createElement("a");
+      all.href = room.href; all.textContent = "see the whole timeline";
+      $("verdict").appendChild(all);
+      return;
+    }
     meters(d.considered, room);
     $("verdict").innerHTML = "";
     var lead = document.createElement("span");

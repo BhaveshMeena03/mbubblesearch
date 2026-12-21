@@ -1,0 +1,842 @@
+{
+ "rejected": {
+  "jupiter": {
+   "show:elon": "the planet",
+   "6AHw-0SLmXo": "a jewellery auction"
+  },
+  "avalanche": {
+   "c3E91-RGjQE": "an avalanche of political support"
+  },
+  "ansem-coin": {
+   "show:elon": "a chip",
+   "tBnm4WwZn_Y": "coins about people in general, before this one",
+   "67rkaWvWGpE": "cannot be made out"
+  },
+  "micron": {
+   "show:elon": "a particle size"
+  },
+  "axiom": {
+   "show:elon": "the word"
+  },
+  "photon": {
+   "show:elon": "the particle"
+  },
+  "shiba-inu": {
+   "show:elon": "the dog on another coin"
+  },
+  "elysium": {
+   "peSJY0if3vc": "the film",
+   "M1XEW61cVzw": "the film"
+  },
+  "vibe-coding": {
+   "show:elon": "an advert"
+  },
+  "worldcoin": {
+   "db5A6C6CxZw": "a coin for The Real World"
+  },
+  "tether": {
+   "8qq6IeehT9Q": "the word"
+  },
+  "grok": {
+   "ZznpMh0DegE": "Groq, the chip maker",
+   "HFuUgSvezlo": "the verb"
+  },
+  "chill-guy": {
+   "6yBx3JlmrQg": "the drawing, not the coin"
+  },
+  "amc": {
+   "d8xbc5BEkXI": "not the company"
+  },
+  "palantir": {
+   "XzDn2zfKcAw": "cannot be made out"
+  },
+  "dogwifhat": {
+   "show:tradfi": "a whiff"
+  },
+  "phantom": {
+   "w1zFOeqaDJY": "Fantom, the coin",
+   "_iMQyqvGJB4": "Fantom, the chain"
+  },
+  "leopold": {
+   "UxKnMBWB77E": "cannot be made out",
+   "pPn3lsVD8iA": "cannot be made out"
+  }
+ },
+ "read": {
+  "bitcoin": {
+   "tradfi": "IyEadGANbgM@706",
+   "ansem": "w1zFOeqaDJY@220",
+   "elon": "DxREm3s1scA@3305",
+   "threadguy": "6AHw-0SLmXo@4942",
+   "rasmr": "v5aqwnxkXLI@1025",
+   "mcg": "c8_sczVlVro@3588",
+   "podcast": "PGxFNwh0TV4@200"
+  },
+  "ethereum": {
+   "tradfi": "Zwx_7XAJ3p0@432",
+   "ansem": "w1zFOeqaDJY@220",
+   "threadguy": "6AHw-0SLmXo@1741",
+   "rasmr": "ulNxgoDoENE@1768",
+   "mcg": "c8_sczVlVro@3081",
+   "podcast": "PGxFNwh0TV4@915"
+  },
+  "solana": {
+   "ansem": "w1zFOeqaDJY@406",
+   "tradfi": "mC43pZkpTec@12275",
+   "threadguy": "6AHw-0SLmXo@1613",
+   "rasmr": "oxUKp1XHyUo@1932",
+   "mcg": "c8_sczVlVro@64",
+   "podcast": "PGxFNwh0TV4@360"
+  },
+  "hyperliquid": {
+   "ansem": "KcazozbZHd0@3383",
+   "threadguy": "pl2Xmr3il5Y@3335",
+   "rasmr": "RzLX2brI6pw@134",
+   "mcg": "c8_sczVlVro@1874",
+   "podcast": "PGxFNwh0TV4@959",
+   "tradfi": "JIy41cXj8lo@772"
+  },
+  "zcash": {
+   "ansem": "w1zFOeqaDJY@1117",
+   "threadguy": "5RnTRZiTekM@1330",
+   "mcg": "1goUsPTXEtQ@13760",
+   "rasmr": "3b2-3Bwgctg@441",
+   "tradfi": "q15uDEi5_Jg@964",
+   "podcast": "x-2052486417154969659@966"
+  },
+  "pump-fun": {
+   "ansem": "HFuUgSvezlo@2608",
+   "threadguy": "u6lowwye4mo@6",
+   "rasmr": "264H4f0QGKU@1184",
+   "mcg": "PhcQTJyWlgs@726",
+   "podcast": "x-2057559650166559016@8381"
+  },
+  "venice": {
+   "mcg": "aiQjCpG5wTI@10628",
+   "threadguy": "84G-QwMas-g@398",
+   "podcast": "x-2052486417154969659@2282",
+   "rasmr": "7xSP7pr1obk@14408"
+  },
+  "monero": {
+   "tradfi": "mC43pZkpTec@12156",
+   "threadguy": "5RnTRZiTekM@1332",
+   "mcg": "_dnsCATVqL0@917",
+   "rasmr": "3b2-3Bwgctg@2563",
+   "podcast": "x-2070244072342827487@3770"
+  },
+  "xrp": {
+   "ansem": "xzVbNoHAbmQ@1379",
+   "threadguy": "dZ55hfihQW0@357",
+   "rasmr": "d8xbc5BEkXI@900",
+   "mcg": "FVSdhpK8Lvs@2493",
+   "podcast": "F4OhqZjtVkY@8127"
+  },
+  "dogecoin": {
+   "tradfi": "Zwx_7XAJ3p0@432",
+   "ansem": "w1zFOeqaDJY@8151",
+   "elon": "DxREm3s1scA@3004",
+   "threadguy": "Vvq2nQSapPI@2025",
+   "rasmr": "Blz4eSRaPtk@1618",
+   "mcg": "1goUsPTXEtQ@10048",
+   "podcast": "x-2067707414028382656@343"
+  },
+  "bonk": {
+   "ansem": "jS5KF6j4-d4@36",
+   "threadguy": "HcTbyMPG8V0@1325",
+   "rasmr": "Zyhp2AN-yU4@3040",
+   "mcg": "PhcQTJyWlgs@726",
+   "podcast": "x-2052486417154969659@8363"
+  },
+  "fartcoin": {
+   "threadguy": "ZoutWsfaoaM@699",
+   "rasmr": "ulNxgoDoENE@2042",
+   "mcg": "FVSdhpK8Lvs@4671",
+   "tradfi": "q15uDEi5_Jg@1889",
+   "podcast": "NzpJTWJfdg4@7916",
+   "ansem": "PTWv24czW78@2337"
+  },
+  "pudgy-penguins": {
+   "threadguy": "6AHw-0SLmXo@454",
+   "rasmr": "oxUKp1XHyUo@290",
+   "mcg": "FVSdhpK8Lvs@1322",
+   "tradfi": "q15uDEi5_Jg@5468",
+   "podcast": "pzHuoZ4t6pQ@1974"
+  },
+  "dogwifhat": {
+   "ansem": "KcazozbZHd0@3863",
+   "threadguy": "u6lowwye4mo@2016",
+   "rasmr": "VtZQmzite-s@1615",
+   "mcg": "3fiSHRlAjUI@4150",
+   "podcast": "PGxFNwh0TV4@2211"
+  },
+  "popcat": {
+   "ansem": "Ahs7FL2-ldE@2277",
+   "threadguy": "HcTbyMPG8V0@1668",
+   "rasmr": "CRyObEBe0J4@3910",
+   "mcg": "v7fTaFrC_mA@392",
+   "tradfi": "q15uDEi5_Jg@1889",
+   "podcast": "x-2088002434253922358@923"
+  },
+  "pepe": {
+   "ansem": "cadSZWoniV0@1548",
+   "threadguy": "Vvq2nQSapPI@754",
+   "rasmr": "FFBZbsjdieE@3136",
+   "mcg": "Hv02cXwAgFU@610",
+   "podcast": "x-2070244072342827487@558"
+  },
+  "shiba-inu": {
+   "ansem": "HFuUgSvezlo@741",
+   "threadguy": "DItmwHSVUjQ@2994",
+   "rasmr": "J4f1R0S4Ll4@146",
+   "mcg": "dHFyU0S98K4@5435",
+   "podcast": "x-2115904746355851479@5530"
+  },
+  "trump-coin": {
+   "threadguy": "-A0rmPYG0s0@1093",
+   "rasmr": "XzDn2zfKcAw@529",
+   "mcg": "zqLXbtTcyaQ@779",
+   "podcast": "x-2072780197179666519@9027"
+  },
+  "jupiter": {
+   "ansem": "4wxwrF1hc6k@2659",
+   "threadguy": "HcTbyMPG8V0@1343",
+   "rasmr": "RzLX2brI6pw@380",
+   "mcg": "c8_sczVlVro@195",
+   "tradfi": "q15uDEi5_Jg@916",
+   "podcast": "x-2070244072342827487@4441"
+  },
+  "jito": {
+   "ansem": "9DLamauYUYc@1142",
+   "threadguy": "HcTbyMPG8V0@1343",
+   "mcg": "YNbyFlm0-Kk@13341",
+   "podcast": "x-2067707414028382656@16967",
+   "rasmr": "z4HXgf4SIB8@3058"
+  },
+  "raydium": {
+   "ansem": "LMUKBkRVVhw@379",
+   "threadguy": "HcTbyMPG8V0@2059",
+   "rasmr": "FFBZbsjdieE@1544",
+   "mcg": "PhcQTJyWlgs@1321",
+   "podcast": "x-2098149424623132694@4490"
+  },
+  "meteora": {
+   "ansem": "jS5KF6j4-d4@1110",
+   "rasmr": "ulNxgoDoENE@2432",
+   "threadguy": "N9k4ecF4ur8@213",
+   "mcg": "c8_sczVlVro@801",
+   "podcast": "G4gMRER22O8@4710"
+  },
+  "arbitrum": {
+   "ansem": "OgeBT5eQQlk@1522",
+   "threadguy": "u6lowwye4mo@1702",
+   "mcg": "M6xIpdqlyAE@1898",
+   "rasmr": "jFWlJ5HAf3k@1066",
+   "podcast": "TuJO-b4rD3s@2897"
+  },
+  "avalanche": {
+   "ansem": "w1zFOeqaDJY@449",
+   "threadguy": "HcTbyMPG8V0@4683",
+   "rasmr": "Blz4eSRaPtk@1333",
+   "mcg": "OzTOMKRwf2Y@1450",
+   "tradfi": "q15uDEi5_Jg@4558",
+   "podcast": "x-2055023168868553083@3694"
+  },
+  "aave": {
+   "threadguy": "wY8xOEy9JfA@259",
+   "rasmr": "ulNxgoDoENE@408",
+   "mcg": "uPEdYEmBvgc@1227",
+   "podcast": "x-2065170470186651823@1322"
+  },
+  "uniswap": {
+   "ansem": "w1zFOeqaDJY@2894",
+   "threadguy": "EU10TsiXGjU@2715",
+   "rasmr": "GjKC30QonH8@669",
+   "mcg": "siZ8uErRtiQ@347",
+   "podcast": "x-2062633295792271762@4525",
+   "tradfi": "h5TP6tAVP24@2640"
+  },
+  "chainlink": {
+   "ansem": "LMUKBkRVVhw@866",
+   "threadguy": "vdtA17xrxWo@1875",
+   "rasmr": "GjKC30QonH8@206",
+   "mcg": "ppxl9nnwNqc@738",
+   "podcast": "F4OhqZjtVkY@8127"
+  },
+  "cardano": {
+   "ansem": "w1zFOeqaDJY@4468",
+   "tradfi": "mC43pZkpTec@12144",
+   "threadguy": "HcTbyMPG8V0@7033",
+   "mcg": "dHFyU0S98K4@5362",
+   "rasmr": "oqOmcBfe3wE@1543",
+   "podcast": "F4OhqZjtVkY@8135"
+  },
+  "litecoin": {
+   "tradfi": "mC43pZkpTec@12183",
+   "ansem": "xzVbNoHAbmQ@1351",
+   "threadguy": "GZ9X_vk1Z-s@594",
+   "mcg": "3uGW4hozEqE@129",
+   "podcast": "x-2082927683709628775@7991",
+   "rasmr": "eNYgyvAXIeE@5027"
+  },
+  "tron": {
+   "ansem": "LMUKBkRVVhw@201",
+   "threadguy": "HcTbyMPG8V0@671",
+   "rasmr": "EBtOGfuN5lY@3410",
+   "mcg": "ci0xzN_3tpQ@9110",
+   "tradfi": "q15uDEi5_Jg@3135",
+   "podcast": "x-2070244072342827487@4488"
+  },
+  "bittensor": {
+   "threadguy": "iSxUEEab1ig@2523",
+   "mcg": "NgL-Qg4RPog@51",
+   "podcast": "x-2113369914467864972@7923"
+  },
+  "worldcoin": {
+   "threadguy": "wY8xOEy9JfA@1441",
+   "mcg": "JVO5uhSmiP4@992",
+   "podcast": "x-2062633295792271762@1825"
+  },
+  "starknet": {
+   "ansem": "KcazozbZHd0@3758",
+   "threadguy": "T4JpPn-ih8k@324",
+   "mcg": "erGo382yexI@43",
+   "podcast": "oqX0jt1C598@2093",
+   "rasmr": "qTFAswkSwX0@3784"
+  },
+  "monad": {
+   "ansem": "_iMQyqvGJB4@1316",
+   "threadguy": "u6lowwye4mo@1634",
+   "mcg": "2ig0rzFYHmM@2136",
+   "podcast": "x-2065170470186651823@5011",
+   "rasmr": "PDpXCCVXgls@2342"
+  },
+  "morpho": {
+   "threadguy": "kqKo544PCNw@1842",
+   "mcg": "CRF7qRqpVXg@610",
+   "podcast": "x-2067707414028382656@5041"
+  },
+  "pendle": {
+   "ansem": "cadSZWoniV0@1778",
+   "threadguy": "hgL646X2feQ@2428",
+   "mcg": "GT9_xZ0Jfkk@314"
+  },
+  "aster": {
+   "threadguy": "EhJiU6Eswi8@428",
+   "mcg": "UicB2HsZXdw@519",
+   "rasmr": "sUKUhNdZlSQ@172",
+   "podcast": "x-2113369914467864972@9498"
+  },
+  "helium": {
+   "threadguy": "huzBfbiU2Q4@1652",
+   "mcg": "mtKICofZcFU@5732"
+  },
+  "zora": {
+   "threadguy": "sAdAuYyTrbM@3797",
+   "rasmr": "28KSgMzSEK8@1771",
+   "mcg": "c8_sczVlVro@219",
+   "podcast": "x-2077854740575092752@2233"
+  },
+  "goat": {
+   "threadguy": "ZoutWsfaoaM@300",
+   "rasmr": "oxUKp1XHyUo@635",
+   "mcg": "MCh_KURtjx8@9529"
+  },
+  "terra-luna": {
+   "ansem": "w1zFOeqaDJY@1218",
+   "threadguy": "HcTbyMPG8V0@2534",
+   "mcg": "Y-N0ElH4EpY@5758",
+   "tradfi": "q15uDEi5_Jg@4660",
+   "podcast": "pzHuoZ4t6pQ@114",
+   "rasmr": "EPc4mYNFBEU@669"
+  },
+  "ansem-coin": {
+   "mcg": "CLdi8F5YXUY@10252",
+   "threadguy": "jLTt7ivTWnE@6318",
+   "podcast": "x-2072780197179666519@879",
+   "rasmr": "6Ody6OtI-ck@3110",
+   "ansem": "x-2128582937620906355@31"
+  },
+  "useless-coin": {
+   "threadguy": "vInFpKvZDyc@135",
+   "rasmr": "t7Td1so1fbo@1061",
+   "podcast": "x-2095611959161082020@670",
+   "mcg": "yENUHq-o9zQ@6230"
+  },
+  "railgun": {
+   "threadguy": "NR3AfMITH8w@857",
+   "mcg": "cps1bWx9SrY@7865",
+   "rasmr": "qOuF2L-UcHE@211",
+   "podcast": "x-2113369914467864972@9214"
+  },
+  "collector-crypt": {
+   "threadguy": "GpRo2tOGrXQ@53",
+   "mcg": "OzTOMKRwf2Y@1199",
+   "podcast": "5mXHC5Hu9Wc@2136",
+   "rasmr": "2O0C0OvCD8g@384"
+  },
+  "nvidia": {
+   "tradfi": "IyEadGANbgM@950",
+   "elon": "dEv99vxKjVI@519",
+   "ansem": "GrKxZ5c_8n8@4155",
+   "threadguy": "wY8xOEy9JfA@300",
+   "mcg": "59sU_69N5f0@400",
+   "rasmr": "3b2-3Bwgctg@2590",
+   "podcast": "x-2052486417154969659@839"
+  },
+  "micron": {
+   "threadguy": "wCEKxW669KU@7172",
+   "podcast": "x-2057559650166559016@10211",
+   "rasmr": "xG9p-aD8Wm8@366",
+   "mcg": "Mwp0GbhnqLI@890",
+   "ansem": "x-2116134237971915020@1661"
+  },
+  "sandisk": {
+   "threadguy": "wCEKxW669KU@7172",
+   "mcg": "qS9ddGA9Gzc@3513",
+   "podcast": "x-2052486417154969659@1664",
+   "rasmr": "_SqVCaCnYhM@4877"
+  },
+  "tesla": {
+   "elon": "ycPr5-27vSI@575",
+   "tradfi": "egiT_4KfHTg@861",
+   "ansem": "w1zFOeqaDJY@7609",
+   "threadguy": "PL29BKOATWA@2813",
+   "rasmr": "SW_1HnyhRaM@635",
+   "mcg": "oHAQqLYKqBc@1751",
+   "podcast": "x-2052486417154969659@4466"
+  },
+  "palantir": {
+   "tradfi": "egiT_4KfHTg@4673",
+   "threadguy": "fXqruddnXXE@2680",
+   "rasmr": "xRY5Z26EkdI@269",
+   "mcg": "72w2Cicy0YU@14198",
+   "podcast": "x-2052486417154969659@7520"
+  },
+  "robinhood": {
+   "tradfi": "c3E91-RGjQE@4834",
+   "ansem": "cadSZWoniV0@5066",
+   "threadguy": "HcTbyMPG8V0@429",
+   "rasmr": "264H4f0QGKU@238",
+   "mcg": "c8_sczVlVro@3206",
+   "podcast": "x-2052486417154969659@845"
+  },
+  "coinbase": {
+   "tradfi": "egiT_4KfHTg@3454",
+   "ansem": "w1zFOeqaDJY@3275",
+   "threadguy": "sAdAuYyTrbM@3372",
+   "rasmr": "RzLX2brI6pw@318",
+   "mcg": "FVSdhpK8Lvs@3523",
+   "podcast": "x-2052486417154969659@12028"
+  },
+  "microstrategy": {
+   "tradfi": "c3E91-RGjQE@91",
+   "ansem": "jS5KF6j4-d4@2574",
+   "threadguy": "DItmwHSVUjQ@1073",
+   "mcg": "sx4XO5IjYQ0@7540",
+   "podcast": "qFeglFI5bac@1752",
+   "rasmr": "EPc4mYNFBEU@925"
+  },
+  "gamestop": {
+   "threadguy": "EU10TsiXGjU@4337",
+   "rasmr": "YiuMwIERGdM@2484",
+   "mcg": "FVSdhpK8Lvs@1123",
+   "tradfi": "q15uDEi5_Jg@3354",
+   "podcast": "x-2075316750439338088@2127"
+  },
+  "amc": {
+   "threadguy": "62LsYM46UM8@936",
+   "mcg": "DBiioj5imnU@5745",
+   "rasmr": "XqSz_7oIYeE@8643",
+   "podcast": "x-2098149424623132694@2034"
+  },
+  "coreweave": {
+   "threadguy": "YNipNCnmfC0@318",
+   "mcg": "Xtr6rjyhcCc@9063",
+   "podcast": "x-2052486417154969659@7310",
+   "rasmr": "_SqVCaCnYhM@3543"
+  },
+  "nebius": {
+   "threadguy": "64dorl6n2V4@613",
+   "rasmr": "nGG5AvggotM@1723",
+   "podcast": "x-2062633295792271762@2495",
+   "mcg": "qHavUGBG56A@10120"
+  },
+  "bloom-energy": {
+   "mcg": "fGVxqAa4_lU@1014",
+   "threadguy": "UxKnMBWB77E@9812",
+   "podcast": "x-2052486417154969659@7444",
+   "rasmr": "uC0Oj8eadFE@2071"
+  },
+  "cerebras": {
+   "threadguy": "pXVHT_PZQgg@3779",
+   "podcast": "5mXHC5Hu9Wc@8582",
+   "rasmr": "0rsLR6Plzjk@1171",
+   "mcg": "P4O6wCQbaIo@1953"
+  },
+  "rocket-lab": {
+   "threadguy": "r2PpyxtHVMc@1492",
+   "podcast": "pzHuoZ4t6pQ@1899",
+   "mcg": "t46W9kf1m90@1761"
+  },
+  "sk-hynix": {
+   "threadguy": "UxKnMBWB77E@5522",
+   "podcast": "x-2067707414028382656@15707",
+   "mcg": "mGoC6fp3r4c@90",
+   "rasmr": "_SqVCaCnYhM@3882"
+  },
+  "hims": {
+   "threadguy": "s_mii70KyqM@1294",
+   "mcg": "VFo4pA8mydE@4670",
+   "podcast": "5mXHC5Hu9Wc@10672",
+   "rasmr": "nGG5AvggotM@1909"
+  },
+  "eli-lilly": {
+   "threadguy": "A0CG85wTeVc@3845",
+   "podcast": "x-2052486417154969659@8188",
+   "rasmr": "PjKBshqr3XU@1160",
+   "ansem": "x-2116134237971915020@2109"
+  },
+  "broadcom": {
+   "threadguy": "K7_AHd9pBcI@660",
+   "mcg": "DhLaLq6NZJA@2759",
+   "podcast": "x-2090537938899845434@15981"
+  },
+  "galaxy-digital": {
+   "mcg": "OzTOMKRwf2Y@5013",
+   "threadguy": "NR3AfMITH8w@460"
+  },
+  "nokia": {
+   "mcg": "16F4g0THCzk@955",
+   "threadguy": "LRV2wwxFDKY@6269",
+   "rasmr": "7GXZuhAu3aM@2964"
+  },
+  "unitedhealth": {
+   "threadguy": "1s5YTX3a1No@7760",
+   "rasmr": "_SqVCaCnYhM@765"
+  },
+  "spacex": {
+   "elon": "ycPr5-27vSI@417",
+   "tradfi": "Zwx_7XAJ3p0@41",
+   "threadguy": "ZK_XlKXZBQ8@645",
+   "mcg": "c8_sczVlVro@3213",
+   "rasmr": "QvfhujsOFBw@24",
+   "podcast": "x-2052486417154969659@2705",
+   "ansem": "x-2128603626633388181@4696"
+  },
+  "kospi": {
+   "threadguy": "dGikax7s_oI@1941",
+   "podcast": "x-2070244072342827487@13164"
+  },
+  "polymarket": {
+   "threadguy": "u6lowwye4mo@1341",
+   "mcg": "C6ht9a4DYQg@3589",
+   "elon": "O4wBUysNe2k@11032",
+   "rasmr": "nhZtS3uT63A@2305",
+   "podcast": "PGxFNwh0TV4@980",
+   "tradfi": "u5L9oGtwZAU@1414",
+   "ansem": "x-2128603626633388181@2335"
+  },
+  "kalshi": {
+   "threadguy": "ci-RJztE3GM@155",
+   "mcg": "IEthkGXrbtk@356",
+   "rasmr": "nhZtS3uT63A@3107",
+   "tradfi": "u5L9oGtwZAU@1414",
+   "podcast": "x-2088002434253922358@10012"
+  },
+  "bullpen": {
+   "ansem": "Ahs7FL2-ldE@2249",
+   "threadguy": "cIXsWlKEPT8@116",
+   "mcg": "E-pa9DJQCj8@1625",
+   "podcast": "PGxFNwh0TV4@3797",
+   "rasmr": "PuhcmPK882U@4231"
+  },
+  "clawpump": {
+   "mcg": "3FUHKA46z-I@929",
+   "podcast": "x-2072780197179666519@11818",
+   "rasmr": "prpEhMWtUn4@2035"
+  },
+  "axiom": {
+   "threadguy": "cIXsWlKEPT8@306",
+   "rasmr": "XzDn2zfKcAw@825",
+   "mcg": "PhcQTJyWlgs@1354",
+   "podcast": "x-2070244072342827487@4215"
+  },
+  "photon": {
+   "threadguy": "DItmwHSVUjQ@87",
+   "rasmr": "RzLX2brI6pw@380",
+   "mcg": "PhcQTJyWlgs@1354",
+   "podcast": "x-2075316750439338088@4553"
+  },
+  "phantom": {
+   "ansem": "9DLamauYUYc@880",
+   "threadguy": "6AHw-0SLmXo@4166",
+   "rasmr": "CRyObEBe0J4@513",
+   "mcg": "dip3t4iHj34@339",
+   "podcast": "PGxFNwh0TV4@2299"
+  },
+  "usepod": {
+   "mcg": "TaEh6syo3GY@10695",
+   "podcast": "x-2075316750439338088@14507"
+  },
+  "kled": {
+   "threadguy": "cIXsWlKEPT8@1434",
+   "rasmr": "XzDn2zfKcAw@790",
+   "mcg": "c8_sczVlVro@2601",
+   "podcast": "x-2067707414028382656@16923"
+  },
+  "elysium": {
+   "threadguy": "QxxEyW06XRU@8543",
+   "rasmr": "jtK1Vbw6mkg@5483",
+   "podcast": "x-2115904746355851479@1179",
+   "mcg": "XB71vFeU2zA@11015",
+   "ansem": "x-2116134237971915020@423"
+  },
+  "megaeth": {
+   "ansem": "wZmNg7rNBks@2707",
+   "threadguy": "huzBfbiU2Q4@65",
+   "mcg": "rv2UJghiFmM@13426",
+   "podcast": "x-2057559650166559016@1949"
+  },
+  "berachain": {
+   "threadguy": "u6lowwye4mo@1634",
+   "mcg": "g9Q9lk3ga8I@1979"
+  },
+  "friend-tech": {
+   "ansem": "jEy7cx7pKps@4259",
+   "threadguy": "u6lowwye4mo@927",
+   "podcast": "F4OhqZjtVkY@7312",
+   "mcg": "IL0OeBGGeaY@12083",
+   "rasmr": "2bev0UDp79Y@6335"
+  },
+  "celestia": {
+   "ansem": "OgeBT5eQQlk@1387",
+   "threadguy": "KHzjOlNzXqo@4933",
+   "mcg": "Vt0Mo32l1Zc@2077"
+  },
+  "eigenlayer": {
+   "rasmr": "GjKC30QonH8@914",
+   "threadguy": "ZYvIuw6Q4m4@563"
+  },
+  "anthropic": {
+   "threadguy": "j7pSbdJdVQk@1368",
+   "rasmr": "DdVfbNn2jEE@959",
+   "mcg": "59sU_69N5f0@186",
+   "elon": "RSNuB9pj9P8@9295",
+   "tradfi": "kSmWzgqgKQk@1892",
+   "podcast": "PGxFNwh0TV4@677",
+   "ansem": "x-2115418459765113280@1782"
+  },
+  "openai": {
+   "elon": "JN3KPFbWCy8@4586",
+   "threadguy": "zRoM3xmAFXk@185",
+   "rasmr": "264H4f0QGKU@233",
+   "mcg": "c8_sczVlVro@3285",
+   "tradfi": "TEhy1JtzxIc@299",
+   "podcast": "PGxFNwh0TV4@750",
+   "ansem": "x-2115418459765113280@1782"
+  },
+  "deepseek": {
+   "tradfi": "1_rvVTuGRNE@2162",
+   "threadguy": "FlLmLQAH7ng@668",
+   "mcg": "59sU_69N5f0@263",
+   "podcast": "PGxFNwh0TV4@2477",
+   "rasmr": "dLJc75yT88E@7891"
+  },
+  "claude-code": {
+   "rasmr": "MfxOyp6thu8@66",
+   "mcg": "SoMRInhdmys@29",
+   "threadguy": "mxYwTAI7ads@2398",
+   "podcast": "2GfdXFiTJ-A@1793",
+   "tradfi": "Bu0xNDLNORU@3140"
+  },
+  "chatgpt": {
+   "ansem": "OgeBT5eQQlk@2766",
+   "elon": "tAJUwiAqW38@9233",
+   "threadguy": "zRoM3xmAFXk@229",
+   "rasmr": "264H4f0QGKU@281",
+   "tradfi": "ZznpMh0DegE@1244",
+   "mcg": "jdWYjC_0kLM@2526",
+   "podcast": "PGxFNwh0TV4@116"
+  },
+  "clavicular": {
+   "rasmr": "RHzfQnmGA6A@709",
+   "threadguy": "oSFVhGBs7qw@7037",
+   "mcg": "P4-8WwkRqRg@1938",
+   "podcast": "PGxFNwh0TV4@1714"
+  },
+  "tokenized-stocks": {
+   "threadguy": "IVqDNrH_uUY@1095",
+   "mcg": "FVSdhpK8Lvs@2452",
+   "rasmr": "xGS5XuMp-WE@2272",
+   "podcast": "x-2067707414028382656@1869",
+   "tradfi": "scK8mzjnqzA@144"
+  },
+  "internet-capital-markets": {
+   "threadguy": "N9k4ecF4ur8@4",
+   "rasmr": "XzDn2zfKcAw@1648",
+   "mcg": "c8_sczVlVro@262",
+   "podcast": "x-2052486417154969659@10328"
+  },
+  "clarity-act": {
+   "threadguy": "Cul6AYG_KlM@789",
+   "mcg": "siZ8uErRtiQ@985",
+   "tradfi": "q15uDEi5_Jg@6296",
+   "podcast": "x-2052486417154969659@1055",
+   "rasmr": "7xSP7pr1obk@15329"
+  },
+  "genius-act": {
+   "threadguy": "R0JNxCIhabk@1516",
+   "mcg": "56LF5PHOXms@5769",
+   "podcast": "x-2080390322110992735@8747"
+  },
+  "quantum": {
+   "threadguy": "zRoM3xmAFXk@621",
+   "mcg": "sx4XO5IjYQ0@1183",
+   "tradfi": "J85O-ckNxCw@5414",
+   "podcast": "x-2052486417154969659@1769",
+   "rasmr": "eNYgyvAXIeE@5021"
+  },
+  "strategic-reserve": {
+   "threadguy": "GZ9X_vk1Z-s@4848",
+   "mcg": "GfmLVRxjpfg@3817",
+   "rasmr": "3rmuTiaDwTk@2416"
+  },
+  "vibe-coding": {
+   "threadguy": "cIXsWlKEPT8@1359",
+   "tradfi": "ZznpMh0DegE@1219",
+   "mcg": "FVSdhpK8Lvs@851",
+   "rasmr": "MfxOyp6thu8@2071",
+   "podcast": "x-2062633295792271762@253"
+  },
+  "debasement": {
+   "tradfi": "i9TXVjYBM3U@378",
+   "threadguy": "uTKzjtnyc0s@2378",
+   "mcg": "3fiSHRlAjUI@3049",
+   "rasmr": "nhZtS3uT63A@1246",
+   "podcast": "x-2090537938899845434@739"
+  },
+  "openclaw": {
+   "threadguy": "fxj33DioeJg@2705",
+   "mcg": "DoIrsWxNQTk@3202",
+   "rasmr": "QvfhujsOFBw@1081",
+   "podcast": "x-2052486417154969659@3100"
+  },
+  "moltbook": {
+   "threadguy": "fxj33DioeJg@1116",
+   "mcg": "r1_K_EuTlEg@6085",
+   "rasmr": "QvfhujsOFBw@868"
+  },
+  "spx6900": {
+   "threadguy": "DItmwHSVUjQ@4139",
+   "rasmr": "YiuMwIERGdM@2498",
+   "mcg": "DaElMzSoJ3k@11466",
+   "podcast": "x-2093074127011909791@2456"
+  },
+  "metadao": {
+   "threadguy": "AFedKgFdPMk@371",
+   "mcg": "FVSdhpK8Lvs@3170",
+   "podcast": "x-2070244072342827487@619"
+  },
+  "stonkfun": {
+   "mcg": "PZ5E7taO1Yo@8212",
+   "rasmr": "6Ody6OtI-ck@532",
+   "threadguy": "AJHhuA7tn_s@555"
+  },
+  "ast-spacemobile": {
+   "threadguy": "kgpIpp9rYU4@8876",
+   "podcast": "pzHuoZ4t6pQ@1954",
+   "mcg": "t46W9kf1m90@1761"
+  },
+  "figma": {
+   "threadguy": "Drpch8XmPuQ@402",
+   "mcg": "c8_sczVlVro@3403",
+   "tradfi": "q15uDEi5_Jg@2976",
+   "rasmr": "lD2HROmj_I4@7250"
+  },
+  "peanut": {
+   "threadguy": "zRoM3xmAFXk@1780",
+   "rasmr": "CRyObEBe0J4@4895",
+   "podcast": "oqX0jt1C598@1667"
+  },
+  "chill-guy": {
+   "threadguy": "iNVpZNIyivk@2613"
+  },
+  "labubu": {
+   "threadguy": "ZPV4fBwcO64@1266",
+   "rasmr": "LzNDRS3DkGE@861"
+  },
+  "pokemon-cards": {
+   "threadguy": "6AHw-0SLmXo@4485",
+   "mcg": "AJVFQB6YJPE@398",
+   "rasmr": "nhZtS3uT63A@2724",
+   "podcast": "x-2065170470186651823@6442"
+  },
+  "gta-6": {
+   "threadguy": "-A0rmPYG0s0@4032",
+   "rasmr": "Blz4eSRaPtk@1812",
+   "mcg": "PhcQTJyWlgs@588",
+   "podcast": "PGxFNwh0TV4@2484"
+  },
+  "x402": {
+   "mcg": "aJSUaEZEZiM@1568",
+   "threadguy": "YwQEe7Yvzik@7953",
+   "podcast": "x-2075316750439338088@15276",
+   "rasmr": "LyFdbgAbccY@8140"
+  },
+  "prediction-markets": {
+   "ansem": "OgeBT5eQQlk@2841",
+   "threadguy": "db5A6C6CxZw@8423",
+   "mcg": "dip3t4iHj34@2518",
+   "rasmr": "3b2-3Bwgctg@996",
+   "tradfi": "q15uDEi5_Jg@4039",
+   "podcast": "PGxFNwh0TV4@3812"
+  },
+  "world-liberty": {
+   "threadguy": "-A0rmPYG0s0@702",
+   "rasmr": "VtZQmzite-s@1879",
+   "mcg": "g53-nw_F_68@2871"
+  },
+  "tether": {
+   "tradfi": "c3E91-RGjQE@4869",
+   "threadguy": "JR4M9v9_2zE@612",
+   "rasmr": "3b2-3Bwgctg@2120",
+   "mcg": "2ig0rzFYHmM@2679",
+   "podcast": "x-2080390322110992735@3737"
+  },
+  "kevin-warsh": {
+   "threadguy": "mxYwTAI7ads@2063",
+   "mcg": "0l62_W3syXA@9383",
+   "tradfi": "UR2yFg--1jY@230",
+   "podcast": "x-2067707414028382656@15082",
+   "rasmr": "XqSz_7oIYeE@3208"
+  },
+  "leopold": {
+   "threadguy": "RS_Hoi2t7pQ@2954",
+   "podcast": "x-2052486417154969659@7369",
+   "mcg": "OvK7aUSJgNE@9367",
+   "rasmr": "_SqVCaCnYhM@4720"
+  },
+  "mamdani": {
+   "elon": "O4wBUysNe2k@11202",
+   "threadguy": "rBw5a_iRHNs@1309",
+   "rasmr": "WlTEnXJWNC8@1619"
+  },
+  "aptos": {
+   "ansem": "_iMQyqvGJB4@1256",
+   "threadguy": "6AHw-0SLmXo@1863",
+   "rasmr": "nQFTilAyFog@202",
+   "mcg": "gXEAhuvqR7A@340",
+   "podcast": "x-2113369914467864972@8088"
+  },
+  "grok": {
+   "elon": "JN3KPFbWCy8@90",
+   "threadguy": "nEIzHWTfci0@554",
+   "rasmr": "nQFTilAyFog@1590",
+   "podcast": "ryqSjwVqNko@1172",
+   "mcg": "aX1kQU5mgwM@6493"
+  }
+ },
+ "after": {
+  "bullpen|PuhcmPK882U": 4130
+ }
+}

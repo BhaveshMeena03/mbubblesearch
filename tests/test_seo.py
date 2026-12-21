@@ -120,7 +120,7 @@ def test_a_timestamp_is_cut_to_its_day():
 # Has a title and is not a page of the site: a stray demo, and the two
 # templates the episode pages are written from (their routes send anybody
 # who opens one to /episodes).
-NOT_A_PAGE = {"index.html", "episode.html", "episodes.html"}
+NOT_A_PAGE = {"index.html", "episode.html", "episodes.html", "first.html", "firsts.html"}
 
 
 def test_every_listed_page_exists_is_not_hidden_and_says_what_it_is():

@@ -260,6 +260,57 @@ def render_guest(name: str, role: str, when: str, quote: str) -> bytes:
     return out.getvalue()
 
 
+def render_first(question: str, who: str, when: str, quote: str) -> bytes:
+    """A 1200x630 PNG for one "who said it first" page: the question, the
+    show that had it, the day, and the words."""
+    question, who, when, quote = (_one_line(v) for v in (question, who, when, quote))
+    img = Image.new("RGB", (W, H), BG)
+    draw = ImageDraw.Draw(img)
+
+    x, wide = 76, W - 152
+    brand = _inter(25, 800)
+    draw.text((x, 62), "MARKET", font=brand, fill=TEXT)
+    bw = draw.textlength("MARKET ", font=brand)
+    draw.text((x + bw, 62), "BUBBLE", font=brand, fill=GREEN)
+    bw += draw.textlength("BUBBLE ", font=brand)
+    draw.text((x + bw, 62), "· WHO SAID IT FIRST", font=brand, fill=MUTED)
+
+    # One line when it fits at a size worth reading, else two.
+    head = _fit(draw, question, _serif, 84, wide, 60)
+    lines = _wrap(draw, question, head, wide, 2)
+    y = 122
+    for line in lines:
+        draw.text((x, y), line, font=head, fill=TEXT)
+        y += int(head.size * 1.08)
+
+    # The answer, the biggest thing on the card after the question.
+    y += 34
+    named = _fit(draw, who, lambda size: _inter(size, 700), 42, wide, 26)
+    draw.text((x, y), _wrap(draw, who, named, wide, 1)[0], font=named, fill=GREEN)
+    y += int(named.size * 1.35)
+    draw.text((x, y), when, font=_inter(28), fill=TEXT)
+    y += 62
+
+    room = max(1, min(3, (540 - y) // 42))
+    said = _serif(32)
+    words = _wrap(draw, f"\u201c{quote}\u201d", said, wide - 34, room) if quote else []
+    if words:
+        draw.rectangle((x, y + 6, x + 4, y + len(words) * 42 - 4), fill=LINE)
+    for line in words:
+        draw.text((x + 30, y), line, font=said, fill=(201, 206, 211))
+        y += 42
+
+    foot = _inter(21, 600)
+    draw.line((x, 556, x + wide, 556), fill=LINE, width=2)
+    draw.text((x, 576), "every show's first mention, dated", font=foot, fill=MUTED)
+    site = "search.lexthedev.com/first"
+    draw.text((x + wide - draw.textlength(site, font=foot), 576), site, font=foot, fill=MUTED)
+
+    out = io.BytesIO()
+    img.save(out, format="PNG", optimize=True)
+    return out.getvalue()
+
+
 def etag(question: str | None) -> str:
     """Stable per question, so a crawler that has seen it does not refetch."""
     return hashlib.sha256((question or "").encode()).hexdigest()[:16]

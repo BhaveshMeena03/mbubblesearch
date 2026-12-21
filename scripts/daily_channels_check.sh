@@ -296,6 +296,18 @@ if [[ $mode == all ]]; then
     fi
   fi
 
+  # Who said it first, and the newest mention of each subject: every
+  # recording read off this Mac's own copies, after the token reports
+  # above. A show that says a name for the first time is held back and
+  # named here until a person has read the line. A morning it fails, the
+  # pages on file stay as they are.
+  echo "-- who said it first"
+  if limit 12 .venv/bin/python -u scripts/build_first.py --find; then
+    limit 6 .venv/bin/python -u scripts/build_first.py || status=1
+  else
+    status=1
+  fi
+
   # Sundays: the exact-word indexes, read back off Pinecone. Weekly, not
   # daily, because each rebuild commits a few megabytes and a daily one would
   # add a gigabyte a year to the repo. Until then a new episode is still
@@ -323,6 +335,7 @@ shelves=(data/threadguy_index.json data/mcg_index.json data/rasmr_index.json
 for kept in data/mcg_broadcast_links.json data/threadguy_broadcast_links.json \
             data/threadguy_x_broadcasts.json data/mcg_summaries.json.gz \
             data/episode_questions.json \
+            data/first_said.json data/first_mentions.json \
             data/x_clips.json data/x_clips_search.json \
             data/x_links.json data/x_links_search.json \
             data/x_recordings.json data/x_copies.json data/x_videos.json \

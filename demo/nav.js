@@ -30,6 +30,7 @@
   var TOOLS = [
     { href: "/calls",            name: "Calls board" },
     { href: "/early",            name: "Who was early" },
+    { href: "/first",            name: "Who said it first" },
     { href: "/demo/assets.html", name: "Market Bubble tokens" },
     { href: "/mcg/assets",       name: "MCG tokens" },
     { href: "/threadguy/tokens", name: "ThreadGuy tokens" }

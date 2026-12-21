@@ -47,6 +47,8 @@ from . import (
     call_prices,
     egress,
     episode_pages,
+    first_pages,
+    first_said,
     longtail,
     longtail_prices,
     market,
@@ -1383,6 +1385,187 @@ async def episode_page(episode_id: str) -> HTMLResponse:
                         headers={"Cache-Control": "no-cache"})
 
 
+# ─── who said it first ───────────────────────────────────────────────
+#
+# Each show's earliest recording that names a subject, in one dated list
+# (app/first_said.py). Written by scripts/build_first.py, shipped with the
+# image, and read here once.
+
+_FIRST_FILE = _ROOT / "data" / "first_said.json"
+_FIRST_BOARD: tuple[list[dict], dict] | None = None
+_FIRST_CARDS: dict[str, tuple[str, bytes]] = {}
+# Prices still being asked for. The loop keeps no hold of a task of its
+# own, and one nobody holds can be dropped before it answers.
+_FIRST_ASKED: set[asyncio.Future] = set()
+
+
+def _first_board() -> tuple[list[dict], dict]:
+    """(the subjects with their links worked out, the shipped file). Empty
+    when the file cannot be read: the pages say so and the front door
+    answers as it did without it."""
+    global _FIRST_BOARD
+    if _FIRST_BOARD is None:
+        shipped = _json_object(_FIRST_FILE)
+        players = _json_object(x_posts.BROADCAST_LINKS)
+        pairs = {archive: _json_object(path) for archive, path in (
+            ("mcg", x_posts.MCG_PAIRS), ("threadguy", x_posts.THREADGUY_PAIRS),
+            ("rasmr", x_posts.RASMR_PAIRS))}
+
+        posts = {e["id"]: e["watch"] for e in _episode_catalog()}
+
+        def place(show: str, ident: str, at: float):
+            player = players.get(ident)
+            pair = (pairs.get(show) or {}).get(ident)
+            return (episode_pages.moment(ident, int(at), pair=pair,
+                                         player=player if isinstance(player, str) else "")
+                    or posts.get(ident, ""),
+                    episode_pages.on_youtube(ident, int(at), youtube_moment))
+        try:
+            _FIRST_BOARD = first_said.board(shipped, place), shipped
+        except Exception as exc:                                # noqa: BLE001
+            logger.warning("no who-said-it-first pages: %s", exc)
+            _FIRST_BOARD = [], {}
+    return _FIRST_BOARD
+
+
+def _first_subject(slug: str) -> dict | None:
+    return next((s for s in _first_board()[0] if s["slug"] == slug), None)
+
+
+async def _first_price(subject: dict) -> tuple[float | None, str | None]:
+    """What it trades at now, or the price the file was built with when
+    the source takes longer than a page should."""
+    live, day = {}, None
+    if subject["listing"]:
+        asked = asyncio.ensure_future(_call_prices_now([subject["listing"]]))
+        _FIRST_ASKED.add(asked)
+        asked.add_done_callback(_FIRST_ASKED.discard)
+        try:
+            # Left running past the wait, so its answer is kept for the
+            # next visitor instead of being asked for again.
+            live, day = await asyncio.wait_for(asyncio.shield(asked), 2.5)
+        except TimeoutError:
+            pass
+    return first_said.priced(subject, live.get(subject["listing"].upper()), day)
+
+
+@app.api_route("/first", methods=["GET", "HEAD"], include_in_schema=False)
+async def first_index_page() -> HTMLResponse:
+    subjects, shipped = _first_board()
+    if not subjects:
+        raise HTTPException(status_code=503, detail="unavailable")
+    template = (_ROOT / "demo" / "firsts.html").read_text(encoding="utf-8")
+    return HTMLResponse(first_pages.render_index(template, subjects, shipped["recordings"],
+                                                 shipped["through"]),
+                        headers={"Cache-Control": "no-cache"})
+
+
+@app.get("/demo/first.html", include_in_schema=False)
+@app.get("/demo/firsts.html", include_in_schema=False)
+async def first_templates() -> RedirectResponse:
+    return RedirectResponse(url="/first", status_code=301)
+
+
+@app.api_route("/first/{slug}", methods=["GET", "HEAD"], include_in_schema=False)
+async def first_page(slug: str):
+    subjects, shipped = _first_board()
+    found = _first_subject(slug)
+    if found is None:
+        # The list, for a person; a 404, for anything that keeps score.
+        return RedirectResponse(url="/first", status_code=302) if not subjects else HTMLResponse(
+            '<!doctype html><title>Not found</title><meta name="robots" content="noindex">'
+            '<p>There is no page for that yet. <a href="/first">See every subject</a>.</p>',
+            status_code=404, headers={"Cache-Control": "no-cache"})
+    price, on = await _first_price(found)
+    pages = {e["id"] for e in _episode_catalog()}
+    beside = [s for s in subjects if s["kind"] == found["kind"] and s is not found]
+    # The ones either side of it in the list, so every page is linked from
+    # several others and not the same dozen from all of them.
+    at = sum(s["name"].lower() < found["name"].lower() for s in beside)
+    beside.sort(key=lambda s: s["name"].lower())
+    near = (beside[at:] + beside[:at])[:10]
+    template = (_ROOT / "demo" / "first.html").read_text(encoding="utf-8")
+    return HTMLResponse(first_pages.render_subject(
+        template, found, shipped.get("begins") or {}, price=price, price_on=on,
+        has_page=pages.__contains__, beside=near), headers={"Cache-Control": "no-cache"})
+
+
+@app.api_route("/first/{slug}/feed.xml", methods=["GET", "HEAD"], include_in_schema=False)
+async def first_feed(slug: str) -> Response:
+    found = _first_subject(slug)
+    if found is None:
+        raise HTTPException(status_code=404, detail="Nothing by that name.")
+    # An hour: it changes with a deploy, and feed readers ask all day.
+    return Response(first_pages.feed(found), media_type="application/atom+xml",
+                    headers={"Cache-Control": "public, max-age=3600"})
+
+
+@app.get("/v1/first", dependencies=[Depends(public_rate_limit)])
+async def first_list() -> JSONResponse:
+    """Every subject, and which show named it first."""
+    subjects, shipped = _first_board()
+    if not subjects:
+        raise HTTPException(status_code=503, detail="unavailable")
+    return JSONResponse({"built_at": shipped["built_at"], "through": shipped["through"],
+                         "recordings": shipped["recordings"],
+                         "subjects": [{"slug": s["slug"], "name": s["name"], "symbol": s["symbol"],
+                                       "kind": s["kind"], "first": first_said.headline(s),
+                                       "date": s["shows"][0]["date"]} for s in subjects]},
+                        headers={"Cache-Control": "public, max-age=300"})
+
+
+@app.get("/v1/first/{slug}", dependencies=[Depends(public_rate_limit)])
+async def first_subject(slug: str) -> JSONResponse:
+    """One subject: each show's first mention, quoted, linked and priced."""
+    found = _first_subject(slug)
+    if found is None:
+        raise HTTPException(status_code=404, detail="Nothing by that name.")
+    return JSONResponse(first_said.public(found, *await _first_price(found)),
+                        headers={"Cache-Control": "public, max-age=300"})
+
+
+@app.get("/og/first/{slug}.png", include_in_schema=False)
+async def first_card(request: Request, slug: str):
+    """A subject's share card. Drawn once for each set of words and kept,
+    the way the guests' are."""
+    found = _first_subject(slug)
+    if found is None:
+        raise HTTPException(status_code=404, detail="Nothing by that name.")
+    words = first_pages.card_words(found)
+    tag = f'W/"{og_card.etag("first-1|" + "|".join(words))}"'
+    headers = {"ETag": tag, "Cache-Control": "public, max-age=3600"}
+    if request.headers.get("if-none-match") == tag:
+        return Response(status_code=304, headers=headers)
+    kept = _FIRST_CARDS.get(slug)
+    if kept is None or kept[0] != tag:
+        try:
+            kept = (tag, await asyncio.to_thread(og_card.render_first, *words))
+        except Exception:                                       # noqa: BLE001
+            logger.exception("first card render failed")
+            return RedirectResponse("/demo/og-home.png", status_code=302)
+        _FIRST_CARDS[slug] = kept
+    return Response(kept[1], media_type="image/png", headers=headers)
+
+
+def _first_answer(query: str) -> dict | None:
+    """The front door's answer to "who first talked about X", from the
+    file, or None when the question is not exactly that."""
+    subjects, shipped = _first_board()
+    try:
+        asked = first_said.read_question(query, subjects)
+        made = first_said.answer(asked[0], shipped.get("begins") or {}, asked[1]) if asked else None
+    except Exception:                                           # noqa: BLE001
+        # The ordinary search can still answer it.
+        logger.exception("who said it first failed")
+        return None
+    if made is None:
+        return None
+    text, rows = made
+    return {"archive": {"key": "first", "label": "every show we have",
+                        "href": f"/first/{asked[0]['slug']}"},
+            "considered": [], "hits": first_said.hits(rows), "answer": text}
+
+
 # demo/seen.js, once a page has been used by somebody. Told the page's
 # path and nothing else.
 _seen_rate_limit = RateLimiter(rpm=30)
@@ -1442,6 +1625,11 @@ async def sitemap_xml(request: Request) -> Response:
     more = [(episode_pages.address(e["id"]), e["date"]) for e in catalog]
     if catalog:
         more.insert(0, (f"{seo.SITE}/episodes", catalog[0]["date"]))
+    subjects, shipped = _first_board()
+    if subjects:
+        more.append((f"{seo.SITE}/first", shipped.get("built_at") or ""))
+        # Dated by its newest row: that is when the page last said more.
+        more += [(first_pages.address(s["slug"]), s["shows"][-1]["date"]) for s in subjects]
     return Response(seo.sitemap_xml(await _newest_recordings(request), more),
                     media_type="application/xml", headers=_CRAWLER_CACHE)
 
@@ -1542,11 +1730,11 @@ _OTHER_HOSTS = frozenset({"concierge.lexthedev.com", "support.lexthedev.com",
 @app.middleware("http")
 async def one_address(request: Request, call_next):
     path = request.url.path
-    if ((path == "/episodes" or path.startswith("/episodes/"))
+    if (path.startswith(("/episodes", "/first"))
             and request.method in ("GET", "HEAD")
             and (request.headers.get("host") or "").split(":")[0].lower() in _OTHER_HOSTS):
         # Only a path a page could have. Anything else is a 404 here.
-        if re.fullmatch(r"/episodes(?:/[\w-]{1,40})?/?", path):
+        if re.fullmatch(r"/(?:episodes|first)(?:/[\w-]{1,40})?/?", path):
             return RedirectResponse(url=f"{seo.SITE}{path}", status_code=301)
     return await call_next(request)
 
@@ -1965,6 +2153,11 @@ async def search_everything(
     if cached is not None:
         _refund_budgets(request)
         return cached
+    # Every show at once, which no single archive below can answer for.
+    first = _first_answer(body.query)
+    if first is not None:
+        _refund_budgets(request)
+        return {"question": body.query, **first}
 
     probes = await _probe_rooms(live, body.query, body.top_k)
     best = probes[0]
@@ -1975,11 +2168,13 @@ async def search_everything(
 
     index = dict((k, i) for k, _, _, i in live)[best["key"]]
     result = await index.search(body.query, top_k=body.top_k)
+    note = (first_said.one_show_note(body.query, best["label"])
+            if result.answer != PODCAST_REFUSAL else "")
     payload = {
         "question": body.query,
         "archive": {"key": best["key"], "label": best["label"],
                     "href": best["href"]},
-        "answer": result.answer,
+        "answer": f"{result.answer}\n\n{note}" if note else result.answer,
         "hits": [h.model_dump() if hasattr(h, "model_dump") else dict(h)
                  for h in (result.hits or [])],
         # What the others scored, so the page can offer a second opinion
@@ -2020,6 +2215,12 @@ async def search_everything_stream(
         raise HTTPException(status_code=503, detail="No archive is loaded.")
     key = make_key(_timed(body.query), surface="front-door-stream", top_k=body.top_k)
     cached = answers.get(key) if answers.enabled else None
+
+    # Every show at once, which no single archive below can answer for.
+    first = None if cached else _first_answer(body.query)
+    if first is not None:
+        _refund_budgets(request)
+        cached = first
 
     async def event_source():
         if cached:
@@ -2062,6 +2263,10 @@ async def search_everything_stream(
                     return
                 whole.append(delta)
                 yield _frame({"text": delta})
+            note = first_said.one_show_note(body.query, best["label"])
+            if whole and note:
+                whole.append(f"\n\n{note}")
+                yield _frame({"text": whole[-1]})
             # Complete answers only: a stream that died halfway would be
             # replayed instantly, forever, to everyone who asks it again.
             if whole and answers.enabled:

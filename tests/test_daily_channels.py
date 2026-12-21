@@ -145,6 +145,14 @@ def test_a_new_page_gets_its_three_questions_after_its_note_is_written():
     assert "data/episode_questions.json" in SCRIPT
 
 
+def test_who_said_it_first_is_rebuilt_after_the_token_reports_it_reads():
+    reports = SCRIPT.index("scripts/extract_mcg_assets.py")
+    found = SCRIPT.index("scripts/build_first.py --find")
+    built = SCRIPT.index("scripts/build_first.py ||")
+    assert reports < found < built < SCRIPT.index('git diff --quiet -- "${shelves[@]}"')
+    assert "data/first_said.json data/first_mentions.json" in SCRIPT
+
+
 def test_new_clips_on_x_are_placed_every_morning_and_committed():
     placed = SCRIPT.index("scripts/place_x_clips.py --search")
     assert placed < SCRIPT.index('git diff --quiet -- "${shelves[@]}"')

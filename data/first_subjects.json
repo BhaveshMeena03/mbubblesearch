@@ -1,0 +1,1271 @@
+[
+ {
+  "slug": "bitcoin",
+  "name": "Bitcoin",
+  "symbol": "BTC",
+  "kind": "token",
+  "said": "\\bbitcoins?\\b",
+  "also": [
+   "btc"
+  ],
+  "listing": "BTC-USD"
+ },
+ {
+  "slug": "ethereum",
+  "name": "Ethereum",
+  "symbol": "ETH",
+  "kind": "token",
+  "said": "\\b(?:ethereum|etherium|ether)\\b",
+  "also": [
+   "eth"
+  ],
+  "listing": "ETH-USD"
+ },
+ {
+  "slug": "solana",
+  "name": "Solana",
+  "symbol": "SOL",
+  "kind": "token",
+  "said": "\\b(?:solana|salana)\\b",
+  "also": [
+   "sol"
+  ],
+  "listing": "SOL-USD"
+ },
+ {
+  "slug": "hyperliquid",
+  "name": "Hyperliquid",
+  "symbol": "HYPE",
+  "kind": "token",
+  "said": "\\b(?:hyper ?liquid|hyperlids?)\\b",
+  "also": [
+   "hype",
+   "hyper liquid"
+  ],
+  "listing": "HYPE32196-USD"
+ },
+ {
+  "slug": "zcash",
+  "name": "Zcash",
+  "symbol": "ZEC",
+  "kind": "token",
+  "said": "\\bz[- ]?cash\\b",
+  "also": [
+   "zec",
+   "z cash"
+  ],
+  "listing": "ZEC-USD"
+ },
+ {
+  "slug": "pump-fun",
+  "name": "Pump.fun",
+  "symbol": "PUMP",
+  "kind": "token",
+  "said": "\\bpump\\.? ?fun\\b",
+  "also": [
+   "pump",
+   "pumpfun",
+   "pump fun"
+  ],
+  "listing": "PUMP36507-USD",
+  "answers_to": "Pump"
+ },
+ {
+  "slug": "venice",
+  "name": "Venice AI",
+  "symbol": "VVV",
+  "kind": "token",
+  "said": "\\bvenice(?: ai|\\.ai| token)\\b|\\bvvv\\b",
+  "also": [
+   "vvv",
+   "venice"
+  ],
+  "listing": "VVV35509-USD",
+  "answers_to": "Venice"
+ },
+ {
+  "slug": "monero",
+  "name": "Monero",
+  "symbol": "XMR",
+  "kind": "token",
+  "said": "\\bmonero\\b",
+  "also": [
+   "xmr"
+  ],
+  "listing": "XMR-USD"
+ },
+ {
+  "slug": "xrp",
+  "name": "XRP",
+  "symbol": "XRP",
+  "kind": "token",
+  "said": "\\bxrp\\b",
+  "also": [
+   "ripple"
+  ],
+  "listing": "XRP-USD"
+ },
+ {
+  "slug": "dogecoin",
+  "name": "Dogecoin",
+  "symbol": "DOGE",
+  "kind": "token",
+  "said": "\\bdoge ?coin\\b",
+  "also": [
+   "doge"
+  ],
+  "listing": "DOGE-USD"
+ },
+ {
+  "slug": "bonk",
+  "name": "BONK",
+  "symbol": "BONK",
+  "kind": "token",
+  "said": "\\bbonk\\b",
+  "also": [],
+  "listing": "BONK-USD"
+ },
+ {
+  "slug": "fartcoin",
+  "name": "Fartcoin",
+  "symbol": "FARTCOIN",
+  "kind": "token",
+  "said": "\\bfart ?coin\\b",
+  "also": [
+   "fart coin"
+  ],
+  "listing": "FARTCOIN-USD"
+ },
+ {
+  "slug": "pudgy-penguins",
+  "name": "Pudgy Penguins",
+  "symbol": "PENGU",
+  "kind": "token",
+  "said": "\\bpudgy penguins?\\b",
+  "also": [
+   "pengu",
+   "pudgy"
+  ],
+  "listing": "PENGU34466-USD"
+ },
+ {
+  "slug": "dogwifhat",
+  "name": "dogwifhat",
+  "symbol": "WIF",
+  "kind": "token",
+  "said": "\\bdog ?w[ih]+f+ ?hat\\b|\\bdog with (?:a )?hat\\b|\\bw(?:if|hiff)\\b",
+  "also": [
+   "wif"
+  ],
+  "listing": "WIF-USD"
+ },
+ {
+  "slug": "popcat",
+  "name": "Popcat",
+  "symbol": "POPCAT",
+  "kind": "token",
+  "said": "\\bpop ?cat\\b",
+  "also": [],
+  "listing": "POPCAT28782-USD"
+ },
+ {
+  "slug": "pepe",
+  "name": "Pepe",
+  "symbol": "PEPE",
+  "kind": "token",
+  "said": "\\bpepe\\b",
+  "also": [],
+  "listing": "PEPE24478-USD"
+ },
+ {
+  "slug": "shiba-inu",
+  "name": "Shiba Inu",
+  "symbol": "SHIB",
+  "kind": "token",
+  "said": "\\bshiba(?: inu)?\\b",
+  "also": [
+   "shib"
+  ],
+  "listing": "SHIB-USD"
+ },
+ {
+  "slug": "trump-coin",
+  "name": "Trump's memecoin",
+  "symbol": "TRUMP",
+  "kind": "token",
+  "said": "\\btrump (?:coin|token|meme ?coin)\\b",
+  "also": [
+   "trump coin",
+   "trump token"
+  ],
+  "listing": "TRUMP35336-USD",
+  "answers_to": "OFFICIAL TRUMP"
+ },
+ {
+  "slug": "jupiter",
+  "name": "Jupiter",
+  "symbol": "JUP",
+  "kind": "token",
+  "said": "\\bjupiter\\b",
+  "also": [
+   "jup"
+  ],
+  "listing": "JUP29210-USD"
+ },
+ {
+  "slug": "jito",
+  "name": "Jito",
+  "symbol": "JTO",
+  "kind": "token",
+  "said": "\\bjito\\b",
+  "also": [
+   "jto"
+  ],
+  "listing": "JTO-USD"
+ },
+ {
+  "slug": "raydium",
+  "name": "Raydium",
+  "symbol": "RAY",
+  "kind": "token",
+  "said": "\\bra(?:y)?dium\\b",
+  "also": [],
+  "listing": "RAY-USD"
+ },
+ {
+  "slug": "meteora",
+  "name": "Meteora",
+  "symbol": "MET",
+  "kind": "token",
+  "said": "\\bmeteora\\b",
+  "also": [],
+  "listing": "MET38353-USD"
+ },
+ {
+  "slug": "arbitrum",
+  "name": "Arbitrum",
+  "symbol": "ARB",
+  "kind": "token",
+  "said": "\\barbitrum\\b",
+  "also": [
+   "arb"
+  ],
+  "listing": "ARB11841-USD"
+ },
+ {
+  "slug": "avalanche",
+  "name": "Avalanche",
+  "symbol": "AVAX",
+  "kind": "token",
+  "said": "\\b(?:avax|avalanche)\\b",
+  "also": [
+   "avax"
+  ],
+  "listing": "AVAX-USD"
+ },
+ {
+  "slug": "aave",
+  "name": "Aave",
+  "symbol": "AAVE",
+  "kind": "token",
+  "said": "\\baave\\b",
+  "also": [],
+  "listing": "AAVE-USD"
+ },
+ {
+  "slug": "uniswap",
+  "name": "Uniswap",
+  "symbol": "UNI",
+  "kind": "token",
+  "said": "\\buni ?swap\\b",
+  "also": [
+   "uni"
+  ],
+  "listing": "UNI7083-USD"
+ },
+ {
+  "slug": "chainlink",
+  "name": "Chainlink",
+  "symbol": "LINK",
+  "kind": "token",
+  "said": "\\bchain ?link\\b",
+  "also": [
+   "link"
+  ],
+  "listing": "LINK-USD"
+ },
+ {
+  "slug": "cardano",
+  "name": "Cardano",
+  "symbol": "ADA",
+  "kind": "token",
+  "said": "\\bcardano\\b",
+  "also": [
+   "ada"
+  ],
+  "listing": "ADA-USD"
+ },
+ {
+  "slug": "litecoin",
+  "name": "Litecoin",
+  "symbol": "LTC",
+  "kind": "token",
+  "said": "\\blite ?coin\\b",
+  "also": [
+   "ltc"
+  ],
+  "listing": "LTC-USD"
+ },
+ {
+  "slug": "tron",
+  "name": "TRON",
+  "symbol": "TRX",
+  "kind": "token",
+  "said": "\\btron\\b",
+  "also": [
+   "trx"
+  ],
+  "listing": "TRX-USD"
+ },
+ {
+  "slug": "bittensor",
+  "name": "Bittensor",
+  "symbol": "TAO",
+  "kind": "token",
+  "said": "\\bbit ?tensor\\b",
+  "also": [
+   "tao"
+  ],
+  "listing": "TAO22974-USD"
+ },
+ {
+  "slug": "worldcoin",
+  "name": "Worldcoin",
+  "symbol": "WLD",
+  "kind": "token",
+  "said": "\\bworld ?coin\\b",
+  "also": [
+   "wld"
+  ],
+  "listing": "WLD-USD"
+ },
+ {
+  "slug": "starknet",
+  "name": "Starknet",
+  "symbol": "STRK",
+  "kind": "token",
+  "said": "\\bstark ?(?:net|ware)\\b",
+  "also": [
+   "strk",
+   "starkware"
+  ],
+  "listing": "STRK22691-USD"
+ },
+ {
+  "slug": "monad",
+  "name": "Monad",
+  "symbol": "MON",
+  "kind": "token",
+  "said": "\\bmonad\\b",
+  "also": [],
+  "listing": ""
+ },
+ {
+  "slug": "morpho",
+  "name": "Morpho",
+  "symbol": "MORPHO",
+  "kind": "token",
+  "said": "\\bmorpho\\b",
+  "also": [],
+  "listing": "MORPHO34104-USD"
+ },
+ {
+  "slug": "pendle",
+  "name": "Pendle",
+  "symbol": "PENDLE",
+  "kind": "token",
+  "said": "\\bpendle\\b",
+  "also": [],
+  "listing": "PENDLE-USD"
+ },
+ {
+  "slug": "aster",
+  "name": "Aster",
+  "symbol": "ASTER",
+  "kind": "token",
+  "said": "\\baster\\b",
+  "also": [],
+  "listing": "ASTER36341-USD"
+ },
+ {
+  "slug": "helium",
+  "name": "Helium",
+  "symbol": "HNT",
+  "kind": "token",
+  "said": "\\bhelium (?:network|mobile|token)\\b",
+  "also": [
+   "hnt",
+   "helium"
+  ],
+  "listing": "HNT-USD"
+ },
+ {
+  "slug": "zora",
+  "name": "Zora",
+  "symbol": "ZORA",
+  "kind": "token",
+  "said": "\\bzora\\b",
+  "also": [],
+  "listing": "ZORA35931-USD"
+ },
+ {
+  "slug": "goat",
+  "name": "Truth Terminal and GOAT",
+  "symbol": "GOAT",
+  "kind": "token",
+  "said": "\\b(?:truth terminal|goatseus)\\b",
+  "also": [
+   "goat",
+   "truth terminal"
+  ],
+  "listing": "GOAT33440-USD",
+  "answers_to": "Goatseus Maximus"
+ },
+ {
+  "slug": "terra-luna",
+  "name": "Terra Luna",
+  "symbol": "LUNA",
+  "kind": "token",
+  "said": "\\b(?:terra ?luna|luna)\\b",
+  "also": [
+   "luna"
+  ],
+  "listing": ""
+ },
+ {
+  "slug": "ansem-coin",
+  "name": "The Black Bull",
+  "symbol": "ANSEM",
+  "kind": "token",
+  "said": "\\b(?:black bull|ansem coin|ansem token)\\b",
+  "also": [
+   "ansem coin",
+   "black bull"
+  ],
+  "listing": "ANSEM-USD"
+ },
+ {
+  "slug": "useless-coin",
+  "name": "Useless Coin",
+  "symbol": "USELESS",
+  "kind": "token",
+  "said": "\\buseless coin\\b",
+  "also": [
+   "useless"
+  ],
+  "listing": "USELESS36828-USD"
+ },
+ {
+  "slug": "railgun",
+  "name": "Railgun",
+  "symbol": "RAIL",
+  "kind": "token",
+  "said": "\\brail ?gun\\b",
+  "also": [],
+  "listing": "RAIL-USD"
+ },
+ {
+  "slug": "collector-crypt",
+  "name": "Collector Crypt",
+  "symbol": "CARDS",
+  "kind": "token",
+  "said": "\\bcollector'?s? crypt\\b",
+  "also": [
+   "cards"
+  ],
+  "listing": "CARDS38283-USD"
+ },
+ {
+  "slug": "nvidia",
+  "name": "Nvidia",
+  "symbol": "NVDA",
+  "kind": "stock",
+  "said": "\\bnvidia\\b",
+  "also": [
+   "nvda"
+  ],
+  "listing": "NVDA"
+ },
+ {
+  "slug": "micron",
+  "name": "Micron",
+  "symbol": "MU",
+  "kind": "stock",
+  "said": "\\bmicron\\b",
+  "also": [
+   "mu"
+  ],
+  "listing": "MU",
+  "answers_to": "Micron Technology"
+ },
+ {
+  "slug": "sandisk",
+  "name": "SanDisk",
+  "symbol": "SNDK",
+  "kind": "stock",
+  "said": "\\bsan ?disk\\b",
+  "also": [
+   "sndk"
+  ],
+  "listing": "SNDK"
+ },
+ {
+  "slug": "tesla",
+  "name": "Tesla",
+  "symbol": "TSLA",
+  "kind": "stock",
+  "said": "\\btesla\\b",
+  "also": [
+   "tsla"
+  ],
+  "listing": "TSLA"
+ },
+ {
+  "slug": "palantir",
+  "name": "Palantir",
+  "symbol": "PLTR",
+  "kind": "stock",
+  "said": "\\b(?:palantir|palanteer)\\b",
+  "also": [
+   "pltr"
+  ],
+  "listing": "PLTR",
+  "answers_to": "Palantir Technologies"
+ },
+ {
+  "slug": "robinhood",
+  "name": "Robinhood",
+  "symbol": "HOOD",
+  "kind": "stock",
+  "said": "\\brobin ?hood\\b",
+  "also": [
+   "hood"
+  ],
+  "listing": "HOOD",
+  "answers_to": "Robinhood Markets"
+ },
+ {
+  "slug": "coinbase",
+  "name": "Coinbase",
+  "symbol": "COIN",
+  "kind": "stock",
+  "said": "\\bcoin ?base\\b",
+  "also": [
+   "coin stock"
+  ],
+  "listing": "COIN"
+ },
+ {
+  "slug": "microstrategy",
+  "name": "Strategy (MicroStrategy)",
+  "symbol": "MSTR",
+  "kind": "stock",
+  "said": "\\bmicro ?strategy\\b",
+  "also": [
+   "mstr",
+   "micro strategy"
+  ],
+  "listing": "MSTR",
+  "answers_to": "Strategy"
+ },
+ {
+  "slug": "gamestop",
+  "name": "GameStop",
+  "symbol": "GME",
+  "kind": "stock",
+  "said": "\\bgame ?stop\\b",
+  "also": [
+   "gme"
+  ],
+  "listing": "GME"
+ },
+ {
+  "slug": "amc",
+  "name": "AMC",
+  "symbol": "AMC",
+  "kind": "stock",
+  "said": "\\bamc\\b",
+  "also": [],
+  "listing": "AMC"
+ },
+ {
+  "slug": "coreweave",
+  "name": "CoreWeave",
+  "symbol": "CRWV",
+  "kind": "stock",
+  "said": "\\bcore?weave\\b",
+  "also": [
+   "crwv"
+  ],
+  "listing": "CRWV"
+ },
+ {
+  "slug": "nebius",
+  "name": "Nebius",
+  "symbol": "NBIS",
+  "kind": "stock",
+  "said": "\\bnebius\\b",
+  "also": [
+   "nbis"
+  ],
+  "listing": "NBIS"
+ },
+ {
+  "slug": "bloom-energy",
+  "name": "Bloom Energy",
+  "symbol": "BE",
+  "kind": "stock",
+  "said": "\\bbloom energy\\b",
+  "also": [],
+  "listing": "BE"
+ },
+ {
+  "slug": "cerebras",
+  "name": "Cerebras",
+  "symbol": "CBRS",
+  "kind": "stock",
+  "said": "\\bcerebr[au]s\\b",
+  "also": [
+   "cbrs"
+  ],
+  "listing": "CBRS"
+ },
+ {
+  "slug": "rocket-lab",
+  "name": "Rocket Lab",
+  "symbol": "RKLB",
+  "kind": "stock",
+  "said": "\\brocket ?labs?\\b",
+  "also": [
+   "rklb"
+  ],
+  "listing": "RKLB"
+ },
+ {
+  "slug": "sk-hynix",
+  "name": "SK Hynix",
+  "symbol": "HYNIX",
+  "kind": "stock",
+  "said": "\\b(?:sk )?hynix\\b",
+  "also": [
+   "hynix"
+  ],
+  "listing": ""
+ },
+ {
+  "slug": "hims",
+  "name": "Hims & Hers",
+  "symbol": "HIMS",
+  "kind": "stock",
+  "said": "\\bhims\\b",
+  "also": [],
+  "listing": "HIMS",
+  "answers_to": "Hims"
+ },
+ {
+  "slug": "eli-lilly",
+  "name": "Eli Lilly",
+  "symbol": "LLY",
+  "kind": "stock",
+  "said": "\\beli lilly\\b",
+  "also": [
+   "lly"
+  ],
+  "listing": "LLY"
+ },
+ {
+  "slug": "broadcom",
+  "name": "Broadcom",
+  "symbol": "AVGO",
+  "kind": "stock",
+  "said": "\\bbroadcom\\b",
+  "also": [
+   "avgo"
+  ],
+  "listing": "AVGO"
+ },
+ {
+  "slug": "galaxy-digital",
+  "name": "Galaxy Digital",
+  "symbol": "GLXY",
+  "kind": "stock",
+  "said": "\\bgalaxy digital\\b",
+  "also": [
+   "glxy"
+  ],
+  "listing": "GLXY"
+ },
+ {
+  "slug": "nokia",
+  "name": "Nokia",
+  "symbol": "NOK",
+  "kind": "stock",
+  "said": "\\bnokia\\b",
+  "also": [
+   "nok"
+  ],
+  "listing": "NOK"
+ },
+ {
+  "slug": "unitedhealth",
+  "name": "UnitedHealth",
+  "symbol": "UNH",
+  "kind": "stock",
+  "said": "\\bunited ?health\\b",
+  "also": [
+   "unh"
+  ],
+  "listing": "UNH"
+ },
+ {
+  "slug": "spacex",
+  "name": "SpaceX",
+  "symbol": "SPCX",
+  "kind": "stock",
+  "said": "\\bspace ?x\\b",
+  "also": [
+   "spcx"
+  ],
+  "listing": "SPCX",
+  "answers_to": "Space Exploration"
+ },
+ {
+  "slug": "kospi",
+  "name": "KOSPI",
+  "symbol": "KOSPI",
+  "kind": "stock",
+  "said": "\\bkospi\\b",
+  "also": [],
+  "listing": "^KS11"
+ },
+ {
+  "slug": "polymarket",
+  "name": "Polymarket",
+  "symbol": "",
+  "kind": "project",
+  "said": "\\bpoly ?markets?\\b",
+  "also": [
+   "poly market"
+  ],
+  "listing": ""
+ },
+ {
+  "slug": "kalshi",
+  "name": "Kalshi",
+  "symbol": "",
+  "kind": "project",
+  "said": "\\b(?:[ck]al[sc]h?(?:i|ee|y)|koushi)\\b",
+  "also": [],
+  "listing": ""
+ },
+ {
+  "slug": "bullpen",
+  "name": "Bullpen",
+  "symbol": "",
+  "kind": "project",
+  "said": "\\bbull ?pen\\b",
+  "also": [],
+  "listing": ""
+ },
+ {
+  "slug": "clawpump",
+  "name": "ClawPump",
+  "symbol": "",
+  "kind": "project",
+  "said": "\\bclaw ?pump\\b",
+  "also": [],
+  "listing": ""
+ },
+ {
+  "slug": "axiom",
+  "name": "Axiom",
+  "symbol": "",
+  "kind": "project",
+  "said": "\\baxiom\\b",
+  "also": [],
+  "listing": ""
+ },
+ {
+  "slug": "photon",
+  "name": "Photon",
+  "symbol": "",
+  "kind": "project",
+  "said": "\\bphoton\\b",
+  "also": [],
+  "listing": ""
+ },
+ {
+  "slug": "phantom",
+  "name": "Phantom",
+  "symbol": "",
+  "kind": "project",
+  "said": "\\bphantom\\b",
+  "also": [
+   "phantom"
+  ],
+  "listing": ""
+ },
+ {
+  "slug": "usepod",
+  "name": "UsePod",
+  "symbol": "",
+  "kind": "project",
+  "said": "\\buse ?pod\\b",
+  "also": [],
+  "listing": ""
+ },
+ {
+  "slug": "kled",
+  "name": "Kled",
+  "symbol": "",
+  "kind": "project",
+  "said": "\\bkled\\b",
+  "also": [],
+  "listing": ""
+ },
+ {
+  "slug": "elysium",
+  "name": "Elysium",
+  "symbol": "",
+  "kind": "project",
+  "said": "\\belysium\\b",
+  "also": [],
+  "listing": ""
+ },
+ {
+  "slug": "megaeth",
+  "name": "MegaETH",
+  "symbol": "",
+  "kind": "project",
+  "said": "\\bmega ?eth\\b",
+  "also": [
+   "mega eth"
+  ],
+  "listing": ""
+ },
+ {
+  "slug": "berachain",
+  "name": "Berachain",
+  "symbol": "",
+  "kind": "project",
+  "said": "\\bb[ae]r+[ae] ?chain\\b",
+  "also": [],
+  "listing": ""
+ },
+ {
+  "slug": "friend-tech",
+  "name": "friend.tech",
+  "symbol": "",
+  "kind": "project",
+  "said": "\\b(?:fr[ie]+n[dt]?\\.? ?tech)\\b",
+  "also": [
+   "friend tech"
+  ],
+  "listing": ""
+ },
+ {
+  "slug": "celestia",
+  "name": "Celestia",
+  "symbol": "TIA",
+  "kind": "token",
+  "said": "\\bcelestia\\b",
+  "also": [
+   "tia"
+  ],
+  "listing": "TIA-USD"
+ },
+ {
+  "slug": "eigenlayer",
+  "name": "EigenLayer",
+  "symbol": "",
+  "kind": "project",
+  "said": "\\beigen ?(?:layer|da)\\b",
+  "also": [],
+  "listing": ""
+ },
+ {
+  "slug": "anthropic",
+  "name": "Anthropic",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\banthropic\\b",
+  "also": [],
+  "listing": ""
+ },
+ {
+  "slug": "openai",
+  "name": "OpenAI",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bopen ?ai\\b",
+  "also": [],
+  "listing": ""
+ },
+ {
+  "slug": "deepseek",
+  "name": "DeepSeek",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bdeep ?seek\\b",
+  "also": [],
+  "listing": ""
+ },
+ {
+  "slug": "claude-code",
+  "name": "Claude Code",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bclaude code\\b",
+  "also": [],
+  "listing": ""
+ },
+ {
+  "slug": "chatgpt",
+  "name": "ChatGPT",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bchat ?gpt\\b",
+  "also": [],
+  "listing": ""
+ },
+ {
+  "slug": "clavicular",
+  "name": "Clavicular",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bcl[av]+icular\\b",
+  "also": [],
+  "listing": ""
+ },
+ {
+  "slug": "tokenized-stocks",
+  "name": "Tokenized stocks",
+  "symbol": "",
+  "kind": "idea",
+  "said": "\\btokeni[sz]ed (?:stocks?|equit(?:y|ies))\\b",
+  "also": [
+   "tokenised stocks"
+  ],
+  "listing": "",
+  "in_text": "tokenized stocks"
+ },
+ {
+  "slug": "internet-capital-markets",
+  "name": "Internet capital markets",
+  "symbol": "",
+  "kind": "idea",
+  "said": "\\binternet capital markets?\\b",
+  "also": [
+   "icm"
+  ],
+  "listing": "",
+  "in_text": "internet capital markets"
+ },
+ {
+  "slug": "clarity-act",
+  "name": "The CLARITY Act",
+  "symbol": "",
+  "kind": "idea",
+  "said": "\\bclarity act\\b",
+  "also": [],
+  "listing": "",
+  "in_text": "the CLARITY Act"
+ },
+ {
+  "slug": "genius-act",
+  "name": "The GENIUS Act",
+  "symbol": "",
+  "kind": "idea",
+  "said": "\\bgenius act\\b",
+  "also": [],
+  "listing": "",
+  "in_text": "the GENIUS Act"
+ },
+ {
+  "slug": "quantum",
+  "name": "Quantum computing",
+  "symbol": "",
+  "kind": "idea",
+  "said": "\\bquantum (?:computing|computers?|resistan(?:t|ce)|threat)\\b",
+  "also": [
+   "quantum threat",
+   "quantum computers",
+   "quantum"
+  ],
+  "listing": "",
+  "in_text": "quantum computing"
+ },
+ {
+  "slug": "strategic-reserve",
+  "name": "A strategic Bitcoin reserve",
+  "symbol": "",
+  "kind": "idea",
+  "said": "\\bstrategic (?:bitcoin|crypto) reserve\\b",
+  "also": [
+   "bitcoin reserve"
+  ],
+  "listing": "",
+  "in_text": "a strategic Bitcoin reserve"
+ },
+ {
+  "slug": "vibe-coding",
+  "name": "Vibe coding",
+  "symbol": "",
+  "kind": "idea",
+  "said": "\\bvibe ?cod(?:ing|ed|er|ers|e)\\b",
+  "also": [
+   "vibecoding"
+  ],
+  "listing": "",
+  "in_text": "vibe coding"
+ },
+ {
+  "slug": "debasement",
+  "name": "The debasement trade",
+  "symbol": "",
+  "kind": "idea",
+  "said": "\\bdebasement\\b",
+  "also": [
+   "debasement"
+  ],
+  "listing": "",
+  "in_text": "the debasement trade"
+ },
+ {
+  "slug": "openclaw",
+  "name": "OpenClaw",
+  "symbol": "",
+  "kind": "project",
+  "said": "\\bopen ?claw\\b",
+  "also": [
+   "open claw"
+  ],
+  "listing": ""
+ },
+ {
+  "slug": "moltbook",
+  "name": "Moltbook",
+  "symbol": "",
+  "kind": "project",
+  "said": "\\bmolt ?book\\b",
+  "also": [
+   "molt book"
+  ],
+  "listing": ""
+ },
+ {
+  "slug": "spx6900",
+  "name": "SPX6900",
+  "symbol": "SPX",
+  "kind": "token",
+  "said": "\\bspx ?6,?900\\b",
+  "also": [
+   "spx 6900"
+  ],
+  "listing": "SPX28081-USD"
+ },
+ {
+  "slug": "metadao",
+  "name": "MetaDAO",
+  "symbol": "META",
+  "kind": "token",
+  "said": "\\bmeta ?dao\\b|\\bmeta ?dow\\b",
+  "also": [
+   "meta dao"
+  ],
+  "listing": ""
+ },
+ {
+  "slug": "stonkfun",
+  "name": "StonkFun",
+  "symbol": "",
+  "kind": "project",
+  "said": "\\bstonk ?\\.? ?fun\\b",
+  "also": [
+   "stonk fun"
+  ],
+  "listing": ""
+ },
+ {
+  "slug": "ast-spacemobile",
+  "name": "AST SpaceMobile",
+  "symbol": "ASTS",
+  "kind": "stock",
+  "said": "\\bast space ?mobile\\b|\\basts\\b",
+  "also": [
+   "asts"
+  ],
+  "listing": "ASTS"
+ },
+ {
+  "slug": "figma",
+  "name": "Figma",
+  "symbol": "FIG",
+  "kind": "stock",
+  "said": "\\bfigma\\b",
+  "also": [],
+  "listing": "FIG"
+ },
+ {
+  "slug": "peanut",
+  "name": "Peanut the Squirrel",
+  "symbol": "PNUT",
+  "kind": "token",
+  "said": "\\bpeanut the squirrel\\b|\\bpnut\\b",
+  "also": [
+   "pnut"
+  ],
+  "listing": "PNUT-USD"
+ },
+ {
+  "slug": "chill-guy",
+  "name": "Just a chill guy",
+  "symbol": "CHILLGUY",
+  "kind": "token",
+  "said": "\\bchill ?guy (?:coin|token|meme)\\b|\\bchillguy\\b",
+  "also": [
+   "chillguy"
+  ],
+  "listing": "CHILLGUY-USD"
+ },
+ {
+  "slug": "labubu",
+  "name": "Labubu",
+  "symbol": "",
+  "kind": "idea",
+  "said": "\\bla ?boo ?boo\\b|\\blabubus?\\b",
+  "also": [],
+  "listing": ""
+ },
+ {
+  "slug": "pokemon-cards",
+  "name": "Pokemon cards",
+  "symbol": "",
+  "kind": "idea",
+  "said": "\\bpok[eé]mon cards?\\b",
+  "also": [
+   "pokemon"
+  ],
+  "listing": ""
+ },
+ {
+  "slug": "gta-6",
+  "name": "GTA 6",
+  "symbol": "",
+  "kind": "idea",
+  "said": "\\bgta ?(?:6|six|vi)\\b",
+  "also": [
+   "gta",
+   "gta vi",
+   "grand theft auto"
+  ],
+  "listing": ""
+ },
+ {
+  "slug": "x402",
+  "name": "x402",
+  "symbol": "",
+  "kind": "idea",
+  "said": "\\bx ?-?402\\b",
+  "also": [],
+  "listing": ""
+ },
+ {
+  "slug": "prediction-markets",
+  "name": "Prediction markets",
+  "symbol": "",
+  "kind": "idea",
+  "said": "\\bprediction markets?\\b",
+  "also": [
+   "prediction market"
+  ],
+  "listing": "",
+  "in_text": "prediction markets"
+ },
+ {
+  "slug": "world-liberty",
+  "name": "World Liberty Financial",
+  "symbol": "WLFI",
+  "kind": "token",
+  "said": "\\bworld liberty\\b|\\bwlfi\\b",
+  "also": [
+   "wlfi",
+   "world liberty"
+  ],
+  "listing": "WLFI33251-USD"
+ },
+ {
+  "slug": "tether",
+  "name": "Tether",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\btether\\b",
+  "also": [
+   "usdt"
+  ],
+  "listing": ""
+ },
+ {
+  "slug": "kevin-warsh",
+  "name": "Kevin Warsh",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bwarsh\\b",
+  "also": [
+   "warsh"
+  ],
+  "listing": ""
+ },
+ {
+  "slug": "leopold",
+  "name": "Leopold Aschenbrenner",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\baschenbrenner\\b|\\bleopold\\b",
+  "also": [
+   "leopold",
+   "aschenbrenner"
+  ],
+  "listing": ""
+ },
+ {
+  "slug": "mamdani",
+  "name": "Zohran Mamdani",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bmamdani\\b",
+  "also": [
+   "mamdani",
+   "zohran"
+  ],
+  "listing": ""
+ },
+ {
+  "slug": "aptos",
+  "name": "Aptos",
+  "symbol": "APT",
+  "kind": "token",
+  "said": "\\baptos\\b",
+  "also": [],
+  "listing": "APT21794-USD"
+ },
+ {
+  "slug": "grok",
+  "name": "Grok",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bgrok\\b",
+  "also": [],
+  "listing": ""
+ }
+]
