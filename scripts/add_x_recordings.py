@@ -26,7 +26,7 @@ For each post:
      against the episode the archive holds (scripts/same_feed.py) and the
      clock between them goes in data/x_copies.json, so it gets the
      episode's panel. Until Market Bubble's own is indexed, it waits.
-  4. anything else is indexed with add_broadcast.py on Groq. Ansem's videos
+  4. anything else is indexed with add_broadcast.py. Ansem's videos
      go in as "Ansem on X", one voice, the way his 28 to 30 Oct videos did.
      Market Bubble's go in as episodes, with --no-labels: the speaker map
      is rebuilt whole for every episode, which moved 49 other episodes'
@@ -135,9 +135,10 @@ def verdict(post: str, got: dict, held: set[str], cut: dict | None,
 
 
 def command(post: str, got: dict) -> list[str]:
-    """add_broadcast.py for this post."""
+    """add_broadcast.py for this post. On this Mac, not Groq: the free tier's
+    100 requests a day are the live bot's (see ingest_mcg.transcribe_via_groq)."""
     url = f"https://x.com/{got['account']}/status/{post}"
-    cmd = [sys.executable, "scripts/add_broadcast.py", url, "--engine", "groq"]
+    cmd = [sys.executable, "scripts/add_broadcast.py", url, "--engine", "local"]
     if str(got["account"]).lower() == "blknoiz06":
         return cmd + ["--show", "Ansem on X"]
     # Off the air (checked first), so the length guard, which is there for a
@@ -168,7 +169,10 @@ def watcher_running() -> bool:
 def cut_of(post: str, got: dict, episodes, workdir: Path) -> dict | None:
     """The show already held that this upload is a stretch of, or None. A
     broadcast is never a cut: it is the show, and transcribe_x_broadcast.py
-    already refuses one that overlaps a recording it holds."""
+    already refuses one that overlaps a recording it holds.
+
+    Raises clips.UnheardError when its words can't be had. Not knowing is
+    not None: that would index a stretch of a show as a show of its own."""
     if got.get("broadcast"):
         return None
     if not got.get("caption"):
@@ -236,8 +240,11 @@ def main() -> int:
         cut = None
         if (str(got.get("account") or "").lower() in ACCOUNTS and f"x-{post}" not in held
                 and not got.get("error") and (got.get("duration") or 0) > CLIP_SECONDS):
-            cut = cut_of(post, got, lambda post=post: episodes + shows.before(
-                clips.posted_on(post)), workdir)
+            try:
+                cut = cut_of(post, got, lambda post=post: episodes + shows.before(
+                    clips.posted_on(post)), workdir)
+            except clips.UnheardError as exc:
+                got = {**got, "error": f"not heard: {exc}"}
         twin = twin_of(post, market_bubble_shows(episodes, state))
         what, why = verdict(post, got, held, cut, on_air, watcher, twin, copies)
         row = state["posts"].get(post, {})

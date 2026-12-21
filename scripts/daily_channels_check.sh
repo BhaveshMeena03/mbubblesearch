@@ -32,7 +32,7 @@
 # missed job when the Mac next wakes, so a closed lid delays it, it does
 # not skip it.
 #
-# What it does: transcribes with Groq, embeds, adds each finished episode
+# What it does: transcribes on this Mac, embeds, adds each finished episode
 # to its shelf (written only after the vectors are in, see ingest_mcg.py),
 # writes notes for ThreadGuy's newest, then commits and pushes the shelf
 # files and the notes and nothing else, so the site lists what can be
@@ -159,14 +159,32 @@ fi
 # call in this project goes through the proxy configured in .env.
 unset ANTHROPIC_BASE_URL
 
+# limit MINUTES COMMAND...
+#
+# Every step has a ceiling, and together they come to less than a day, so
+# one bad step costs its own work and never the next morning's run. On 16
+# Dec 2026 Groq cut its free tier to 100 requests a day; the ingest and the
+# clips waited for it, a run took over forty hours, and the lock kept the
+# next one out. Every step here can be stopped at any point: a shelf row is
+# written only once its passages are in, and the clips are kept one by one.
+limit() {
+  local minutes=$1
+  shift
+  timeout -k 60 "$((minutes * 60))" "$@"
+  local code=$?
+  [[ $code -eq 124 || $code -eq 137 ]] && echo "  STOPPED after $minutes minutes: $*"
+  return $code
+}
+
 status=0
 if [[ $mode == all ]]; then
   for archive in threadguy mcg rasmr; do
     echo "-- $archive"
     # --max-new bounds a morning after a week away: newest first, the rest
-    # tomorrow. caffeinate keeps the Mac awake through the transcription.
-    caffeinate -i .venv/bin/python -u scripts/ingest_mcg.py \
-      --archive "$archive" --transcriber groq --chunk-workers 4 --workers 2 \
+    # tomorrow. caffeinate keeps the Mac awake through the transcription,
+    # which is about two minutes for each hour of a show.
+    limit 150 caffeinate -i .venv/bin/python -u scripts/ingest_mcg.py \
+      --archive "$archive" --transcriber local --workers 2 \
       --limit 20 --max-new 8 || status=1
   done
 
@@ -175,13 +193,13 @@ if [[ $mode == all ]]; then
   # is which show and measures how far apart the two clocks are. One search
   # on X, about half a cent a morning, and three minutes of audio per show.
   echo "-- mcg on x"
-  .venv/bin/python -u scripts/pair_mcg_broadcasts.py || status=1
+  limit 45 .venv/bin/python -u scripts/pair_mcg_broadcasts.py || status=1
 
   # Notes for ThreadGuy's newest uploads. Already-written ones are skipped,
   # so a morning pays for what arrived overnight and nothing else: one model
   # call per episode, through the proxy in .env.
   echo "-- threadguy notes"
-  .venv/bin/python -u scripts/summarize_threadguy.py --latest 10 || status=1
+  limit 45 .venv/bin/python -u scripts/summarize_threadguy.py --latest 10 || status=1
 
   # ThreadGuy's X broadcasts, for the browser extension's button on his
   # posts: one search on X for broadcast posts from @notthreadguy since the
@@ -189,13 +207,13 @@ if [[ $mode == all ]]; then
   # heard against the show indexed above. After the notes, so a show paired
   # this morning already has its summary.
   echo "-- threadguy on x"
-  .venv/bin/python -u scripts/pair_threadguy_broadcasts.py --search || status=1
+  limit 45 .venv/bin/python -u scripts/pair_threadguy_broadcasts.py --search || status=1
 
   # rasmr's broadcasts on X, the same way: his new broadcast posts (one a
   # stream), then the last week's unpaired ones heard against his indexed
   # streams, so a stream whose YouTube copy came late is paired tomorrow.
   echo "-- rasmr on x"
-  .venv/bin/python -u scripts/pair_rasmr_broadcasts.py --search || status=1
+  limit 45 .venv/bin/python -u scripts/pair_rasmr_broadcasts.py --search || status=1
 fi
 
 # From here down to the summaries, both runs.
@@ -207,44 +225,44 @@ fi
 # new recording goes through add_broadcast.py on Groq, minutes apiece.
 # Before the clips, so a clip of one indexed now finds it this morning.
 echo "-- recordings on x"
-caffeinate -i .venv/bin/python -u scripts/add_x_recordings.py --search || status=1
+limit 120 caffeinate -i .venv/bin/python -u scripts/add_x_recordings.py --search || status=1
 
 # Clips of the shows posted on X by Ansem, Market Bubble, MCG Live,
 # ThreadGuy, us and the clippers in x_posts.CLIP_ACCOUNTS,
 # placed in the archive so the extension can say where each is from and
 # what was said after it. One X search for their new video posts (about
-# half a cent each, around 35 a day), then X's own captions, which are
-# free. After the MCG and ThreadGuy ingests above, so a clip of this
+# half a cent each, around 35 a day), then X's own captions, or the clip
+# heard on this Mac, both free. After the MCG and ThreadGuy ingests above, so a clip of this
 # morning's show finds it; each new show's lines are read back from
 # Pinecone once, about half a megabyte.
 echo "-- clips on x"
-.venv/bin/python -u scripts/place_x_clips.py --search || status=1
+limit 100 caffeinate -i .venv/bin/python -u scripts/place_x_clips.py --search --minutes 90 || status=1
 
 # Our own posts that link a show at a second, on X or YouTube, so the
 # extension can name the moment on them. Our timeline since yesterday's
 # newest post, replies included (about twenty a day, a tenth of a cent
 # each); the second is read off each link.
 echo "-- our link posts"
-.venv/bin/python -u scripts/place_x_links.py --search || status=1
+limit 20 .venv/bin/python -u scripts/place_x_links.py --search || status=1
 
 # Market Bubble's summaries, which the site serves from this file rather
 # than reading them back from Pinecone. A show added since yesterday has its
 # summary in the index first; this fetches just that one.
 echo "-- market bubble summaries"
-.venv/bin/python -u scripts/pack_summaries.py || status=1
+limit 20 .venv/bin/python -u scripts/pack_summaries.py || status=1
 
 # The video file behind each video Ansem posted, so the page can play one
 # from a second: X has no link that does. After the summaries, which say
 # which rows are his. One free lookup for each video not yet on file.
 echo "-- his videos' files"
-.venv/bin/python -u scripts/find_x_videos.py || status=1
+limit 20 .venv/bin/python -u scripts/find_x_videos.py || status=1
 
 terms=(data/terms_threadguy.json.gz data/terms_mcg.json.gz)
 if [[ $mode == all ]]; then
   # Notes for MCG's newest, the daily live show included: the extension
   # shows them on MCG Live's posts on X. Already-written ones are skipped.
   echo "-- mcg notes"
-  .venv/bin/python -u scripts/summarize_mcg.py --latest 5 || status=1
+  limit 45 .venv/bin/python -u scripts/summarize_mcg.py --latest 5 || status=1
 
   # Tokens from the newest uploads of both channels, into each dashboard's
   # store. Episodes already extracted are cached and skipped; two at a time,
@@ -252,7 +270,7 @@ if [[ $mode == all ]]; then
   # that floods it gets rate limited and slows them down.
   for archive in threadguy mcg; do
     echo "-- $archive tokens"
-    EXTRACT_CONCURRENCY=4 .venv/bin/python -u scripts/extract_mcg_assets.py \
+    EXTRACT_CONCURRENCY=4 limit 45 .venv/bin/python -u scripts/extract_mcg_assets.py \
       --archive "$archive" --episodes 10 --store --workers 2 || status=1
   done
 
@@ -263,7 +281,7 @@ if [[ $mode == all ]]; then
   # 2026). A morning it fails is said in the log and fails nothing else.
   if grep -q '^COINGECKO_API_KEY=.' .env 2>/dev/null; then
     echo "-- who was early"
-    if .venv/bin/python -u scripts/build_longtail.py --price --hold --crosscheck | tail -4; then
+    if limit 45 .venv/bin/python -u scripts/build_longtail.py --price --hold --crosscheck | tail -4; then
       if ! git diff --quiet -- data/early.json data/early_charts.json; then
         git commit -q -m "Update the who was early prices" \
           -- data/early.json data/early_charts.json || status=1
@@ -280,7 +298,7 @@ if [[ $mode == all ]]; then
   if [ "$(date +%u)" = "7" ]; then
     for archive in threadguy mcg; do
       echo "-- exact-word index: $archive"
-      .venv/bin/python -u scripts/build_term_index.py --archive "$archive" || status=1
+      limit 30 .venv/bin/python -u scripts/build_term_index.py --archive "$archive" || status=1
     done
   fi
 fi

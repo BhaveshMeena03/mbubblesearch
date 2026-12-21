@@ -60,10 +60,10 @@ def test_a_recording_already_held_is_left_alone():
 def test_ansem_goes_in_as_his_own_show_and_market_bubble_without_labels():
     ansem = rec.command("2116220650058846455", _got())
     assert ansem[2:] == ["https://x.com/blknoiz06/status/2116220650058846455",
-                         "--engine", "groq", "--show", "Ansem on X"]
+                         "--engine", "local", "--show", "Ansem on X"]
     mb = rec.command("2117000000000000001", _got(account="MarketBubble"))
     assert mb[2:] == ["https://x.com/MarketBubble/status/2117000000000000001",
-                      "--engine", "groq", "--force", "--no-labels"]
+                      "--engine", "local", "--force", "--no-labels"]
 
 
 def test_a_long_upload_of_a_show_held_is_a_cut_not_a_recording(tmp_path):
@@ -315,3 +315,24 @@ def test_a_dry_run_hears_nothing(world, monkeypatch):
     world["replies"][ANSEM_COPY] = _copy(clock={"offset": 0})
     _main(monkeypatch, "--dry-run", ANSEM_COPY)
     assert world["heard"] == [] and not world["copies"].exists()
+
+
+def test_an_upload_nobody_could_hear_is_not_indexed_as_a_show(monkeypatch, tmp_path):
+    """Without its words there is no telling a cut from a new recording,
+    and a cut that goes in is the same show in the archive twice."""
+    def deaf(post, workdir, seconds=None):
+        raise rec.clips.UnheardError("X would not give its audio")
+    monkeypatch.setattr(rec.clips, "listen", deaf)
+    with pytest.raises(rec.clips.UnheardError):
+        rec.cut_of("2117423871154589732", _got(caption=""), [EP24], tmp_path)
+
+    monkeypatch.setattr(rec, "STATE", tmp_path / "state.json")
+    monkeypatch.setattr(rec, "COPIES", tmp_path / "copies.json")
+    monkeypatch.setattr(rec, "watcher_running", lambda: False)
+    monkeypatch.setattr(rec.clips, "fetch", lambda post, workdir: _got(caption="", duration=2205.7))
+    monkeypatch.setattr(rec.episode_store, "load", lambda: [EP24])
+    monkeypatch.setattr(rec.subprocess, "run", lambda *a, **k: pytest.fail("indexed it"))
+    monkeypatch.setattr(sys, "argv", ["add_x_recordings.py", "2117423871154589732"])
+    assert rec.main() == 0
+    row = json.loads((tmp_path / "state.json").read_text())["posts"]["2117423871154589732"]
+    assert row["what"] == "wait" and "not heard" in row["why"]

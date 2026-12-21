@@ -3,6 +3,8 @@
 import contextlib
 import fcntl
 import os
+import re
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -14,9 +16,28 @@ SCRIPT = (ROOT / "scripts" / "daily_channels_check.sh").read_text()
 WORKFLOW = (ROOT / ".github" / "workflows" / "sync-episodes.yml").read_text()
 
 
-def test_it_covers_every_channel_and_transcribes_with_groq():
+def test_it_covers_every_channel_and_transcribes_on_this_mac():
+    """Groq's free tier went to 100 requests a day in December 2026. A
+    weekday of shows and clips is about that, and the live bot has the
+    same key."""
     assert "for archive in threadguy mcg rasmr; do" in SCRIPT
-    assert "--transcriber groq" in SCRIPT
+    assert "--transcriber local" in SCRIPT and "--transcriber groq" not in SCRIPT
+
+
+def test_every_step_has_a_ceiling_and_a_whole_run_fits_in_a_day():
+    """The run of 20 Dec 2026 was still going on the 22nd, holding the lock
+    the next two mornings needed."""
+    code = [ln.strip() for ln in SCRIPT.splitlines() if not ln.lstrip().startswith("#")]
+    steps = [ln for ln in code if ".venv/bin/python -u scripts/" in ln]
+    assert len(steps) >= 13
+    total = 10                                   # waiting for the network
+    for step in steps:
+        minutes = re.search(r"\blimit (\d+) ", step)
+        assert minutes, step
+        times = 3 if "ingest_mcg.py" in step else 1
+        times = 2 if "extract_mcg_assets" in step or "build_term_index" in step else times
+        total += int(minutes[1]) * times
+    assert total < 20 * 60, f"{total} minutes: the next morning would be locked out"
 
 
 def test_it_commits_only_the_shelves():
@@ -39,8 +60,13 @@ def test_it_never_bills_anthropic_directly_and_never_runs_twice():
     assert 'pgrep -f "scripts/ingest_mcg.py"' in SCRIPT
 
 
-def test_github_warns_when_threadguy_is_behind():
+def test_github_warns_when_a_show_is_behind_and_fails_when_it_is_overdue():
+    """A failed run is an email. A warning in a green one was not read."""
     assert "--archive threadguy --list" in WORKFLOW
+    assert WORKFLOW.count("--overdue 2") == 2
+    # MCG being overdue must not hide that ThreadGuy is
+    after = WORKFLOW.split("- name: Detect ThreadGuy", 1)[1]
+    assert after.lstrip().startswith("if: always()")
 
 
 def test_new_threadguy_uploads_get_notes_through_the_proxy():
@@ -177,7 +203,7 @@ while True:
         time.sleep(0.05)
 sys.exit(subprocess.run(args[1:]).returncode)
 """
-X_STEPS = ["scripts/add_x_recordings.py --search", "scripts/place_x_clips.py --search",
+X_STEPS = ["scripts/add_x_recordings.py --search", "scripts/place_x_clips.py --search --minutes 90",
            "scripts/place_x_links.py --search", "scripts/pack_summaries.py",
            "scripts/find_x_videos.py"]
 
@@ -189,12 +215,12 @@ def lock_held(path):
         yield
 
 
-def run_job(root, flag, real_lockf=False, swapped=None):
+def run_job(root, flag, real_lockf=False, swapped=None, script=SCRIPT):
     """Run the job with every command stubbed; returns (exit, output, python calls)."""
     (root / "scripts").mkdir(exist_ok=True)
-    assert PATH_LINE in SCRIPT
+    assert PATH_LINE in script
     # the job puts Homebrew first, which would hide the stubs on a Mac
-    (root / "scripts" / "daily_channels_check.sh").write_text(SCRIPT.replace(PATH_LINE, ""))
+    (root / "scripts" / "daily_channels_check.sh").write_text(script.replace(PATH_LINE, ""))
     venv, stubs = root / ".venv" / "bin", root / "stubs"
     venv.mkdir(parents=True, exist_ok=True)
     stubs.mkdir(exist_ok=True)
@@ -261,6 +287,25 @@ def test_the_real_lockf_skips_when_held_and_frees_the_lock_after_a_run(tmp_path)
         code, out, calls = run_job(tmp_path, "--run-x", real_lockf=True)
         assert code == 0, out
         assert calls == X_STEPS
+
+
+@pytest.mark.skipif(not shutil.which("timeout"), reason="needs timeout(1)")
+def test_a_step_that_hangs_is_stopped_and_the_run_goes_on(tmp_path):
+    hangs = """#!/bin/bash
+echo "python $*" >> "$CALLS"
+[[ "$*" == *place_x_clips.py* ]] && { sleep 41 & echo $! > "$HOME/slept"; wait; }
+exit 0
+"""
+    # sixty times faster: a minute of the job's is a second here
+    quick = SCRIPT.replace('timeout -k 60 "$((minutes * 60))"', 'timeout -k 1 "$((minutes / 50))"')
+    assert quick != SCRIPT
+    code, out, calls = run_job(tmp_path, "--run-x", swapped={"python": hangs},
+                               script=quick.replace("limit 20 ", "limit 100 "))
+    assert "STOPPED after 100 minutes" in out and code == 1
+    assert calls == X_STEPS, "what comes after it still runs"
+    slept = (tmp_path / "slept").read_text().strip()
+    left = subprocess.run(["ps", "-p", slept, "-o", "command="], capture_output=True, text=True).stdout
+    assert "sleep" not in left, "nothing under it is left running"
 
 
 def test_install_adds_the_evening_agent():

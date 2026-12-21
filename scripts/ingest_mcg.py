@@ -37,7 +37,9 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import threading
 import time
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -165,9 +167,14 @@ def shelf() -> list[dict]:
 
 
 def enumerate_tab(url: str, limit: int) -> list[dict]:
-    """Flat listing: ids, titles and durations, no dates and no cost."""
+    """Flat listing: ids, titles, durations and rough dates, at no cost.
+
+    The dates are read off "3 days ago", so they are good to about a day.
+    That is enough to say a show is overdue and nothing else uses them.
+    """
     done = subprocess.run(
-        [YTDLP, "--flat-playlist", "-J", "--playlist-end", str(limit), url],
+        [YTDLP, "--flat-playlist", "-J", "--playlist-end", str(limit),
+         "--extractor-args", "youtubetab:approximate_date", url],
         capture_output=True, text=True, timeout=900)
     if done.returncode != 0:
         raise SystemExit(f"  could not list {url}: "
@@ -244,9 +251,21 @@ def pending(limit: int) -> list[dict]:
             if not vid or vid in have or seconds < LONG_ENOUGH:
                 continue
             found.append({"id": vid, "title": entry.get("title") or vid,
-                          "seconds": seconds, "format": fmt})
+                          "seconds": seconds, "format": fmt,
+                          "up_since": entry.get("timestamp")})
             have.add(vid)
     return found
+
+
+def overdue(todo: list[dict], days: float, now: datetime | None = None) -> list[dict]:
+    """The missing episodes that have been up for longer than this many days.
+
+    One without a date is not called overdue: YouTube gives none for a
+    stream still going, and a false alarm every day is one nobody reads.
+    """
+    before = (now or datetime.now(UTC)) - timedelta(days=days)
+    return [t for t in todo
+            if t.get("up_since") and datetime.fromtimestamp(t["up_since"], UTC) < before]
 
 
 def fetch_audio(video_id: str) -> Path:
@@ -330,6 +349,15 @@ class RateLimitedError(RuntimeError):
     """Groq kept saying come back later, for longer than a run should wait."""
 
 
+class DayUsedUpError(RateLimitedError):
+    """Groq's allowance for the day is gone. Waiting gives back one request
+    every fifteen minutes, so there is no point in waiting."""
+
+
+# How Groq names a daily limit in a refusal: requests, or audio seconds.
+PER_DAY = ("per day", "(RPD)", "(ASPD)")
+
+
 # Waits of up to five minutes each: about an hour of patience per chunk,
 # which is how long the free tier's hourly allowance takes to come back.
 MAX_REFUSALS = 12
@@ -352,7 +380,54 @@ def _attempt_note(chunk: str, since: tuple[float, float], what: str) -> str:
     return note
 
 
-def transcribe_via_groq(path: Path, api_key: str) -> list[dict]:
+# Two episodes are fetched at once; the GPU takes one at a time.
+_one_at_a_time = threading.Lock()
+
+
+def runs_here() -> bool:
+    """Can this machine transcribe by itself? Apple silicon with MLX only."""
+    try:
+        import mlx_whisper  # noqa: F401
+    except ImportError:
+        return False
+    return True
+
+
+def transcribe_here(path: Path) -> list[dict]:
+    """Segments with timestamps, made on this Mac. No key and no limit.
+
+    The same model Groq serves. Timed on 22 Dec 2026 on the laptop that runs
+    the morning job: about 29 minutes of audio a minute.
+    """
+    import mlx_whisper
+    with _one_at_a_time:
+        result = mlx_whisper.transcribe(
+            str(path), path_or_hf_repo="mlx-community/whisper-turbo",
+            language="en", verbose=None)
+    return [{"t": round(s["start"], 2), "text": s["text"].strip()}
+            for s in result.get("segments", []) if s.get("text", "").strip()]
+
+
+def transcribe_via_groq(path: Path, api_key: str,
+                        refusals: int = MAX_REFUSALS) -> list[dict]:
+    """What Groq hears, or this Mac when Groq's day is used up.
+
+    In December 2026 the free tier went to 100 requests a day. A weekday of
+    shows is 40 of them, a day of clips 50 more, and once they were gone the
+    job waited: from the 16th a morning took more than a day, the next one
+    never started, and seven shows were missing. The key is the live bot's
+    too. Anything that runs on the Mac should use transcribe_here first.
+    """
+    try:
+        return _groq(path, api_key, refusals)
+    except DayUsedUpError as exc:
+        if not runs_here():
+            raise
+        print(f"     {exc}; transcribing on this Mac", flush=True)
+        return transcribe_here(path)
+
+
+def _groq(path: Path, api_key: str, patience: int) -> list[dict]:
     """Segments with real timestamps, stitched back across the chunks.
 
     Every chunk's clock starts at zero, so each segment is shifted by where
@@ -388,10 +463,12 @@ def transcribe_via_groq(path: Path, api_key: str) -> list[dict]:
                 # caller that can. Refusals get their own, longer budget:
                 # they say when to come back, an error does not.
                 if r.status_code == 429:
+                    if any(word in r.text for word in PER_DAY):
+                        raise DayUsedUpError("Groq's allowance for today is used up")
                     refusals += 1
-                    if refusals > MAX_REFUSALS:
+                    if refusals > patience:
                         raise RateLimitedError(
-                            f"still rate limited after {MAX_REFUSALS} waits")
+                            f"still rate limited after {patience} waits")
                     wait = float(r.headers.get("retry-after") or 30)
                     print(f"     rate limited, waiting {min(wait, 300):.0f}s",
                           flush=True)
@@ -453,38 +530,23 @@ def groq_key() -> str:
 
 
 def transcribe(path: Path) -> list[dict]:
-    """Locally when this machine can, hosted when it cannot.
+    """On this machine when it can, hosted when it cannot.
 
-    The laptop keeps using MLX -- it is free and already downloaded. A
-    runner has no MLX and a GROQ_API_KEY instead, and takes the other road
-    without the caller knowing which one it got.
-
-    --transcriber groq overrides that. MLX transcribes one episode at a
-    time on one GPU, which is free but fixes the rate at roughly half an
-    episode a minute: fine for the nightly handful, twenty hours for a
-    channel arriving all at once. Groq runs the same model family over
-    HTTP, so the chunks of an episode can be in flight together.
+    The laptop uses MLX, which is free and has no limit. A runner has no MLX
+    and a GROQ_API_KEY instead, and takes the other road without the caller
+    knowing which one it got. --transcriber groq asks for Groq whatever the
+    machine, for a backfill where the chunks of an episode can be in flight
+    together; it needs a paid tier now (see transcribe_via_groq).
     """
-    if TRANSCRIBER == "groq":
-        key = groq_key()
-        if not key:
-            raise RuntimeError("--transcriber groq needs GROQ_API_KEY")
-        return transcribe_via_groq(path, key)
-    try:
-        import mlx_whisper
-    except ImportError:
-        key = groq_key()
-        if not key:
-            raise RuntimeError(
-                "no transcriber: mlx_whisper will not import here and "
-                "GROQ_API_KEY is unset") from None
-        return transcribe_via_groq(path, key)
-
-    result = mlx_whisper.transcribe(
-        str(path), path_or_hf_repo="mlx-community/whisper-turbo",
-        language="en", verbose=False)
-    return [{"t": round(s["start"], 2), "text": s["text"].strip()}
-            for s in result.get("segments", []) if s.get("text", "").strip()]
+    if TRANSCRIBER != "groq" and runs_here():
+        return transcribe_here(path)
+    key = groq_key()
+    if not key:
+        raise RuntimeError("--transcriber groq needs GROQ_API_KEY"
+                           if TRANSCRIBER == "groq" else
+                           "no transcriber: mlx_whisper will not import here "
+                           "and GROQ_API_KEY is unset")
+    return transcribe_via_groq(path, key)
 
 
 def shortfall(segments: list[dict], seconds: float) -> str | None:
@@ -689,6 +751,9 @@ async def main() -> int:
     # records what it did. Newest first, the rest next time.
     ap.add_argument("--max-new", type=int, default=0,
                     help="at most N new episodes this run (0 = no cap)")
+    ap.add_argument("--overdue", type=float, default=0, metavar="DAYS",
+                    help="with --list: fail when an episode has been up "
+                         "longer than this and is still missing")
     args = ap.parse_args()
     global CHUNK_WORKERS, TRANSCRIBER
     CHUNK_WORKERS = max(1, args.chunk_workers)
@@ -738,6 +803,11 @@ async def main() -> int:
     for t in todo:
         print(f"  {t['id']}  {t['seconds'] // 60:4}m  {t['format']:9} "
               f"{t['title'][:52]}")
+    late = overdue(todo, args.overdue) if args.list and args.overdue else []
+    if late:
+        print(f"\n  OVERDUE: {len(late)} up for more than {args.overdue:g} days "
+              f"and not indexed: {', '.join(t['id'] for t in late)}")
+        return 1
     if args.list or not todo:
         return 0
 

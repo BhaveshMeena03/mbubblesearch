@@ -6,6 +6,7 @@ which from outside is indistinguishable from an archive already up to date.
 import asyncio
 import json
 import subprocess
+import sys
 from pathlib import Path
 
 import pytest
@@ -118,8 +119,9 @@ def test_a_chunk_fits_the_upload_cap():
 # and nothing checked the transcript reached the end of the recording.
 
 class _Reply:
-    def __init__(self, status, body=None, wait="1"):
+    def __init__(self, status, body=None, wait="1", text=""):
         self.status_code = status
+        self.text = text
         self.headers = {"retry-after": wait}
         self._body = body or {}
 
@@ -153,6 +155,113 @@ def test_a_chunk_refused_every_time_fails_the_episode(monkeypatch, tmp_path):
     with pytest.raises(ingest_mcg.RateLimitedError):
         ingest_mcg.transcribe_via_groq(tmp_path / "a.m4a", "k")
     assert len(calls) == ingest_mcg.MAX_REFUSALS + 1
+
+
+# Groq's words on 22 Dec 2026, less the organisation's id
+DAY_GONE = ('{"error":{"message":"Rate limit reached for model `whisper-large-v3-turbo` in '
+            'organization `org_x` service tier `on_demand` on requests per day (RPD): Limit 100, '
+            'Used 100, Requested 1. Please try again in 14m24s.","type":"requests"}}')
+HOUR_GONE = DAY_GONE.replace("requests per day (RPD): Limit 100, Used 100",
+                             "seconds of audio per hour (ASPH): Limit 7200, Used 7100")
+
+
+def test_a_day_used_up_is_not_waited_for(monkeypatch, tmp_path):
+    """One request comes back every fifteen minutes. Waiting for them made
+    a morning's run take more than forty hours."""
+    calls = _one_chunk(monkeypatch, tmp_path, [_Reply(429, text=DAY_GONE, wait="864")])
+    monkeypatch.setattr(ingest_mcg.time, "sleep", lambda s: pytest.fail("waited"))
+    monkeypatch.setattr(ingest_mcg, "runs_here", lambda: False)
+    with pytest.raises(ingest_mcg.DayUsedUpError):
+        ingest_mcg.transcribe_via_groq(tmp_path / "a.m4a", "k")
+    assert len(calls) == 1
+
+
+def test_a_day_used_up_is_finished_on_the_mac(monkeypatch, tmp_path):
+    _one_chunk(monkeypatch, tmp_path, [_Reply(429, text=DAY_GONE)])
+    monkeypatch.setattr(ingest_mcg, "runs_here", lambda: True)
+    monkeypatch.setattr(ingest_mcg, "transcribe_here", lambda path: [{"t": 1.0, "text": path.name}])
+    got = ingest_mcg.transcribe_via_groq(tmp_path / "a.m4a", "k")
+    assert got == [{"t": 1.0, "text": "a.m4a"}], "the whole recording again, not the rest of it"
+
+
+def test_an_hour_used_up_is_still_waited_for(monkeypatch, tmp_path):
+    ok = _Reply(200, {"segments": [{"start": 3.0, "text": "gm"}]})
+    calls = _one_chunk(monkeypatch, tmp_path, [_Reply(429, text=HOUR_GONE), ok])
+    assert ingest_mcg.transcribe_via_groq(tmp_path / "a.m4a", "k") == [{"t": 903.0, "text": "gm"}]
+    assert len(calls) == 2
+
+
+def test_a_caller_can_ask_not_to_wait_at_all(monkeypatch, tmp_path):
+    calls = _one_chunk(monkeypatch, tmp_path, [_Reply(429, text=HOUR_GONE)])
+    with pytest.raises(ingest_mcg.RateLimitedError):
+        ingest_mcg.transcribe_via_groq(tmp_path / "a.m4a", "k", refusals=0)
+    assert len(calls) == 1
+
+
+@pytest.mark.parametrize("asked, here, used", [
+    ("auto", True, "mac"), ("auto", False, "groq"), ("groq", True, "groq")])
+def test_the_mac_transcribes_unless_groq_is_asked_for(monkeypatch, tmp_path, asked, here, used):
+    monkeypatch.setattr(ingest_mcg, "TRANSCRIBER", asked)
+    monkeypatch.setattr(ingest_mcg, "runs_here", lambda: here)
+    monkeypatch.setattr(ingest_mcg, "groq_key", lambda: "k")
+    monkeypatch.setattr(ingest_mcg, "transcribe_here", lambda path: "mac")
+    monkeypatch.setattr(ingest_mcg, "transcribe_via_groq", lambda path, key: "groq")
+    assert ingest_mcg.transcribe(tmp_path / "a.m4a") == used
+
+
+def test_no_mac_and_no_key_says_so(monkeypatch, tmp_path):
+    monkeypatch.setattr(ingest_mcg, "TRANSCRIBER", "auto")
+    monkeypatch.setattr(ingest_mcg, "runs_here", lambda: False)
+    monkeypatch.setattr(ingest_mcg, "groq_key", lambda: "")
+    with pytest.raises(RuntimeError, match="no transcriber"):
+        ingest_mcg.transcribe(tmp_path / "a.m4a")
+
+
+def test_the_mac_does_one_recording_at_a_time(monkeypatch, tmp_path):
+    """--workers 2 downloads two at once. Two on the GPU is slower than one
+    after the other, and twice the memory."""
+    import threading
+    import time
+    import types
+    busy, most = [], []
+
+    def transcribe(path, **kw):
+        busy.append(path)
+        most.append(len(busy))
+        time.sleep(0.02)
+        busy.remove(path)
+        return {"segments": [{"start": 1.234, "text": " gm "}, {"start": 2.0, "text": " "}]}
+    monkeypatch.setitem(sys.modules, "mlx_whisper", types.SimpleNamespace(transcribe=transcribe))
+    got = []
+    runs = [threading.Thread(target=lambda n=n: got.append(ingest_mcg.transcribe_here(tmp_path / n)))
+            for n in "abc"]
+    for run in runs:
+        run.start()
+    for run in runs:
+        run.join()
+    assert max(most) == 1 and got == [[{"t": 1.23, "text": "gm"}]] * 3
+
+
+def test_only_a_show_up_for_days_is_overdue():
+    from datetime import UTC, datetime
+    now = datetime(2026, 12, 22, 14, 40, tzinfo=UTC)
+    at = {"old": datetime(2026, 12, 18, tzinfo=UTC), "yesterday": datetime(2026, 12, 21, tzinfo=UTC)}
+    todo = [{"id": k, "up_since": int(v.timestamp())} for k, v in at.items()]
+    todo.append({"id": "undated", "up_since": None})
+    assert [t["id"] for t in ingest_mcg.overdue(todo, 2, now)] == ["old"]
+
+
+@pytest.mark.parametrize("flags, code", [
+    (["--list"], 0), (["--list", "--overdue", "2"], 1), (["--list", "--overdue", "4000"], 0)])
+def test_listing_fails_only_when_something_is_overdue(monkeypatch, tmp_path, capsys, flags, code):
+    import asyncio
+    monkeypatch.setattr(ingest_mcg, "use", lambda archive: ingest_mcg.ARCHIVES["mcg"])
+    monkeypatch.setattr(ingest_mcg, "SHELF", tmp_path / "none.json")
+    monkeypatch.setattr(ingest_mcg, "pending", lambda limit: [
+        {"id": "aLKRCXg5cmQ", "title": "x", "seconds": 60, "format": "stream", "up_since": 1700000000}])
+    monkeypatch.setattr(sys, "argv", ["ingest_mcg.py", *flags])
+    assert asyncio.run(ingest_mcg.main()) == code
+    assert ("OVERDUE" in capsys.readouterr().out) == bool(code)
 
 
 def test_a_refusal_then_an_answer_is_kept(monkeypatch, tmp_path):

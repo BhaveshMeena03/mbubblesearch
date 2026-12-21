@@ -371,7 +371,8 @@ def test_x_not_answering_costs_one_post_not_the_run(monkeypatch, tmp_path):
         raise subprocess.TimeoutExpired(cmd, kw.get("timeout"))
     monkeypatch.setattr(place.subprocess, "run", slow)
     assert "no answer" in place.fetch("2115537742235152750", tmp_path)["error"]
-    assert place.listen("2115537742235152750", tmp_path, 2400.0) == ""
+    with pytest.raises(place.UnheardError):
+        place.listen("2115537742235152750", tmp_path, 2400.0)
     assert asked == [180, 2700], "the download gets the video's own length on top"
 
 
@@ -439,7 +440,7 @@ def test_the_embed_not_answering_is_nobody(monkeypatch):
     assert place.author("2118457515969032365") == ""
 
 
-def _search_world(tmp_path, monkeypatch, state, found, replies, episodes):
+def _search_world(tmp_path, monkeypatch, state, found, replies, episodes, fetch=None, flags=()):
     out, searched = tmp_path / "x_clips.json", tmp_path / "x_clips_search.json"
     searched.write_text(json.dumps(state))
     read = []
@@ -447,16 +448,16 @@ def _search_world(tmp_path, monkeypatch, state, found, replies, episodes):
     async def fake_search(since_id):
         return list(found)
 
-    def fetch(post, workdir):
+    def answer(post, workdir):
         read.append(post)
         return dict(replies[post])
     monkeypatch.setattr(place, "OUT", out)
     monkeypatch.setattr(place, "SEARCHED", searched)
     monkeypatch.setattr(place, "PAUSE_SECONDS", 0)
     monkeypatch.setattr(place, "search", fake_search)
-    monkeypatch.setattr(place, "fetch", fetch)
+    monkeypatch.setattr(place, "fetch", fetch or answer)
     monkeypatch.setattr(place.episode_store, "load", lambda: list(episodes))
-    monkeypatch.setattr(sys, "argv", ["place_x_clips.py", "--search"])
+    monkeypatch.setattr(sys, "argv", ["place_x_clips.py", "--search", *flags])
     place.main()
     return read, json.loads(searched.read_text()), json.loads(out.read_text())
 
@@ -504,6 +505,91 @@ def test_a_failed_download_keeps_its_place_in_the_queue(tmp_path, monkeypatch):
                                 {"newest": "1", "unplaced": {NEW_CLIP: {"held": 0}}},
                                 [], replies, [OTHER_SHOW])
     assert state["unplaced"] == {NEW_CLIP: {"held": 0}}
+
+
+# --- a run that is stopped, or that cannot hear ---------------------------
+
+THREE = ["2117000000000000001", "2117000000000000002", "2117000000000000003"]
+
+
+def test_a_run_stopped_partway_keeps_what_it_placed_and_what_it_owes(tmp_path, monkeypatch):
+    """22 Dec 2026: stopped after 81 of 110 clips and forty hours, with
+    nothing written and the search, which X charges for, to do again."""
+    monkeypatch.setattr(place, "_today", lambda: date(2026, 11, 4))
+    replies = {post: _got(account="Kaiz_294") for post in THREE}
+
+    def killed(post, workdir):
+        if post == THREE[1]:
+            raise KeyboardInterrupt
+        return dict(replies[post])
+    with pytest.raises(KeyboardInterrupt):
+        _search_world(tmp_path, monkeypatch, {"newest": "1"}, THREE, replies, [EPISODE], fetch=killed)
+    state = json.loads((tmp_path / "x_clips_search.json").read_text())
+    assert state == {"newest": THREE[2], "queue": THREE[1:]}
+    assert list(json.loads((tmp_path / "x_clips.json").read_text())) == THREE[:1]
+
+    read, state, clips = _search_world(tmp_path, monkeypatch, state, [], replies, [EPISODE])
+    assert read == THREE[1:] and list(clips) == THREE and "queue" not in state
+    assert not list(tmp_path.glob("*.part"))
+
+
+def test_a_clip_nobody_could_hear_waits_and_is_not_called_missing(tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(place, "_today", lambda: date(2026, 11, 4))
+    replies = {THREE[0]: _got(account="Kaiz_294", caption=""), THREE[1]: _got(account="Kaiz_294")}
+
+    def deaf(post, workdir, seconds=None):
+        raise place.UnheardError("X would not give its audio")
+    monkeypatch.setattr(place, "listen", deaf)
+    _, state, clips = _search_world(tmp_path, monkeypatch, {"newest": "1"}, THREE[:2], replies, [EPISODE])
+    assert state["queue"] == THREE[:1] and list(clips) == THREE[1:2]
+    out = capsys.readouterr().out
+    assert f"{THREE[0]}  not heard: X would not give its audio" in out and "not in the archive" not in out
+
+
+def test_a_post_x_refused_waits_for_its_week_and_no_longer(tmp_path, monkeypatch):
+    monkeypatch.setattr(place, "_today", lambda: date(2026, 11, 4))
+    replies = {THREE[0]: {"error": "X would not give the post: 403"}}
+    _, state, _ = _search_world(tmp_path, monkeypatch, {"newest": "1"}, THREE[:1], replies, [EPISODE])
+    assert state["queue"] == THREE[:1]
+    monkeypatch.setattr(place, "_today", lambda: date(2026, 11, 20))
+    read, state, _ = _search_world(tmp_path, monkeypatch, state, [], replies, [EPISODE])
+    assert read == [] and "queue" not in state
+
+
+def test_a_run_out_of_time_leaves_the_rest_for_the_next(tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(place, "_today", lambda: date(2026, 11, 4))
+    ticks = iter([0.0, 10.0, 5401.0])
+    monkeypatch.setattr(place, "monotonic", lambda: next(ticks))
+    replies = {post: _got(account="Kaiz_294") for post in THREE}
+    read, state, clips = _search_world(tmp_path, monkeypatch, {"newest": "1"}, THREE, replies,
+                                       [EPISODE], flags=("--minutes", "90"))
+    assert read == THREE[:1] and list(clips) == THREE[:1] and state["queue"] == THREE[1:]
+    assert "90 minutes are up; 2 left for the next run" in capsys.readouterr().out
+
+
+def test_a_clip_is_heard_on_this_mac_and_groq_is_asked_once_elsewhere(tmp_path, monkeypatch):
+    from scripts import ingest_mcg
+    asked = []
+
+    def saved(cmd, **kw):
+        (tmp_path / "2115537742235152750-audio.mp3").write_bytes(b"x")
+        return _Ran("")
+    monkeypatch.setattr(place.subprocess, "run", saved)
+    monkeypatch.setattr(ingest_mcg, "groq_key", lambda: "k")
+    monkeypatch.setattr(ingest_mcg, "transcribe_here", lambda path: [{"t": 0, "text": "gm"}, {"t": 1, "text": "all"}])
+    monkeypatch.setattr(ingest_mcg, "transcribe_via_groq",
+                        lambda path, key, refusals: asked.append(refusals) or [{"t": 0, "text": "gn"}])
+    monkeypatch.setattr(ingest_mcg, "runs_here", lambda: True)
+    assert place.listen("2115537742235152750", tmp_path) == "gm all" and asked == []
+    monkeypatch.setattr(ingest_mcg, "runs_here", lambda: False)
+    assert place.listen("2115537742235152750", tmp_path) == "gn" and asked == [0]
+    assert not list(tmp_path.glob("*.mp3"))
+
+    def refused(path, key, refusals):
+        raise ingest_mcg.DayUsedUpError("used up")
+    monkeypatch.setattr(ingest_mcg, "transcribe_via_groq", refused)
+    with pytest.raises(place.UnheardError):
+        place.listen("2115537742235152750", tmp_path)
 
 
 # --- a newest id past X's seven days -------------------------------------

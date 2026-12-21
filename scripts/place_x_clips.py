@@ -9,7 +9,9 @@ the clip accounts (x_posts.CLIP_ACCOUNTS: Ansem, Market Bubble, ours,
 Kaiz and the clippers) made since the newest one already read, then each
 is placed. X charges for each post the search returns, about half a
 cent, and the newest id is kept in data/x_clips_search.json so none is
-paid for twice.
+paid for twice. What the search found is written there before any of it is
+placed, and struck off post by post: a run that is stopped, or that runs
+out of time (--minutes), leaves the rest for the next one.
 The search reaches back seven days, which is also how far a first run
 goes.
 
@@ -22,7 +24,7 @@ archive has the rest. For each post this:
      videos itself, word by word. Not every one, though: on 2 Nov 2026,
      139 of 192 video posts from the clip accounts had no track, ours
      among them. Those are heard instead: the clip's audio, a minute or
-     two, through Groq's Whisper, the archive's own transcriber.
+     two, through Whisper on this Mac, the archive's own transcriber.
   2. places it with app.clipmatch, the same unique eight-word runs the bot
      was going to use, against every episode in data/episodes.json, and
      against the MCG Live and ThreadGuy shows of the week before the post.
@@ -61,6 +63,7 @@ import time
 import urllib.request
 from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
+from time import monotonic
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
@@ -114,6 +117,10 @@ X_EPOCH_MS = 1288834974657
 # archive has grown, and on no other.
 RETRY_ACCOUNTS = frozenset({"blknoiz06", "marketbubble"})
 RETRY_DAYS = 7
+
+
+class UnheardError(Exception):
+    """The clip's words could not be had this time. It may work the next."""
 
 
 def _today() -> date:
@@ -367,12 +374,18 @@ def needs_ears(got: dict) -> bool:
 
 
 def listen(post: str, workdir: Path, seconds: float | None = None) -> str:
-    """The clip's words, from its audio, or "" when it can't be had.
+    """The clip's words, from its audio.
 
-    The download is given five minutes plus the video's own length: a
-    40-minute MCG upload took longer than five minutes on 3 Nov 2026, and
-    the timeout, not caught then, ended the run before it wrote anything."""
-    from scripts.ingest_mcg import groq_key, transcribe_via_groq
+    On this Mac. Groq's free tier is 100 requests a day and the live bot
+    needs them; from 16 Dec 2026 this step used them up and then waited
+    fifteen minutes a clip, forty hours in the end, with the next morning's
+    run locked out behind it. Where there is no MLX it asks Groq, once.
+
+    Raises UnheardError when there is nothing to go on, so the clip waits
+    for the next run rather than being called "not in the archive". The
+    download is given five minutes plus the video's own length: a 40-minute
+    MCG upload took longer than five minutes on 3 Nov 2026."""
+    from scripts import ingest_mcg
 
     try:
         run = subprocess.run(
@@ -381,15 +394,19 @@ def listen(post: str, workdir: Path, seconds: float | None = None) -> str:
              "--audio-quality", "7", "-o", str(workdir / f"{post}-audio.%(ext)s"),
              f"https://x.com/i/status/{post}"],
             capture_output=True, text=True, timeout=300 + (seconds or 0))
-    except subprocess.TimeoutExpired:
-        return ""
+    except subprocess.TimeoutExpired as exc:
+        raise UnheardError("its audio did not arrive in time") from exc
     audio = workdir / f"{post}-audio.mp3"
     if run.returncode != 0 or not audio.exists():
-        return ""
+        raise UnheardError("X would not give its audio")
     try:
-        return " ".join(s.get("text", "") for s in transcribe_via_groq(audio, groq_key())).strip()
-    except Exception:                                           # noqa: BLE001
-        return ""
+        heard = (ingest_mcg.transcribe_here(audio) if ingest_mcg.runs_here()
+                 else ingest_mcg.transcribe_via_groq(audio, ingest_mcg.groq_key(), refusals=0))
+    except Exception as exc:                                    # noqa: BLE001
+        raise UnheardError(f"could not be transcribed ({type(exc).__name__})") from exc
+    finally:
+        audio.unlink(missing_ok=True)
+    return " ".join(s.get("text", "") for s in heard).strip()
 
 
 def where_from(caption: str, pool: list[dict], duration: float) -> tuple[list[dict], bool]:
@@ -498,6 +515,13 @@ async def search(since_id: str | None, query: str | None = None) -> list[str]:
     return sorted(set(found), key=int)
 
 
+def _write(path: Path, text: str) -> None:
+    """All of it or none: a run stopped mid-write must not leave half a file."""
+    part = path.with_name(path.name + ".part")
+    part.write_text(text)
+    part.replace(path)
+
+
 def _clock(seconds: int) -> str:
     return f"{seconds // 3600}:{seconds % 3600 // 60:02d}:{seconds % 60:02d}"
 
@@ -508,7 +532,11 @@ def main() -> None:
     ap.add_argument("--file", type=Path, help="a file of post ids, one a line")
     ap.add_argument("--search", action="store_true",
                     help="find the clip accounts' new video posts on X first")
+    ap.add_argument("--minutes", type=float, default=0,
+                    help="stop placing after this long; with --search the "
+                         "rest wait for the next run (0 = no limit)")
     args = ap.parse_args()
+    started = monotonic()
     posts = list(args.posts)
     newest = None
     state: dict = {}
@@ -517,6 +545,10 @@ def main() -> None:
 
         from app.config import redact
         state = json.loads(SEARCHED.read_text()) if SEARCHED.exists() else {}
+        # Found by an earlier run that did not get to them. First, so a
+        # busy week cannot push them back for ever.
+        posts += [post for post in state.get("queue") or [] if POST_ID.match(post)
+                  and (_today() - posted_on(post)).days <= RETRY_DAYS]
         try:
             found = asyncio.run(search(state.get("newest")))
         except Exception as exc:                                # noqa: BLE001
@@ -544,13 +576,36 @@ def main() -> None:
     shows = Shows()
     clips = json.loads(OUT.read_text()) if OUT.exists() else {}
     placed = 0
+    posts = list(dict.fromkeys(posts))
+    queue = [post for post in posts if post not in again]
+
+    def keep() -> None:
+        """Both files, as they stand. After every post: a run has been
+        stopped forty hours in with nothing written."""
+        _write(OUT, json.dumps(dict(sorted(clips.items())), indent=1, ensure_ascii=False) + "\n")
+        if args.search and (newest or waiting or queue):
+            _write(SEARCHED, json.dumps(
+                {"newest": newest or state.get("newest"),
+                 **({"queue": queue} if queue else {}),
+                 **({"unplaced": dict(sorted(waiting.items()))} if waiting else {})}) + "\n")
+
+    keep()
     with tempfile.TemporaryDirectory() as tmp:
-        for n, post in enumerate(dict.fromkeys(posts)):
+        for n, post in enumerate(posts):
+            if args.minutes and monotonic() - started > args.minutes * 60:
+                print(f"{args.minutes:g} minutes are up; {len(posts) - n} left for the next run")
+                break
             if n:
                 time.sleep(PAUSE_SECONDS)
             got = fetch(post, Path(tmp))
             if needs_ears(got):
-                got["caption"], got["heard"] = listen(post, Path(tmp), got.get("duration")), True
+                try:
+                    got["caption"] = listen(post, Path(tmp), got.get("duration"))
+                    got["heard"] = True
+                except UnheardError as exc:
+                    # Stays in the queue: nobody has heard it yet.
+                    print(f"{post}  not heard: {exc}")
+                    continue
             shows.missed = False
             entry, said = place_one(
                 post, got, lambda post=post: episodes + shows.before(posted_on(post)), shows.paired)
@@ -570,13 +625,12 @@ def main() -> None:
                 # failed download, or a show that could not be read, says
                 # nothing either way, so it keeps it.
                 clips.pop(post, None)
-    OUT.write_text(json.dumps(dict(sorted(clips.items())), indent=1, ensure_ascii=False) + "\n")
-    if args.search and (newest or waiting):
-        # After the placing, so a run that dies partway reads them again.
-        SEARCHED.write_text(json.dumps(
-            {"newest": newest or state.get("newest"),
-             **({"unplaced": dict(sorted(waiting.items()))} if waiting else {})}) + "\n")
-    print(f"\n{placed} of {len(dict.fromkeys(posts))} placed; {len(clips)} clips in {OUT.name}")
+            # X refusing a post is often the hour, not the post: a whole
+            # batch came back 403 on 19 Dec 2026. It waits its week.
+            if post in queue and not got.get("error"):
+                queue.remove(post)
+            keep()
+    print(f"\n{placed} of {len(posts)} placed; {len(clips)} clips in {OUT.name}")
 
 
 if __name__ == "__main__":
