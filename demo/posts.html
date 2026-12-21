@@ -259,5 +259,6 @@ fetch(API + "/v1/posts/archive").then(function(r){ return r.ok ? r.json() : null
 var asked = new URLSearchParams(location.search).get("q");
 if (asked) ask(asked.slice(0, 300));
 </script>
+<script src="/demo/seen.js" defer></script>
 </body>
 </html>

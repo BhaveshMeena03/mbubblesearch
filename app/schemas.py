@@ -180,6 +180,19 @@ class PodcastSearchRequest(BaseModel):
     top_k: int | None = None
 
 
+class EpisodeAskRequest(BaseModel):
+    """A question typed on one episode's page."""
+
+    query: str = Field(..., min_length=1, max_length=300)
+
+    @field_validator("query")
+    @classmethod
+    def _not_blank(cls, value: str) -> str:
+        if not value.strip():
+            raise ValueError("ask a question")
+        return value.strip()
+
+
 class XAskRequest(BaseModel):
     """A question about one X post, from the browser extension.
 

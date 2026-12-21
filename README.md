@@ -12,7 +12,7 @@ meaning:
 
 | Archive | What is in it |
 |---|---|
-| [Market Bubble](https://search.lexthedev.com/) | Every live X broadcast with Ansem and FaZe Banks. About a quarter of each show never reaches the YouTube upload, so for those minutes this is the only searchable copy. |
+| [Market Bubble](https://search.lexthedev.com/marketbubble) | Every live X broadcast with Ansem and FaZe Banks. About a quarter of each show never reaches the YouTube upload, so for those minutes this is the only searchable copy. |
 | [MCG Live](https://search.lexthedev.com/mcg) | Every episode, one project per episode, with the founder on the call. |
 | [ThreadGuy](https://search.lexthedev.com/threadguy) | The daily market open streams and the interviews. |
 | [rasmr](https://search.lexthedev.com/rasmr) | His daily streams on X and YouTube, and his interviews. Most streams are paired with their X broadcast, so a moment opens on either at the same second. |

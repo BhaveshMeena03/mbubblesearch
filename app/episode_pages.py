@@ -380,8 +380,26 @@ def _step(episode: dict | None, label: str) -> str:
             f'<span>{label}</span><b>{_e(episode["title"])}</b></a>')
 
 
+def _questions_html(questions: object) -> str:
+    """Up to three questions this episode answers, as buttons.
+
+    Buttons and not links: a link per question is two thousand addresses
+    for a crawler to open, and opening one asks a model. Without script
+    each still takes its question to /home.
+    """
+    asked = [q for q in questions if isinstance(q, str) and q.strip()] \
+        if isinstance(questions, list) else []
+    if not asked:
+        return ""
+    return ('    <form class="asks" id="asks" action="/home" method="get" '
+            'aria-label="Questions this episode answers">\n'
+            + "\n".join(f'      <button name="q" value="{_e(q)}">{_e(q)}</button>'
+                        for q in asked[:3])
+            + "\n    </form>")
+
+
 def render_page(template: str, episode: dict, newer: dict | None = None,
-                older: dict | None = None) -> str:
+                older: dict | None = None, questions: object = None) -> str:
     """One episode's page."""
     archive = ARCHIVES[episode["archive"]]
     title, show = episode["title"], episode["show"]
@@ -411,6 +429,8 @@ def render_page(template: str, episode: dict, newer: dict | None = None,
         "name": _e(title),
         "tldr": _shown(episode["tldr"]),
         "watch": watch,
+        "id": _e(episode["id"]),
+        "questions": _questions_html(questions),
         "search": archive["search"],
         "archive": _e(archive["name"]),
         "body": "\n".join(_block_html(b) for b in episode["blocks"]),

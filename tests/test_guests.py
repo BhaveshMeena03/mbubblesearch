@@ -345,7 +345,8 @@ def test_no_em_dashes_in_the_copy(template):
 
 def test_the_page_needs_no_script_to_be_read():
     """X's crawler does not run one, so the name has to be in the page."""
-    assert "<script" not in PAGE and "<script" not in LIST
+    for page in (PAGE, LIST):
+        assert re.findall(r"<script[^>]*>", page) == ['<script src="/demo/seen.js" defer>']
 
 
 # --- the card --------------------------------------------------------------------

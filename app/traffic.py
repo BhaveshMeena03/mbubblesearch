@@ -13,6 +13,8 @@ already reads and writes, in a namespace of its own:
     pages      page views per path (people, not link-preview bots)
     referrers  where those views came from: t.co is a post on X
     visitors   distinct visitors that day, as salted hashes
+    readers    those of them who did something on a page: scrolled, tapped,
+               typed or moved the pointer. See Traffic.seen().
 
 Visitors are hashed with the day in the salt, so the same person is one
 visitor per day and cannot be followed from one day to the next, and no
@@ -44,6 +46,8 @@ HISTORY_DAYS = 30
 # Pinecone caps metadata at 40KB a record. 2,000 ten-character hashes is
 # about 26KB; past that the day keeps counting visitors without their hashes.
 MAX_VISITOR_HASHES = 2_000
+MAX_READER_HASHES = 500
+READER_CHARS = 8
 
 # Pages a person opens. API calls are counted by what they do, through
 # _track, not here.
@@ -82,7 +86,8 @@ def referrer_host(referer: str | None) -> str:
 
 def empty_day() -> dict:
     return {"counts": Counter(), "pages": Counter(), "referrers": Counter(),
-            "visitors": set(), "visitor_overflow": 0, "bot_views": 0}
+            "visitors": set(), "visitor_overflow": 0, "bot_views": 0,
+            "readers": set(), "reader_overflow": 0, "read_pages": Counter()}
 
 
 def merge(a: dict, b: dict) -> dict:
@@ -95,6 +100,13 @@ def merge(a: dict, b: dict) -> dict:
         out["visitors"] |= set(part.get("visitors", ()))
         out["visitor_overflow"] += int(part.get("visitor_overflow", 0))
         out["bot_views"] += int(part.get("bot_views", 0))
+        out["readers"] |= set(part.get("readers", ()))
+        out["reader_overflow"] += int(part.get("reader_overflow", 0))
+        out["read_pages"].update(part.get("read_pages", {}))
+    if len(out["readers"]) > MAX_READER_HASHES:
+        extra = sorted(out["readers"])[MAX_READER_HASHES:]
+        out["readers"] -= set(extra)
+        out["reader_overflow"] += len(extra)
     if len(out["visitors"]) > MAX_VISITOR_HASHES:
         extra = sorted(out["visitors"])[MAX_VISITOR_HASHES:]
         out["visitors"] -= set(extra)
@@ -107,9 +119,14 @@ def to_metadata(day: str, data: dict) -> dict:
             "counts": json.dumps(dict(data["counts"])),
             "pages": json.dumps(dict(data["pages"])),
             "referrers": json.dumps(dict(data["referrers"])),
-            "visitors": json.dumps(sorted(data["visitors"])),
+            "visitors": json.dumps(sorted(data["visitors"]), separators=(",", ":")),
             "visitor_overflow": int(data["visitor_overflow"]),
-            "bot_views": int(data["bot_views"])}
+            "bot_views": int(data["bot_views"]),
+            # One string, not JSON: quotes would double what a day of
+            # these costs in a record with a size limit.
+            "readers": " ".join(sorted(data["readers"])),
+            "reader_overflow": int(data["reader_overflow"]),
+            "read_pages": json.dumps(dict(data["read_pages"]))}
 
 
 def from_metadata(meta: dict | None) -> dict:
@@ -125,7 +142,10 @@ def from_metadata(meta: dict | None) -> dict:
             "referrers": Counter(load("referrers", {})),
             "visitors": set(load("visitors", [])),
             "visitor_overflow": int(meta.get("visitor_overflow") or 0),
-            "bot_views": int(meta.get("bot_views") or 0)}
+            "bot_views": int(meta.get("bot_views") or 0),
+            "readers": set(str(meta.get("readers") or "").split()),
+            "reader_overflow": int(meta.get("reader_overflow") or 0),
+            "read_pages": Counter(load("read_pages", {}))}
 
 
 def day_summary(day: str, data: dict) -> dict:
@@ -136,6 +156,8 @@ def day_summary(day: str, data: dict) -> dict:
             "page_views": sum(data["pages"].values()),
             "searches": searches,
             "bot_views": data["bot_views"],
+            "readers": len(data["readers"]) + data["reader_overflow"],
+            "read_pages": dict(data["read_pages"].most_common(6)),
             "top_pages": dict(data["pages"].most_common(6)),
             "referrers": dict(data["referrers"].most_common(6)),
             # From every referrer, not just the six kept above.
@@ -178,6 +200,25 @@ class Traffic:
         day["pages"][path.rstrip("/") or "/"] += 1
         day["referrers"][referrer_host(referer)] += 1
         day["visitors"].add(visitor_hash(client, today(), self._salt))
+
+    def seen(self, path: str, client: str, user_agent: str | None) -> bool:
+        """Somebody did something on a page (demo/seen.js), so it is a
+        person and not a program that read the page and left.
+
+        The user agent alone cannot say that. In December 2026 four pages
+        in five were episode pages, opened a few hundred a day by crawlers
+        that call themselves Chrome, against ten or so searches.
+        """
+        if EPISODE.match(path):
+            path = EPISODE_PAGES
+        elif not PAGES.match(path):
+            return False
+        if not user_agent or BOTS.search(user_agent):
+            return False
+        day = self._day()
+        day["read_pages"][path.rstrip("/") or "/"] += 1
+        day["readers"].add(visitor_hash(client, today(), self._salt)[:READER_CHARS])
+        return True
 
     # -- storage ---------------------------------------------------------
 
@@ -270,4 +311,5 @@ class Traffic:
                 "days": len(rows),
                 "visitor_days": sum(r["visitors"] for r in rows),
                 "page_views": sum(r["page_views"] for r in rows),
+                "reader_days": sum(r["readers"] for r in rows),
                 "searches": sum(r["searches"] for r in rows)}

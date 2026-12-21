@@ -672,7 +672,7 @@
         <p>Press make clip on a moment: up to two minutes in 1080p, with the
           words burned in from the transcript.</p>
         <div class="viz clipviz" aria-hidden="true"><img src="/demo/moments/sSOxPJD-VNo-6301.webp" alt="" loading="lazy" decoding="async"><span>No one has ever developed a fully reusable orbital heat shield.</span></div>
-        <span class="to"><a href="/">Market Bubble</a><a href="/mcg">MCG Live</a><a href="/threadguy">ThreadGuy</a></span>
+        <span class="to"><a href="/marketbubble">Market Bubble</a><a href="/mcg">MCG Live</a><a href="/threadguy">ThreadGuy</a></span>
       </div>
       <div class="tool t-early">
         <div class="e-say">
@@ -736,7 +736,7 @@
         8VjFid8BVGcTPpUzf4PAWsA5nHJ5h2GQNXPEjyr2mF7t</div>
     </div>
     <nav>
-      <a href="/">Market Bubble</a><a href="/mcg">MCG Live</a>
+      <a href="/marketbubble">Market Bubble</a><a href="/mcg">MCG Live</a>
       <a href="/elon">Elon Musk</a><a href="/finance">The Record</a><a href="/threadguy">ThreadGuy</a>
       <a href="/rasmr">rasmr</a>
       <a href="/calls">Calls board</a><a href="/early">Who was early</a><a href="/episodes">Every episode</a><a href="/llms.txt">llms.txt</a>
@@ -755,7 +755,7 @@
   // n and size are what each archive held when this was written; {n} in
   // the sentence and the hours beside it are replaced by what it holds now.
   var CHANS = [
-    {k:"podcast", name:"Market Bubble", href:"/", size:73, n:21,
+    {k:"podcast", name:"Market Bubble", href:"/marketbubble", size:73, n:21,
      meta:"{n} live shows with Ansem and FaZe Banks. About a quarter of each one never reaches the YouTube upload."},
     {k:"mcg", name:"MCG Live", href:"/mcg", size:1075, n:667,
      meta:"{n} episodes, one project per episode, with the founder on the call."},
@@ -954,6 +954,8 @@
   // "searching", and searched the winning archive twice to get it.
   function ask(question){
     if (busy || !question) return;
+    // The address becomes this question's, so copying it shares it.
+    try { history.replaceState(null, "", "?q=" + encodeURIComponent(question)); } catch (e) {}
     busy = true; $("go").disabled = true; $("go").textContent = "…";
     $("out").style.display = "block";
     stopTyping();
@@ -1460,7 +1462,16 @@
   })();
 
   $("f").onsubmit = function(e){ e.preventDefault(); ask($("q").value.trim()); };
+
+  // /home?q=... asks it: a shared answer, or a question brought here from
+  // an episode's page. A crawler gets the page with the question filled in.
+  var shared = (new URLSearchParams(location.search).get("q") || "").trim().slice(0, 300);
+  if (shared) {
+    $("q").value = shared;
+    if (!/bot|crawl|spider|slurp|preview/i.test(navigator.userAgent)) ask(shared);
+  }
 })();
 </script>
+<script src="/demo/seen.js" defer></script>
 </body>
 </html>

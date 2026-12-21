@@ -233,7 +233,15 @@ class TestRootRedirect:
     def test_root_redirects_to_search(self, client):
         r = client.get("/", follow_redirects=False)
         assert r.status_code in (307, 302)
-        assert r.headers["location"] == "/demo/podcast.html"
+        assert r.headers["location"] == "/demo/home.html"
+
+    def test_a_question_in_the_address_comes_along(self, client):
+        r = client.get("/?q=who%20said%20it", follow_redirects=False)
+        assert r.headers["location"] == "/demo/home.html?q=who%20said%20it"
+
+    def test_market_bubble_has_a_path_of_its_own(self, client):
+        r = client.get("/marketbubble?v=2", follow_redirects=False)
+        assert (r.status_code, r.headers["location"]) == (301, "/demo/podcast.html?v=2")
 
 
 class TestConciergeAnalytics:
@@ -313,16 +321,16 @@ class TestHostBasedLanding:
         assert self._landing(client, "concierge.lexthedev.com") == "/demo/concierge.html"
 
     def test_search_subdomain_lands_on_search(self, client):
-        assert self._landing(client, "search.lexthedev.com") == "/demo/podcast.html"
+        assert self._landing(client, "search.lexthedev.com") == "/demo/home.html"
 
     def test_tokens_subdomain_lands_on_assets(self, client):
         assert self._landing(client, "tokens.lexthedev.com") == "/demo/assets.html"
 
     def test_unknown_host_falls_back_to_search(self, client):
-        assert self._landing(client, "marketbubble-search.onrender.com") == "/demo/podcast.html"
+        assert self._landing(client, "marketbubble-search.onrender.com") == "/demo/home.html"
 
     def test_bare_domain_falls_back_to_search(self, client):
-        assert self._landing(client, "lexthedev.com") == "/demo/podcast.html"
+        assert self._landing(client, "lexthedev.com") == "/demo/home.html"
 
     def test_port_in_host_header_is_ignored(self, client):
         assert self._landing(client, "concierge.lexthedev.com:8000") == "/demo/concierge.html"

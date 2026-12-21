@@ -382,3 +382,30 @@ def test_the_record_says_it_is_our_own_collection():
     """It reads like a show next to four shows, and it is not one."""
     assert "in a collection of our own rather than one show" in PAGE
 
+
+
+def test_a_question_in_the_address_is_asked_and_asking_puts_it_there():
+    """Copying the address shares the answer, and an episode's page sends a
+    question here. A crawler gets the page without a model being asked."""
+    assert 'new URLSearchParams(location.search).get("q")' in PAGE
+    assert 'history.replaceState(null, "", "?q=" + encodeURIComponent(question))' in PAGE
+    assert re.search(r"bot\|crawl\|spider.*test\(navigator\.userAgent\)\) ask\(shared\)", PAGE)
+
+
+def test_a_shared_question_heads_its_own_card():
+    from fastapi.testclient import TestClient
+
+    from app.main import app
+    page = TestClient(app).get('/demo/home.html?q=why "sell" <eth>').text
+    assert page.count("/og/search.png?q=") == 2
+    assert "&quot;sell&quot; &lt;eth&gt;" in page and "<eth>" not in page.split("<body")[0]
+    assert page.count("Answered from six archives of transcripts") == 2
+    plain = TestClient(app).get("/demo/home.html").text
+    assert "/og/search.png" not in plain and "og-home.png" in plain
+
+
+def test_market_bubble_is_never_linked_at_the_front_doors_own_address():
+    demo = ROOT / "demo"
+    for name in ("home.html", "mcg.html", "rasmr.html", "threadguy.html", "nav.js"):
+        text = (demo / name).read_text()
+        assert '<a href="/">Market Bubble</a>' not in text and 'href: "/",' not in text, name

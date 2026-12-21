@@ -19,7 +19,7 @@
   "use strict";
 
   var ARCHIVES = [
-    { href: "/",        name: "Market Bubble", note: "the broadcast" },
+    { href: "/marketbubble", name: "Market Bubble", note: "the broadcast" },
     { href: "/mcg",     name: "MCG Live",      note: "one project per episode" },
     { href: "/elon",    name: "Elon Musk",     note: "long-form interviews" },
     { href: "/finance", name: "The Record",    note: "finance, on tape" },
@@ -37,7 +37,7 @@
 
   function here(href) {
     var path = location.pathname.replace(/\/+$/, "") || "/";
-    if (href === "/") return path === "/" || /podcast\.html$/.test(path);
+    if (href === "/marketbubble") return path === href || /podcast\.html$/.test(path);
     if (href === "/finance") return /finance/.test(path);
     if (href === "/elon") return /elon|musk/.test(path);
     if (href === "/mcg") return path === "/mcg" || /\/mcg\.html$/.test(path);

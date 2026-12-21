@@ -136,6 +136,15 @@ def test_mcg_gets_its_notes_every_morning_through_the_proxy_and_committed():
     assert "data/mcg_summaries.json.gz" in SCRIPT
 
 
+def test_a_new_page_gets_its_three_questions_after_its_note_is_written():
+    asked = SCRIPT.index("scripts/episode_questions.py --limit")
+    assert SCRIPT.index("scripts/summarize_mcg.py --latest 5") < asked
+    assert SCRIPT.index("scripts/summarize_threadguy.py") < asked
+    assert SCRIPT.index("unset ANTHROPIC_BASE_URL") < asked
+    assert asked < SCRIPT.index('git diff --quiet -- "${shelves[@]}"')
+    assert "data/episode_questions.json" in SCRIPT
+
+
 def test_new_clips_on_x_are_placed_every_morning_and_committed():
     placed = SCRIPT.index("scripts/place_x_clips.py --search")
     assert placed < SCRIPT.index('git diff --quiet -- "${shelves[@]}"')

@@ -98,6 +98,7 @@ from .schemas import (
     ChatResponse,
     ClipRequest,
     Episode,
+    EpisodeAskRequest,
     IngestDocument,
     PodcastHit,
     PodcastSearchRequest,
@@ -709,7 +710,21 @@ async def og_search_card(request: Request, q: str = ""):
 
 @app.get("/demo/podcast.html", include_in_schema=False)
 async def podcast_page(request: Request):
-    page = (_ROOT / "demo" / "podcast.html").read_text()
+    return _search_page("podcast.html", request,
+                        "Answered from the Market Bubble transcripts, with "
+                        "the moment it was said.")
+
+
+@app.get("/demo/home.html", include_in_schema=False)
+async def home_page(request: Request):
+    return _search_page("home.html", request,
+                        "Answered from six archives of transcripts, with "
+                        "the moment it was said.")
+
+
+def _search_page(name: str, request: Request, answer_line: str) -> HTMLResponse:
+    """A search page, headed by the question when its address has one."""
+    page = (_ROOT / "demo" / name).read_text(encoding="utf-8")
     asked = (request.query_params.get("q") or "").strip()
     # The scheme the VISITOR used, not the one this process was handed.
     # Render terminates TLS at its proxy, so request.url is http:// even
@@ -746,15 +761,12 @@ async def podcast_page(request: Request):
             page = re.sub(
                 rf'<meta {prefix}="{tag_name}" content="[^"]*">',
                 lambda _m, tag=tag: tag, page, count=1)
-        answer_line = ("Answered from the Market Bubble transcripts, with "
-                       "the moment it was said.")
-        for tag in ("og:description", "twitter:description"):
-            prefix = "property" if tag.startswith("og:") else "name"
-            page = page.replace(
-                f'<meta {prefix}="{tag}" content="Search every episode by '
-                f'meaning and jump to the exact moment on YouTube. Free, no '
-                f'login, open source.">',
-                f'<meta {prefix}="{tag}" content="{answer_line}">')
+        for tag_name in ("og:description", "twitter:description"):
+            prefix = "property" if tag_name.startswith("og:") else "name"
+            tag = f'<meta {prefix}="{tag_name}" content="{answer_line}">'
+            page = re.sub(
+                rf'<meta {prefix}="{tag_name}" content="[^"]*">',
+                lambda _m, tag=tag: tag, page, count=1)
     # Never let og:url override the URL somebody actually shared: it made
     # every search link canonicalise to the empty homepage.
     tag = f'<meta property="og:url" content="{html_escape(canonical, quote=True)}">'
@@ -1264,6 +1276,9 @@ async def guest_card(request: Request, slug: str):
 # so a search engine reads what an episode covered without running anything.
 
 _EPISODE_PAGES: list[dict] | None = None
+# id -> three questions the episode answers, written by
+# scripts/episode_questions.py from the same summary the page shows.
+_EPISODE_QUESTIONS = _ROOT / "data" / "episode_questions.json"
 
 
 def _json_object(path: Path) -> dict:
@@ -1363,8 +1378,23 @@ async def episode_page(episode_id: str) -> HTMLResponse:
                             status_code=404, headers={"Cache-Control": "no-cache"})
     newer, older = episode_pages.neighbours(catalog, episode_id)
     template = (_ROOT / "demo" / "episode.html").read_text(encoding="utf-8")
-    return HTMLResponse(episode_pages.render_page(template, found, newer, older),
+    asked = _pm_file(_EPISODE_QUESTIONS).get(episode_id)
+    return HTMLResponse(episode_pages.render_page(template, found, newer, older, asked),
                         headers={"Cache-Control": "no-cache"})
+
+
+# demo/seen.js, once a page has been used by somebody. Told the page's
+# path and nothing else.
+_seen_rate_limit = RateLimiter(rpm=30)
+
+
+@app.post("/v1/seen", dependencies=[Depends(_seen_rate_limit)], include_in_schema=False)
+async def seen(request: Request) -> Response:
+    if request.headers.get("sec-fetch-site", "same-origin") == "same-origin":
+        path = (await request.body())[:200].decode("utf-8", "replace").strip()
+        TRAFFIC.seen(path, RateLimiter._client_ip(request),
+                     request.headers.get("user-agent"))
+    return Response(status_code=204)
 
 
 @app.get("/llms.txt", include_in_schema=False)
@@ -1500,6 +1530,25 @@ _SECURITY_HEADERS = {
                                 "https://*.lexthedev.com; base-uri 'self'; "
                                 "object-src 'none'"),
 }
+
+
+# The other names this service answers to. Every episode page was served in
+# full on each of them, so a crawler had three copies of the site to read
+# and Google three addresses to choose between.
+_OTHER_HOSTS = frozenset({"concierge.lexthedev.com", "support.lexthedev.com",
+                          "tokens.lexthedev.com", "marketbubble-search.onrender.com"})
+
+
+@app.middleware("http")
+async def one_address(request: Request, call_next):
+    path = request.url.path
+    if ((path == "/episodes" or path.startswith("/episodes/"))
+            and request.method in ("GET", "HEAD")
+            and (request.headers.get("host") or "").split(":")[0].lower() in _OTHER_HOSTS):
+        # Only a path a page could have. Anything else is a 404 here.
+        if re.fullmatch(r"/episodes(?:/[\w-]{1,40})?/?", path):
+            return RedirectResponse(url=f"{seo.SITE}{path}", status_code=301)
+    return await call_next(request)
 
 
 @app.middleware("http")
@@ -1688,11 +1737,11 @@ async def _unhandled(request: Request, exc: Exception):
 _HOST_LANDING = {
     "concierge": "/demo/concierge.html",
     "support": "/demo/concierge.html",
-    "search": "/demo/podcast.html",
+    "search": "/demo/home.html",
     "tokens": "/demo/assets.html",
     "assets": "/demo/assets.html",
 }
-_DEFAULT_LANDING = "/demo/podcast.html"
+_DEFAULT_LANDING = "/demo/home.html"
 
 
 # Short paths for the two newer archives.
@@ -1726,9 +1775,11 @@ def _shortcut(path: str, target: str) -> None:
     app.get(path, include_in_schema=False)(go)
 
 
-# /home rather than / for now: the four pages are what people have links
-# to, and the front door should be looked at before it inherits the root.
+# The bare domain opened Market Bubble's page until 22 Dec 2026: 114 of the
+# 2,654 hours here. It opens the search over all of them now, and Market
+# Bubble has a path of its own like every other archive.
 for _path, _target in (("/home", "/demo/home.html"),
+                       ("/marketbubble", "/demo/podcast.html"),
                        ("/elon", "/demo/elon.html"),
                        ("/musk", "/demo/elon.html"),
                        ("/mcg", "/demo/mcg.html"),
@@ -1754,11 +1805,13 @@ for _path, _target in (("/home", "/demo/home.html"),
 
 @app.get("/", include_in_schema=False)
 async def root(request: Request) -> RedirectResponse:
-    # Bare domain -> the page that hostname is for; Market Bubble search is
-    # the default, since it is the public entry point.
+    # Bare domain -> the page that hostname is for; the search over every
+    # archive is the default. A question in the address rides along.
     host = (request.headers.get("host") or "").split(":")[0].lower()
     label = host.split(".")[0] if "." in host else ""
-    return RedirectResponse(url=_HOST_LANDING.get(label, _DEFAULT_LANDING))
+    landing = _HOST_LANDING.get(label, _DEFAULT_LANDING)
+    query = request.url.query
+    return RedirectResponse(url=f"{landing}?{query}" if query else landing)
 
 
 # Admin-gated. It reports what the service costs to run, how many calls each
@@ -1797,7 +1850,7 @@ async def healthz() -> dict:
 #
 # Retrieval is embedding plus rerank with no model call, so fanning out four
 # ways costs four cheap reads and one expensive one, not four expensive ones.
-_ROOMS = [("podcast", "Market Bubble", "/"),
+_ROOMS = [("podcast", "Market Bubble", "/marketbubble"),
           ("mcg", "MCG Live", "/mcg"),
           ("elon", "Elon Musk", "/elon"),
           ("tradfi", "The Record", "/finance"),
@@ -2019,6 +2072,83 @@ async def search_everything_stream(
             raise
         except Exception as exc:                              # noqa: BLE001
             logger.exception("front door stream failure: %s", exc)
+            yield _frame({"detail": "stream failed"}, "error")
+
+    return StreamingResponse(
+        event_source(),
+        media_type="text/event-stream",
+        headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"},
+    )
+
+
+# What a question gets when nothing in the recording is close to it.
+EPISODE_REFUSAL = "Nothing in this episode is about that."
+
+
+@app.post("/v1/episodes/{episode_id}/ask",
+          dependencies=[Depends(public_rate_limit), Depends(global_rate_limit),
+                        Depends(per_client_daily), Depends(daily_budget)])
+async def ask_episode(
+    episode_id: str,
+    body: EpisodeAskRequest,
+    request: Request,
+    answers: AnswerCache = Depends(get_answers),
+) -> StreamingResponse:
+    """A question about one recording, answered from that recording alone.
+
+    Streamed as the front door is: `hits`, then the answer in pieces, then
+    `done`. Only for an episode that has a page.
+    """
+    found = (next((e for e in _episode_catalog() if e["id"] == episode_id), None)
+             if episode_pages.is_id(episode_id) else None)
+    if found is None:
+        _refund_budgets(request)
+        raise HTTPException(status_code=404, detail="No episode at that address.")
+    index = getattr(request.app.state, found["archive"], None)
+    if index is None:
+        _refund_budgets(request)
+        raise HTTPException(status_code=503, detail="No archive is loaded.")
+    _track("episode_searches", q=body.query[:120], episode=episode_id)
+    key = make_key(body.query, surface=f"episode:{episode_id}")
+    cached = answers.get(key) if answers.enabled else None
+    if cached:
+        _refund_budgets(request)
+
+    async def event_source():
+        if cached:
+            yield _frame(cached["hits"], "hits")
+            yield _frame({"text": cached["answer"]})
+            yield _frame({}, "done")
+            return
+        try:
+            hits = await index.retrieve(body.query, episode_id=episode_id)
+            if not hits:
+                yield _frame({"text": EPISODE_REFUSAL})
+                yield _frame({}, "done")
+                return
+            rows = []
+            for hit in hits:
+                row = hit.model_dump() if hasattr(hit, "model_dump") else dict(hit)
+                # Where the passage starts on YouTube, so it plays on the
+                # page. A broadcast's own seconds are not its upload's.
+                row["yt"] = episode_pages.on_youtube(
+                    episode_id, row.get("start_seconds"), youtube_moment)
+                rows.append(row)
+            yield _frame(rows, "hits")
+            whole = []
+            async for delta in index.answer_stream(body.query, hits):
+                if delta == "\x00REFUSAL\x00":
+                    yield _frame({"text": PODCAST_REFUSAL}, "refusal")
+                    return
+                whole.append(delta)
+                yield _frame({"text": delta})
+            if whole and answers.enabled:
+                answers.put(key, {"hits": rows, "answer": "".join(whole)})
+            yield _frame({}, "done")
+        except asyncio.CancelledError:
+            raise
+        except Exception as exc:                              # noqa: BLE001
+            logger.exception("episode question failed: %s", exc)
             yield _frame({"detail": "stream failed"}, "error")
 
     return StreamingResponse(

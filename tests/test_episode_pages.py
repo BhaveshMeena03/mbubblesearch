@@ -348,11 +348,15 @@ def test_the_page_says_what_the_summary_says_and_names_its_own_address():
     assert "Each time plays the show from that second." in out
 
 
-def test_the_page_is_whole_without_its_one_script_and_is_not_hidden_from_search():
-    """The script only keeps a reader on the page. Every time it would
+SCRIPTS = ['<script src="/demo/cite.js" defer>', '<script src="/demo/typer.js" defer>',
+           '<script src="/demo/episode.js" defer>', '<script src="/demo/seen.js" defer>']
+
+
+def test_the_page_is_whole_without_its_scripts_and_is_not_hidden_from_search():
+    """They only keep a reader on the page. Every time it would
     play is already a link to that second."""
     out = ep.render_page(PAGE, ep.from_summary(ROW, player=PLAYER, youtube=upload))
-    assert re.findall(r"<script[^>]*>", out) == ['<script src="/demo/episode.js" defer>']
+    assert re.findall(r"<script[^>]*>", out) == SCRIPTS
     assert 'name="robots"' not in out
     times = re.findall(r'<a class="at[^"]*"[^>]*>', out)
     assert len(times) == 5 and all('href="https://' in t for t in times)
@@ -402,6 +406,10 @@ def test_a_long_summary_is_cut_on_a_word_for_the_search_result():
     assert len(said) <= 221 and said.endswith("word…")
 
 
+# The list needs no script to be read. This one says somebody did.
+ONLY_SCRIPT = '<script src="/demo/seen.js" defer>'
+
+
 def test_the_list_groups_by_archive_and_counts_what_it_lists():
     shelf = [ep.from_summary(ROW), ep.from_note("mcg", MCG_ROW, NOTE),
              ep.from_note("threadguy", dict(MCG_ROW, id="ttttttttttt", title="A <stream>"), NOTE)]
@@ -411,7 +419,7 @@ def test_the_list_groups_by_archive_and_counts_what_it_lists():
         < out.index("ThreadGuy <span>1</span>")
     assert f'href="/episodes/{EP24}"' in out and "A &lt;stream&gt;" in out
     assert f'<link rel="canonical" href="{seo.SITE}/episodes">' in out
-    assert "<script" not in out.lower()
+    assert re.findall(r"<script[^>]*>", out.lower()) == [ONLY_SCRIPT]
 
 
 # --- what ships --------------------------------------------------------------------
@@ -437,7 +445,7 @@ def test_every_shipped_page_renders_and_links_only_to_a_player_at_a_second():
         newer, older = ep.neighbours(shelf, e["id"])
         out = ep.render_page(PAGE, e, newer, older)
         assert "{{" not in out, e["id"]
-        assert re.findall(r"<script[^>]*>", out) == ['<script src="/demo/episode.js" defer>'], e["id"]
+        assert re.findall(r"<script[^>]*>", out) == SCRIPTS, e["id"]
         for link in re.findall(r'<a class="at(?: out)?" href="([^"]+)"', out):
             assert SEEKS.fullmatch(link), (e["id"], link)
         for video, at in re.findall(r'data-yt="([^"]*)" data-at="([^"]*)"', out):
@@ -497,7 +505,8 @@ def test_the_player_script_leaves_a_link_a_link_when_it_should():
     assert 'closest("a.at[data-yt]")' in SCRIPT
     assert "event.metaKey" in SCRIPT and "event.ctrlKey" in SCRIPT and "event.button !== 0" in SCRIPT
     assert "/^[A-Za-z0-9_-]{11}$/" in SCRIPT
-    assert re.findall(r'"(https://[^"]+)"', SCRIPT) == ["https://www.youtube-nocookie.com/embed/"]
+    assert re.findall(r'"(https://[^"]+)"', SCRIPT) == ["https://www.youtube-nocookie.com/embed/",
+                                                        "https://www.youtube.com/watch?v="]
     assert "innerHTML" not in SCRIPT and "eval(" not in SCRIPT
 
 
@@ -547,7 +556,7 @@ def test_an_episode_with_no_page_is_a_small_404_that_points_at_the_list(client, 
     assert "There is no episode at this address." in r.text
     assert '<a href="/episodes">See every episode</a>' in r.text
     assert len(r.text) < 6000 and 'class="row"' not in r.text
-    assert "<script" not in r.text.lower() and "zzzz" not in r.text
+    assert re.findall(r"<script[^>]*>", r.text.lower()) == [ONLY_SCRIPT] and "zzzz" not in r.text
 
 
 def test_a_checker_asking_with_head_is_told_the_pages_are_there(client):
@@ -622,3 +631,101 @@ def test_every_episode_view_is_counted_in_one_row():
         t.page(path, "1.2.3.4", "Mozilla/5.0 Safari", None)
     t.page("/episodes/a/b", "1.2.3.4", "Mozilla/5.0 Safari", None)       # not a page
     assert dict(t._day()["pages"]) == {"/episodes/*": 3, "/episodes": 1}
+
+
+# --- asking one episode --------------------------------------------------------------
+
+def test_the_questions_are_buttons_three_at_most_and_never_markup():
+    """Not links: a crawler opens links, and opening one of these asks a
+    model."""
+    page = ep.from_summary(ROW, player=PLAYER)
+    asked = ['Why "sell" <b>ETH</b>?', "What did Ansem buy?", "Who is on?", "A fourth?"]
+    out = ep.render_page(PAGE, page, questions=asked)
+    box = out.split('<section class="ask"')[1].split("</section>")[0]
+    assert box.count('<button name="q"') == 3 and "A fourth?" not in box
+    assert "&lt;b&gt;ETH" in box and "<b>ETH" not in box
+    assert "?q=" not in box
+
+
+@pytest.mark.parametrize("questions", [None, [], "What?", {"a": 1}, [None, 3, "  "]])
+def test_a_page_with_no_questions_still_has_its_box(questions):
+    out = ep.render_page(PAGE, ep.from_summary(ROW, player=PLAYER), questions=questions)
+    assert '<button name="q"' not in out and 'id="asks"' not in out
+    # without script the box takes the question to the search over every show
+    assert re.search(r'<form class="ask-box" id="ask" action="/home" method="get"', out)
+
+
+class OneRecording:
+    """An index that remembers which recording it was asked about."""
+
+    def __init__(self, hits=1, words=("Around 0:05, ", "he sold."), fail=False):
+        self.hits, self.words, self.fail, self.asked = hits, words, fail, []
+
+    async def retrieve(self, query, top_k=None, episode_id=None, newer=True):
+        self.asked.append((query, episode_id))
+        if self.fail:
+            raise RuntimeError("the index is down")
+        return [{"episode_id": episode_id, "title": "T", "start_seconds": 5.9, "text": "he sold",
+                 "deep_link": f"https://www.youtube.com/watch?v={episode_id}&t=5s"}] * self.hits
+
+    async def answer_stream(self, query, hits):
+        for word in self.words:
+            yield word
+
+
+def _a_page_with_a_video():
+    return next(e for e in main._episode_catalog() if ep.is_youtube(e["id"]))
+
+
+def _ask(client, monkeypatch, index, query="what did he sell", page=None):
+    page = page or _a_page_with_a_video()
+    monkeypatch.setattr(main.app.state, page["archive"], index, raising=False)
+    main.app.state.answers.clear() if hasattr(main.app.state.answers, "clear") else None
+    return page, client.post(f"/v1/episodes/{page['id']}/ask", json={"query": query})
+
+
+def test_a_question_is_put_to_that_recording_alone(client, monkeypatch):
+    index = OneRecording()
+    page, r = _ask(client, monkeypatch, index, "  what did he sell in this one  ")
+    assert r.status_code == 200 and index.asked == [("what did he sell in this one", page["id"])]
+    assert "event: hits" in r.text and "he sold." in r.text and "event: done" in r.text
+    # where the passage plays on the page, in whole seconds
+    assert f'"yt": ["{page["id"]}", 5]' in r.text
+
+
+def test_nothing_close_is_said_and_no_model_is_asked(client, monkeypatch):
+    index = OneRecording(hits=0, words=("never",))
+    _, r = _ask(client, monkeypatch, index, "about gardening then")
+    assert main.EPISODE_REFUSAL in r.text and "never" not in r.text
+
+
+def test_a_failure_is_an_error_event_and_not_an_answer(client, monkeypatch):
+    _, r = _ask(client, monkeypatch, OneRecording(fail=True), "will it fail today")
+    assert "event: error" in r.text and "event: done" not in r.text and "index is down" not in r.text
+
+
+@pytest.mark.parametrize("path, body, code", [
+    ("zzzzzzzzzzz", {"query": "hi there"}, 404), ("..%2f..%2fetc", {"query": "hi there"}, 404)])
+def test_only_an_episode_with_a_page_can_be_asked(client, path, body, code):
+    assert client.post(f"/v1/episodes/{path}/ask", json=body).status_code == code
+
+
+@pytest.mark.parametrize("query", ["", "   ", "x" * 301])
+def test_a_question_has_to_be_one(client, query):
+    r = client.post(f"/v1/episodes/{_a_page_with_a_video()['id']}/ask", json={"query": query})
+    assert r.status_code == 422
+
+
+@pytest.mark.parametrize("host", sorted(main._OTHER_HOSTS))
+def test_an_episode_has_one_address_whichever_name_it_was_asked_by(client, host):
+    """Each page was served in full on every name, so a crawler had three
+    copies of the site to read."""
+    page = _a_page_with_a_video()
+    for path in ("/episodes", f"/episodes/{page['id']}"):
+        r = client.get(path, headers={"host": host}, follow_redirects=False)
+        assert (r.status_code, r.headers["location"]) == (301, f"https://search.lexthedev.com{path}")
+    # its own name, the API and a made-up path are left alone
+    assert client.get("/episodes", follow_redirects=False).status_code == 200
+    assert client.get("/healthz", headers={"host": host}).status_code == 200
+    r = client.get("/episodes/a/b", headers={"host": host}, follow_redirects=False)
+    assert r.status_code == 404

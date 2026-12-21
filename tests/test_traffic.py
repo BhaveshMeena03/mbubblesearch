@@ -2,6 +2,7 @@
 
 import asyncio
 import json
+from pathlib import Path
 from types import SimpleNamespace
 
 from fastapi.testclient import TestClient
@@ -123,3 +124,71 @@ def test_stats_endpoint_carries_the_history_and_pages_are_counted():
         body = c.get("/v1/stats").json()
     assert "history" in body and "totals" in body
     assert sum(r["page_views"] for r in body["history"]) == before + 1
+
+
+# --- readers: somebody did something on the page -----------------------------------
+
+def test_a_reader_is_counted_once_a_day_and_a_crawler_never():
+    t = fresh()
+    assert t.seen("/episodes/kBfDfl5TOAk", "1.2.3.4", "Mozilla/5.0 (iPhone)")
+    assert t.seen("/demo/home.html", "1.2.3.4", "Mozilla/5.0 (iPhone)")
+    assert not t.seen("/demo/home.html", "2.2.2.2", "Googlebot/2.1")
+    assert not t.seen("/demo/home.html", "2.2.2.2", None)
+    assert not t.seen("/v1/search", "3.3.3.3", "Mozilla/5.0")
+    assert not t.seen("<script>", "3.3.3.3", "Mozilla/5.0")
+    day = t.history()[0]
+    assert day["readers"] == 1 and t.totals()["reader_days"] == 1
+    assert day["read_pages"] == {tr.EPISODE_PAGES: 1, "/demo/home.html": 1}
+    # reading is not a page view: that was counted when the page was sent
+    assert day["page_views"] == 0
+
+
+def test_readers_survive_a_deploy_and_a_day_written_before_there_were_any():
+    day = tr.today()
+    old = {k: v for k, v in tr.to_metadata(day, tr.empty_day()).items()
+           if k not in ("readers", "reader_overflow", "read_pages")}
+    index = FakeIndex({f"traffic-{day}": old})
+    t = fresh(index)
+    t.seen("/home", "1.1.1.1", "Mozilla/5.0")
+    asyncio.run(t.flush())
+    t.seen("/home", "2.2.2.2", "Mozilla/5.0")
+    asyncio.run(t.flush())
+    back = tr.from_metadata(index.stored[f"traffic-{day}"])
+    assert len(back["readers"]) == 2 and back["read_pages"] == {"/home": 2}
+
+
+def test_a_busy_day_of_readers_fits_too():
+    big = tr.empty_day()
+    big["visitors"] = {f"{i:010x}" for i in range(5_000)}
+    big["readers"] = {f"{i:08x}" for i in range(3_000)}
+    big["pages"] = tr.Counter({f"/demo/page-number-{i}.html": 1000 + i for i in range(40)})
+    big["read_pages"] = tr.Counter({f"/demo/page-number-{i}.html": 1000 + i for i in range(40)})
+    merged = tr.merge(big, tr.empty_day())
+    assert len(json.dumps(tr.to_metadata("2026-10-02", merged)).encode()) < 40_000
+    assert len(merged["readers"]) + merged["reader_overflow"] == 3_000
+
+
+def test_the_page_tells_us_and_another_site_cannot(monkeypatch):
+    from app import main
+
+    mine = fresh()
+    monkeypatch.setattr(main, "TRAFFIC", mine)
+    c = TestClient(app)
+    ua = {"user-agent": "Mozilla/5.0"}
+    assert c.post("/v1/seen", content="/demo/home.html", headers=ua).status_code == 204
+    c.post("/v1/seen", content="/demo/home.html", headers={**ua, "sec-fetch-site": "cross-site"})
+    c.post("/v1/seen", content=b"\xff\xfe" * 500, headers=ua)
+    assert mine.history()[0]["read_pages"] == {"/demo/home.html": 1}
+
+
+def test_every_page_that_is_counted_can_say_it_was_read():
+    demo = Path(__file__).resolve().parent.parent / "demo"
+    for name in ("podcast", "home", "mcg", "threadguy", "rasmr", "elon", "finance", "assets",
+                 "mcg-assets", "threadguy-assets", "calls", "early", "episode", "episodes",
+                 "how-it-works", "streamer", "threadguy-calls"):
+        page = (demo / f"{name}.html").read_text()
+        assert page.count('<script src="/demo/seen.js" defer></script>') == 1, name
+    script = (demo / "seen.js").read_text()
+    # a script moving the page is not a person
+    assert "event.isTrusted" in script and "navigator.webdriver" in script
+    assert "location.search" not in script and "cookie" not in script.split("*/")[1]

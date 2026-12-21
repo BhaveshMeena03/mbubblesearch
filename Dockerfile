@@ -82,6 +82,7 @@ COPY data/summaries.json.gz ./data/summaries.json.gz
 COPY data/mcg_summaries.json.gz ./data/mcg_summaries.json.gz
 # ThreadGuy's, for the newest episodes; the page draws them as notes.
 COPY data/threadguy_summaries.json.gz ./data/threadguy_summaries.json.gz
+COPY data/episode_questions.json ./data/episode_questions.json
 # The exact-token index. Without it every lookup returns nothing and
 # search silently loses the names and numbers it was built for.
 COPY data/term_index.json ./data/term_index.json

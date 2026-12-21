@@ -9,9 +9,10 @@
 <meta name="theme-color" content="#0b0e11">
 <!-- One episode's page. The server fills the fields in (app/episode_pages.py)
      and sends it whole, so a search engine reads the summary without
-     running anything. Its one script, episode.js, plays a time in the page
-     instead of following its link; without it every time is still a link
-     to that second. Opened as a file it is a template, not a page. -->
+     running anything. episode.js plays a time in the page instead of
+     following its link and answers a question in place; without it every
+     time is still a link to that second and a question goes to /home.
+     Opened as a file it is a template, not a page. -->
 <title>{{title}}</title>
 <meta name="description" content="{{description}}">
 <meta property="og:title" content="{{og_title}}">
@@ -53,6 +54,42 @@
     line-height:1.06;letter-spacing:-.015em;overflow-wrap:anywhere}
   .lead{font-size:17px;line-height:1.65;color:#d5dade;margin-top:22px}
   .go{margin-top:22px}
+
+  /* Asking this recording something. Straight under what it covers and
+     ahead of the topics: most people who land here came from a search
+     result, and the topics are long. */
+  .ask{margin-top:34px;border:1px solid var(--line);border-radius:14px;
+    background:var(--panel);padding:18px}
+  .ask h2{font-family:var(--mono);font-weight:500;font-size:11.5px;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .ask-box{display:flex;gap:10px;margin-top:12px}
+  .ask-box input{flex:1;min-width:0;background:var(--bg);color:var(--text);
+    border:1px solid var(--line);border-radius:10px;padding:12px 14px;
+    font:inherit;font-size:16px;outline:none}
+  .ask-box input::placeholder{color:var(--muted)}
+  .ask-box input:focus{border-color:var(--green)}
+  .ask-box button{background:var(--green);color:#06140d;border:0;border-radius:10px;
+    padding:0 20px;font:inherit;font-weight:700;cursor:pointer}
+  .ask-box button:disabled{opacity:.55;cursor:default}
+  .asks{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .asks button{background:none;border:1px solid var(--line);color:#c9ced3;
+    border-radius:16px;padding:6px 13px;font:inherit;font-size:13px;
+    line-height:1.4;text-align:left;cursor:pointer}
+  .asks button:hover{border-color:var(--green);color:var(--text)}
+  .ask button:focus-visible,.ask a:focus-visible{
+    outline:2px solid var(--green);outline-offset:3px}
+  .ask-out{margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+  .ask-state{color:var(--muted);font-size:13.5px}
+  .ask-state:empty{display:none}
+  .ask-answer{white-space:pre-line;overflow-wrap:anywhere;color:#dfe3e6;
+    line-height:1.7;--caret:var(--green)}
+  .ask-answer .cite{color:var(--green);text-decoration:none;white-space:nowrap;
+    font-family:var(--mono);font-size:.86em;font-weight:600}
+  .ask-answer .cite:hover{text-decoration:underline}
+  .ask-out .player{margin:16px 0 0}
+  .ask-more{margin-top:14px;font-size:13.5px}
+  .ask-more a{color:var(--green);text-decoration:none}
+  .ask-more a:hover{text-decoration:underline}
 
   /* The summary. A time sits in a margin column and is the way in; the
      words run beside it. */
@@ -114,6 +151,7 @@
   @media(max-width:700px){
     .topbar{flex-direction:column;align-items:flex-start;gap:10px;margin-bottom:30px}
     h1{font-size:32px}
+    .ask{padding:15px;margin-top:28px}
     .lead{font-size:16px}
     /* The time goes above the words. */
     .topic{grid-template-columns:minmax(0,1fr);row-gap:2px;padding:13px 0 12px}
@@ -140,6 +178,22 @@
   <p class="lead">{{tldr}}</p>
   <p class="go">{{watch}}</p>
 
+  <section class="ask" aria-labelledby="ask-h">
+    <h2 id="ask-h">Ask this episode</h2>
+    <form class="ask-box" id="ask" action="/home" method="get" data-id="{{id}}">
+      <input id="ask-q" name="q" type="search" maxlength="300" required autocomplete="off"
+        placeholder="What did they say about..." aria-label="Your question about this episode">
+      <button type="submit">Ask</button>
+    </form>
+{{questions}}
+    <div class="ask-out" id="ask-out" hidden>
+      <p class="ask-state" id="ask-state" role="status"></p>
+      <div class="ask-answer" id="ask-answer" aria-live="polite"></div>
+      <div id="ask-player"></div>
+      <p class="ask-more"><a id="ask-all" href="/home">Ask every show the same thing</a></p>
+    </div>
+  </section>
+
   <section class="notes{{mode}}" aria-label="What was covered">
 {{body}}
 {{calls}}
@@ -159,6 +213,9 @@
     here is advice.
   </p>
 </div>
+<script src="/demo/cite.js" defer></script>
+<script src="/demo/typer.js" defer></script>
 <script src="/demo/episode.js" defer></script>
+<script src="/demo/seen.js" defer></script>
 </body>
 </html>

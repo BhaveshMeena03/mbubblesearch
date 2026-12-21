@@ -264,6 +264,11 @@ if [[ $mode == all ]]; then
   echo "-- mcg notes"
   limit 45 .venv/bin/python -u scripts/summarize_mcg.py --latest 5 || status=1
 
+  # The three questions under the search box on each new episode's page,
+  # written from the note above: one short call a page, through the proxy.
+  echo "-- episode questions"
+  limit 20 .venv/bin/python -u scripts/episode_questions.py --limit 40 || status=1
+
   # Tokens from the newest uploads of both channels, into each dashboard's
   # store. Episodes already extracted are cached and skipped; two at a time,
   # because the proxy is shared with the live site and the bot, and a run
@@ -317,6 +322,7 @@ shelves=(data/threadguy_index.json data/mcg_index.json data/rasmr_index.json
 # a person merges the new entry by hand.
 for kept in data/mcg_broadcast_links.json data/threadguy_broadcast_links.json \
             data/threadguy_x_broadcasts.json data/mcg_summaries.json.gz \
+            data/episode_questions.json \
             data/x_clips.json data/x_clips_search.json \
             data/x_links.json data/x_links_search.json \
             data/x_recordings.json data/x_copies.json data/x_videos.json \

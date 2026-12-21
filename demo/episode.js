@@ -1,4 +1,4 @@
-/* Play a moment where it is cited.
+/* Play a moment where it is cited, and answer a question on the page.
  *
  * An episode page lists what was covered beside the time it was said.
  * Each time used to be a link out to the broadcast on X, and X opens a
@@ -11,6 +11,9 @@
  * The page is whole without this file. Each time is an ordinary link to
  * the same second on YouTube; this only keeps the reader on the page. A
  * time with no YouTube copy carries no data-yt, and stays a link to X.
+ *
+ * The box asks this one recording (/v1/episodes/<id>/ask). Without this
+ * file it is a form that takes the question to /home, which asks them all.
  */
 (function () {
   "use strict";
@@ -97,5 +100,127 @@
       shut();
       back.focus();
     }
+  });
+
+  // --- asking the episode ------------------------------------------------
+
+  var form = document.getElementById("ask");
+  if (!form || !window.Cite || !window.Typer || !window.AbortController) return;
+
+  var box = document.getElementById("ask-q");
+  var button = form.querySelector("button");
+  var chips = document.getElementById("asks");
+  var out = document.getElementById("ask-out");
+  var state = document.getElementById("ask-state");
+  var answer = document.getElementById("ask-answer");
+  var stage = document.getElementById("ask-player");
+  var all = document.getElementById("ask-all");
+  var busy = false;
+
+  // Being refused for asking too fast and there being no answer are not
+  // the same thing and must not read the same.
+  var TROUBLE = {
+    429: "That is a lot of questions at once. Give it a minute and ask again.",
+    503: "The archive is reloading. Try again in a moment."
+  };
+
+  // A cited time: played here when the recording is on YouTube, opened
+  // on X when it is not.
+  function play(cite) {
+    var from = cite.hit.yt;
+    var links = answer.querySelectorAll(".cite");
+    var link = null;
+    for (var i = 0; i < links.length; i++) {
+      if (links[i].textContent === cite.stamp) { link = links[i]; break; }
+    }
+    if (!link || !from || !ID.test(from[0])) {
+      window.open(cite.href, "_blank", "noopener");
+      return;
+    }
+    var at = Math.max(0, from[1] + cite.sec - Math.floor(Number(cite.hit.start_seconds)));
+    shut();
+    var made = player(link, from[0], at);
+    made.querySelector("a").href = "https://www.youtube.com/watch?v=" + from[0] + "&t=" + at + "s";
+    stage.appendChild(made);
+    link.classList.add("on");
+    open = { link: link, box: made };
+    var edge = made.getBoundingClientRect();
+    if (edge.bottom > window.innerHeight || edge.top < 0) {
+      made.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    }
+  }
+
+  function ask(question) {
+    question = question.trim();
+    if (busy || !question) return;
+    busy = true;
+    button.disabled = true;
+    shut();
+    out.hidden = false;
+    state.textContent = "Searching this episode";
+    answer.textContent = "";
+    all.href = "/home?q=" + encodeURIComponent(question);
+
+    var stop = new AbortController();
+    var bell = setTimeout(function () { stop.abort(); }, 45000);
+    var hits = [], said = "", refused = "";
+    var typer = window.Typer(function (text) { window.Cite.paint(answer, text, hits, play); });
+
+    window.Cite.stream("/v1/episodes/" + form.getAttribute("data-id") + "/ask",
+      { query: question }, stop.signal, function (event, data) {
+        if (event === "hits") {
+          hits = Array.isArray(data) ? data : [];
+        } else if (event === "refusal") {
+          refused = (data && data.text) || "";
+        } else if (event === "error") {
+          throw new Error("stream failed");
+        } else if (event === "message" && data && typeof data.text === "string") {
+          if (!said) { state.textContent = ""; answer.classList.add("typing"); }
+          said += data.text;
+          typer.push(data.text);
+        }
+      })
+      .then(function () {
+        return new Promise(function (resolve) { typer.finish(resolve); });
+      })
+      .then(function () {
+        state.textContent = "";
+        // The stock line names the archive. Here only one recording of it
+        // was asked, and the link under this asks the rest.
+        if (!said || /^I couldn.t find that in the archive\.?$/.test(said.trim())) {
+          said = "Nothing in this episode is about that.";
+        }
+        window.Cite.paint(answer, refused || said, hits, play, true);
+      })
+      .catch(function (err) {
+        typer.stop();
+        if (said) {
+          window.Cite.paint(answer, said, hits, play, true);
+          state.textContent = "The answer was cut short.";
+          return;
+        }
+        state.textContent = err && err.name === "AbortError"
+          ? "That took too long to come back. Try again."
+          : TROUBLE[err && err.status] || "Something went wrong. Try again.";
+      })
+      .then(function () {
+        clearTimeout(bell);
+        answer.classList.remove("typing");
+        busy = false;
+        button.disabled = false;
+      });
+  }
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    ask(box.value);
+  });
+  if (chips) chips.addEventListener("submit", function (event) { event.preventDefault(); });
+  if (chips) chips.addEventListener("click", function (event) {
+    var chip = event.target.closest ? event.target.closest("button") : null;
+    if (!chip) return;
+    event.preventDefault();
+    box.value = chip.value;
+    ask(chip.value);
   });
 })();

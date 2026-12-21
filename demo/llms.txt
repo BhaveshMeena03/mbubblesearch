@@ -102,7 +102,9 @@ names and tickers survive.
 
 ## Pages
 
-- https://search.lexthedev.com/ : Market Bubble, the broadcast
+- https://search.lexthedev.com/ : one question to all six archives
+- https://search.lexthedev.com/marketbubble : Market Bubble, the broadcast
+- https://search.lexthedev.com/episodes : a page for every episode, with its summary and a box that answers from that episode alone
 - https://search.lexthedev.com/mcg : MCG Live
 - https://search.lexthedev.com/elon : the Musk interviews
 - https://search.lexthedev.com/finance : The Record, finance on tape
