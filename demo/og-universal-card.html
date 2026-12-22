@@ -2,7 +2,7 @@
 <!-- One social card for every page, 1200x630. Render with:
        node scripts/make_og_image.mjs <page>
      where <page> is home, podcast, mcg, elon, finance, threadguy, calls, posts,
-     guests or rasmr.
+     guests, rasmr, early, first, episodes, polymarket or how.
 
      Deliberately nothing on it that changes: no hour counts, no episode
      counts, no "latest recordings". Every card that carried a number went
@@ -128,7 +128,23 @@
     early: {room: "who was early", accent: "#c6f432", path: "/early",
       head: "Who said it first, <em>and what it did after</em>.",
       sub: "Every Solana token named on four crypto shows: the show that said it first, the price at that moment, and what it did after. Linked to the second it was said.",
-      q: "the token, the show, the price then and now", go: "WATCH"}
+      q: "the token, the show, the price then and now", go: "WATCH"},
+    first: {room: "who said it first", accent: "#16c784", path: "/first",
+      head: "Who talked about it <em>first</em>?",
+      sub: "Coins, stocks and ideas, and the first time each show ever said them. Quoted word for word, dated, and linked to the second.",
+      q: "the show, the day, the words", go: "WATCH"},
+    episodes: {room: "every episode", accent: "#16c784", path: "/episodes",
+      head: "Every episode, <em>summarized</em>.",
+      sub: "Market Bubble, MCG Live and ThreadGuy, episode by episode: what each one covered, with the moments you can play.",
+      q: "what they covered, and when they said it", go: "WATCH"},
+    polymarket: {room: "the ticker", accent: "#16c784", path: "/polymarket",
+      head: "What the ticker said, <em>and what happened</em>.",
+      sub: "Every Polymarket market Market Bubble ran along the bottom of its broadcast: the odds it showed, and how each one came out.",
+      q: "the market, the odds on screen, the result", go: "WATCH"},
+    how: {room: "how it works", accent: "#16c784", path: "",
+      head: "From the broadcast <em>to the answer</em>.",
+      sub: "Every show transcribed, indexed by meaning and by exact words, and answered only from what was said, with a link to the second it was said.",
+      q: "how the search works, step by step", go: "READ"}
   };
   var key = new URLSearchParams(location.search).get("p") || "home";
   var p = PAGES[key] || PAGES.home;

@@ -447,7 +447,8 @@ def test_the_page_is_there_unlinked_and_kept_out_of_search(client):
     assert page.status_code == 200
     assert '<meta name="robots" content="noindex, nofollow">' in page.text
     for other in (ROOT / "demo").glob("*.html"):
-        if other.name != "polymarket.html":
+        # the share cards' template prints the address on the page's own card
+        if other.name not in ("polymarket.html", "og-universal-card.html"):
             assert "/polymarket" not in other.read_text(encoding="utf-8"), other.name
 
 

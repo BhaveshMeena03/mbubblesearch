@@ -13,6 +13,7 @@ player the episode pages use).
 
 from __future__ import annotations
 
+import re
 from urllib.parse import quote
 
 from . import first_said
@@ -185,7 +186,7 @@ def render_subject(template: str, subject: dict, begins: dict, *, price: float |
                                "second.", 220)),
         "og_title": _e(asked),
         "url": _e(url),
-        "image": _e(f"{SITE}/og/first/{subject['slug']}.png"),
+        "image": _e(f"{SITE}/og/first/{subject['slug']}.png?v=2"),
         "plate": plate,
         "question": _e(asked),
         "headline": _e(said),
@@ -224,10 +225,33 @@ def render_index(template: str, subjects: list[dict], recordings: int, through: 
                            "recordings": f"{recordings:,}", "through": _e(long_date(through))})
 
 
+_FILLER = re.compile(r"(?:(?:um+|uh+|and|so|but|like|you know|i mean)\b[\s,]*)+", re.I)
+_STUTTER = re.compile(r"(\S+)\s+(?=\1\s)", re.I)
+
+
+def near_the_name(row: dict, before: int = 90, words: int = 6) -> str:
+    """The quote from the sentence that says the name, or from a few words
+    before it when the transcript has no full stop close by. A card shows
+    three lines, and the name used to come in the second or third."""
+    text, at = row["quote"], (row.get("mark") or [0])[0]
+    lead = text[:at]
+    ends = [m.end() for m in re.finditer(r"[.?!]\s+", lead)]
+    if ends and at - ends[-1] <= before:
+        start, cut = ends[-1], ""
+    elif at <= 40:
+        return text
+    else:
+        starts = [m.start() for m in re.finditer(r"\S+", lead)]
+        start, cut = starts[-words] if len(starts) > words else 0, "\u2026"
+    while skip := (_FILLER.match(text, start, at) or _STUTTER.match(text, start, at)):
+        start, cut = skip.end(), "\u2026"
+    return (cut if start else "") + text[start:]
+
+
 def card_words(subject: dict) -> tuple[str, str, str, str]:
     """What goes on a share card: the question, who had it, the day, and
     the words."""
     first = first_said.leaders(subject)
     who = first_said.listed([first_said.on_the(r) for r in first])
     return (question(subject), first_said.opening(who), long_date(first[0]["date"]),
-            first[0]["quote"])
+            near_the_name(first[0]))

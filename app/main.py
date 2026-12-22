@@ -1993,14 +1993,16 @@ for _path, _target in (("/home", "/demo/home.html"),
 
 # A show's own search, as a box to put on that show's site:
 #   <iframe src="https://search.lexthedev.com/embed/mcg" ...>
-# (name, page, what it asks, an example question)
+# (name, page, what it asks, an example question, the image its link shows)
 _EMBEDS = {
     "marketbubble": ("Market Bubble", "/marketbubble", "/v1/podcast/search/stream",
-                     "what did ansem say about zcash"),
-    "mcg": ("MCG Live", "/mcg", "/v1/mcg/search/stream", "what is clawpump and who built it"),
+                     "what did ansem say about zcash", "og-broadcast.png?v=2"),
+    "mcg": ("MCG Live", "/mcg", "/v1/mcg/search/stream", "what is clawpump and who built it",
+            "og-mcg.png?v=2"),
     "threadguy": ("ThreadGuy", "/threadguy", "/v1/threadguy/search/stream",
-                  "what does threadguy think of hyperliquid"),
-    "rasmr": ("rasmr", "/rasmr", "/v1/rasmr/search/stream", "why did rasmr sell all his hype"),
+                  "what does threadguy think of hyperliquid", "og-threadguy.png?v=6"),
+    "rasmr": ("rasmr", "/rasmr", "/v1/rasmr/search/stream", "why did rasmr sell all his hype",
+              "og-rasmr.png?v=2"),
 }
 
 
@@ -2008,12 +2010,13 @@ _EMBEDS = {
 async def embed_page(show: str, theme: str = "dark") -> HTMLResponse:
     if show not in _EMBEDS:
         raise HTTPException(status_code=404, detail="No search by that name.")
-    name, page, endpoint, example = _EMBEDS[show]
+    name, page, endpoint, example, image = _EMBEDS[show]
     template = (_ROOT / "demo" / "embed.html").read_text(encoding="utf-8")
     # The one page any site may frame. It takes no login and holds nothing
     # of the visitor's, so there is nothing to be tricked into clicking.
     return HTMLResponse(guest_pages.fill(template, {
         "name": name, "page": f"{seo.SITE}{page}", "endpoint": endpoint, "example": example,
+        "self": f"{seo.SITE}/embed/{show}", "image": f"{seo.SITE}/demo/{image}",
         "theme": "light" if theme == "light" else "dark"}),
         headers={"Cache-Control": "public, max-age=3600",
                  "Content-Security-Policy": "frame-ancestors *; base-uri 'self'; "

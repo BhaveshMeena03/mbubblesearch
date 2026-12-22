@@ -23,7 +23,9 @@ PAGES = {"home.html": "og-home.png", "podcast.html": "og-broadcast.png",
          "finance.html": "og-finance.png", "threadguy.html": "og-threadguy.png",
          "calls.html": "og-calls.png", "posts.html": "og-posts.png",
          "guests.html": "og-guests.png", "rasmr.html": "og-rasmr.png",
-         "early.html": "og-early.png"}
+         "early.html": "og-early.png", "firsts.html": "og-first.png",
+         "episodes.html": "og-episodes.png", "polymarket.html": "og-polymarket.png",
+         "how-it-works.html": "og-how.png"}
 
 
 def entries():
@@ -33,11 +35,13 @@ def entries():
 
 def test_every_archive_page_has_an_entry():
     assert set(entries()) == {"home", "podcast", "mcg", "elon", "finance", "threadguy",
-                              "calls", "posts", "guests", "rasmr", "early"}
+                              "calls", "posts", "guests", "rasmr", "early",
+                              "first", "episodes", "polymarket", "how"}
 
 
 @pytest.mark.parametrize("name", ["home", "podcast", "mcg", "elon", "finance", "threadguy",
-                                  "calls", "posts", "guests", "rasmr", "early"])
+                                  "calls", "posts", "guests", "rasmr", "early",
+                                  "first", "episodes", "polymarket", "how"])
 def test_no_card_carries_a_number_that_can_go_stale(name):
     body = entries()[name]
     words = " ".join(re.findall(r'(?:room|head|sub): "([^"]*)"', body))
@@ -71,5 +75,41 @@ def test_the_renderer_draws_every_page_from_the_one_template():
                       ("finance", "og-finance.png"), ("threadguy", "og-threadguy.png"),
                       ("calls", "og-calls.png"), ("posts", "og-posts.png"),
                       ("guests", "og-guests.png"), ("rasmr", "og-rasmr.png"),
-                      ("early", "og-early.png")]:
+                      ("early", "og-early.png"), ("first", "og-first.png"),
+                      ("episodes", "og-episodes.png"), ("polymarket", "og-polymarket.png"),
+                      ("how", "og-how.png")]:
         assert f'universal("{name}", "{png}")' in renderer
+
+
+def shared_pages() -> list[str]:
+    """Every address somebody might post: what the sitemap lists, the search
+    boxes, and the pages that are up but not linked yet."""
+    from app import main, seo
+
+    return sorted({*(f"/demo/{file}" for file, _ in seo.PAGES), *(f"/embed/{show}" for show in main._EMBEDS),
+                   "/", "/home", "/marketbubble", "/first", "/first/hyperliquid", "/episodes",
+                   "/polymarket", "/early", "/calls", "/threadguy/calls", "/guests"})
+
+
+@pytest.mark.parametrize("path", shared_pages())
+def test_a_link_posted_on_x_has_an_image(path):
+    """22 Dec 2026: the /embed boxes and /polymarket went out with none, and
+    X shows a bare address for those."""
+    import html as text
+
+    from fastapi.testclient import TestClient
+
+    from app import main
+
+    client = TestClient(main.app)
+    page = client.get(path, headers={"host": "search.lexthedev.com"})
+    assert page.status_code == 200, path
+    tags = dict(re.findall(r'<meta (?:property|name)="((?:og|twitter):[^"]+)" content="([^"]*)"', page.text))
+    assert tags.get("twitter:card") == "summary_large_image", path
+    assert tags.get("og:title") and tags.get("og:description"), path
+    image = text.unescape(tags["twitter:image"])
+    assert image == text.unescape(tags["og:image"]) and image.startswith(SITE + "/"), path
+    picture = client.get(image.removeprefix(SITE))
+    assert picture.status_code == 200 and picture.headers["content-type"] == "image/png", image
+    width, height = struct.unpack(">II", picture.content[16:24])
+    assert (width, height) in {(2400, 1260), (1200, 630)} and len(picture.content) < 5_000_000, image

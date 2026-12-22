@@ -430,7 +430,7 @@ def test_a_page_says_the_answer_and_every_row_without_a_script():
     assert re.findall(r"<script[^>]*>", page) == ['<script src="/demo/episode.js" defer>',
                                                   '<script src="/demo/seen.js" defer>']
     assert f'<link rel="canonical" href="{seo.SITE}/first/zcash">' in page
-    assert f'content="{seo.SITE}/og/first/zcash.png"' in page
+    assert f'content="{seo.SITE}/og/first/zcash.png?v=2"' in page
     assert "noindex" not in page
 
 
@@ -506,6 +506,36 @@ def test_the_same_thing_as_data(client):
         [s["slug"] for s in listed["subjects"]].index("hyperliquid")]["date"]
     assert all(r["quote"] and r["timestamp"] for r in one["shows"])
     assert client.get("/v1/first/nothing").status_code == 404
+
+
+@pytest.mark.parametrize("quote, name, opens", [
+    # no full stop close by: a few words before the name, without the stutter
+    ("l2s like these are actually really they're good experiences right there's there's there's "
+     "exchanges out there like hyper liquid that I mean it's great", "hyper liquid",
+     "\u2026there's exchanges out there like hyper liquid that"),
+    # a sentence that starts close by is kept whole
+    ("kind of rules around it. I think like one of the reasons that pump.fun has been doing well",
+     "pump.fun", "I think like one of the reasons that pump.fun"),
+    # its throat clearing is not, and the card says something was left out
+    ("We printed money. But um people confuse debasement with inflation", "debasement",
+     "\u2026people confuse debasement"),
+    # already near the front: untouched
+    ("so i like zcash here", "zcash", "so i like zcash here"),
+    ("zcash", "zcash", "zcash"),
+])
+def test_a_card_opens_on_the_name(quote, name, opens):
+    at = quote.index(name)
+    got = fp.near_the_name({"quote": quote, "mark": [at, at + len(name)]})
+    assert got.startswith(opens)
+    assert quote.endswith(got.lstrip("\u2026")), "only ever starts later, never changes a word"
+
+
+def test_every_card_still_has_the_name_in_its_words():
+    for s in json.loads((ROOT / "data" / "first_said.json").read_text())["subjects"]:
+        row = fs.leaders(s)[0]
+        start, end = row["mark"]
+        words = fp.card_words(s)[3]
+        assert row["quote"][start:end] in words[:140], s["slug"]
 
 
 def test_the_card_is_a_picture_and_is_not_drawn_twice(client):

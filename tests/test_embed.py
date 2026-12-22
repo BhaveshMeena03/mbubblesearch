@@ -18,7 +18,7 @@ def client():
 def test_every_show_has_one_and_it_asks_that_show_only(client, show):
     r = client.get(f"/embed/{show}")
     assert r.status_code == client.head(f"/embed/{show}").status_code == 200
-    name, page, endpoint, example = main._EMBEDS[show]
+    name, page, endpoint, example, _ = main._EMBEDS[show]
     assert "{{" not in r.text and "}}" not in r.text
     assert f'var ENDPOINT = "{endpoint}"' in r.text and f"Ask {name} anything" in r.text
     assert f'href="https://search.lexthedev.com{page}"' in r.text and example in r.text

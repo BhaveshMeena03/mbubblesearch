@@ -28,6 +28,10 @@ const PAGES = {
   guests: universal("guests", "og-guests.png"),
   rasmr: universal("rasmr", "og-rasmr.png"),
   early: universal("early", "og-early.png"),
+  first: universal("first", "og-first.png"),
+  episodes: universal("episodes", "og-episodes.png"),
+  polymarket: universal("polymarket", "og-polymarket.png"),
+  how: universal("how", "og-how.png"),
 };
 const CARDS = {
   default: { html: "og-card.html", png: "og-image.png" },
