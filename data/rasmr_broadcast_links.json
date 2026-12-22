@@ -106,6 +106,22 @@
   "offset": 0,
   "post": "2108235096725848553"
  },
+ "L5tXvium9rA": {
+  "broadcast": "https://x.com/i/broadcasts/2XyWMLmVjZgJol",
+  "post": "2135179115485405303",
+  "sections": [
+   {
+    "from": 0,
+    "offset": -12,
+    "to": 1302
+   },
+   {
+    "from": 2396,
+    "offset": 4,
+    "to": null
+   }
+  ]
+ },
  "LxJYnfe139A": {
   "broadcast": "https://x.com/i/broadcasts/1qJDzWkaybDKV",
   "offset": -1,
