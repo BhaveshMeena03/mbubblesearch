@@ -456,6 +456,7 @@ async def main() -> int:
         return whole.get(ident) or local_cache.load_lines(show, ident) or []
 
     newest = latest(subjects, about, lines_of)
+    spoken = verdicts.get("by", {})
     out, left = [], []
     for s in subjects:
         shows, unread = [], {}
@@ -470,7 +471,10 @@ async def main() -> int:
             shows.append({"show": show, "on": info["on"], "id": row["id"], "title": info["title"],
                           "date": row["date"], "t": said["t"],
                           "quote": said["quote"], "mark": list(named.span()) if named else None,
-                          "recordings": row["recordings"]})
+                          "recordings": row["recordings"],
+                          # Who is seen saying it, where somebody checked the
+                          # video. Tied to the second, like a read row.
+                          "by": spoken.get(f"{s['slug']}|{read_as(row['id'], said)}", "")})
         # A row nobody has read may be the first of them all, and the
         # second one must not be printed in its place. The page keeps what
         # it said until somebody reads the new one.

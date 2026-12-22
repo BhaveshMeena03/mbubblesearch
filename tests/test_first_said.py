@@ -113,7 +113,7 @@ def test_every_subject_is_found_by_its_own_name_and_by_nothing_elses():
 def test_the_answer_gives_the_earliest_then_every_other_show_in_order():
     text, rows = fs.answer(zcash(ANSEM, TG, MCG), BEGINS)
     assert text == (
-        "The earliest recording we have that names Zcash is Ansem's guest spot on UpOnly, "
+        "The earliest recording we have that names Zcash is an episode of UpOnly with Ansem, "
         "March 1, 2024 (18:37).\n\n"
         "Then: ThreadGuy, October 2, 2025 (15:09); MCG Live, October 14, 2025 (3:49:20).")
     assert rows == [ANSEM, TG, MCG]
@@ -123,14 +123,14 @@ def test_a_named_show_is_answered_first_and_the_others_after():
     text, rows = fs.answer(zcash(ANSEM, TG, MCG), BEGINS, ("mcg",))
     assert text.startswith("The earliest MCG Live recording we have that names Zcash is from "
                            "October 14, 2025 (3:49:20).")
-    assert "The earliest on any show is Ansem's guest spot on UpOnly, March 1, 2024 (18:37)." in text
+    assert "The earliest on any show is an episode of UpOnly with Ansem, March 1, 2024 (18:37)." in text
     assert rows == [MCG, ANSEM, TG]
 
 
 def test_the_show_that_had_it_first_is_told_so():
     text, _ = fs.answer(zcash(ANSEM, TG), BEGINS, ("ansem", "podcast"))
-    assert text.startswith("The earliest recording with Ansem on it that names Zcash is Ansem's guest "
-                           "spot on UpOnly")
+    assert text.startswith("The earliest recording with Ansem on it that names Zcash is an episode of "
+                           "UpOnly with Ansem, ")
     assert "No other show we have said it sooner." in text and "on any show" not in text
 
 
@@ -166,6 +166,17 @@ def test_an_answer_from_one_archive_says_it_is_one_archive():
     for asked in ("when did ansem first buy solana", "why is zcash up", "who is ansem",
                   "who did threadguy call first"):
         assert fs.one_show_note(asked, "ThreadGuy") == ""
+
+
+def test_the_person_is_named_only_when_somebody_looked():
+    """Hyperliquid's first was Joe McCann talking and Ansem listening."""
+    episode = row("ansem", "2024-01-02", 3383.0, on="Lightspeed")
+    assert fs.on_the(episode) == "an episode of Lightspeed with Ansem"
+    assert fs.on_the({**episode, "by": "Joe McCann"}) == "Joe McCann on Lightspeed"
+    assert fs.on_the({**MCG, "by": "Vibhu"}) == "Vibhu on MCG Live"
+    assert fs.on_the({**TG, "by": "ThreadGuy"}) == "ThreadGuy"
+    shipped = {s["slug"]: s["shows"][0] for s in main._first_board()[0]}
+    assert fs.on_the(shipped["hyperliquid"]) == "Joe McCann on Lightspeed"
 
 
 def test_no_dash_or_brace_in_anything_it_writes():
@@ -399,7 +410,7 @@ def test_a_page_says_the_answer_and_every_row_without_a_script():
     page = fp.render_subject(PAGE, zcash(ANSEM, TG), BEGINS, price=400.0, price_on="2026-12-21")
     assert "{{" not in page
     assert "<h1>Who talked about Zcash first?</h1>" in page
-    assert "Ansem&#x27;s guest spot on UpOnly, March 1, 2024." in page
+    assert "An episode of UpOnly with Ansem, March 1, 2024." in page
     assert "It closed at <b>$20.00</b> that day and was <b>$400.00</b> on December 21, 2026: 20x since." in page
     assert "“i like <b>zcash</b> here”" in page
     assert page.count('class="tag"') == 1

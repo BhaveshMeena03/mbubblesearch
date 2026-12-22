@@ -231,12 +231,20 @@ NEAR_THE_START = 21
 
 
 def on_the(row: dict) -> str:
-    """What a row's recording is, in the middle of a sentence."""
+    """What a row's recording is, in the middle of a sentence.
+
+    The recording and never who was talking, unless somebody has looked:
+    "Ansem's guest spot on Lightspeed" had Hyperliquid first, and it was
+    Joe McCann saying it while Ansem listened.
+    """
     on = " ".join(str(row.get("on") or "").split())
+    if row.get("by"):
+        where = SHOWS[row["show"]] if row["show"] in ("podcast", "mcg", "threadguy", "rasmr") else on
+        return f"{row['by']} on {where}" if where and row["by"] != where else row["by"]
     if row["show"] == "ansem":
         if his_own(on):
             return "Ansem's own video on X"
-        return f"Ansem's guest spot on {on}" if on else "one of Ansem's guest spots"
+        return f"an episode of {on} with Ansem" if on else "a podcast episode with Ansem"
     if row["show"] == "elon":
         return f"Elon Musk's interview with {on}" if on else "an Elon Musk interview"
     if row["show"] == "tradfi":
@@ -255,7 +263,7 @@ def comes_up(row: dict) -> str:
     if count < 2:
         return ""
     if row["show"] == "ansem":
-        return f"comes up in {count:,} of his guest spots and videos"
+        return f"comes up in {count:,} of Ansem's guest spots and videos"
     if row["show"] == "elon":
         return f"comes up in {count:,} of the Elon Musk interviews"
     if row["show"] == "tradfi":
