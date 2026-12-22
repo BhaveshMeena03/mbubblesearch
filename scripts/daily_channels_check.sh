@@ -280,13 +280,13 @@ if [[ $mode == all ]]; then
   done
 
   # The who-was-early board: today's prices, liquidity and holders for the
-  # rows already on it. --hold writes nothing if a row would come or go, so
-  # this only ever moves prices; a new mention waits for a person to read
-  # it. Only with a Coingecko key in .env (the hackathon one ends 31 Dec
+  # rows already on it, and any line a person has read since. --hold writes
+  # nothing if an unread line would come or a row would go; a token or two
+  # Coingecko has no answer for stays up with no price. Only with a Coingecko key in .env (the hackathon one ends 31 Dec
   # 2026). A morning it fails is said in the log and fails nothing else.
   if grep -q '^COINGECKO_API_KEY=.' .env 2>/dev/null; then
     echo "-- who was early"
-    if limit 45 .venv/bin/python -u scripts/build_longtail.py --price --hold --crosscheck | tail -4; then
+    if limit 45 .venv/bin/python -u scripts/build_longtail.py --price --hold --crosscheck | tail -6; then
       if ! git diff --quiet -- data/early.json data/early_charts.json; then
         git commit -q -m "Update the who was early prices" \
           -- data/early.json data/early_charts.json || status=1

@@ -549,7 +549,7 @@ function tokenBody(t){
            "?utm_source=marketbubblesearch&utm_medium=referral" : "";
   var facts = "<span>Solana mint <b title='" + esc(t.mint) + "'>" + esc(shortMint(t.mint)) + "</b></span>" +
     "<span>first pool on record <b>" + esc(day(t.first_pool)) + "</b></span>" +
-    (typeof t.price_now === "number" ? "<span>now <b>" + esc(price(t.price_now)) + "</b></span>" : "<span>no trades in the last 3 days</span>") +
+    (typeof t.price_now === "number" ? "<span>now <b>" + esc(price(t.price_now)) + "</b></span>" : "<span>" + (t.missed_since ? "no price from Coingecko today" : "no trades in the last 3 days") + "</span>") +
     (typeof t.liquidity_usd === "number" ? "<span title='In pools trading near today&#39;s price. A pool nobody trades keeps an old price and is left out.'>liquidity <b>" + esc(big(t.liquidity_usd)) + "</b></span>" : "") +
     (typeof t.holders === "number" ? "<span>holders <b>" + esc(t.holders.toLocaleString("en-US")) + "</b></span>" : "") +
     (t.second_source ? "<span" + (t.second_source.agrees ? "" : " class='differs'") + ">by Coingecko's own price <b>" +

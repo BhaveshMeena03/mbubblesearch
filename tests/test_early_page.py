@@ -264,7 +264,11 @@ def test_the_readme_counts_are_the_boards_counts():
     checked = board["checked"]
     mentions = sum(len(t["shows"]) for t in board["tokens"])
     assert re.search(rf"{checked['mentions_read']} were read and {checked['mentions_rejected']} thrown out", readme)
-    assert f"That leaves {len(board['tokens'])} tokens and {mentions} first mentions" in readme
+    # rounded down: the morning job can add a line somebody has read, and it
+    # has no business editing the README
+    said = re.search(r"That leaves over (\d+) tokens and over (\d+) first mentions", readme)
+    assert 0 <= len(board["tokens"]) - int(said[1]) < 30
+    assert 0 <= mentions - int(said[2]) < 60
 
 
 # --- the page on its own, for someone with no API keys ----------------------

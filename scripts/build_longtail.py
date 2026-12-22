@@ -18,7 +18,7 @@ import json
 import sys
 import time
 from collections import Counter
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -52,6 +52,7 @@ THIN = 5          # fewer day candles than this after the mention is not a histo
 KEEP_DAYS = 3     # answers stamped with a day are asked again daily, old ones go
 SIMPLE_BATCH = 100  # coin ids per /simple/price call
 LOST_NOW = 3      # an unattended run may lose today's price on this many tokens
+MISSED_DAYS = 7   # and a token may go without an answer this long before a person looks
 
 # show -> the file pairing its YouTube ids with X broadcasts
 LINKS = {
@@ -525,19 +526,48 @@ def prune(today: str) -> int:
     return len(stale)
 
 
-def held(before: list[dict], board: list[dict]) -> list[str]:
+def carry_missing(before: list[dict], board: list[dict], verdicts: dict, today: str) -> list[dict]:
+    """The tokens on file that Coingecko gave nothing for this morning, to
+    stay on the board with no price rather than an old one.
+
+    Only when every line on the row is still kept: a row somebody has since
+    rejected has to go. missed_since remembers the first such morning.
+    """
+    have = {t["symbol"] for t in board}
+    out = []
+    for token in before:
+        keys = longtail_prices.rows_of([token])
+        if token["symbol"] in have or not all((verdicts.get(k) or {}).get("keep") for k in keys):
+            continue
+        kept = {k: v for k, v in token.items() if k != "second_source"}
+        kept["price_now"] = None
+        kept["shows"] = {show: {**m, "now": None} for show, m in token["shows"].items()}
+        kept["missed_since"] = token.get("missed_since") or today
+        out.append(kept)
+    return out
+
+
+def held(before: list[dict], board: list[dict], verdicts: dict, today: str) -> list[str]:
     """Why an unattended run must not replace the board on file, [] if it may.
 
-    The morning job only moves prices. Which rows are on the board changes
-    when a person reads a new mention, and a row that vanishes on its own
-    means Coingecko did not answer for it that morning.
+    The morning job moves prices, and puts up a line a person has read and
+    kept once Coingecko has a price for its day. A line nobody has kept, a
+    row that vanishes, or too many tokens with no price wait for a person.
     """
     old, new = longtail_prices.rows_of(before), longtail_prices.rows_of(board)
     why = []
     if old - new:
         why.append(f"{len(old - new)} rows gone: {', '.join(sorted(old - new)[:5])}")
-    if new - old:
-        why.append(f"{len(new - old)} rows new: {', '.join(sorted(new - old)[:5])}")
+    unread = {k for k in new - old if not (verdicts.get(k) or {}).get("keep")}
+    if unread:
+        why.append(f"{len(unread)} rows new: {', '.join(sorted(unread)[:5])}")
+    missed = [t for t in board if t.get("missed_since")]
+    if len(missed) > LOST_NOW:
+        why.append(f"{len(missed)} tokens with no answer: {', '.join(t['symbol'] for t in missed[:5])}")
+    long_gone = [t["symbol"] for t in missed
+                 if (date.fromisoformat(today) - date.fromisoformat(t["missed_since"])).days > MISSED_DAYS]
+    if long_gone:
+        why.append(f"no answer for over {MISSED_DAYS} days: {', '.join(long_gone)}")
     had = sum(1 for t in before if t.get("price_now") is not None)
     has = sum(1 for t in board if t.get("price_now") is not None)
     if had - has > LOST_NOW:
@@ -686,9 +716,23 @@ def main() -> None:
             # price or, if that fails, not saved at all
             second_prices(doc, args.refresh)
         if args.hold:
-            why = held(json.loads(BOARD.read_text())["tokens"] if BOARD.is_file() else [], board)
+            before = json.loads(BOARD.read_text())["tokens"] if BOARD.is_file() else []
+            verdicts = json.loads(VERDICTS.read_text()) if VERDICTS.is_file() else {}
+            today = datetime.now(UTC).date().isoformat()
+            missing = carry_missing(before, board, verdicts, today)
+            if missing:
+                print("no answer from Coingecko, kept with no price: "
+                      + ", ".join(t["symbol"] for t in missing))
+                drawn = json.loads(CHARTS.read_text())["charts"] if CHARTS.is_file() else {}
+                charts.update({t["symbol"]: drawn[t["symbol"]] for t in missing if t["symbol"] in drawn})
+                board.extend(missing)
+                board.sort(key=lambda t: (-len(t["shows"]), t["symbol"]))
+            why = held(before, board, verdicts, today)
             if why:
                 sys.exit("the board on file stays, nothing written: " + "; ".join(why))
+            arrived = longtail_prices.rows_of(board) - longtail_prices.rows_of(before)
+            if arrived:
+                print(f"read before, on the board from today: {', '.join(sorted(arrived)[:5])}")
         cleared = prune(datetime.now(UTC).strftime("%Y%m%d"))
         if cleared:
             print(f"cleared {cleared} answers from earlier days")

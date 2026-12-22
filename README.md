@@ -117,7 +117,7 @@ dead pool showed 2.2 billion dollars for a token worth 1.5 million.
    differ says so on its row. On 7 December 2026, 150 of the 151 listed
    tokens agreed.
 
-That leaves 172 tokens and 255 first mentions on the board.
+That leaves over 170 tokens and over 250 first mentions on the board.
 
 ### Run it
 

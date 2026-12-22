@@ -932,17 +932,64 @@ def test_rows_of_names_every_first_mention_like_its_verdict():
     assert longtail_prices.rows_of(board) == {"GOAT|mcg|ep1|12", "GOAT|rasmr|ep2|40", "WIF|mcg|ep3|5"}
 
 
-def test_an_unattended_run_may_only_move_prices():
+KEPT = {"keep": True, "quote": "words"}
+
+
+def test_an_unattended_run_moves_prices_and_puts_up_only_read_lines():
     from scripts import build_longtail
 
     before = [a_token("GOAT", mcg=("ep1", 12)), a_token("WIF", mcg=("ep3", 5))]
-    assert build_longtail.held(before, [a_token("GOAT", 2.0, mcg=("ep1", 12)), a_token("WIF", 0.1, mcg=("ep3", 5))]) == []
-    # Coingecko did not answer for WIF this morning
-    gone = build_longtail.held(before, [a_token("GOAT", mcg=("ep1", 12))])
+    moved = [a_token("GOAT", 2.0, mcg=("ep1", 12)), a_token("WIF", 0.1, mcg=("ep3", 5))]
+    assert build_longtail.held(before, moved, {}, "2026-12-22") == []
+    gone = build_longtail.held(before, [a_token("GOAT", mcg=("ep1", 12))], {}, "2026-12-22")
     assert gone == ["1 rows gone: WIF|mcg|ep3|5"]
-    # a row nobody has read yet cannot arrive on its own either
-    new = build_longtail.held(before, [*before, a_token("PNUT", mcg=("ep9", 1))])
-    assert new == ["1 rows new: PNUT|mcg|ep9|1"]
+    # UMBRA on 22 Dec 2026: read and kept long before Coingecko had a price for
+    # its day, and the board's prices stood still for nine days over it
+    more = [*before, a_token("UMBRA", mcg=("ep9", 1))]
+    assert build_longtail.held(before, more, {"UMBRA|mcg|ep9|1": KEPT}, "2026-12-22") == []
+    for verdicts in ({}, {"UMBRA|mcg|ep9|1": {"keep": False}}, {"UMBRA|mcg|ep9|1": None}):
+        assert build_longtail.held(before, more, verdicts, "2026-12-22") == ["1 rows new: UMBRA|mcg|ep9|1"]
+
+
+def test_a_token_with_no_answer_stays_up_without_a_price():
+    from scripts import build_longtail
+
+    aicc = {**a_token("AICC", threadguy=("ep2", 7), mcg=("ep5", 3)), "second_source": {"now": -50.0, "agrees": True}}
+    before = [a_token("GOAT", mcg=("ep1", 12)), aicc]
+    board = [a_token("GOAT", 2.0, mcg=("ep1", 12))]
+    verdicts = {"AICC|threadguy|ep2|7": KEPT, "AICC|mcg|ep5|3": KEPT}
+    (kept,) = build_longtail.carry_missing(before, board, verdicts, "2026-12-22")
+    assert kept["symbol"] == "AICC" and kept["missed_since"] == "2026-12-22"
+    # yesterday's price is never shown as today's
+    assert kept["price_now"] is None and "second_source" not in kept
+    assert [m["now"] for m in kept["shows"].values()] == [None, None]
+    assert aicc["price_now"] == 1.0 and aicc["shows"]["mcg"]["now"] == -50.0
+    assert build_longtail.held(before, [*board, kept], verdicts, "2026-12-22") == []
+    # the first morning is remembered, and an answer clears it
+    (again,) = build_longtail.carry_missing([kept], board, verdicts, "2026-12-24")
+    assert again["missed_since"] == "2026-12-22"
+    assert build_longtail.carry_missing([kept], [*board, aicc], verdicts, "2026-12-24") == []
+
+
+def test_a_line_someone_has_rejected_is_not_carried():
+    from scripts import build_longtail
+
+    before = [a_token("AICC", threadguy=("ep2", 7), mcg=("ep5", 3))]
+    for second in ({"keep": False}, None):
+        verdicts = {"AICC|threadguy|ep2|7": KEPT, "AICC|mcg|ep5|3": second}
+        assert build_longtail.carry_missing(before, [], verdicts, "2026-12-22") == []
+
+
+def test_no_answer_for_long_or_for_many_waits_for_a_person():
+    from scripts import build_longtail
+
+    def missing(n: int, since: str) -> list[dict]:
+        return [{**a_token(f"T{i}", None, mcg=(f"ep{i}", i)), "missed_since": since} for i in range(n)]
+
+    three, four = missing(3, "2026-12-22"), missing(4, "2026-12-22")
+    assert build_longtail.held(three, three, {}, "2026-12-29") == []
+    assert build_longtail.held(three, three, {}, "2026-12-30") == ["no answer for over 7 days: T0, T1, T2"]
+    assert build_longtail.held(four, four, {}, "2026-12-22") == ["4 tokens with no answer: T0, T1, T2, T3"]
 
 
 def test_an_unattended_run_is_held_when_todays_price_goes_missing():
@@ -951,8 +998,8 @@ def test_an_unattended_run_is_held_when_todays_price_goes_missing():
     before = [a_token(f"T{n}", mcg=(f"ep{n}", n)) for n in range(10)]
     few = [a_token(f"T{n}", None if n < 3 else 1.0, mcg=(f"ep{n}", n)) for n in range(10)]
     many = [a_token(f"T{n}", None if n < 4 else 1.0, mcg=(f"ep{n}", n)) for n in range(10)]
-    assert build_longtail.held(before, few) == []
-    assert build_longtail.held(before, many) == ["4 tokens lost today's price"]
+    assert build_longtail.held(before, few, {}, "2026-12-22") == []
+    assert build_longtail.held(before, many, {}, "2026-12-22") == ["4 tokens lost today's price"]
 
 
 def test_only_answers_from_earlier_days_are_cleared(tmp_path, monkeypatch):
@@ -1199,7 +1246,8 @@ def a_run(tmp_path, monkeypatch, *flags):
     from scripts import build_longtail
 
     (tmp_path / "tokens.json").write_text(json.dumps({"tokens": []}))
-    for name, path in (("BOARD", "early.json"), ("CHARTS", "early_charts.json"), ("TOKENS", "tokens.json")):
+    for name, path in (("BOARD", "early.json"), ("CHARTS", "early_charts.json"), ("TOKENS", "tokens.json"),
+                       ("VERDICTS", "verdicts.json")):
         monkeypatch.setattr(build_longtail, name, tmp_path / path)
     monkeypatch.setattr(build_longtail, "ROOT", tmp_path)
     monkeypatch.setattr(build_longtail, "CACHE", tmp_path / "cache")
@@ -1256,9 +1304,26 @@ def test_an_unattended_run_is_held_when_the_second_price_goes_missing():
                  **({"second_source": {"now": -50.0, "agrees": True}} if n < with_second else {})}
                 for n in range(10)]
 
-    assert build_longtail.held(board(10), board(7)) == []
-    assert build_longtail.held(board(10), board(6)) == ["4 tokens lost their second price"]
-    assert build_longtail.held(board(0), board(10)) == []       # gaining them is fine
+    assert build_longtail.held(board(10), board(7), {}, "2026-12-22") == []
+    assert build_longtail.held(board(10), board(6), {}, "2026-12-22") == ["4 tokens lost their second price"]
+    assert build_longtail.held(board(0), board(10), {}, "2026-12-22") == []       # gaining them is fine
+
+
+def test_an_unattended_run_keeps_the_token_and_its_chart(tmp_path, monkeypatch, capsys):
+    import json
+
+    run = a_run(tmp_path, monkeypatch, "--price", "--hold", "--crosscheck")
+    monkeypatch.setattr(run, "second_prices", lambda doc, refresh: None)
+    (tmp_path / "early.json").write_text(json.dumps(
+        {"tokens": [a_token("GOAT", mcg=("ep1", 1)), a_token("AICC", mcg=("ep5", 3))]}))
+    (tmp_path / "early_charts.json").write_text(json.dumps({"charts": {"AICC": [[1, 5.0], [2, 6.0]], "GOAT": []}}))
+    (tmp_path / "verdicts.json").write_text(json.dumps({"AICC|mcg|ep5|3": KEPT}))
+    run.main()
+    got = json.loads((tmp_path / "early.json").read_text())["tokens"]
+    assert [(t["symbol"], t["price_now"]) for t in got] == [("AICC", None), ("GOAT", 1.0)]
+    assert json.loads((tmp_path / "early_charts.json").read_text())["charts"] == {
+        "GOAT": [[1, 1.0], [2, 2.0]], "AICC": [[1, 5.0], [2, 6.0]]}
+    assert "no answer from Coingecko, kept with no price: AICC" in capsys.readouterr().out
 
 
 def test_a_held_run_writes_nothing_even_with_a_second_price(tmp_path, monkeypatch):
