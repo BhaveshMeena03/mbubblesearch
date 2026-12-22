@@ -88,8 +88,14 @@ MAX_EMBED_BYTES = 1_000_000
 MAX_CLIP_SECONDS = 4 * 3600
 
 # Longer than this, an upload may be stitched from several parts of a show
-# (clipmatch.held_in). A clip this short is one stretch or nothing.
+# (clipmatch.held_in).
 STITCHED_FROM_SECONDS = 600
+# A shorter one can be too: two of MCG's clips of 18 Dec 2026, three and
+# five minutes long, were pieces of that day's show from up to two hours
+# apart. Each held 60% of its runs or more, so one show has to hold half.
+# Under two minutes it is one stretch or nothing.
+MONTAGE_FROM_SECONDS = 120
+MONTAGE_SHARE = 0.50
 
 # How much of the archive to keep either side. "Before" is a lead-in, so
 # a sentence or two; "after" is the point of the panel, the part the
@@ -107,6 +113,10 @@ SHOWS = {"mcg": ROOT / "data" / "mcg_index.json",
 PAIRS = {"mcg": ROOT / "data" / "mcg_broadcast_links.json",
          "threadguy": ROOT / "data" / "threadguy_broadcast_links.json"}
 LOOKBACK_DAYS = 7
+# A show posts its own old interviews again: MCG put one from 3 Dec 2026 up
+# on the 19th. Its own shows, this far back, when the week holds nothing.
+OWN_SHOWS = {"mcglive": "mcg", "notthreadguy": "threadguy"}
+OWN_LOOKBACK_DAYS = 45
 X_EPOCH_MS = 1288834974657
 # A clip posted before what it is from was indexed: two of Ansem's 30 Oct
 # clips were cut from his Hyperliquid x ICE video, indexed on 3 Nov, and
@@ -191,6 +201,22 @@ class Shows:
                 if lines:
                     out.append({"episode_id": str(row["id"]), "title": row.get("title", ""),
                                 "archive": archive, "segments": lines})
+        return out
+
+    def own(self, account: str, day: date) -> list[dict]:
+        """The account's own shows from before that week. Only those whose
+        lines this Mac holds: an old repost is not worth a read of the index."""
+        archive = OWN_SHOWS.get(account.lower())
+        lo = (day - timedelta(days=OWN_LOOKBACK_DAYS)).isoformat()
+        hi = (day - timedelta(days=LOOKBACK_DAYS)).isoformat()
+        out = []
+        for row in self.rows.get(archive, ()):
+            if not lo <= str(row.get("published_at") or "")[:10] < hi:
+                continue
+            lines = local_cache.load_lines(archive, str(row["id"]))
+            if lines:
+                out.append({"episode_id": str(row["id"]), "title": row.get("title", ""),
+                            "archive": archive, "segments": lines})
         return out
 
     def lines(self, archive: str, video: str) -> list[dict]:
@@ -418,19 +444,24 @@ def where_from(caption: str, pool: list[dict], duration: float) -> tuple[list[di
     2026 Ansem's own 37-minute video matched ThreadGuy's 29 Oct market open
     on 25 runs, the Hyperliquid announcement both of them played on air."""
     found = clipmatch.candidates(caption, pool, duration)
-    if duration <= STITCHED_FROM_SECONDS:
+    if found and duration <= STITCHED_FROM_SECONDS:
         return found, False
+    if duration <= STITCHED_FROM_SECONDS:
+        held = clipmatch.held_in(caption, pool) if duration >= MONTAGE_FROM_SECONDS else []
+        held = [row for row in held if row["share"] >= MONTAGE_SHARE]
+        return held, bool(held)
     found = [row for row in found if row["share"] >= clipmatch.MIN_HELD_SHARE]
     return (found, False) if found else (clipmatch.held_in(caption, pool), True)
 
 
-def place_one(post: str, got: dict, episodes, paired: set[str] = frozenset()
-              ) -> tuple[dict | None, str]:
+def place_one(post: str, got: dict, episodes, paired: set[str] = frozenset(),
+              older=None) -> tuple[dict | None, str]:
     """(the entry for x_clips.json, or None; what happened, for the log).
 
     `episodes` is the list, or a function giving it, called only once the
     post is known to be a clip worth placing, so a broadcast or a stranger's
-    post never costs a read of the index."""
+    post never costs a read of the index. `older` gives more shows to try,
+    called only when those hold nothing."""
     if got.get("error"):
         return None, got["error"]
     if not x_posts.clip_account(got.get("account")):
@@ -449,6 +480,10 @@ def place_one(post: str, got: dict, episodes, paired: set[str] = frozenset()
         return None, "the whole recording, indexed as itself"
     found, stitched = where_from(got["caption"], pool, duration)
     best = choose(found, paired)
+    if best is None and older is not None:
+        pool = older()
+        found, stitched = where_from(got["caption"], pool, duration)
+        best = choose(found, paired)
     if best is None:
         return None, "not in the archive"
     episode = next(e for e in pool if e.get("episode_id") == best["episode_id"])
@@ -608,7 +643,8 @@ def main() -> None:
                     continue
             shows.missed = False
             entry, said = place_one(
-                post, got, lambda post=post: episodes + shows.before(posted_on(post)), shows.paired)
+                post, got, lambda post=post: episodes + shows.before(posted_on(post)), shows.paired,
+                lambda post=post, got=got: shows.own(got.get("account") or "", posted_on(post)))
             print(f"{post}  {said}")
             # A failed download leaves it waiting as it was.
             if entry:

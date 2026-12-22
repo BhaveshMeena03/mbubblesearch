@@ -175,6 +175,50 @@ def test_a_long_upload_stitched_from_parts_of_a_show_is_placed_without_its_clock
     assert short is None and "not in the archive" in why, "a short clip is one stretch or nothing"
 
 
+def test_a_montage_of_a_few_minutes_is_placed_when_one_show_holds_half_of_it():
+    """MCG, 18 Dec 2026: three minutes cut from two hours of the show."""
+    long_show = {**EPISODE, "segments": [{**seg, "t": 60.0 * n}
+                                         for n, seg in enumerate(EPISODE["segments"])]}
+    pieces = " ".join(WORDS[0:60] + WORDS[400:460])
+    entry, why = place.place_one("2134064918659805230", _got(duration=194.0, caption=pieces),
+                                 [long_show, ELSEWHERE])
+    assert entry["stitched"] is True and "stitched from several parts" in why
+    # the same pieces in a clip that is mostly something else
+    other = " ".join(f"other{n}" for n in range(150))
+    entry, why = place.place_one("2134064918659805230", _got(duration=194.0, caption=f"{pieces} {other}"),
+                                 [long_show, ELSEWHERE])
+    assert entry is None and why == "not in the archive"
+
+
+def test_older_shows_are_tried_only_when_the_week_holds_nothing():
+    asked = []
+
+    def older():
+        asked.append(1)
+        return [CUT]
+
+    entry, _ = place.place_one("2134415279560237483", _got(account="MCGlive"), [DAILY], older=older)
+    assert entry["episode_id"] == DAILY["episode_id"] and not asked
+    entry, _ = place.place_one("2134415279560237483", _got(account="MCGlive"), [ELSEWHERE], older=older)
+    assert entry["episode_id"] == CUT["episode_id"] and asked == [1]
+
+
+def test_an_account_is_given_its_own_older_shows_and_never_the_index(tmp_path, monkeypatch):
+    rows = [{"id": "week", "published_at": "2026-12-18"}, {"id": "older", "published_at": "2026-12-03"},
+            {"id": "nolines", "published_at": "2026-12-04"}, {"id": "ancient", "published_at": "2026-09-01"}]
+    for name in place.SHOWS:
+        (tmp_path / f"{name}.json").write_text(json.dumps(rows))
+    monkeypatch.setattr(place, "SHOWS", {name: tmp_path / f"{name}.json" for name in place.SHOWS})
+    monkeypatch.setattr(place, "PAIRS", {})
+    monkeypatch.setattr(place.local_cache, "load_lines",
+                        lambda archive, video: None if video == "nolines" else [{"t": 0.0, "text": "hi"}])
+    monkeypatch.setattr(place.Shows, "_read", lambda *a: pytest.fail("the index was read"))
+    shows, day = place.Shows(), date(2026, 12, 19)
+    assert [(e["archive"], e["episode_id"]) for e in shows.own("MCGlive", day)] == [("mcg", "older")]
+    assert [e["archive"] for e in shows.own("notthreadguy", day)] == ["threadguy"]
+    assert shows.own("Kaiz_294", day) == [] and shows.own("", day) == []
+
+
 def test_a_long_video_sharing_a_moment_with_a_show_is_not_a_cut_of_it():
     """Ansem's own 37-minute video and ThreadGuy's stream both played the
     Hyperliquid announcement: 25 runs in common, and nothing else."""
