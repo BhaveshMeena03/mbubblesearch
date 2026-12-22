@@ -470,9 +470,12 @@ function finds(){
    ["now", -1, "Fell the furthest", "now"]].forEach(function(want){
     var t = pick(want[0], want[1], taken);
     if (!t) return;
+    // each card is a different coin, so say when an earlier card's coin beats this one
+    var top = pick(want[0], want[1], []);
+    var label = want[2] + (top !== t ? ", after " + top.symbol : "");
     taken.push(t.symbol);
     var f = firstOf(t), show = t.first_show || t.order[0];
-    cards.push("<button class='find-card' data-open='" + esc(t.symbol) + "'><span class='k'>" + want[2] + "</span>" +
+    cards.push("<button class='find-card' data-open='" + esc(t.symbol) + "'><span class='k'>" + esc(label) + "</span>" +
       "<span class='big'>" + pct(f[want[3]]) + "</span>" +
       "<span class='t'>" + logo(t) + esc(t.symbol) + "</span>" +
       "<span class='d'><b>" + esc(SHOWS[show][1]) + "</b> said it on " + esc(day(f.date)) + " at <b>" +

@@ -4,8 +4,12 @@ from __future__ import annotations
 
 import json
 import re
+import shutil
+import subprocess
 import sys
 from pathlib import Path
+
+import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
@@ -269,6 +273,58 @@ def test_the_readme_counts_are_the_boards_counts():
     said = re.search(r"That leaves over (\d+) tokens and over (\d+) first mentions", readme)
     assert 0 <= len(board["tokens"]) - int(said[1]) < 30
     assert 0 <= mentions - int(said[2]) < 60
+
+
+NODE = shutil.which("node")
+
+
+def run_page(tokens: list[dict], call: str) -> str:
+    """The page's own script over these tokens, with just enough of a browser."""
+    script = max(re.findall(r"<script>(.*?)</script>", PAGE, re.S), key=len)
+    functions = script[script.index("var SHOWS"):]
+    names = re.findall(r"^function (\w+)", functions, re.M)
+    body = "\n".join(re.search(rf"^function {n}\([^\n]*}}$|^function {n}\(.*?^}}", functions, re.M | re.S)[0]
+                     for n in names)
+    fixed = "\n".join(re.findall(r"^var (?:SHOWS|MONTHS) = .*?;$", script, re.M | re.S))
+    program = f"""{fixed}
+var DATA = {{tokens: {json.dumps(tokens)}}}, put = {{}};
+var document = {{getElementById: function(id){{ return put[id] = put[id] || {{}}; }}}};
+var location = {{origin: "https://x.test", pathname: "/early"}};
+{body}
+process.stdout.write(String({call}));"""
+    done = subprocess.run([NODE, "-e", program], capture_output=True, text=True, timeout=30)
+    assert done.returncode == 0, done.stderr[-800:]
+    return done.stdout
+
+
+def coin(symbol: str, now: float | None, peak: float, **more) -> dict:
+    return {"symbol": symbol, "name": symbol, "mint": symbol * 8, "coingecko_id": "", "image": "", "price_now": 1.0,
+            "first_pool": "2026-07-01T00:00:00Z", "liquidity_usd": 1.0, "holders": 1, "order": ["mcg"],
+            "first_show": "mcg", "tied_first": [],
+            "shows": {"mcg": {"episode_id": "ep", "date": "2026-07-01", "price": 1.0, "now": now, "peak": peak,
+                              "d7": 1.0, "d30": 1.0, "watch": "", "said": "", "title": "t", "start_seconds": 1}}} | more
+
+
+@pytest.mark.skipif(NODE is None, reason="node is not installed")
+def test_a_card_names_the_coin_ahead_of_it():
+    # 22 Dec 2026: "still up the most" was DREGG at +356% with ANSEM at +3,734%
+    ansem, dregg, bully = coin("ANSEM", 3734.0, 100674.0), coin("DREGG", 356.0, 900.0), coin("BULLY", -100.0, 5.0)
+    cards = run_page([ansem, dregg, bully], "(finds(), put.finds.innerHTML)")
+    assert "Biggest run after being named</span>" in cards
+    assert "Still up the most, after ANSEM</span>" in cards
+    assert "Fell the furthest</span>" in cards
+    # when the first card's coin is not ahead, nothing is added
+    fell = run_page([coin("ANSEM", -5.0, 100674.0), dregg, bully], "(finds(), put.finds.innerHTML)")
+    assert "Still up the most</span>" in fell
+
+
+@pytest.mark.skipif(NODE is None, reason="node is not installed")
+def test_a_coin_with_no_answer_says_so():
+    quiet = coin("AICC", None, 5.0, price_now=None)
+    assert "no trades in the last 3 days" in run_page([quiet], "tokenBody(DATA.tokens[0])")
+    missed = run_page([quiet | {"missed_since": "2026-12-22"}], "tokenBody(DATA.tokens[0])")
+    assert "no price from Coingecko today" in missed and "no trades" not in missed
+    assert "NaN" not in missed and "undefined" not in missed and "null" not in missed
 
 
 # --- the page on its own, for someone with no API keys ----------------------
