@@ -25,6 +25,10 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements-dev.txt
 
+      # Before ffmpeg, so a bad mirror cannot hide a lint error.
+      - name: Lint
+        run: ruff check .
+
       # The binary, not the python wrapper. voyageai pulls in ffmpeg-python,
       # which is bindings and no executable, so three clipper tests died on
       # FileNotFoundError: 'ffmpeg'. Skipping them instead would leave
@@ -37,21 +41,49 @@ jobs:
       # tests never starting; both runs had to be cancelled by hand. Each
       # attempt now gets 150 seconds, three attempts, and the step a hard
       # ceiling, so a bad mirror means a retry or a red run, never a hang.
+      #
+      # On 22 Dec 2026 the mirror was slow enough to fail two runs anyway, so
+      # the packages are kept from one run to the next and installed from
+      # disk. A saved set is never written over, so the week is in its name:
+      # one that a new runner image will not install is replaced within days.
+      # The mirror is only the fallback, and each attempt at it carries on
+      # from what the last one downloaded.
+      - name: Name this week's ffmpeg packages
+        id: debs
+        run: echo "key=ffmpeg-$ImageOS-$(date +%G-%V)" >> "$GITHUB_OUTPUT"
+
+      - name: Keep the ffmpeg packages
+        uses: actions/cache@v4
+        with:
+          path: ~/ffmpeg-debs
+          key: ${{ steps.debs.outputs.key }}
+          restore-keys: ffmpeg-
+
       - name: Install ffmpeg
-        timeout-minutes: 8
+        timeout-minutes: 14
         run: |
-          for attempt in 1 2 3; do
+          mkdir -p ~/ffmpeg-debs
+          if ls ~/ffmpeg-debs/*.deb >/dev/null 2>&1; then
+            if timeout 120 sudo apt-get install -y --no-install-recommends --no-download ~/ffmpeg-debs/*.deb \
+               && ffmpeg -version | head -1 && ffprobe -version | head -1; then
+              echo "installed from the kept packages"
+              exit 0
+            fi
+            echo "the kept packages did not install; asking the mirror"
+            rm -f ~/ffmpeg-debs/*.deb
+          fi
+          for attempt in 1 2 3 4; do
             if timeout 150 sudo apt-get update -o Acquire::Retries=3 \
-               && timeout 150 sudo apt-get install -y --no-install-recommends ffmpeg; then
+               && timeout 150 sudo apt-get install -y --no-install-recommends \
+                    -o APT::Keep-Downloaded-Packages=true ffmpeg; then
+              cp /var/cache/apt/archives/*.deb ~/ffmpeg-debs/ || true
+              ls ~/ffmpeg-debs | wc -l
               exit 0
             fi
             echo "ffmpeg install attempt $attempt stalled or failed; retrying"
             sleep 10
           done
           exit 1
-
-      - name: Lint
-        run: ruff check .
 
       - name: Tests
         run: pytest -q
