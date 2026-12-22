@@ -67,7 +67,7 @@ jobs:
             # dpkg and not apt, which prefers its own list's copy of a package
             # to the same one on disk, and goes to the mirror for it.
             if timeout 120 sudo dpkg -i ~/ffmpeg-debs/*.deb \
-               && ffmpeg -version | head -1 && ffprobe -version | head -1; then
+               && ffmpeg -version >/dev/null && ffprobe -version >/dev/null; then
               echo "installed from the kept packages"
               exit 0
             fi
