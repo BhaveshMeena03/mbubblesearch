@@ -190,6 +190,15 @@ nothing is written and the board on file stays.
   summary, a box to ask about the recording, and every time plays at that
   second in X's own player. On a clip it says which episode it is from.
   The code is in [extension/](extension/).
+- **A box for a show's own site.** The same search as an iframe, for
+  Market Bubble, MCG Live, ThreadGuy and rasmr (`marketbubble`, `mcg`,
+  `threadguy`, `rasmr`). It asks that show only, and its times open the
+  show's own recordings. Add `?theme=light` for a light page.
+
+  ```html
+  <iframe src="https://search.lexthedev.com/embed/mcg" title="Search MCG Live"
+          width="100%" height="560" style="border:0" loading="lazy"></iframe>
+  ```
 - **An open API.** JSON, no key, answers streamed as they are written.
   [llms.txt](https://search.lexthedev.com/llms.txt) says what is indexed and
   how to ask.

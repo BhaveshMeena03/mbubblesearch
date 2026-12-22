@@ -287,7 +287,8 @@
       + (tok.hit.title ? ", " + tok.hit.title : ""));
     a.onclick = function (e) {
       // cmd, ctrl, shift and middle click keep their meaning: a new tab.
-      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
+      // So does every click on a page with no player of its own.
+      if (!pick || e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
       e.preventDefault();
       pick(tok);
     };

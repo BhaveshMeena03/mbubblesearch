@@ -135,6 +135,13 @@ arrive first as an "hits" event, then the answer as it is written, then
 "done". The front door sends a "rooms" event with every archive's score
 before the passages.
 
+Who said it first, GET: /v1/first for the list, /v1/first/<slug> for one
+subject with each show's first mention and its newest ones, and
+/first/<slug>/feed.xml for the newest ones as an Atom feed.
+
+A box for a show's own site, to put in an iframe: /embed/mcg,
+/embed/threadguy, /embed/rasmr, /embed/marketbubble (?theme=light).
+
 Archive summaries, GET: /v1/podcast/archive, /v1/mcg/archive,
 /v1/elon/archive, /v1/finance/archive, /v1/threadguy/archive,
 /v1/rasmr/archive
