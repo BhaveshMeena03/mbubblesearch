@@ -93,6 +93,7 @@ def test_a_question_about_who_was_first_is_taken(asked, slug, shows):
     "who first talked about solana or ethereum", "did threadguy or ansem mention zcash first",
     "what does ansem think about hype", "why did rasmr sell all his HYPE?",
     "When did Fink change his mind on Bitcoin?", "what did ansem first say", "zcash first",
+    "who said ansem was the first to call solana",
 ])
 def test_anything_else_is_left_to_the_search(asked):
     assert fs.read_question(asked, SUBJECTS) is None
@@ -177,6 +178,18 @@ def test_the_person_is_named_only_when_somebody_looked():
     assert fs.on_the({**TG, "by": "ThreadGuy"}) == "ThreadGuy"
     shipped = {s["slug"]: s["shows"][0] for s in main._first_board()[0]}
     assert fs.on_the(shipped["hyperliquid"]) == "Joe McCann on Lightspeed"
+
+
+def test_asked_about_ansem_it_says_whether_it_was_him():
+    both = ("ansem", "podcast")
+    text, _ = fs.answer(zcash({**ANSEM, "by": "Ansem"}, TG), BEGINS, both)
+    assert text.startswith("The earliest we have Ansem himself naming Zcash is on UpOnly, "
+                           "March 1, 2024 (18:37).")
+    text, _ = fs.answer(zcash({**ANSEM, "by": "Cobie"}, TG), BEGINS, both)
+    assert text.startswith("The earliest recording with Ansem on it that names Zcash is an episode of "
+                           "UpOnly with Ansem, March 1, 2024 (18:37), and it was Cobie who said it.")
+    text, _ = fs.answer(zcash({**ANSEM, "by": "Cobie"}, TG), BEGINS)
+    assert text.startswith("The first we have on record naming Zcash is Cobie on UpOnly, ")
 
 
 def test_no_dash_or_brace_in_anything_it_writes():
@@ -550,7 +563,8 @@ def test_the_front_door_answers_it_without_a_search_or_a_model(client, no_search
     assert r.status_code == 200
     assert body["archive"] == {"key": "first", "label": "every show we have",
                                "href": "/first/hyperliquid"}
-    assert body["answer"].startswith("The earliest recording we have that names Hyperliquid is ")
+    assert re.match(r"The (earliest recording we have that names|first we have on record naming) "
+                    r"Hyperliquid is ", body["answer"])
     assert [h["published_at"] for h in body["hits"]] == sorted(h["published_at"] for h in body["hits"])
 
 

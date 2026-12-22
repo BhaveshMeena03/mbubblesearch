@@ -137,6 +137,8 @@ _PLAIN = frozenset("""
     talking talks tell that the their them then there these they this ticker time times to token up us
     was we were what when where which who whos with year you your episode episodes interview
     """.split())
+# "Who said ansem was the first to call solana" is about that claim.
+_CLAIM = re.compile(r"\bsa(?:id|ys?|ying)\b.*\b(?:was|is|were)\b.*\bfirst\b", re.I)
 # A show or a host named in the question: its own first is what is wanted.
 # Ansem the person, never $ANSEM the coin or the hackathon, as in app/main.
 _NAMED = (
@@ -194,7 +196,7 @@ def read_question(query: str, subjects: list[dict]) -> tuple[dict, tuple[str, ..
     subjects, two shows, or a word this does not know, and it is None: the
     ordinary search takes the question from there.
     """
-    if not asks_who_was_first(query):
+    if not asks_who_was_first(query) or _CLAIM.search(query):
         return None
     text = " ".join(query.replace("\u2019", "'").split())
     known = sorted(((n, s) for s in subjects for n in _names(s)), key=lambda x: -len(x[0]))
@@ -363,9 +365,16 @@ def answer(subject: dict, begins: dict,
         said.append(f"I found no clear mention of {name} in the {archive_name(only[0])} "
                     "recordings we have.")
     elif asked is not None and "ansem" in only:
-        # He is on two of them: his own show, and other people's.
-        said.append(f"The earliest recording with Ansem on it that names {name} is "
-                    f"{on_the(asked)}, {at(asked)}.")
+        # He is on two of them: his own show, and other people's. On one
+        # of those the words can be another guest's.
+        by = asked.get("by")
+        if by == "Ansem":
+            said.append(f"The earliest we have Ansem himself naming {name} is on "
+                        f"{on_the(asked).removeprefix('Ansem on ')}, {at(asked)}.")
+        else:
+            said.append(f"The earliest recording with Ansem on it that names {name} is "
+                        f"{on_the({**asked, 'by': ''})}, {at(asked)}"
+                        + (f", and it was {by} who said it." if by else "."))
     elif asked is not None:
         said.append(f"The earliest {archive_name(asked['show'])} recording we have that names "
                     f"{name} is from {at(asked)}.")
@@ -377,6 +386,9 @@ def answer(subject: dict, begins: dict,
                     + listed([f"{on_the(r)} ({clock(r['t'])})" for r in first]) + ".")
     elif only:
         said.append(f"The earliest on any show is {on_the(first[0])}, {at(first[0])}.")
+    elif first[0].get("by"):
+        said.append(f"The first we have on record naming {name} is "
+                    f"{on_the(first[0])}, {at(first[0])}.")
     else:
         said.append(f"The earliest recording we have that names {name} is "
                     f"{on_the(first[0])}, {at(first[0])}.")
