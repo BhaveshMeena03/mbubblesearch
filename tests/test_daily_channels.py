@@ -119,6 +119,14 @@ def test_market_bubble_summaries_are_refreshed_and_committed():
     assert "shelves+=(data/summaries.json.gz)" in SCRIPT
 
 
+def test_new_mcg_interviews_are_put_on_the_videos_clock_and_committed():
+    """After the ingest, whose shelf says which video each day's show is."""
+    paired = SCRIPT.index("scripts/pair_mcg_interviews.py")
+    assert SCRIPT.index("scripts/ingest_mcg.py") < paired
+    assert paired < SCRIPT.index('git diff --quiet -- "${shelves[@]}"')
+    assert "data/mcg_interview_clock.json" in SCRIPT
+
+
 def test_threadguys_x_broadcasts_are_paired_every_morning_and_committed():
     """The extension's button on his posts needs each new broadcast paired;
     after the notes, so a show paired today already has its summary."""

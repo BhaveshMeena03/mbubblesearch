@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#080b09">
+<title>Ask the MCG interviews</title>
+<link rel="icon" type="image/png" sizes="48x48" href="/demo/icon-48.png">
+<!--
+  Private: for MCG to try. Not linked from anywhere, and the page itself
+  holds nothing. Everything on it comes from /v1/mcg/interviews, which
+  wants the code. The code travels in the part of the link after the #,
+  which a browser never sends to a server or to the next site.
+-->
+<style>
+  @font-face{font-family:"Instrument Serif";
+    src:url("/demo/fonts/InstrumentSerif-Regular.ttf") format("truetype");font-display:swap}
+  @font-face{font-family:"InterV";
+    src:url("/demo/fonts/Inter-Variable.ttf") format("truetype");font-weight:100 900;font-display:swap}
+  :root{
+    --void:#080b09; --deck:#0f1411; --deck-2:#131a16; --edge:#1c241f; --edge-2:#2c3a31;
+    --ink:#e8f2ea; --ink-2:#a9b8ae; --ink-3:#8b9c91; --mint:#6ecf9e; --warn:#f0b45c;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--void);color:var(--ink);overflow-x:hidden;
+    font:16px/1.55 "InterV",-apple-system,BlinkMacSystemFont,sans-serif;-webkit-font-smoothing:antialiased}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;
+    background:radial-gradient(760px 420px at 50% -8%,rgba(110,207,158,.10),transparent 70%)}
+  .wrap{position:relative;max-width:920px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+  [hidden]{display:none!important}
+  button,input{font:inherit;color:inherit}
+  button{cursor:pointer}
+  a{color:var(--mint)}
+  :focus-visible{outline:2px solid var(--mint);outline-offset:3px;border-radius:3px}
+
+  header{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;justify-content:space-between;
+    padding:24px 0 16px;border-bottom:1px solid var(--edge);color:var(--ink-3);font-size:13.5px}
+  header b{font:400 22px/1.2 "Instrument Serif",Georgia,serif;color:var(--ink)}
+  h1{font:400 clamp(38px,6.4vw,62px)/1.02 "Instrument Serif",Georgia,serif;letter-spacing:-.9px;
+    margin:clamp(34px,6vw,60px) 0 0}
+  h1 em{color:var(--mint)}
+  .lede{color:var(--ink-2);font-size:17px;max-width:54ch;margin:16px 0 0}
+
+  form.ask{display:flex;margin:28px 0 0;border:1px solid var(--edge-2);border-radius:6px;
+    background:var(--deck);overflow:hidden}
+  form.ask:focus-within{border-color:var(--mint);box-shadow:0 0 0 4px rgba(110,207,158,.12)}
+  form.ask input{flex:1;min-width:0;border:0;outline:0;background:none;padding:17px 18px;font-size:17px}
+  ::placeholder{color:var(--ink-3);opacity:1}
+  .go{background:var(--mint);color:#06120c;border:0;padding:0 26px;font-weight:650}
+  .go:hover{filter:brightness(1.08)}
+  .go:disabled{background:var(--edge-2);color:var(--ink-3);cursor:default}
+  .scope{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin:12px 0 0;color:var(--ink-3);font-size:14px}
+  .scope strong{color:var(--ink);font-weight:600}
+  .plain{background:none;border:0;padding:4px 0;color:var(--mint);text-align:left}
+  .plain:hover{text-decoration:underline}
+  .tries{margin:18px 0 0;display:flex;flex-direction:column;align-items:flex-start}
+  .tries .plain{color:var(--ink-2);font-size:15px;padding:5px 0}
+  .tries .plain:hover{color:var(--ink)}
+
+  #out{margin:44px 0 0;scroll-margin-top:16px}
+  .asked{color:var(--ink-3);font-size:14px;margin:0 0 10px;overflow-wrap:anywhere}
+  .answer{font-size:18px;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}
+  .cite,.at{color:var(--mint);font-variant-numeric:tabular-nums;white-space:nowrap}
+  .cite{text-decoration:none;font-size:.88em;padding:1px 6px;border:1px solid rgba(110,207,158,.35);
+    border-radius:4px;background:rgba(110,207,158,.07)}
+  .cite:hover{background:rgba(110,207,158,.16);border-color:var(--mint)}
+  .wait{color:var(--ink-3)}
+  #play{margin:22px 0 0;scroll-margin-top:12px}
+  #play iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:6px;background:#000}
+  #play p{color:var(--ink-3);font-size:13.5px;margin:8px 0 0}
+
+  h2{font:400 27px/1.15 "Instrument Serif",Georgia,serif;margin:0}
+  .said{margin:34px 0 0}
+  .talk{margin:14px 0 0;padding:16px 18px;border:1px solid var(--edge);border-radius:6px;background:var(--deck)}
+  .talk h3{font-size:15px;line-height:1.4;font-weight:600;margin:0;overflow-wrap:anywhere}
+  .talk h3 span{color:var(--ink-3);font-weight:400}
+  .talk h3 a{font-weight:400;font-size:14px;margin-left:8px;white-space:nowrap}
+  .line{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;margin:12px 0 0;color:var(--ink-3);font-size:15px}
+  .line .at{background:none;border:0;padding:0;text-align:left;align-self:start;font-size:14px}
+  .line .at:hover{text-decoration:underline}
+  .line p{margin:0;overflow-wrap:anywhere}
+  .line p b{font-weight:600;color:var(--ink-2)}
+  .line.used{color:var(--ink)}
+  .line.used p b{color:var(--mint)}
+
+  .wrong{margin:22px 0 0;font-size:14.5px;color:var(--ink-3)}
+  .wrong form{display:flex;gap:8px;margin:8px 0 0;max-width:620px}
+  .wrong input,.find{flex:1;min-width:0;background:var(--deck);border:1px solid var(--edge-2);
+    border-radius:6px;padding:10px 12px;font-size:16px}
+  .small{background:none;border:1px solid var(--edge-2);border-radius:6px;padding:0 16px;color:var(--ink)}
+  .small:hover{border-color:var(--mint);color:var(--mint)}
+
+  .all{margin:64px 0 0;border-top:1px solid var(--edge);padding:26px 0 0}
+  .all p{color:var(--ink-2);margin:8px 0 16px}
+  .find{width:100%}
+  ul{list-style:none;margin:12px 0 0;padding:0}
+  li button{display:grid;grid-template-columns:104px minmax(0,1fr) 62px;gap:14px;align-items:baseline;
+    width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--edge);padding:12px 6px}
+  li button:hover{background:var(--deck)}
+  li button[aria-pressed=true]{background:var(--deck-2);box-shadow:inset 3px 0 0 var(--mint)}
+  li span{color:var(--ink-3);font-size:13.5px;font-variant-numeric:tabular-nums}
+  li span:last-child{text-align:right}
+  li b{font-weight:600;overflow-wrap:anywhere}
+  li i{font-style:normal;color:var(--ink-3)}
+
+  footer{margin:56px 0 40px;border-top:1px solid var(--edge);padding:18px 0 0;color:var(--ink-3);font-size:13.5px}
+  #gate{max-width:440px;margin:16vh auto 0}
+  #gate form{display:flex;gap:8px;margin:20px 0 0}
+  #gate .go{border-radius:6px}
+  .bad{color:var(--warn);margin:12px 0 0;font-size:14.5px}
+  @media(max-width:560px){
+    form.ask{flex-direction:column}
+    form.ask .go{padding:14px}
+    .line{grid-template-columns:minmax(0,1fr);gap:2px}
+    li button{grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}
+    li span:first-child{grid-column:1;grid-row:2}
+    li span:last-child{grid-column:2;grid-row:1}
+    .wrong form,#gate form{flex-direction:column}
+    .small,#gate .go{padding:11px 16px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section id="gate" hidden>
+    <h2>Ask the MCG interviews</h2>
+    <form id="open">
+      <input class="find" id="code" type="password" autocomplete="off" aria-label="Access code" placeholder="Access code">
+      <button class="go" type="submit">Open</button>
+    </form>
+    <p class="bad" id="shut" role="alert" hidden></p>
+  </section>
+
+  <div id="page" hidden>
+    <header><b>MCG interviews</b><span id="state" role="status"></span></header>
+    <h1>Ask what was said<br>on <em>MCG</em>.</h1>
+    <p class="lede">Answered from MCG's own transcripts and nothing else. Every answer names who said it and plays the second they said it.</p>
+
+    <form class="ask" id="ask">
+      <input id="q" type="search" maxlength="600" autocomplete="off" aria-label="Your question" placeholder="what is Orbio and who built it">
+      <button class="go" id="go" type="submit">Ask</button>
+    </form>
+    <div class="scope" id="scope"></div>
+    <div class="tries" id="tries"></div>
+
+    <section id="out" hidden>
+      <p class="asked" id="asked"></p>
+      <div class="answer" id="answer" aria-live="polite"></div>
+      <div id="play"></div>
+      <div class="said" id="said" hidden></div>
+      <div class="wrong" id="wrong" hidden></div>
+    </section>
+
+    <section class="all">
+      <h2>Every interview</h2>
+      <p>Pick one to ask only that interview.</p>
+      <input class="find" id="find" type="search" autocomplete="off" aria-label="Find an interview" placeholder="Project, guest or date">
+      <ul id="list"></ul>
+      <button class="plain" id="more" type="button" hidden></button>
+    </section>
+    <footer>A private test page by <a href="https://x.com/Lexx_eth" target="_blank" rel="noopener">Lex</a>. Answers are written by a language model reading MCG's transcripts. Questions asked here are saved so the misses can be fixed.</footer>
+  </div>
+</div>
+<script src="/demo/cite.js"></script>
+<script>
+(function(){
+  "use strict";
+  var $ = function(id){ return document.getElementById(id); };
+  var API = "/v1/mcg/interviews", KEEP = "mcg-interviews-code";
+  var TRIES = ["Which projects said they do buybacks?",
+               "How did Rip Cars test LEGO, and what did it sell?",
+               "What did founders say about Robinhood Chain?"];
+  var code = "", rows = [], only = null, showing = 14, busy = false, last = null;
+
+  function make(tag, cls, text){
+    var el = document.createElement(tag);
+    if (cls) el.className = cls;
+    if (text !== undefined) el.textContent = text;
+    return el;
+  }
+  function button(cls, text, press){
+    var b = make("button", cls, text); b.type = "button"; b.onclick = press; return b;
+  }
+  function clock(s){
+    s = Math.max(0, Math.floor(s));
+    var h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = ("0" + s % 60).slice(-2);
+    return h ? h + ":" + ("0" + m).slice(-2) + ":" + x : m + ":" + x;
+  }
+  function day(iso){
+    var d = new Date(iso + "T00:00:00Z");
+    return isNaN(d) ? iso : d.toLocaleDateString("en-GB", {day:"numeric", month:"short", year:"numeric", timeZone:"UTC"});
+  }
+  function who(r){ return r.guests.length ? " with " + r.guests.join(", ") : ""; }
+  function call(path, body){
+    var ask = {headers: {"X-Page-Code": code}, cache: "no-store"};
+    if (body) { ask.method = "POST"; ask.headers["Content-Type"] = "application/json"; ask.body = JSON.stringify(body); }
+    return fetch(API + path, ask).then(function(res){
+      if (!res.ok) { var e = new Error("status " + res.status); e.status = res.status; throw e; }
+      return res;
+    });
+  }
+
+  /* the door */
+  function remember(v){ try { v ? localStorage.setItem(KEEP, v) : localStorage.removeItem(KEEP); } catch (e) {} }
+  function shut(why){
+    $("page").hidden = true; $("gate").hidden = false;
+    $("shut").textContent = why || ""; $("shut").hidden = !why; $("code").focus();
+  }
+  function enter(given, typed){
+    code = given;
+    load().then(function(){
+      remember(code); $("gate").hidden = true; $("page").hidden = false; $("q").focus({preventScroll: true});
+    }).catch(function(err){
+      if (err.status === 401) { remember(""); shut(typed ? "That code does not open this page." : "This link has an old code. Ask Lex for a new one."); }
+      else if (err.status === 429) shut("Too many tries. Wait a minute and try again.");
+      else shut("Could not reach the page. Check your connection and try again.");
+    });
+  }
+  $("open").onsubmit = function(e){ e.preventDefault(); var v = $("code").value.trim(); if (v) enter(v, true); };
+
+  /* the list */
+  function load(){
+    return call("").then(function(res){ return res.json(); }).then(function(d){
+      rows = d.interviews; state(d); scope(); draw();
+      // Still being read: a server that has just started.
+      if (!d.ready) setTimeout(function(){ load().catch(function(){}); }, 6000);
+    });
+  }
+  function state(d){
+    if (!d.ready) { $("state").textContent = "Loading the interviews, " + d.count + (d.expected ? " of " + d.expected : "") + " so far"; return; }
+    var min = Math.round((Date.now() / 1000 - d.read_at) / 60);
+    $("state").textContent = d.count + " interviews, checked for changes " + (min < 2 ? "just now" : min + " minutes ago");
+  }
+  function scope(){
+    var box = $("scope"); box.textContent = "";
+    if (!only) { box.appendChild(make("span", "", rows.length ? "Asking all " + rows.length + " interviews" : "")); return; }
+    box.appendChild(make("span", "", "Asking only"));
+    box.appendChild(make("strong", "", only.project + who(only) + ", " + day(only.date)));
+    box.appendChild(button("plain", "Ask all of them", function(){ pick(null); $("q").focus(); }));
+  }
+  function pick(r){
+    only = r; scope(); draw();
+    $("q").placeholder = r ? "what did they say about the token" : "what is Orbio and who built it";
+  }
+  function draw(){
+    var want = $("find").value.toLowerCase().split(/\s+/).filter(Boolean);
+    var found = rows.filter(function(r){
+      var hay = [r.project, r.names.join(" "), r.guests.join(" "), r.date, day(r.date)].join(" ").toLowerCase();
+      return want.every(function(w){ return hay.indexOf(w) > -1; });
+    });
+    var list = $("list"); list.textContent = "";
+    found.slice(0, showing).forEach(function(r){
+      var li = make("li"), b = button("", "", function(){
+        pick(only && only.id === r.id ? null : r);
+        if (only) { $("ask").scrollIntoView({block: "center", behavior: "smooth"}); $("q").focus({preventScroll: true}); }
+      });
+      b.setAttribute("aria-pressed", String(!!only && only.id === r.id));
+      b.appendChild(make("span", "", day(r.date)));
+      var name = make("b", "", r.project); name.appendChild(make("i", "", who(r)));
+      b.appendChild(name); b.appendChild(make("span", "", r.minutes + " min"));
+      li.appendChild(b); list.appendChild(li);
+    });
+    if (!found.length && rows.length) list.appendChild(make("li", "wait", "No interview matches that."));
+    $("more").hidden = found.length <= showing;
+    $("more").textContent = "Show all " + found.length;
+  }
+  $("find").oninput = function(){ showing = 14; draw(); };
+  $("more").onclick = function(){ showing = 1e4; draw(); };
+
+  /* playing a second of it */
+  function play(hit, sec, line){
+    var id = Cite.ytId(hit.deep_link);
+    if (!id) { window.open(hit.page || hit.deep_link, "_blank", "noopener"); return; }
+    var box = $("play"); box.textContent = "";
+    var f = make("iframe");
+    f.src = "https://www.youtube.com/embed/" + id + "?autoplay=1&start=" + Math.max(0, Math.floor(sec) - 1);
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen = true;
+    f.title = hit.title + " at " + clock(sec);
+    box.appendChild(f);
+    box.appendChild(make("p", "", hit.title + ", " + day(hit.published_at) + ", from " + clock(sec)));
+    box.scrollIntoView({block: "nearest", behavior: "smooth"});
+  }
+
+  /* the lines an answer stands on, who said them and what was around them */
+  function spoken(tokens, hits){
+    var box = $("said"), groups = [], by = {};
+    function group(hit){
+      if (!by[hit.interview]) { by[hit.interview] = {hit: hit, lines: {}}; groups.push(by[hit.interview]); }
+      return by[hit.interview];
+    }
+    function put(hit, n, used){
+      var line = hit.lines[n]; if (!line) return;
+      var g = group(hit), key = hit.start_seconds + ":" + n;
+      if (!g.lines[key]) g.lines[key] = {t: line.t, n: n, from: hit.start_seconds, line: line, hit: hit};
+      if (used) g.lines[key].used = true;
+    }
+    tokens.forEach(function(t){
+      if (!t.hit) return;
+      var at = 0;
+      t.hit.lines.forEach(function(l, n){ if (l.t <= t.sec + 1) at = n; });
+      put(t.hit, at - 1); put(t.hit, at, true); put(t.hit, at + 1);
+    });
+    var cited = groups.length > 0;
+    if (!cited) hits.slice(0, 3).forEach(function(h){ put(h, 0); put(h, 1); });
+    box.textContent = ""; box.hidden = !groups.length;
+    if (!groups.length) return;
+    box.appendChild(make("h2", "", cited ? "What was said" : "The closest passages"));
+    groups.forEach(function(g){
+      var talk = make("div", "talk"), head = make("h3", "", g.hit.title);
+      head.appendChild(make("span", "", ", " + day(g.hit.published_at)));
+      if (/^https:\/\//.test(g.hit.page)) {
+        var a = make("a", "", "On MCG"); a.href = g.hit.page; a.target = "_blank"; a.rel = "noopener"; head.appendChild(a);
+      }
+      talk.appendChild(head);
+      Object.keys(g.lines).map(function(k){ return g.lines[k]; }).sort(function(a, b){
+        return a.t - b.t || a.from - b.from || a.n - b.n;
+      }).forEach(function(x){
+        var row = make("div", "line" + (x.used ? " used" : "")), p = make("p");
+        var b = button("at", clock(x.t), function(){ play(x.hit, x.t); });
+        b.setAttribute("aria-label", "Play from " + clock(x.t));
+        p.appendChild(make("b", "", (x.line.speaker || "Not named") + ": "));
+        p.appendChild(document.createTextNode(x.line.text));
+        row.appendChild(b); row.appendChild(p); talk.appendChild(row);
+      });
+      box.appendChild(talk);
+    });
+  }
+
+  function wrong(){
+    var box = $("wrong"); box.textContent = ""; box.hidden = false;
+    box.appendChild(button("plain", "Is this wrong?", function(){
+      box.textContent = "";
+      var f = make("form"), i = make("input"), sent = last;
+      i.maxLength = 600; i.placeholder = "What should it have said?"; i.setAttribute("aria-label", "What should it have said?");
+      f.appendChild(i); var b = make("button", "small", "Send"); b.type = "submit"; f.appendChild(b);
+      f.onsubmit = function(e){
+        e.preventDefault(); b.disabled = true;
+        call("/wrong", {query: sent.query, answer: sent.answer.slice(0, 6000), note: i.value.trim()}).then(function(){
+          box.textContent = "Thanks, saved. I will look at it.";
+        }).catch(function(){ b.disabled = false; b.textContent = "Try again"; });
+      };
+      box.appendChild(f); i.focus();
+    }));
+  }
+
+  /* asking */
+  var TROUBLE = {429: "That is a lot of questions at once. Give it a minute and ask again.",
+                 503: "The interviews are still loading. Try again in a minute.",
+                 504: "That one took too long to come back. Try again."};
+  function ask(question){
+    question = question.trim();
+    if (busy || question.length < 2) return;
+    busy = true; $("go").disabled = true; $("q").value = question;
+    $("out").hidden = false; $("tries").hidden = true;
+    $("asked").textContent = question + (only ? " (only " + only.project + ", " + day(only.date) + ")" : "");
+    $("answer").className = "answer wait"; $("answer").textContent = "Reading the interviews\u2026";
+    $("play").textContent = ""; $("said").hidden = true; $("wrong").hidden = true;
+    var hits = [], said = "", tokens = [], stop = new AbortController();
+    var bell = setTimeout(function(){ stop.abort(); }, 75000);
+    function pressed(t){ play(t.hit, t.sec); }
+    function paint(done){
+      $("answer").className = "answer";
+      tokens = Cite.paint($("answer"), said, hits, pressed, done);
+    }
+    stream({query: question, interview: only ? only.id : null}, stop.signal, function(ev, p){
+      if (ev === "hits") hits = Array.isArray(p) ? p : [];
+      else if (ev === "error") throw new Error("stream failed");
+      else if ((ev === "message" || ev === "refusal") && p && typeof p.text === "string") { said += p.text; paint(false); }
+    }).then(function(){
+      if (!said) { $("answer").textContent = "Nothing came back for that. Try asking it another way."; return; }
+      paint(true); spoken(tokens, hits);
+      last = {query: question, answer: said}; wrong();
+    }).catch(function(err){
+      if (err && err.status === 401) { remember(""); return shut("The code changed. Ask Lex for the new one."); }
+      if (said) { paint(true); spoken(tokens, hits); $("answer").appendChild(make("p", "wait", "The connection dropped before the end.")); return; }
+      $("answer").textContent = (err && TROUBLE[err.status]) || (err && err.name === "AbortError" ? TROUBLE[504] : "Could not reach the interviews. Check your connection and try again.");
+    }).then(function(){ clearTimeout(bell); busy = false; $("go").disabled = false; });
+  }
+  function stream(body, signal, on){
+    return Cite.stream(API + "/search/stream", body, signal, on, {"X-Page-Code": code});
+  }
+  $("ask").onsubmit = function(e){ e.preventDefault(); ask($("q").value); };
+  TRIES.forEach(function(t){ $("tries").appendChild(button("plain", t, function(){ pick(null); ask(t); })); });
+
+  /* in */
+  function linked(){
+    var given = "";
+    try { given = decodeURIComponent((location.hash || "").slice(1)); } catch (e) {}
+    if (given) history.replaceState(null, "", location.pathname);   // not left in the address bar
+    return given;
+  }
+  // The link pasted into a tab that is already here changes the # and loads nothing.
+  window.addEventListener("hashchange", function(){ var c = linked(); if (c) enter(c, false); });
+  var kept = "", given = linked();
+  try { kept = localStorage.getItem(KEEP) || ""; } catch (e) {}
+  if (given || kept) enter(given || kept, false); else shut("");
+})();
+</script>
+</body>
+</html>

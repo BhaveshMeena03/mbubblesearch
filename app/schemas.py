@@ -180,6 +180,27 @@ class PodcastSearchRequest(BaseModel):
     top_k: int | None = None
 
 
+class InterviewAskRequest(BaseModel):
+    """A question on the MCG interviews page, to all of them or to one."""
+
+    query: str = Field(..., min_length=2, max_length=600)
+    interview: str | None = Field(default=None, max_length=120)
+
+    @field_validator("query")
+    @classmethod
+    def _not_blank(cls, value: str) -> str:
+        value = " ".join(value.split())
+        if len(value) < 2:
+            raise ValueError("ask something")
+        return value
+
+
+class WrongAnswerRequest(BaseModel):
+    query: str = Field(..., min_length=1, max_length=600)
+    answer: str = Field(default="", max_length=6000)
+    note: str = Field(default="", max_length=600)
+
+
 class EpisodeAskRequest(BaseModel):
     """A question typed on one episode's page."""
 

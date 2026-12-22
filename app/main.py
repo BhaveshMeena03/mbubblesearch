@@ -10,6 +10,7 @@ Endpoints:
 import asyncio
 import contextlib
 import gzip
+import hmac
 import json
 import logging
 import mimetypes
@@ -66,6 +67,7 @@ from . import (
 from . import calls as on_air_calls
 from . import guests as guest_pages
 from . import mcg_guests as mcg_guest_index
+from . import mcg_interviews as own_words
 from . import polymarket as ticker_markets
 from . import posts as posts_page
 from .agent import REFUSAL_MESSAGE, ConciergeAgent
@@ -102,11 +104,13 @@ from .schemas import (
     Episode,
     EpisodeAskRequest,
     IngestDocument,
+    InterviewAskRequest,
     PodcastHit,
     PodcastSearchRequest,
     PodcastSearchResponse,
     QuoteCheckRequest,
     RetrievedChunk,
+    WrongAnswerRequest,
     XAskRequest,
     his_own,
 )
@@ -524,6 +528,17 @@ async def lifespan(app: FastAPI):
         logger.warning("the posts index did not start: %s", exc)
         app.state.posts = None
 
+    # MCG's interviews from MCG's own transcripts, on a private page. Only
+    # where both its settings are: see app/mcg_interviews.py.
+    app.state.mcg_interviews = None
+    if get_settings().mcg_api_key and get_settings().mcg_page_code:
+        try:
+            app.state.mcg_interviews = own_words.MCGInterviews(ledger=app.state.usage)
+            app.state.mcg_interviews.start()
+        except Exception as exc:                                # noqa: BLE001
+            logger.warning("the MCG interviews did not start: %s", exc)
+            app.state.mcg_interviews = None
+
     app.state.agent = ConciergeAgent(ledger=app.state.usage)
     app.state.clawpump_agent = ClawPumpAgent(ledger=app.state.usage)
     app.state.pipeline = IngestionPipeline()
@@ -632,6 +647,8 @@ async def lifespan(app: FastAPI):
         for t in traffic_tasks:
             t.cancel()
         await TRAFFIC.close()
+        if app.state.mcg_interviews:
+            await app.state.mcg_interviews.stop()
         task = app.state.x_bot_task
         if task:
             task.cancel()
@@ -4678,6 +4695,93 @@ async def mcg_search_stream(
                for e in _mcg_episodes()}
     return _archive_stream(index, body.query, body.top_k, lengths,
                            answers, surface="mcg-stream")
+
+
+# ─── MCG's interviews, from MCG's own transcripts ─────────────────────────
+#
+# A page for MCG to try, not one of the archives: nothing links to it, no
+# search engine may keep it, and every route wants the code. Without the
+# two settings it is not there at all.
+
+_saves: set[asyncio.Task] = set()
+
+
+def _interviews(request: Request) -> own_words.MCGInterviews:
+    index = getattr(request.app.state, "mcg_interviews", None)
+    code = get_settings().mcg_page_code
+    if index is None or not code:
+        raise HTTPException(status_code=404, detail="Not Found")
+    given = request.headers.get("x-page-code", "")
+    if not hmac.compare_digest(given.encode(), code.encode()):
+        raise HTTPException(status_code=401, detail="That code does not open this page.")
+    return index
+
+
+def _save_question(question: str, answer: str, answered: bool,
+                   where: str | None = None) -> None:
+    """Kept so a miss can be found and fixed. The page says it is. Only on
+    the server: a question asked while testing is not a reader's."""
+    if not os.environ.get("RENDER_GIT_COMMIT"):
+        return
+    log = QuestionLog()
+    task = asyncio.create_task(log.record(
+        question, source="mcg-interviews", answered=answered,
+        episode=where, reply=answer))
+    _saves.add(task)                 # or it can be collected before it runs
+    task.add_done_callback(_saves.discard)
+
+
+@app.get("/mcg/interviews", include_in_schema=False)
+async def mcg_interviews_page(request: Request) -> FileResponse:
+    if getattr(request.app.state, "mcg_interviews", None) is None:
+        raise HTTPException(status_code=404, detail="Not Found")
+    return FileResponse(_ROOT / "demo" / "mcg-interviews.html",
+                        headers={"X-Robots-Tag": "noindex, nofollow",
+                                 "Cache-Control": "no-cache",
+                                 "Referrer-Policy": "strict-origin-when-cross-origin"})
+
+
+@app.get("/v1/mcg/interviews", dependencies=[Depends(public_rate_limit)],
+         include_in_schema=False)
+async def mcg_interviews_list(request: Request) -> JSONResponse:
+    return JSONResponse(_interviews(request).listing(),
+                        headers={"Cache-Control": "no-store"})
+
+
+@app.post("/v1/mcg/interviews/search/stream", include_in_schema=False,
+          dependencies=[Depends(public_rate_limit), Depends(global_rate_limit),
+                        Depends(_interviews),
+                        Depends(per_client_daily), Depends(daily_budget)])
+async def mcg_interviews_search(
+    body: InterviewAskRequest, request: Request,
+    answers: AnswerCache = Depends(get_answers),
+) -> StreamingResponse:
+    index = _interviews(request)
+    shelf = index.shelf
+    if shelf is None:
+        raise HTTPException(status_code=503, detail="The interviews are still loading.")
+    if body.interview and body.interview not in shelf.interviews:
+        raise HTTPException(status_code=404, detail="No interview by that name.")
+    _track("mcg_interview_searches", q=body.query[:120])
+
+    def done(answer: str) -> None:
+        _save_question(body.query, answer, not answer.startswith(own_words.MISSING),
+                       body.interview)
+
+    # The version is in the key: a transcript they correct must not be
+    # answered from what was stored before it.
+    return _archive_stream(own_words.Asked(index, body.interview, done), body.query,
+                           None, {}, answers,
+                           surface=f"mcg-interviews-{shelf.version}-{body.interview or ''}")
+
+
+@app.post("/v1/mcg/interviews/wrong", status_code=204, include_in_schema=False,
+          dependencies=[Depends(public_rate_limit), Depends(_interviews)])
+async def mcg_interviews_wrong(body: WrongAnswerRequest) -> Response:
+    """The reader says an answer is wrong, and what it should have been."""
+    _track("mcg_interview_wrong", q=body.query[:120])
+    _save_question(f"WRONG: {body.query}", f"{body.note}\n---\n{body.answer}", False)
+    return Response(status_code=204)
 
 
 # ─── clips ────────────────────────────────────────────────────────────────

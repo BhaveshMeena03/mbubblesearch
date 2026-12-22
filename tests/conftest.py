@@ -32,6 +32,9 @@ os.environ.setdefault("PINECONE_API_KEY", "test-key")
 os.environ.setdefault("ADMIN_TOKEN", "test-admin-token")
 # Usage history lives in Pinecone; a test app must neither read nor write it.
 os.environ["TRAFFIC_ENABLED"] = "false"
+# Nor may it read MCG's interviews with a key found in a local .env.
+os.environ["MCG_API_KEY"] = ""
+os.environ["MCG_PAGE_CODE"] = ""
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 

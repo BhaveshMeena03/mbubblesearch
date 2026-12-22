@@ -337,9 +337,11 @@
   // "could not reach the archive", and with no status when the browser
   // cannot read a stream at all, so the page can fall back to the plain
   // endpoint. A throw inside on() ends the stream the same way.
-  function stream(url, body, signal, on) {
-    return fetch(url, {method: "POST", signal: signal,
-                       headers: {"Content-Type": "application/json"},
+  // `extra` is headers a page's own requests carry, like an access code.
+  function stream(url, body, signal, on, extra) {
+    var headers = {"Content-Type": "application/json"};
+    for (var name in extra || {}) headers[name] = extra[name];
+    return fetch(url, {method: "POST", signal: signal, headers: headers,
                        body: JSON.stringify(body)})
       .then(function (res) {
         if (!res.ok) {

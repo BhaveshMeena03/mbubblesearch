@@ -58,6 +58,13 @@ services:
       # simply stop placing clips -- quietly, with nothing failing.
       - key: GROQ_API_KEY
         sync: false
+      # The private page over MCG's own interviews, /mcg/interviews. Their
+      # API key, and the code that opens the page. Without both the page
+      # and its routes answer 404.
+      - key: MCG_API_KEY
+        sync: false
+      - key: MCG_PAGE_CODE
+        sync: false
       # An outbound residential proxy for the clip downloader.
       #
       # Market Bubble clips come from X broadcast replays, which this

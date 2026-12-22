@@ -311,6 +311,16 @@ class Settings(BaseSettings):
     # raising. Local mlx_whisper is not an option on the server -- it is
     # Apple Silicon only, and the box is Linux.
     groq_api_key: str | None = None
+
+    # MCG's own API (docs.mcgsignal.com), for the private page over their
+    # interviews: app/mcg_interviews.py. The page and its routes do not exist
+    # until both are set. The code is what opens the page.
+    mcg_api_key: str | None = None
+    mcg_page_code: str | None = None
+    # What answers on that page. On 15 of its hardest questions, with the same
+    # passages, Haiku 4.5 got four wrong and cited lines that do not exist;
+    # this got none wrong, in about six seconds.
+    mcg_page_model: str = "claude-sonnet-5-6"
     # Prices for the who-was-early board. Without it only the keyless
     # public endpoints work, and none of the onchain ones.
     coingecko_api_key: str | None = None
@@ -489,6 +499,7 @@ class Settings(BaseSettings):
         "anthropic_api_key", "voyage_api_key", "pinecone_api_key",
         "admin_token", "x_api_key", "x_api_secret", "x_access_token",
         "x_access_secret", "groq_api_key", "coingecko_api_key",
+        "mcg_api_key", "mcg_page_code",
         mode="before",
     )
     @classmethod

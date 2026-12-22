@@ -193,7 +193,13 @@ if [[ $mode == all ]]; then
   # is which show and measures how far apart the two clocks are. One search
   # on X, about half a cent a morning, and three minutes of audio per show.
   echo "-- mcg on x"
-  limit 45 .venv/bin/python -u scripts/pair_mcg_broadcasts.py || status=1
+  limit 40 .venv/bin/python -u scripts/pair_mcg_broadcasts.py || status=1
+
+  # Where each new MCG interview sits in the show's video, for the private
+  # page over their transcripts. One request to MCG's API for each interview
+  # not yet on file, and that show's captions from YouTube.
+  echo "-- mcg interviews' clock"
+  limit 5 .venv/bin/python -u scripts/pair_mcg_interviews.py || status=1
 
   # Notes for ThreadGuy's newest uploads. Already-written ones are skipped,
   # so a morning pays for what arrived overnight and nothing else: one model
@@ -332,7 +338,8 @@ shelves=(data/threadguy_index.json data/mcg_index.json data/rasmr_index.json
 # Market Bubble's own files, for what add_x_recordings.py indexed. Not
 # data/speaker_map.json: rebuilding it moves other episodes' labels, and
 # a person merges the new entry by hand.
-for kept in data/mcg_broadcast_links.json data/threadguy_broadcast_links.json \
+for kept in data/mcg_broadcast_links.json data/mcg_interview_clock.json \
+            data/threadguy_broadcast_links.json \
             data/threadguy_x_broadcasts.json data/mcg_summaries.json.gz \
             data/episode_questions.json \
             data/first_said.json data/first_mentions.json \

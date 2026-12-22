@@ -22,6 +22,7 @@ data/
 !data/terms_elon.json.gz
 !data/terms_tradfi.json.gz
 !data/mcg_guests.json
+!data/mcg_interview_clock.json
 # The clipper's source of the media URL and the per-second segments.
 # Gzipped because the raw file is 7.6MB and every ingest rewrites it.
 !data/episodes.json.gz
