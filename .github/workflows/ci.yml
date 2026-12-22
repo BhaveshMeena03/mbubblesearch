@@ -64,7 +64,9 @@ jobs:
         run: |
           mkdir -p ~/ffmpeg-debs
           if ls ~/ffmpeg-debs/*.deb >/dev/null 2>&1; then
-            if timeout 120 sudo apt-get install -y --no-install-recommends --no-download ~/ffmpeg-debs/*.deb \
+            # dpkg and not apt, which prefers its own list's copy of a package
+            # to the same one on disk, and goes to the mirror for it.
+            if timeout 120 sudo dpkg -i ~/ffmpeg-debs/*.deb \
                && ffmpeg -version | head -1 && ffprobe -version | head -1; then
               echo "installed from the kept packages"
               exit 0
@@ -74,7 +76,7 @@ jobs:
           fi
           for attempt in 1 2 3 4; do
             if timeout 150 sudo apt-get update -o Acquire::Retries=3 \
-               && timeout 150 sudo apt-get install -y --no-install-recommends \
+               && timeout 150 sudo apt-get install -y --fix-broken --no-install-recommends \
                     -o APT::Keep-Downloaded-Packages=true ffmpeg; then
               cp /var/cache/apt/archives/*.deb ~/ffmpeg-debs/ || true
               ls ~/ffmpeg-debs | wc -l
