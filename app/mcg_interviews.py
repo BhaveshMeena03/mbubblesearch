@@ -117,6 +117,15 @@ headings. Do not mention \
 excerpts, lines or a calendar to the reader. NEVER write a URL."""
 
 
+# Added when the reader picked one interview. Without it the answer said it had
+# nothing on a project that has an interview of its own.
+ONLY = """\
+The reader is asking only this one interview. If it does not answer the \
+question, start with exactly "That isn't in this interview.", add what it \
+does say that is close to it, if anything is, and end with "You can ask all \
+of them instead." Do not say what the other interviews do or do not cover."""
+
+
 class InterviewHit(PodcastHit):
     """A passage, with its lines kept apart so the page can show who spoke."""
 
@@ -126,6 +135,7 @@ class InterviewHit(PodcastHit):
     interview: str = ""
     page: str = ""
     lines: list[dict] = Field(default_factory=list)
+    only: bool = Field(default=False, exclude=True)
 
 
 # --- reading their API -----------------------------------------------------
@@ -649,7 +659,7 @@ class MCGInterviews(PodcastIndex):
                 room -= shelf.interviews[key].words
         hits = [p.hit(1.0) for key in whole for p in shelf.of[key]]
         if episode_id:
-            return hits
+            return [hit.model_copy(update={"only": True}) for hit in hits]
 
         keep = top_k or 12
         # One from each list in turn, so the order still means something if
@@ -681,6 +691,8 @@ class MCGInterviews(PodcastIndex):
     def _build_request(self, query: str, hits: list[InterviewHit],
                        instruction: str | None = None,
                        model: str | None = None) -> dict:
+        if hits and all(hit.only for hit in hits):
+            instruction = f"{ONLY}\n\n{instruction}" if instruction else ONLY
         request = super()._build_request(
             query, hits, instruction, model or self._settings.mcg_page_model)
         request["max_tokens"] = max(request["max_tokens"], ANSWER)

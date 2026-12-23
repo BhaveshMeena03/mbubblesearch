@@ -16,6 +16,7 @@ from fastapi.testclient import TestClient
 import app.main as main_module
 from app import mcg_interviews as m
 from app.config import get_settings
+from app.hedging import strip_denial
 
 
 def line(at, speaker, text, end=None):
@@ -119,6 +120,21 @@ def test_the_page_has_its_own_model_and_room_for_a_list(monkeypatch):
     asked = made._build_request("what is zorvex", [])
     assert asked["model"] == made._settings.mcg_page_model != made._settings.search_model
     assert asked["max_tokens"] >= 1600
+
+
+def test_asking_one_interview_never_speaks_for_the_others(monkeypatch):
+    """Live, 23 Dec 2026: asked about Orbio in Kinetiq's interview, it said
+    nothing was said about Orbio, which has an interview of its own."""
+    made = index(shelf(ZORVEX, STANDARD, *OTHERS), monkeypatch)
+    sent = lambda hits: str(made._build_request("what about standard", hits)["messages"])  # noqa: E731
+    one = asyncio.run(made.retrieve("what about standard", episode_id="mcg-2026-10-16/zorvex"))
+    assert {h.interview for h in one} == {"mcg-2026-10-16/zorvex"}
+    assert "only this one interview" in sent(one)
+    assert "only" not in one[0].model_dump()
+    everyone = asyncio.run(made.retrieve("what does zorvex do"))
+    assert everyone and "only this one interview" not in sent(everyone)
+    kept = "That isn't in this interview. The closest is their fee [16:16]."
+    assert strip_denial(kept) == (kept, None)
 
 
 def test_a_maybe_is_still_put_in_front_of_the_model(monkeypatch):
