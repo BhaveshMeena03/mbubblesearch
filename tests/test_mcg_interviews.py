@@ -137,6 +137,39 @@ def test_asking_one_interview_never_speaks_for_the_others(monkeypatch):
     assert strip_denial(kept) == (kept, None)
 
 
+def test_digging_deeper_looks_past_what_was_already_said(monkeypatch):
+    """Asked for by a reader, 23 Dec 2026: "there may be others" needs a way to them."""
+    again = interview("zorvex", "2026-07-01", [line(600, "Ada", "Boats, the standard way.")])
+    made = index(shelf(ZORVEX, STANDARD, again, *OTHERS), monkeypatch)
+    seen = ["mcg-2026-10-16/zorvex", "mcg-2026-08-10/filler0", "not/one of ours"]
+    hits = asyncio.run(made.dig("which do it the standard way", seen))
+    found = {h.interview for h in hits}
+    assert {f"mcg-2026-08-{n + 10}/filler{n}" for n in range(1, 9)} <= found
+    assert not found & set(seen)
+    assert "mcg-2026-07-01/zorvex" not in found              # told of already, on another day
+    sent = str(made._build_request("which do it the standard way", hits)["messages"])
+    assert "leave them out: Zorvex, Filler0." in sent
+    assert "had" not in hits[0].model_dump()
+
+
+def test_one_long_interview_does_not_fill_a_second_look(monkeypatch):
+    long = interview("zorvex", "2026-10-16", [
+        line(600 + n * 60, "Ada", f"Part {n}. " + "the standard way of doing it " * 40)
+        for n in range(20)])
+    made = index(shelf(long, *OTHERS), monkeypatch)
+    hits = asyncio.run(made.dig("who does it the standard way", []))
+    assert sum(h.interview == "mcg-2026-10-16/zorvex" for h in hits) == m.DEEP_EACH
+    assert len({h.interview for h in hits}) == 10
+
+
+def test_the_words_the_page_looks_for_are_the_ones_the_model_is_given():
+    page = (main_module._ROOT / "demo" / "mcg-interviews.html").read_text()
+    assert m.OTHERS in m.SYSTEM_PROMPT and m.OTHERS in m.DEEPER
+    assert m.OTHERS.rstrip(".").lower() in page
+    kept = f"{m.NOTHING_ELSE} Ada did mention boats [10:06]."
+    assert strip_denial(kept) == (kept, None)
+
+
 def test_a_maybe_is_still_put_in_front_of_the_model(monkeypatch):
     made = index(shelf(ZORVEX, STANDARD, *OTHERS), monkeypatch)
     hits = asyncio.run(made.retrieve("compare zorvex and standard"))
@@ -349,6 +382,27 @@ def test_an_answer_comes_with_the_lines_it_stands_on(page):
     assert hits[0]["lines"][1]["speaker"] == "Ada"
     assert "text" not in hits[0]                             # sent once, as lines
     assert "They lent $900" in got.text
+
+
+def test_dig_deeper_over_the_wire(page):
+    def ask(**body):
+        got = page.post("/v1/mcg/interviews/search/stream", headers=CODE,
+                        json={"query": "what is the fee", **body})
+        assert got.status_code == 200
+        return got.text, {h["interview"] for h in json.loads(
+            got.text.split("event: hits\ndata: ")[1].split("\n")[0])}
+    both = {"mcg-2026-10-16/zorvex", "mcg-2026-09-15/standard"}
+    assert ask()[1]
+    said, found = ask(seen=["mcg-2026-10-16/zorvex"])
+    assert found == {"mcg-2026-09-15/standard"} and "They lent $900" in said
+    # Not the stored answer of the look before it, and no model call for nothing.
+    said, found = ask(seen=sorted(both))
+    assert not found and m.NOTHING_ELSE in said and "They lent" not in said
+    # One interview is read whole already.
+    assert ask(interview="mcg-2026-10-16/zorvex", seen=sorted(both))[1] == {"mcg-2026-10-16/zorvex"}
+    for bad in (["x" * 200], ["x"] * 301, "all"):
+        assert page.post("/v1/mcg/interviews/search/stream", headers=CODE,
+                         json={"query": "what is the fee", "seen": bad}).status_code == 422
 
 
 def test_a_question_to_one_interview_must_name_a_real_one(page):

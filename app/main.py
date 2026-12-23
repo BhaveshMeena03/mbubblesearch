@@ -10,6 +10,7 @@ Endpoints:
 import asyncio
 import contextlib
 import gzip
+import hashlib
 import hmac
 import json
 import logging
@@ -4762,17 +4763,24 @@ async def mcg_interviews_search(
         raise HTTPException(status_code=503, detail="The interviews are still loading.")
     if body.interview and body.interview not in shelf.interviews:
         raise HTTPException(status_code=404, detail="No interview by that name.")
-    _track("mcg_interview_searches", q=body.query[:120])
+    # One interview is read whole, so there is no deeper to go in it.
+    seen = None if body.interview else body.seen
+    _track("mcg_interview_searches" if seen is None else "mcg_interview_digs",
+           q=body.query[:120])
 
     def done(answer: str) -> None:
-        _save_question(body.query, answer, not answer.startswith(own_words.MISSING),
-                       body.interview)
+        nothing = (own_words.MISSING, own_words.NOTHING_ELSE)
+        _save_question(body.query if seen is None else f"DEEPER: {body.query}",
+                       answer, not answer.startswith(nothing), body.interview)
 
     # The version is in the key: a transcript they correct must not be
-    # answered from what was stored before it.
-    return _archive_stream(own_words.Asked(index, body.interview, done), body.query,
+    # answered from what was stored before it. So is what was already seen.
+    which = body.interview or ""
+    if seen is not None:
+        which = "past-" + hashlib.sha256("\n".join(sorted(set(seen))).encode()).hexdigest()[:16]
+    return _archive_stream(own_words.Asked(index, body.interview, done, seen), body.query,
                            None, {}, answers,
-                           surface=f"mcg-interviews-{shelf.version}-{body.interview or ''}")
+                           surface=f"mcg-interviews-{shelf.version}-{which}")
 
 
 @app.post("/v1/mcg/interviews/wrong", status_code=204, include_in_schema=False,

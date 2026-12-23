@@ -63,7 +63,13 @@ LONG = 45                # words in a line before it is given times inside it
 WHOLE = 26000            # words of whole interviews one answer may read
 POOL = 50                # passages put in front of the reranker
 PATIENCE = 5.0           # seconds a search step gets before it is done without
-ANSWER = 1600            # tokens, so a list of projects is not cut off
+ANSWER = 4000            # tokens, most of them spent before the first word
+
+# "Dig deeper": the same question put to every interview not yet used.
+DEEP_POOL = 400          # passages by meaning, enough to reach most of them
+DEEP_EACH = 3            # of one interview, so a long one cannot fill the list
+DEEP_KEEP = 45           # passages the answer is written from
+DEEP_PATIENCE = 12.0     # somebody who asked for more will wait a little
 
 UNKNOWN = {"", "unidentified speaker"}
 
@@ -71,6 +77,11 @@ UNKNOWN = {"", "unidentified speaker"}
 # removes an "I couldn't find" in front of a cited line, which is right when
 # the line is the answer and wrong when it is only something near it.
 MISSING = "That isn't in the interviews."
+
+# Ends a list that has more to it. The page puts "Dig deeper" next to it, and
+# offers another look until one comes back with nothing.
+OTHERS = "There may be others."
+NOTHING_ELSE = "Nothing else says so plainly."
 
 SYSTEM_PROMPT = f"""\
 You answer questions about the project interviews on MCG, a live crypto \
@@ -101,9 +112,9 @@ different figures for the same thing, give both. A plan, a target or an \
 estimate is reported as one, not as done.
 7. You see a selection of the interviews, not all of them. When a question \
 asks which projects did something, list only those whose own line says so \
-plainly, the six clearest at most, and end with "There may be others." Never call one the most, the \
-first or the only: say it is the highest, or the earliest, of the ones you \
-found.
+plainly, the six clearest at most, and end with "{OTHERS}" Never call one \
+the most, the first or the only: say it is the highest, or the earliest, of \
+the ones you found.
 8. If a name in the question is a misspelling of a project or person here, \
 answer about the one they mean.
 9. This is a search tool, not investment advice. Never pass on a buy, sell \
@@ -126,6 +137,18 @@ does say that is close to it, if anything is, and end with "You can ask all \
 of them instead." Do not say what the other interviews do or do not cover."""
 
 
+DEEPER = f"""\
+The reader has had a first answer to this and asked for more. These projects \
+are already in it, so leave them out: {{had}}. The excerpts are from the other \
+interviews. List every other project whose own line plainly answers the \
+question, clearest first, ten at the most. Leave out anything that only comes \
+near it. Start with the list itself, no introduction, one short line each, \
+like this:
+- **Project** (16 October 2026): who said what [16:16].
+End with "{OTHERS}" If no line plainly answers it, say exactly \
+"{NOTHING_ELSE}" and stop. For this answer the limit is 300 words."""
+
+
 class InterviewHit(PodcastHit):
     """A passage, with its lines kept apart so the page can show who spoke."""
 
@@ -136,6 +159,8 @@ class InterviewHit(PodcastHit):
     page: str = ""
     lines: list[dict] = Field(default_factory=list)
     only: bool = Field(default=False, exclude=True)
+    # What the reader already has, on the passages of a second look.
+    had: list[str] | None = Field(default=None, exclude=True)
 
 
 # --- reading their API -----------------------------------------------------
@@ -614,7 +639,8 @@ class MCGInterviews(PodcastIndex):
 
     # -- finding the passages ---------------------------------------------
 
-    async def _by_meaning(self, shelf: Shelf, query: str) -> list[Passage]:
+    async def _by_meaning(self, shelf: Shelf, query: str,
+                          depth: int = POOL) -> list[Passage]:
         if not self._vectors:
             return []
 
@@ -623,7 +649,7 @@ class MCGInterviews(PodcastIndex):
                                        model=self._settings.voyage_model,
                                        dimension=self._settings.embedding_dimension)
             found = await asyncio.to_thread(
-                self.index.query, vector=vector, top_k=POOL, namespace=NAMESPACE,
+                self.index.query, vector=vector, top_k=depth, namespace=NAMESPACE,
                 include_metadata=False)
             return [shelf.by_id[m.id] for m in found.matches if m.id in shelf.by_id]
         try:
@@ -633,11 +659,12 @@ class MCGInterviews(PodcastIndex):
                            type(exc).__name__)
             return []
 
-    async def _best(self, query: str, found: list[Passage], keep: int) -> list[Passage]:
+    async def _best(self, query: str, found: list[Passage], keep: int,
+                    patience: float | None = None) -> list[Passage]:
         try:
             order = await asyncio.wait_for(rerank_order(
                 self._voyage, query, [f"{p.interview.title}\n\n{p.text}" for p in found],
-                top_k=keep, model=self._settings.rerank_model), PATIENCE)
+                top_k=keep, model=self._settings.rerank_model), patience or PATIENCE)
         except TimeoutError:
             logger.warning("MCG interviews: not reranked, it took too long")
             order = None
@@ -688,11 +715,50 @@ class MCGInterviews(PodcastIndex):
         out = {p.id: p for p in [*best, *around]}
         return hits + [p.hit(round(1 - i / 100, 2)) for i, p in enumerate(out.values())]
 
+    async def dig(self, query: str, seen: Iterable[str]) -> list[InterviewHit]:
+        """The same question, put to the interviews an answer has not used.
+
+        A first answer is written from the dozen best passages, so a question
+        like "who does buybacks" stops at the few that say it loudest. This
+        takes the best of every other interview and ranks those.
+        """
+        shelf = self.shelf
+        if shelf is None:
+            return []
+        used = [k for k in shelf.interviews if k in set(seen)]
+        # By project: Kled on another day is still Kled, and already told.
+        done = {k.partition("/")[2] for k in used}
+        count: collections.Counter[str] = collections.Counter()
+        pool: dict[str, Passage] = {}
+        meant = await self._by_meaning(shelf, query, DEEP_POOL)
+        said = shelf.by_words(query, len(shelf.passages))
+        for source in (meant, said):
+            count.clear()
+            for passage in source:
+                key = passage.interview.key
+                if key.partition("/")[2] in done or count[key] >= DEEP_EACH:
+                    continue
+                count[key] += 1
+                pool.setdefault(passage.id, passage)
+        found = list(pool.values())
+        best = await self._best(query, found, len(found), DEEP_PATIENCE) if found else []
+        count.clear()
+        kept = []
+        for passage in best:
+            if count[passage.interview.key] < DEEP_EACH:
+                count[passage.interview.key] += 1
+                kept.append(passage)
+        had = list(dict.fromkeys(shelf.interviews[k].project for k in used))
+        return [p.hit(round(1 - i / 100, 2)).model_copy(update={"had": had})
+                for i, p in enumerate(kept[:DEEP_KEEP])]
+
     def _build_request(self, query: str, hits: list[InterviewHit],
                        instruction: str | None = None,
                        model: str | None = None) -> dict:
         if hits and all(hit.only for hit in hits):
             instruction = f"{ONLY}\n\n{instruction}" if instruction else ONLY
+        elif hits and hits[0].had is not None:
+            instruction = DEEPER.format(had=", ".join(hits[0].had) or "none")
         request = super()._build_request(
             query, hits, instruction, model or self._settings.mcg_page_model)
         request["max_tokens"] = max(request["max_tokens"], ANSWER)
@@ -739,16 +805,23 @@ class MCGInterviews(PodcastIndex):
 
 
 class Asked:
-    """One question to the interviews, or to one of them: what the shared
-    stream in main.py calls, keeping the answer for the question log."""
+    """One question to the interviews, to one of them, or to the ones an
+    answer has not used yet: what the shared stream in main.py calls, keeping
+    the answer for the question log."""
 
-    def __init__(self, index: MCGInterviews, only: str | None, done) -> None:
-        self._index, self._only, self._done = index, only, done
+    def __init__(self, index: MCGInterviews, only: str | None, done,
+                 seen: list[str] | None = None) -> None:
+        self._index, self._only, self._done, self._seen = index, only, done, seen
 
     async def retrieve(self, query: str, top_k: int | None = None) -> list[InterviewHit]:
+        if self._seen is not None:
+            return await self._index.dig(query, self._seen)
         return await self._index.retrieve(query, top_k, episode_id=self._only)
 
     async def answer_stream(self, query: str, hits: list[InterviewHit]):
+        if self._seen is not None and not hits:
+            yield NOTHING_ELSE                  # every interview is used up
+            return
         said = []
         async for piece in self._index.answer_stream(query, hits):
             said.append(piece)

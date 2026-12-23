@@ -66,6 +66,10 @@
     border-radius:4px;background:rgba(110,207,158,.07)}
   .cite:hover{background:rgba(110,207,158,.16);border-color:var(--mint)}
   .wait{color:var(--ink-3)}
+  .dig{margin-left:10px;padding:5px 14px;border:1px solid var(--mint);border-radius:999px;
+    background:rgba(110,207,158,.10);color:var(--mint);font-size:15px;font-weight:600;line-height:1.3;white-space:nowrap}
+  .dig:hover{background:var(--mint);color:#06120c}
+  #deeper h2{margin:30px 0 12px}
   #play{margin:22px 0 0;scroll-margin-top:12px}
   #play iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:6px;background:#000}
   #play p{color:var(--ink-3);font-size:13.5px;margin:8px 0 0}
@@ -147,6 +151,7 @@
     <section id="out" hidden>
       <p class="asked" id="asked"></p>
       <div class="answer" id="answer" aria-live="polite"></div>
+      <div id="deeper" aria-live="polite"></div>
       <div id="play"></div>
       <div class="said" id="said" hidden></div>
       <div class="wrong" id="wrong" hidden></div>
@@ -348,34 +353,73 @@
   var TROUBLE = {429: "That is a lot of questions at once. Give it a minute and ask again.",
                  503: "The interviews are still loading. Try again in a minute.",
                  504: "That one took too long to come back. Try again."};
+  // One answer, written into `box` as it arrives. Gives back what was said
+  // and the lines it stands on, or null when nothing usable came.
+  function fill(box, body){
+    var got = {said: "", hits: [], tokens: [], whole: false}, stop = new AbortController();
+    var bell = setTimeout(function(){ stop.abort(); }, 75000);
+    busy = true; $("go").disabled = true;
+    function pressed(t){ play(t.hit, t.sec); }
+    function paint(done){
+      box.className = "answer";
+      got.tokens = Cite.paint(box, got.said, got.hits, pressed, done);
+    }
+    return stream(body, stop.signal, function(ev, p){
+      if (ev === "hits") got.hits = Array.isArray(p) ? p : [];
+      else if (ev === "error") throw new Error("stream failed");
+      else if ((ev === "message" || ev === "refusal") && p && typeof p.text === "string") { got.said += p.text; paint(false); }
+    }).then(function(){
+      if (!got.said) { box.textContent = "Nothing came back for that. Try asking it another way."; return null; }
+      paint(true); got.whole = true; return got;
+    }).catch(function(err){
+      if (err && err.status === 401) { remember(""); shut("The code changed. Ask Lex for the new one."); return null; }
+      if (got.said) { paint(true); box.appendChild(make("p", "wait", "The connection dropped before the end.")); return got; }
+      box.textContent = (err && TROUBLE[err.status]) || (err && err.name === "AbortError" ? TROUBLE[504] : "Could not reach the interviews. Check your connection and try again.");
+      return null;
+    }).then(function(end){ clearTimeout(bell); busy = false; $("go").disabled = false; return end; });
+  }
   function ask(question){
     question = question.trim();
     if (busy || question.length < 2) return;
-    busy = true; $("go").disabled = true; $("q").value = question;
+    $("q").value = question;
     $("out").hidden = false; $("tries").hidden = true;
     $("asked").textContent = question + (only ? " (only " + only.project + ", " + day(only.date) + ")" : "");
     $("answer").className = "answer wait"; $("answer").textContent = "Reading the interviews\u2026";
-    $("play").textContent = ""; $("said").hidden = true; $("wrong").hidden = true;
-    var hits = [], said = "", tokens = [], stop = new AbortController();
-    var bell = setTimeout(function(){ stop.abort(); }, 75000);
-    function pressed(t){ play(t.hit, t.sec); }
-    function paint(done){
-      $("answer").className = "answer";
-      tokens = Cite.paint($("answer"), said, hits, pressed, done);
-    }
-    stream({query: question, interview: only ? only.id : null}, stop.signal, function(ev, p){
-      if (ev === "hits") hits = Array.isArray(p) ? p : [];
-      else if (ev === "error") throw new Error("stream failed");
-      else if ((ev === "message" || ev === "refusal") && p && typeof p.text === "string") { said += p.text; paint(false); }
-    }).then(function(){
-      if (!said) { $("answer").textContent = "Nothing came back for that. Try asking it another way."; return; }
-      paint(true); spoken(tokens, hits);
-      last = {query: question, answer: said}; wrong();
-    }).catch(function(err){
-      if (err && err.status === 401) { remember(""); return shut("The code changed. Ask Lex for the new one."); }
-      if (said) { paint(true); spoken(tokens, hits); $("answer").appendChild(make("p", "wait", "The connection dropped before the end.")); return; }
-      $("answer").textContent = (err && TROUBLE[err.status]) || (err && err.name === "AbortError" ? TROUBLE[504] : "Could not reach the interviews. Check your connection and try again.");
-    }).then(function(){ clearTimeout(bell); busy = false; $("go").disabled = false; });
+    $("deeper").textContent = ""; $("play").textContent = ""; $("said").hidden = true;
+    $("wrong").hidden = true; $("wrong").textContent = "";
+    var one = only ? only.id : null;
+    fill($("answer"), {query: question, interview: one}).then(function(got){
+      if (!got) return;
+      last = {query: question, answer: "", tokens: [], one: one};
+      told($("answer"), got);
+    });
+  }
+  // What every part of an answer gets once it is in: the lines under it, and
+  // the way to more. A second look keeps offering one until it finds nothing:
+  // it cannot know what it did not read.
+  function told(box, got, deep){
+    last.answer += (last.answer ? "\n\n" : "") + got.said;
+    last.tokens = last.tokens.concat(got.tokens);
+    spoken(last.tokens, got.hits);
+    if (!$("wrong").querySelector("form")) wrong();   // not over a note being typed
+    var cited = got.tokens.some(function(t){ return t.hit; });
+    if (got.whole && cited && !last.one && (deep || /there may be others\W*$/i.test(got.said)))
+      box.appendChild(button("dig", "Dig deeper", function(){ if (!busy) { this.remove(); dig(); } }));
+  }
+  function dig(){
+    var seen = {}, box = make("div", "answer wait"), head = make("h2", "", "More from the other interviews");
+    last.tokens.forEach(function(t){ if (t.hit) seen[t.hit.interview] = 1; });
+    seen = Object.keys(seen);
+    function project(id){ return id.split("/")[1]; }
+    var used = seen.map(project);
+    box.textContent = "Searching the other " + rows.filter(function(r){
+      return used.indexOf(project(r.id)) < 0; }).length + " interviews\u2026";
+    if (!$("deeper").firstChild) $("deeper").appendChild(head);
+    $("deeper").appendChild(box);
+    fill(box, {query: last.query, seen: seen}).then(function(got){
+      if (got) return told(box, got, true);
+      box.appendChild(button("dig", "Try again", function(){ if (!busy) { box.remove(); dig(); } }));
+    });
   }
   function stream(body, signal, on){
     return Cite.stream(API + "/search/stream", body, signal, on, {"X-Page-Code": code});

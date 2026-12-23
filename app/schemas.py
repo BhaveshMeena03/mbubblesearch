@@ -2,7 +2,7 @@
 
 import re
 from enum import StrEnum
-from typing import Literal
+from typing import Annotated, Literal
 
 from pydantic import BaseModel, Field, computed_field, field_validator
 
@@ -185,6 +185,9 @@ class InterviewAskRequest(BaseModel):
 
     query: str = Field(..., min_length=2, max_length=600)
     interview: str | None = Field(default=None, max_length=120)
+    # "Dig deeper": the interviews already in the answer, to look past.
+    seen: list[Annotated[str, Field(max_length=120)]] | None = Field(
+        default=None, max_length=300)
 
     @field_validator("query")
     @classmethod
