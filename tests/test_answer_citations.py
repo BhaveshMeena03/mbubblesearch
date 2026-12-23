@@ -79,6 +79,46 @@ def test_a_date_written_earlier_in_the_sentence_carries_to_the_time():
 
 
 @needs_node
+@pytest.mark.parametrize("written", [
+    "15 October 2026", "15th October 2026", "15 October", "October 15, 2026", "2026-10-15"])
+def test_a_date_is_read_whichever_way_round_it_is_written(written):
+    """Live, 23 Dec 2026: "(15 October 2026)" was not seen as a date, so
+    Hotbot's 1:33:10 opened Heeboo's interview."""
+    heeboo = hit("heeboo", 5570, "2026-08-18", end=5640)
+    hotbot = hit("hotbot", 5560, "2026-10-15", end=5650)
+    got = resolve(f"Hotbot ({written}): staked tokens are your equity [1:33:10].",
+                  [heeboo, hotbot])
+    assert [x[1] for x in got["links"]] == ["hotbot"]
+
+
+@needs_node
+def test_in_a_list_a_time_belongs_to_its_own_line():
+    kled = hit("kled", 2400, "2026-10-01", end=2600)
+    rhea = hit("rhea", 2400, "2026-09-28", end=2600)
+    got = resolve("- Kled: 600,000 users [41:00] (1 October 2026).\n"
+                  "- Rhea: its wallet has 50,000 users, it said on the show [41:29] "
+                  "(28 September 2026).", [kled, rhea])
+    assert [x[1] for x in got["links"]] == ["kled", "rhea"]
+
+
+@needs_node
+def test_a_passage_with_its_lines_needs_one_at_that_second():
+    near = {**hit("near", 2400, "2026-10-01", end=2600), "lines": [{"t": 2400}, {"t": 2600}]}
+    said = {**hit("said", 2450, "2026-10-01", end=2600), "lines": [{"t": 2489}]}
+    assert resolve("they said so [41:29]", [near, said])["links"][0][1] == "said"
+
+
+@needs_node
+def test_two_interviews_of_one_day_are_told_apart_by_name():
+    lines = {"lines": [{"t": 2489}]}
+    one = {**hit("one", 2489, "2026-10-01", end=2489), "project": "Kled", **lines}
+    two = {**hit("two", 2489, "2026-10-01", end=2489), "project": "Aeon", **lines}
+    got = resolve("- Kled (1 October 2026): yes [41:29].\n- Aeon (1 October 2026): no [41:29].",
+                  [one, two])
+    assert [x[1] for x in got["links"]] == ["one", "two"]
+
+
+@needs_node
 def test_a_link_lands_on_the_cited_second_not_the_passage_start():
     got = resolve("noting at [42:06] that it does $10 billion", [HYPE, HYPE_LATER])
     stamp, vid, sec, href = got["links"][0]

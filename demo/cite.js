@@ -41,6 +41,9 @@
   var ISO = /\b(20\d\d)-(\d\d)-(\d\d)\b/g;
   var WORDY = new RegExp("\\b" + MONTH_RE + "\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?"
                          + "(?:,?\\s+(20\\d\\d))?\\b", "gi");
+  // "16 October 2026", which is how the MCG interviews page is told to write it.
+  var DAY_FIRST = new RegExp("\\b(\\d{1,2})(?:st|nd|rd|th)?\\s+(?:of\\s+)?" + MONTH_RE
+                             + "\\b\\.?(?:,?\\s+(20\\d\\d)\\b)?", "gi");
 
   function seconds(stamp) {
     var parts = String(stamp).split(":"), total = 0;
@@ -90,6 +93,12 @@
       out.push({at: m.index, end: m.index + m[0].length,
                 y: m[3] ? +m[3] : 0, mo: mo, d: d});
     }
+    DAY_FIRST.lastIndex = 0;
+    while ((m = DAY_FIRST.exec(text))) {
+      if (+m[1] < 1 || +m[1] > 31) continue;
+      out.push({at: m.index, end: m.index + m[0].length,
+                y: m[3] ? +m[3] : 0, mo: monthIndex(m[2]), d: +m[1]});
+    }
     return out;
   }
 
@@ -114,19 +123,42 @@
   // writes nearest to it: before it in the same paragraph ("in the
   // December 13, 2024 episode, at [29:23]"), or just after ("29:23 in
   // the May 22 stream"). No date near it, the best ranked one, as the bot.
-  function resolve(hits, sec, pos, para, dates) {
+  //
+  // In a list the paragraph is the whole list, so what is written on the
+  // time's own line counts before anything on the line above it. A passage
+  // that comes with its lines has to have one at that very second, and with
+  // a project, the name settles what the date leaves open.
+  function resolve(hits, sec, pos, para, dates, text) {
     var cands = hits.filter(function (h) { return covers(h, sec); });
+    var exact = cands.filter(function (h) {
+      return h.lines && h.lines.some(function (l) { return l.t === sec; });
+    });
+    if (exact.length) cands = exact;
     if (!cands.length) return null;
     if (cands.length === 1) return cands[0];
-    var best = null, gap = Infinity;
+    function far(at, end) {
+      if (at < para.from || end > para.to) return Infinity;
+      var g = end <= pos ? pos - end
+            : (at - pos <= 90 ? (at - pos) * 1.5 : Infinity);
+      var between = text.slice(Math.min(end, pos), Math.max(at, pos));
+      return between.indexOf("\n") < 0 ? g : g + 1e6;
+    }
+    function dated(h) {
+      return Math.min.apply(null, dates.map(function (dm) {
+        return sameDay(dm, h.published_at) ? far(dm.at, dm.end) : Infinity;
+      }).concat(Infinity));
+    }
+    function named(h) {
+      var gap = Infinity;
+      for (var at = h.project ? text.indexOf(h.project) : -1; at > -1;
+           at = text.indexOf(h.project, at + 1))
+        gap = Math.min(gap, far(at, at + h.project.length));
+      return gap;
+    }
+    var best = null, gap = Infinity, name = Infinity;
     cands.forEach(function (h) {
-      dates.forEach(function (dm) {
-        if (dm.at < para.from || dm.end > para.to) return;
-        if (!sameDay(dm, h.published_at)) return;
-        var g = dm.end <= pos ? pos - dm.end
-              : (dm.at - pos <= 90 ? (dm.at - pos) * 1.5 : Infinity);
-        if (g < gap) { gap = g; best = h; }
-      });
+      var g = dated(h), n = named(h);
+      if (g < gap || (g === gap && n < name)) { best = h; gap = g; name = n; }
     });
     return best || cands[0];
   }
@@ -214,7 +246,7 @@
     function stampAt(stamp, pos) {
       var sec = seconds(stamp);
       if (sec === null) return null;
-      var hit = resolve(hits, sec, pos, paragraphAt(text, pos), dates);
+      var hit = resolve(hits, sec, pos, paragraphAt(text, pos), dates, text);
       return hit ? {stamp: stamp, sec: sec, hit: hit, href: linkAt(hit, sec)} : null;
     }
     function isClock(end) { return CLOCK.test(text.slice(end, end + 6)); }
