@@ -4,8 +4,8 @@
    "symbol": "BTC",
    "name": "Bitcoin",
    "asset_class": "crypto",
-   "mentions": 1782,
-   "analysis": 1020,
+   "mentions": 1783,
+   "analysis": 1021,
    "moments": [
     {
      "episode_id": "-8z0M77EVZg",
@@ -3507,6 +3507,15 @@
      "deep_link": "https://www.youtube.com/watch?v=H_V4t-9cOr0&t=240s",
      "kind": "mention",
      "note": "Mentioned as a layer one protocol with underlying token used as gas or payment."
+    },
+    {
+     "episode_id": "HhN5Rgq7zlo",
+     "episode_title": "Would You Trade With 1000x Leverage? | Hermes on MCG Live",
+     "start_seconds": 430.0,
+     "timestamp": "7:10",
+     "deep_link": "https://www.youtube.com/watch?v=HhN5Rgq7zlo&t=430s",
+     "kind": "analysis",
+     "note": "Bitcoin price movement discussed in context of Hyperliquid oracle delays, with example of 0.5% moves causing 2-3 second lag in price catching up."
     },
     {
      "episode_id": "Hm-JTnBqB4Q",
@@ -16046,7 +16055,7 @@
      "note": "Speaker mentions companies using treasuries to buy Bitcoin."
     }
    ],
-   "episode_count": 431,
+   "episode_count": 432,
    "single_reference": false
   },
   {
@@ -42551,7 +42560,7 @@
    "symbol": "ETH",
    "name": "Ethereum",
    "asset_class": "crypto",
-   "mentions": 1132,
+   "mentions": 1133,
    "analysis": 408,
    "moments": [
     {
@@ -45073,6 +45082,15 @@
      "deep_link": "https://www.youtube.com/watch?v=H_V4t-9cOr0&t=240s",
      "kind": "mention",
      "note": "Mentioned as a layer two protocol with underlying token used as gas or payment."
+    },
+    {
+     "episode_id": "HhN5Rgq7zlo",
+     "episode_title": "Would You Trade With 1000x Leverage? | Hermes on MCG Live",
+     "start_seconds": 2041.0,
+     "timestamp": "34:01",
+     "deep_link": "https://www.youtube.com/watch?v=HhN5Rgq7zlo&t=2041s",
+     "kind": "mention",
+     "note": "Users can deposit Ethereum and bridge it to Elysium as USDC for trading."
     },
     {
      "episode_id": "HpUlB1tVeCI",
@@ -52743,15 +52761,15 @@
      "note": "Speaker mentions Solana DATs and companies using treasuries to buy ETH."
     }
    ],
-   "episode_count": 407,
+   "episode_count": 408,
    "single_reference": false
   },
   {
    "symbol": "HYPE",
    "name": "Hyperliquid",
    "asset_class": "crypto",
-   "mentions": 547,
-   "analysis": 347,
+   "mentions": 549,
+   "analysis": 348,
    "moments": [
     {
      "episode_id": "-iilkByxBa8",
@@ -54219,6 +54237,24 @@
      "deep_link": "https://www.youtube.com/watch?v=H4kImk1Y7KQ&t=9967s",
      "kind": "analysis",
      "note": "Speaker discusses Hype as having a great narrative around Arbitrum with Robinhood taking off, positioning it as benefiting from a potential Arbitrum season ahead."
+    },
+    {
+     "episode_id": "HhN5Rgq7zlo",
+     "episode_title": "Would You Trade With 1000x Leverage? | Hermes on MCG Live",
+     "start_seconds": 1132.0,
+     "timestamp": "18:52",
+     "deep_link": "https://www.youtube.com/watch?v=HhN5Rgq7zlo&t=1132s",
+     "kind": "analysis",
+     "note": "Discussed as a token paired with Hermes in an LP; noted that if Hype increases 10%, the market cap of the pairing also increases based on the formula."
+    },
+    {
+     "episode_id": "HhN5Rgq7zlo",
+     "episode_title": "Would You Trade With 1000x Leverage? | Hermes on MCG Live",
+     "start_seconds": 2141.0,
+     "timestamp": "35:41",
+     "deep_link": "https://www.youtube.com/watch?v=HhN5Rgq7zlo&t=2141s",
+     "kind": "mention",
+     "note": "Mentioned as an example of an on-chain trading product that routes trades but does not own its own liquidity."
     },
     {
      "episode_id": "Hm-JTnBqB4Q",
@@ -57677,7 +57713,7 @@
      "note": "A vault platform where trading activity is tracked and displayed; the speaker launched a vault on Sunday/Monday with 20x leverage, generating significant P&L over the first few days."
     }
    ],
-   "episode_count": 229,
+   "episode_count": 230,
    "single_reference": false
   },
   {
@@ -64609,8 +64645,8 @@
    "symbol": "USDC",
    "name": "USD Coin",
    "asset_class": "crypto",
-   "mentions": 548,
-   "analysis": 156,
+   "mentions": 550,
+   "analysis": 158,
    "moments": [
     {
      "episode_id": "-8z0M77EVZg",
@@ -65763,6 +65799,24 @@
      "deep_link": "https://www.youtube.com/watch?v=GnP-LlIIaFw&t=1141s",
      "kind": "analysis",
      "note": "Speakers discuss USDC adoption in Venezuela and Latin America as a preferred currency alternative to local inflating currencies, and explain customer preferences for receiving payments in USDC rather than fiat to avoid bank account seizures and taxation issues."
+    },
+    {
+     "episode_id": "HhN5Rgq7zlo",
+     "episode_title": "Would You Trade With 1000x Leverage? | Hermes on MCG Live",
+     "start_seconds": 456.0,
+     "timestamp": "7:36",
+     "deep_link": "https://www.youtube.com/watch?v=HhN5Rgq7zlo&t=456s",
+     "kind": "analysis",
+     "note": "$36,000 worth of USDC was extracted from the platform due to an arbitrage exploit."
+    },
+    {
+     "episode_id": "HhN5Rgq7zlo",
+     "episode_title": "Would You Trade With 1000x Leverage? | Hermes on MCG Live",
+     "start_seconds": 1948.0,
+     "timestamp": "32:28",
+     "deep_link": "https://www.youtube.com/watch?v=HhN5Rgq7zlo&t=1948s",
+     "kind": "analysis",
+     "note": "Stablecoin used for vault deposits to generate yield; users can bridge Ethereum as USDC to Elysium and trade without signing each transaction."
     },
     {
      "episode_id": "Hm-JTnBqB4Q",
@@ -69545,7 +69599,7 @@
      "note": "Mentioned as an asset users needed to send to Arbitrum to access perp platforms."
     }
    ],
-   "episode_count": 314,
+   "episode_count": 315,
    "single_reference": false
   },
   {
@@ -123182,6 +123236,305 @@
    "single_reference": false
   },
   {
+   "symbol": "ELY",
+   "name": "Elysium",
+   "asset_class": "crypto",
+   "mentions": 32,
+   "analysis": 29,
+   "moments": [
+    {
+     "episode_id": "0VrjCXFXCA4",
+     "episode_title": "Wake Up! The Next 90 Days Will Change Everything in Crypto | Chill's Filter Ep-3",
+     "start_seconds": 450.0,
+     "timestamp": "7:30",
+     "deep_link": "https://www.youtube.com/watch?v=0VrjCXFXCA4&t=450s",
+     "kind": "analysis",
+     "note": "Speaker discusses Elysium as a new chain launching in three days at a local Bitcoin bottom, positioned to offer fresh opportunities similar to those that appeared on Robinhood chain, with trading planned to go live on day one of launch."
+    },
+    {
+     "episode_id": "0YjNERA7ayY",
+     "episode_title": "The HYPE'r Elysium Opportunity, will my $1860 PT on ETH hold?",
+     "start_seconds": 6684.0,
+     "timestamp": "1:51:24",
+     "deep_link": "https://www.youtube.com/watch?v=0YjNERA7ayY&t=6684s",
+     "kind": "analysis",
+     "note": "Extensively analyzed as a project; compared to Robinhood's RobNode; speakers examined user adoption metrics, bridge activity, net deposits, accounts, fees, and product differentiation, particularly the lack of need for oracles and integration with Hyperliquid core."
+    },
+    {
+     "episode_id": "0YjNERA7ayY",
+     "episode_title": "The HYPE'r Elysium Opportunity, will my $1860 PT on ETH hold?",
+     "start_seconds": 8700.0,
+     "timestamp": "2:25:00",
+     "deep_link": "https://www.youtube.com/watch?v=0YjNERA7ayY&t=8700s",
+     "kind": "analysis",
+     "note": "Speaker analyzes Elysium's tokenomics and circulation: approximately 56% circulating supply, market cap of 1.3 million with roughly 750-800K circulating, notes lack of product traction data, and adds it to a watch list for monitoring."
+    },
+    {
+     "episode_id": "8tP90A-LpzY",
+     "episode_title": "\ud83d\udd34 LIVE: $1B+ Liquidated as Crypto Nukes | Jensen Huang Drama | Should You Sell It All?",
+     "start_seconds": 5613.0,
+     "timestamp": "1:33:33",
+     "deep_link": "https://www.youtube.com/watch?v=8tP90A-LpzY&t=5613s",
+     "kind": "analysis",
+     "note": "Speaker discusses Elysium positioning, noting it had pullbacks and sell-the-news reaction on mainnet launch similar to Robinhood, describing it as a buying opportunity."
+    },
+    {
+     "episode_id": "8tP90A-LpzY",
+     "episode_title": "\ud83d\udd34 LIVE: $1B+ Liquidated as Crypto Nukes | Jensen Huang Drama | Should You Sell It All?",
+     "start_seconds": 7809.0,
+     "timestamp": "2:10:09",
+     "deep_link": "https://www.youtube.com/watch?v=8tP90A-LpzY&t=7809s",
+     "kind": "analysis",
+     "note": "Discussed as a chain launching in December with a large network upgrade that will connect to Hyperliquid infrastructure; speaker analyzes the difference between its public testnet launch (causing sell-the-news) versus Robinhood's surprise launch."
+    },
+    {
+     "episode_id": "9ndpZl__cyk",
+     "episode_title": "\ud83d\udd34 LIVE: Cyberattacks Hit Banks & Governments | Stocks Extend Rally | ETH Leads (Presented by @fomo)",
+     "start_seconds": 2336.0,
+     "timestamp": "38:56",
+     "deep_link": "https://www.youtube.com/watch?v=9ndpZl__cyk&t=2336s",
+     "kind": "analysis",
+     "note": "Elysium had a hot season; it is a Hyperliquid layer also building on top of Hyperliquid."
+    },
+    {
+     "episode_id": "9ndpZl__cyk",
+     "episode_title": "\ud83d\udd34 LIVE: Cyberattacks Hit Banks & Governments | Stocks Extend Rally | ETH Leads (Presented by @fomo)",
+     "start_seconds": 2672.0,
+     "timestamp": "44:32",
+     "deep_link": "https://www.youtube.com/watch?v=9ndpZl__cyk&t=2672s",
+     "kind": "analysis",
+     "note": "Discussed as the blockchain that Equator chose to build on; has a gap in borrowing and lending market that Equator is targeting; has pre-compiles enabling order book feeds from Hyperliquid."
+    },
+    {
+     "episode_id": "DCxwABH6umU",
+     "episode_title": "\ud83d\udd34 LIVE: Crypto + Robinhood Chain Bottom In? | Elysium Launch Incoming | Exact 90-Day Plan",
+     "start_seconds": 6809.0,
+     "timestamp": "1:53:29",
+     "deep_link": "https://www.youtube.com/watch?v=DCxwABH6umU&t=6809s",
+     "kind": "analysis",
+     "note": "Speakers plan an Elysium ecosystem day with multiple projects from the chain. Discussion covers that Elysium will launch with significant hype but will attract LARPs and scammers, with speaker predicting 99% of launches will go to zero."
+    },
+    {
+     "episode_id": "DCxwABH6umU",
+     "episode_title": "\ud83d\udd34 LIVE: Crypto + Robinhood Chain Bottom In? | Elysium Launch Incoming | Exact 90-Day Plan",
+     "start_seconds": 13001.0,
+     "timestamp": "3:36:41",
+     "deep_link": "https://www.youtube.com/watch?v=DCxwABH6umU&t=13001s",
+     "kind": "analysis",
+     "note": "Discussed as an L2 built by Kinetic (the staking provider) that will drive value to Hyperliquid; enabling DeFi experiments like options order books, AMMs, and using Hyperliquid as native oracle."
+    },
+    {
+     "episode_id": "Dnq3syaZgUc",
+     "episode_title": "\ud83d\udd34 LIVE: The Inverse Santa Rally | BTC Capitulating, Extreme Fear, Stocks Dump (Presented by @fomo)",
+     "start_seconds": 8236.0,
+     "timestamp": "2:17:16",
+     "deep_link": "https://www.youtube.com/watch?v=Dnq3syaZgUc&t=8236s",
+     "kind": "analysis",
+     "note": "Elysium showing rough price action; speaker indicates it had a poor look and explains why they sold earlier."
+    },
+    {
+     "episode_id": "GEeZzUbJljY",
+     "episode_title": "This New Elysium App Has an AI Coach That Tracks Your Trades | Pocket Perps",
+     "start_seconds": 1969.0,
+     "timestamp": "32:49",
+     "deep_link": "https://www.youtube.com/watch?v=GEeZzUbJljY&t=1969s",
+     "kind": "analysis",
+     "note": "Positioned as a conduit for connecting apps to Hyperliquid infrastructure; discussed as the next evolutionary step for the ecosystem with good tokenomics and team composition."
+    },
+    {
+     "episode_id": "HhN5Rgq7zlo",
+     "episode_title": "Would You Trade With 1000x Leverage? | Hermes on MCG Live",
+     "start_seconds": 1485.0,
+     "timestamp": "24:45",
+     "deep_link": "https://www.youtube.com/watch?v=HhN5Rgq7zlo&t=1485s",
+     "kind": "analysis",
+     "note": "Elysium is discussed as experiencing significant trading volume growth ($400-500 million) after media coverage, and they are entering the Elysium hackathon to submit around Hermes core precompile integration."
+    },
+    {
+     "episode_id": "IdN9O-XqlnQ",
+     "episode_title": "\ud83d\udd34 LIVE: Crypto Rebounds After Midterms | What to Do Now",
+     "start_seconds": 1901.0,
+     "timestamp": "31:41",
+     "deep_link": "https://www.youtube.com/watch?v=IdN9O-XqlnQ&t=1901s",
+     "kind": "analysis",
+     "note": "Discussed as an interesting chain attracting money from Hyperliquid wealth effect; viewed as potentially a sell-the-news event initially, but offering good early opportunities due to wealthy Hyperliquid users looking to rotate to betas and people who missed Hyperliquid wanting ecosystem involvement."
+    },
+    {
+     "episode_id": "LW68UF8qOFc",
+     "episode_title": "\ud83d\udd34 LIVE: AI Quantum Fears Send Bitcoin to New Lows | Stocks Diverge (Present by @fomo)",
+     "start_seconds": 5221.0,
+     "timestamp": "1:27:01",
+     "deep_link": "https://www.youtube.com/watch?v=LW68UF8qOFc&t=5221s",
+     "kind": "analysis",
+     "note": "Extensive discussion of Elysium as an L2 with precompiles providing read/write access to Hyperliquid, including analysis of launch timing, liquidity challenges, and successful projects like Mantra and Liquid V."
+    },
+    {
+     "episode_id": "SuB8fg9Xg6g",
+     "episode_title": "\ud83d\udd34 LIVE: AI Threats Intensify + Elysium Chain Momentum | What It Means for Crypto & Markets",
+     "start_seconds": 212.0,
+     "timestamp": "3:32",
+     "deep_link": "https://www.youtube.com/watch?v=SuB8fg9Xg6g&t=212s",
+     "kind": "analysis",
+     "note": "Described as performing well over the holiday weekend; discussed as a new trading opportunity and 'new game' to play in the current market environment."
+    },
+    {
+     "episode_id": "SuB8fg9Xg6g",
+     "episode_title": "\ud83d\udd34 LIVE: AI Threats Intensify + Elysium Chain Momentum | What It Means for Crypto & Markets",
+     "start_seconds": 1255.0,
+     "timestamp": "20:55",
+     "deep_link": "https://www.youtube.com/watch?v=SuB8fg9Xg6g&t=1255s",
+     "kind": "analysis",
+     "note": "Speaker has been trading Elysium and is tracking transaction volume which has gone vertical; transactions were initially low while charts started performing well, presented as a positioning catalyst around November 20th."
+    },
+    {
+     "episode_id": "SuB8fg9Xg6g",
+     "episode_title": "\ud83d\udd34 LIVE: AI Threats Intensify + Elysium Chain Momentum | What It Means for Crypto & Markets",
+     "start_seconds": 2108.0,
+     "timestamp": "35:08",
+     "deep_link": "https://www.youtube.com/watch?v=SuB8fg9Xg6g&t=2108s",
+     "kind": "analysis",
+     "note": "New launchpad/ecosystem being compared to Robinhood chain; discussed as potentially competing for volume, described as hyper-liquid focused, and noted to have caused some token pumps on Robinhood with no follow-through."
+    },
+    {
+     "episode_id": "TntccDIc4r8",
+     "episode_title": "How to Find the Next Big Crypto Opportunities on Elysium Before 2027 | @that1618guy on MCG",
+     "start_seconds": 2407.0,
+     "timestamp": "40:07",
+     "deep_link": "https://www.youtube.com/watch?v=TntccDIc4r8&t=2407s",
+     "kind": "analysis",
+     "note": "Discussed as an L2 built on Hyperliquid that has attracted more usage than Hyper EVM, with performance tied to Hyperliquid's price movements."
+    },
+    {
+     "episode_id": "VgNa1gilw74",
+     "episode_title": "\ud83d\udd34 LIVE: Is Crypto Worth Trading? | Onchain Reality Check",
+     "start_seconds": 2588.0,
+     "timestamp": "43:08",
+     "deep_link": "https://www.youtube.com/watch?v=VgNa1gilw74&t=2588s",
+     "kind": "analysis",
+     "note": "Extended discussion of Elysium thesis including 300 million index volume in two days post-launch, DeFi experiments leveraging Hyperliquid infrastructure, and speaker's decision to stay flat on the chain due to FUD and poor sentiment."
+    },
+    {
+     "episode_id": "_mLaSJLAPJs",
+     "episode_title": "\ud83d\udd34 LIVE: Crypto is Crashing | Here\u2019s Exactly What to Do Right Now",
+     "start_seconds": 7641.0,
+     "timestamp": "2:07:21",
+     "deep_link": "https://www.youtube.com/watch?v=_mLaSJLAPJs&t=7641s",
+     "kind": "analysis",
+     "note": "Speakers mention they did a detailed breakdown of Elysium last Friday and discuss it as a potential opportunity to speculate on coinciding with its launch alongside Hyperliquid strength."
+    },
+    {
+     "episode_id": "a3pd6S_aNXk",
+     "episode_title": "\ud83d\udd34 LIVE: Cloudflare CEO vs Crypto | FOMC Day | Was $41K the Bitcoin Bottom? (Presented by @fomo)",
+     "start_seconds": 12182.0,
+     "timestamp": "3:23:02",
+     "deep_link": "https://www.youtube.com/watch?v=a3pd6S_aNXk&t=12182s",
+     "kind": "analysis",
+     "note": "Speaker indicates Elysium has bottomed on-chain and mentions having done well trading it over Thanksgiving weekend, but notes performance has been poor since then."
+    },
+    {
+     "episode_id": "aLKRCXg5cmQ",
+     "episode_title": "\ud83d\udd34 LIVE: Is Michael Saylor Cooked? | Analyzing Traders on Fomo, Silver Trade ( Presented by @fomo )",
+     "start_seconds": 554.0,
+     "timestamp": "9:14",
+     "deep_link": "https://www.youtube.com/watch?v=aLKRCXg5cmQ&t=554s",
+     "kind": "analysis",
+     "note": "Speaker mentions Elysium received a bounce, notes seeing uptick in on-chain volume after calling it out earlier in the week on Monday, and later states they think Elysium is going to get interesting again."
+    },
+    {
+     "episode_id": "biGatOs9xhQ",
+     "episode_title": "\ud83d\udd34 LIVE: Coinbase CEO: \"Speculation Over\" | Will Satoshi Move Coins? | Base Szn? (Presented by fomo)",
+     "start_seconds": 5591.0,
+     "timestamp": "1:33:11",
+     "deep_link": "https://www.youtube.com/watch?v=biGatOs9xhQ&t=5591s",
+     "kind": "mention",
+     "note": "Named as one of several new ecosystems emerging in the bear market."
+    },
+    {
+     "episode_id": "fHrSMN0VKHw",
+     "episode_title": "\ud83d\udd34 LIVE: Markets Are Dead\u2026 Time for GTA6? | Market Update",
+     "start_seconds": 1923.0,
+     "timestamp": "32:03",
+     "deep_link": "https://www.youtube.com/watch?v=fHrSMN0VKHw&t=1923s",
+     "kind": "analysis",
+     "note": "Speaker states they still think the Elysium ecosystem is worth keeping an eye on and has potential, but questions what that potential is."
+    },
+    {
+     "episode_id": "fHrSMN0VKHw",
+     "episode_title": "\ud83d\udd34 LIVE: Markets Are Dead\u2026 Time for GTA6? | Market Update",
+     "start_seconds": 4428.0,
+     "timestamp": "1:13:48",
+     "deep_link": "https://www.youtube.com/watch?v=fHrSMN0VKHw&t=4428s",
+     "kind": "analysis",
+     "note": "Speaker notes not much getting traded on Elysium and adds it to a multi-chart watch list to monitor the on-chain infrastructure for AI agents ecosystem."
+    },
+    {
+     "episode_id": "hdP0OzGzatY",
+     "episode_title": "\ud83d\udd34 LIVE: Crypto Sell Off Continues | Bull Market Cancelled?",
+     "start_seconds": 5337.0,
+     "timestamp": "1:28:57",
+     "deep_link": "https://www.youtube.com/watch?v=hdP0OzGzatY&t=5337s",
+     "kind": "analysis",
+     "note": "Positioned as a chain that serves as a conduit connecting various apps to Hyperliquid as the backend infrastructure; discussed as the next step in ecosystem development."
+    },
+    {
+     "episode_id": "lE8izwY7wSA",
+     "episode_title": "\ud83d\udd34 LIVE: Did AI Labs Tell Staff to Exit Crypto? | State of Bitcoin & AI Stocks (Presented by @fomo)",
+     "start_seconds": 10595.0,
+     "timestamp": "2:56:35",
+     "deep_link": "https://www.youtube.com/watch?v=lE8izwY7wSA&t=10595s",
+     "kind": "mention",
+     "note": "Mentioned as one of Cool Crypto's recent bullish positions alongside Hyperliquid."
+    },
+    {
+     "episode_id": "lvJUv0oOi-4",
+     "episode_title": "How Two Multi-Million Dollar Fomo Whales Trade the Market | Simple Farmer and AverageJoesCrypto",
+     "start_seconds": 5380.0,
+     "timestamp": "1:29:40",
+     "deep_link": "https://www.youtube.com/watch?v=lvJUv0oOi-4&t=5380s",
+     "kind": "analysis",
+     "note": "Described as having done decently well for a little bit, with directional capability to create on-chain products interfacing with Hyperliquid stack."
+    },
+    {
+     "episode_id": "mU_WCRYy8YY",
+     "episode_title": "\ud83d\udd34 LIVE: Did Anthropic Just Save Crypto? | Onchain Wakes Up as $ANT Rips 10% (Presented by @fomo)",
+     "start_seconds": 1290.0,
+     "timestamp": "21:30",
+     "deep_link": "https://www.youtube.com/watch?v=mU_WCRYy8YY&t=1290s",
+     "kind": "analysis",
+     "note": "Speaker mentions Elysium has 6,000 active addresses and states being more bullish on Elysium than Ink Chain."
+    },
+    {
+     "episode_id": "mU_WCRYy8YY",
+     "episode_title": "\ud83d\udd34 LIVE: Did Anthropic Just Save Crypto? | Onchain Wakes Up as $ANT Rips 10% (Presented by @fomo)",
+     "start_seconds": 8238.0,
+     "timestamp": "2:17:18",
+     "deep_link": "https://www.youtube.com/watch?v=mU_WCRYy8YY&t=8238s",
+     "kind": "analysis",
+     "note": "Speaker recommends a 40% portfolio allocation to Elysium, increasing from an initial consideration of 25%."
+    },
+    {
+     "episode_id": "oh-PMIoVOVw",
+     "episode_title": "Kinetiq Did It Again | Inside Elysium, the L2 Breaking Every Norm | Exclusive ELYSIUM Team interview",
+     "start_seconds": 477.0,
+     "timestamp": "7:57",
+     "deep_link": "https://www.youtube.com/watch?v=oh-PMIoVOVw&t=477s",
+     "kind": "analysis",
+     "note": "Presented as a fast blockchain with 100 millisecond block times and general-purpose block space, solving HyperVM's performance issues. Shipping within four to six weeks and enables smart contracts to compose with Hyperliquid security directly through precompiles."
+    },
+    {
+     "episode_id": "uzYSnEOqvt4",
+     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
+     "start_seconds": 914.0,
+     "timestamp": "15:14",
+     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=914s",
+     "kind": "mention",
+     "note": "Noted as interesting with their work on Hyperliquid."
+    }
+   ],
+   "episode_count": 24,
+   "single_reference": false
+  },
+  {
    "symbol": "BNB",
    "name": "Binance",
    "asset_class": "crypto",
@@ -124336,6 +124689,350 @@
    "single_reference": false
   },
   {
+   "symbol": "HERMES",
+   "name": "Hermes OS",
+   "asset_class": "crypto",
+   "mentions": 37,
+   "analysis": 28,
+   "moments": [
+    {
+     "episode_id": "5GIhPFF8hDg",
+     "episode_title": "\ud83d\udd34 LIVE on MCG: w/@EitherwayAI, @Wayland_Six, @litcoin_AI, @orgo",
+     "start_seconds": 5061.0,
+     "timestamp": "1:24:21",
+     "deep_link": "https://www.youtube.com/watch?v=5GIhPFF8hDg&t=5061s",
+     "kind": "analysis",
+     "note": "Hermes OS is a platform where users can deploy agents and participate in an ecosystem; the speaker discusses go-to-market strategy, community interest, and a free tier that provides free compute for token holders."
+    },
+    {
+     "episode_id": "5GIhPFF8hDg",
+     "episode_title": "\ud83d\udd34 LIVE on MCG: w/@EitherwayAI, @Wayland_Six, @litcoin_AI, @orgo",
+     "start_seconds": 5404.0,
+     "timestamp": "1:30:04",
+     "deep_link": "https://www.youtube.com/watch?v=5GIhPFF8hDg&t=5404s",
+     "kind": "analysis",
+     "note": "Hermes token described as an economy flywheel used within Hermes OS ecosystem, with plans for free tier access, token-holder discounts, and usage in operator packs and hivemind features."
+    },
+    {
+     "episode_id": "6GNhtKWZIp8",
+     "episode_title": "\ud83d\udd34 LIVE: GameFi and Solana active wallets up massively | Live Market Updates + Onchain Positioning",
+     "start_seconds": 4738.0,
+     "timestamp": "1:18:58",
+     "deep_link": "https://www.youtube.com/watch?v=6GNhtKWZIp8&t=4738s",
+     "kind": "mention",
+     "note": "Someone created a Hermes token after the speaker's viral game concept gained attention; the token creator gave the speaker all associated fees."
+    },
+    {
+     "episode_id": "6s2rJfz01jQ",
+     "episode_title": "\ud83d\udd34  LIVE: The First Pullback is Here. Time to Sell or Look For Entries? | Market Updates + Alpha",
+     "start_seconds": 10990.0,
+     "timestamp": "3:03:10",
+     "deep_link": "https://www.youtube.com/watch?v=6s2rJfz01jQ&t=10990s",
+     "kind": "mention",
+     "note": "Speakers discussed Hermes OS as a model/project, mentioning it was sub-300K when they had the creator on the show and has since moved up to around 800-900K, positioning it as a proxy with advantages over OpenAI offerings."
+    },
+    {
+     "episode_id": "6s2rJfz01jQ",
+     "episode_title": "\ud83d\udd34  LIVE: The First Pullback is Here. Time to Sell or Look For Entries? | Market Updates + Alpha",
+     "start_seconds": 11416.0,
+     "timestamp": "3:10:16",
+     "deep_link": "https://www.youtube.com/watch?v=6s2rJfz01jQ&t=11416s",
+     "kind": "mention",
+     "note": "Named as one of several projects recommended to add to a watchlist."
+    },
+    {
+     "episode_id": "CLdi8F5YXUY",
+     "episode_title": "\ud83d\udd34 LIVE: Market risk from STRC depeg? Hot GameFi tokens | Live Market Updates + Onchain Positioning",
+     "start_seconds": 10469.0,
+     "timestamp": "2:54:29",
+     "deep_link": "https://www.youtube.com/watch?v=CLdi8F5YXUY&t=10469s",
+     "kind": "analysis",
+     "note": "Trading at 1.5 million market cap; described as having 'candle up'; expected to have guest appearance on Monday."
+    },
+    {
+     "episode_id": "HhN5Rgq7zlo",
+     "episode_title": "Would You Trade With 1000x Leverage? | Hermes on MCG Live",
+     "start_seconds": 43.0,
+     "timestamp": "0:43",
+     "deep_link": "https://www.youtube.com/watch?v=HhN5Rgq7zlo&t=43s",
+     "kind": "analysis",
+     "note": "Platform token for a synthetic perpetual exchange; has burned 250 million tokens, generated approximately $230 million in volume, used as a deflationary mechanism with liquidation proceeds used for buybacks and burning to create a supply shock."
+    },
+    {
+     "episode_id": "HhN5Rgq7zlo",
+     "episode_title": "Would You Trade With 1000x Leverage? | Hermes on MCG Live",
+     "start_seconds": 686.0,
+     "timestamp": "11:26",
+     "deep_link": "https://www.youtube.com/watch?v=HhN5Rgq7zlo&t=686s",
+     "kind": "analysis",
+     "note": "Speaker states they are a 'Hermes full holder' and 'one of the top ones on FOMO,' with a thesis that if the vault can increase over time they will be long the project."
+    },
+    {
+     "episode_id": "HhN5Rgq7zlo",
+     "episode_title": "Would You Trade With 1000x Leverage? | Hermes on MCG Live",
+     "start_seconds": 1108.0,
+     "timestamp": "18:28",
+     "deep_link": "https://www.youtube.com/watch?v=HhN5Rgq7zlo&t=1108s",
+     "kind": "analysis",
+     "note": "Discussed as a token with 25% of supply already burned; $230 million in trading volume achieved; market cap breached through 1 million; first mover on Elysium with its own price oracle solution."
+    },
+    {
+     "episode_id": "HhN5Rgq7zlo",
+     "episode_title": "Would You Trade With 1000x Leverage? | Hermes on MCG Live",
+     "start_seconds": 1781.0,
+     "timestamp": "29:41",
+     "deep_link": "https://www.youtube.com/watch?v=HhN5Rgq7zlo&t=1781s",
+     "kind": "analysis",
+     "note": "Token associated with Elysium trading platform, discussed in market at ~500K circulating supply; core to vault contribution and staking mechanism where users delegate token alongside USDC to become vault owners."
+    },
+    {
+     "episode_id": "HhN5Rgq7zlo",
+     "episode_title": "Would You Trade With 1000x Leverage? | Hermes on MCG Live",
+     "start_seconds": 2111.0,
+     "timestamp": "35:11",
+     "deep_link": "https://www.youtube.com/watch?v=HhN5Rgq7zlo&t=2111s",
+     "kind": "analysis",
+     "note": "Project discussed with focus on its vault mechanics and on-chain perpetuals DEX model; speaker highlights that growing the liquidity pool is a significant moat and that Hermes owns liquidity, trader losses, and earns fees\u2014unlike competitors that are only front-ends."
+    },
+    {
+     "episode_id": "KXE20DkATGI",
+     "episode_title": "\ud83d\udd34 LIVE: Onchain is RIPPING! Base Szn + Memes Pumping | Market Alpha & Updates",
+     "start_seconds": 9302.0,
+     "timestamp": "2:35:02",
+     "deep_link": "https://www.youtube.com/watch?v=KXE20DkATGI&t=9302s",
+     "kind": "analysis",
+     "note": "Hermes OS is an agent launcher built on the Hermes model; speaker purchased it at 480-500K for a 2x gain; described as having 150+ live agents and positioned as capturing value from Hermes ecosystem growth through integrations."
+    },
+    {
+     "episode_id": "KXE20DkATGI",
+     "episode_title": "\ud83d\udd34 LIVE: Onchain is RIPPING! Base Szn + Memes Pumping | Market Alpha & Updates",
+     "start_seconds": 9744.0,
+     "timestamp": "2:42:24",
+     "deep_link": "https://www.youtube.com/watch?v=KXE20DkATGI&t=9744s",
+     "kind": "analysis",
+     "note": "Discussed as a technology layer built on top of or around Hermes agent, offering one-click deployment and free computer tier for token holders with scaling benefits based on token holdings."
+    },
+    {
+     "episode_id": "P7o1Tx4vEgw",
+     "episode_title": "\ud83d\udd34 LIVE: AI & Chip Rally Lifts Stocks & Bitcoin | Relief Rally or Bottom? (Presented by @fomo)",
+     "start_seconds": 5898.0,
+     "timestamp": "1:38:18",
+     "deep_link": "https://www.youtube.com/watch?v=P7o1Tx4vEgw&t=5898s",
+     "kind": "analysis",
+     "note": "Described as a DEX token on Elysium; speaker presented a detailed analysis noting potential rug risk, cautioning that projects can be created with AI-generated appearances, and emphasized examining trading volume stats as a due diligence metric."
+    },
+    {
+     "episode_id": "P7o1Tx4vEgw",
+     "episode_title": "\ud83d\udd34 LIVE: AI & Chip Rally Lifts Stocks & Bitcoin | Relief Rally or Bottom? (Presented by @fomo)",
+     "start_seconds": 6186.0,
+     "timestamp": "1:43:06",
+     "deep_link": "https://www.youtube.com/watch?v=P7o1Tx4vEgw&t=6186s",
+     "kind": "analysis",
+     "note": "Token that receives buybacks from trader losses (buyback rate mentioned as 2% or 15%, exact amount unclear); 26% of supply has been burned; market cap cited as 700K with ~400-450K circulating supply after excluding liquidity pool."
+    },
+    {
+     "episode_id": "P7o1Tx4vEgw",
+     "episode_title": "\ud83d\udd34 LIVE: AI & Chip Rally Lifts Stocks & Bitcoin | Relief Rally or Bottom? (Presented by @fomo)",
+     "start_seconds": 7587.0,
+     "timestamp": "2:06:27",
+     "deep_link": "https://www.youtube.com/watch?v=P7o1Tx4vEgw&t=7587s",
+     "kind": "analysis",
+     "note": "Speaker indicates preference for Hermes over Pocket Perps, noting it is cheaper with circulating supply around 500K and has demonstrated longer time in market."
+    },
+    {
+     "episode_id": "P7o1Tx4vEgw",
+     "episode_title": "\ud83d\udd34 LIVE: AI & Chip Rally Lifts Stocks & Bitcoin | Relief Rally or Bottom? (Presented by @fomo)",
+     "start_seconds": 7631.0,
+     "timestamp": "2:07:11",
+     "deep_link": "https://www.youtube.com/watch?v=P7o1Tx4vEgw&t=7631s",
+     "kind": "analysis",
+     "note": "Analyzed as owning its own liquidity pool where traders deposit and earn from trader losses; presented as having a liquidity moat that grows over time."
+    },
+    {
+     "episode_id": "P7o1Tx4vEgw",
+     "episode_title": "\ud83d\udd34 LIVE: AI & Chip Rally Lifts Stocks & Bitcoin | Relief Rally or Bottom? (Presented by @fomo)",
+     "start_seconds": 7948.0,
+     "timestamp": "2:12:28",
+     "deep_link": "https://www.youtube.com/watch?v=P7o1Tx4vEgw&t=7948s",
+     "kind": "analysis",
+     "note": "Developer wallet held 180 million Hermes tokens, all burned with zero sold; subsequent token buybacks and burns were conducted using vault revenue."
+    },
+    {
+     "episode_id": "RtFGR4MoJ7A",
+     "episode_title": "\ud83d\udd34 LIVE: PUMP burns airdrop supply?  HYPE over HOOD? | Live Market Updates + Onchain Positioning",
+     "start_seconds": 12209.0,
+     "timestamp": "3:23:29",
+     "deep_link": "https://www.youtube.com/watch?v=RtFGR4MoJ7A&t=12209s",
+     "kind": "mention",
+     "note": "Hermes OS is described as the most popular open source GitHub repo and the team is scheduled to appear on the show."
+    },
+    {
+     "episode_id": "ZHGRCslUV3E",
+     "episode_title": "\ud83d\udd34 LIVE: BASE ECO on fire while markets are melting!  | Live Market Updates + Onchain Positioning",
+     "start_seconds": 6149.0,
+     "timestamp": "1:42:29",
+     "deep_link": "https://www.youtube.com/watch?v=ZHGRCslUV3E&t=6149s",
+     "kind": "analysis",
+     "note": "Speaker discussed Hermes OS as a one-click Hermes agent deployer, the beta for Hermes which is now the top open source framework, previously reached 3 million market cap, and suggested potential entry points if their user numbers scale with Hermes growth."
+    },
+    {
+     "episode_id": "biGatOs9xhQ",
+     "episode_title": "\ud83d\udd34 LIVE: Coinbase CEO: \"Speculation Over\" | Will Satoshi Move Coins? | Base Szn? (Presented by fomo)",
+     "start_seconds": 8109.0,
+     "timestamp": "2:15:09",
+     "deep_link": "https://www.youtube.com/watch?v=biGatOs9xhQ&t=8109s",
+     "kind": "analysis",
+     "note": "On-chain asset on Elysium that the speaker is bullish on; noted for good revenue, 20% supply bought back and burned, and leverage of Hyperliquid infrastructure and order books."
+    },
+    {
+     "episode_id": "dfCW-ey0eAo",
+     "episode_title": "\ud83d\udd34 LIVE NOW: HYPE New ATH | Base Szn Continues? | Market Updates + Founder Interviews",
+     "start_seconds": 9807.0,
+     "timestamp": "2:43:27",
+     "deep_link": "https://www.youtube.com/watch?v=dfCW-ey0eAo&t=9807s",
+     "kind": "analysis",
+     "note": "Discussed as a long-term play; speaker notes it may have connection to VVV and that the Hermes model was highly used, allowing deployment via Hermes OS."
+    },
+    {
+     "episode_id": "gXIKrblKj60",
+     "episode_title": "\ud83d\udd34 LIVE: BTC Struggles | TCG Parabola Continues | Stocks Hit New ATH |Market Updates",
+     "start_seconds": 1670.0,
+     "timestamp": "27:50",
+     "deep_link": "https://www.youtube.com/watch?v=gXIKrblKj60&t=1670s",
+     "kind": "analysis",
+     "note": "Open-source framework that experienced explosive growth; Hermes OS provides one-click deployment of AI agents on Hermes and is currently retracing back to around 500k market cap."
+    },
+    {
+     "episode_id": "gXIKrblKj60",
+     "episode_title": "\ud83d\udd34 LIVE: BTC Struggles | TCG Parabola Continues | Stocks Hit New ATH |Market Updates",
+     "start_seconds": 1883.0,
+     "timestamp": "31:23",
+     "deep_link": "https://www.youtube.com/watch?v=gXIKrblKj60&t=1883s",
+     "kind": "analysis",
+     "note": "Discussed as an AI agent framework that had previously blown up; positioned as part of a broader agent economy strategy with Hermes OS aiming to be the primary platform for agent deployment, not limited to just Hermes agent."
+    },
+    {
+     "episode_id": "gXIKrblKj60",
+     "episode_title": "\ud83d\udd34 LIVE: BTC Struggles | TCG Parabola Continues | Stocks Hit New ATH |Market Updates",
+     "start_seconds": 2378.0,
+     "timestamp": "39:38",
+     "deep_link": "https://www.youtube.com/watch?v=gXIKrblKj60&t=2378s",
+     "kind": "analysis",
+     "note": "Token trades over half a million dollars, increased from 300K to 3 million following a previous interview, used as a payment method on the platform."
+    },
+    {
+     "episode_id": "gXIKrblKj60",
+     "episode_title": "\ud83d\udd34 LIVE: BTC Struggles | TCG Parabola Continues | Stocks Hit New ATH |Market Updates",
+     "start_seconds": 2543.0,
+     "timestamp": "42:23",
+     "deep_link": "https://www.youtube.com/watch?v=gXIKrblKj60&t=2543s",
+     "kind": "analysis",
+     "note": "Token used for holding to access compute, yearly payments (which are burned), and participation in a community economy where users can earn tokens through tasks and building operator packs; designed as a utility token for accessing services like hive mind agent networks."
+    },
+    {
+     "episode_id": "gXIKrblKj60",
+     "episode_title": "\ud83d\udd34 LIVE: BTC Struggles | TCG Parabola Continues | Stocks Hit New ATH |Market Updates",
+     "start_seconds": 3316.0,
+     "timestamp": "55:16",
+     "deep_link": "https://www.youtube.com/watch?v=gXIKrblKj60&t=3316s",
+     "kind": "analysis",
+     "note": "Discussed as a platform that has 10xed in agents and price; speakers evaluate its competitive position against foundational models and discuss potential integration with AON framework."
+    },
+    {
+     "episode_id": "gXIKrblKj60",
+     "episode_title": "\ud83d\udd34 LIVE: BTC Struggles | TCG Parabola Continues | Stocks Hit New ATH |Market Updates",
+     "start_seconds": 8542.0,
+     "timestamp": "2:22:22",
+     "deep_link": "https://www.youtube.com/watch?v=gXIKrblKj60&t=8542s",
+     "kind": "mention",
+     "note": "Speaker mentions Hermes OS token offers discounts to their platform but people do not engage with the feature."
+    },
+    {
+     "episode_id": "mU_WCRYy8YY",
+     "episode_title": "\ud83d\udd34 LIVE: Did Anthropic Just Save Crypto? | Onchain Wakes Up as $ANT Rips 10% (Presented by @fomo)",
+     "start_seconds": 384.0,
+     "timestamp": "6:24",
+     "deep_link": "https://www.youtube.com/watch?v=mU_WCRYy8YY&t=384s",
+     "kind": "mention",
+     "note": "Speaker states they have one trade open in Hermes on the FOMO account."
+    },
+    {
+     "episode_id": "mU_WCRYy8YY",
+     "episode_title": "\ud83d\udd34 LIVE: Did Anthropic Just Save Crypto? | Onchain Wakes Up as $ANT Rips 10% (Presented by @fomo)",
+     "start_seconds": 1190.0,
+     "timestamp": "19:50",
+     "deep_link": "https://www.youtube.com/watch?v=mU_WCRYy8YY&t=1190s",
+     "kind": "mention",
+     "note": "Speaker disclosed they are long Hermes and noted it is building an interesting trading business."
+    },
+    {
+     "episode_id": "mU_WCRYy8YY",
+     "episode_title": "\ud83d\udd34 LIVE: Did Anthropic Just Save Crypto? | Onchain Wakes Up as $ANT Rips 10% (Presented by @fomo)",
+     "start_seconds": 3130.0,
+     "timestamp": "52:10",
+     "deep_link": "https://www.youtube.com/watch?v=mU_WCRYy8YY&t=3130s",
+     "kind": "analysis",
+     "note": "Host mentions being long Hermes and describes it as one of the leaders building a really great on-chain trading business, with on-chain volumes growing on Elysium."
+    },
+    {
+     "episode_id": "mU_WCRYy8YY",
+     "episode_title": "\ud83d\udd34 LIVE: Did Anthropic Just Save Crypto? | Onchain Wakes Up as $ANT Rips 10% (Presented by @fomo)",
+     "start_seconds": 3883.0,
+     "timestamp": "1:04:43",
+     "deep_link": "https://www.youtube.com/watch?v=mU_WCRYy8YY&t=3883s",
+     "kind": "mention",
+     "note": "Speaker mentions being a Hermes full holder and one of the top ones on Fomo."
+    },
+    {
+     "episode_id": "mU_WCRYy8YY",
+     "episode_title": "\ud83d\udd34 LIVE: Did Anthropic Just Save Crypto? | Onchain Wakes Up as $ANT Rips 10% (Presented by @fomo)",
+     "start_seconds": 4425.0,
+     "timestamp": "1:13:45",
+     "deep_link": "https://www.youtube.com/watch?v=mU_WCRYy8YY&t=4425s",
+     "kind": "analysis",
+     "note": "Hermes token has burned 25 percent of total supply; has achieved over 1 million market cap and 230 million dollars in trading volume, with a current price showing around 571,000 (unclear unit)."
+    },
+    {
+     "episode_id": "mU_WCRYy8YY",
+     "episode_title": "\ud83d\udd34 LIVE: Did Anthropic Just Save Crypto? | Onchain Wakes Up as $ANT Rips 10% (Presented by @fomo)",
+     "start_seconds": 4973.0,
+     "timestamp": "1:22:53",
+     "deep_link": "https://www.youtube.com/watch?v=mU_WCRYy8YY&t=4973s",
+     "kind": "analysis",
+     "note": "Token that is in market and circulating at approximately 500k; mentioned as part of a trading platform with a product and token-based model."
+    },
+    {
+     "episode_id": "mU_WCRYy8YY",
+     "episode_title": "\ud83d\udd34 LIVE: Did Anthropic Just Save Crypto? | Onchain Wakes Up as $ANT Rips 10% (Presented by @fomo)",
+     "start_seconds": 5305.0,
+     "timestamp": "1:28:25",
+     "deep_link": "https://www.youtube.com/watch?v=mU_WCRYy8YY&t=5305s",
+     "kind": "analysis",
+     "note": "The speakers discuss Hermes as a token used in a perp trading protocol on Elysium, noting its liquidity pool size, buyback activity, trading experience, and potential for repricing if liquidity grows from 17k to 50-100k."
+    },
+    {
+     "episode_id": "mU_WCRYy8YY",
+     "episode_title": "\ud83d\udd34 LIVE: Did Anthropic Just Save Crypto? | Onchain Wakes Up as $ANT Rips 10% (Presented by @fomo)",
+     "start_seconds": 6276.0,
+     "timestamp": "1:44:36",
+     "deep_link": "https://www.youtube.com/watch?v=mU_WCRYy8YY&t=6276s",
+     "kind": "mention",
+     "note": "Mentioned as an asset that could build a liquidity pool owned by the protocol."
+    },
+    {
+     "episode_id": "oqhVVvYHbpM",
+     "episode_title": "\ud83d\udd34 LIVE: Neobanks Are Back | Pumpcade Pumping | Time to Lock In? Market Updates",
+     "start_seconds": 10377.0,
+     "timestamp": "2:52:57",
+     "deep_link": "https://www.youtube.com/watch?v=oqhVVvYHbpM&t=10377s",
+     "kind": "analysis",
+     "note": "Up 100% today and 300% the other day; described as a GameFi token that is going absolutely stupid in price action."
+    }
+   ],
+   "episode_count": 14,
+   "single_reference": false
+  },
+  {
    "symbol": "BEAN",
    "name": "Bean",
    "asset_class": "crypto",
@@ -125266,296 +125963,6 @@
     }
    ],
    "episode_count": 12,
-   "single_reference": false
-  },
-  {
-   "symbol": "ELY",
-   "name": "Elysium",
-   "asset_class": "crypto",
-   "mentions": 31,
-   "analysis": 28,
-   "moments": [
-    {
-     "episode_id": "0VrjCXFXCA4",
-     "episode_title": "Wake Up! The Next 90 Days Will Change Everything in Crypto | Chill's Filter Ep-3",
-     "start_seconds": 450.0,
-     "timestamp": "7:30",
-     "deep_link": "https://www.youtube.com/watch?v=0VrjCXFXCA4&t=450s",
-     "kind": "analysis",
-     "note": "Speaker discusses Elysium as a new chain launching in three days at a local Bitcoin bottom, positioned to offer fresh opportunities similar to those that appeared on Robinhood chain, with trading planned to go live on day one of launch."
-    },
-    {
-     "episode_id": "0YjNERA7ayY",
-     "episode_title": "The HYPE'r Elysium Opportunity, will my $1860 PT on ETH hold?",
-     "start_seconds": 6684.0,
-     "timestamp": "1:51:24",
-     "deep_link": "https://www.youtube.com/watch?v=0YjNERA7ayY&t=6684s",
-     "kind": "analysis",
-     "note": "Extensively analyzed as a project; compared to Robinhood's RobNode; speakers examined user adoption metrics, bridge activity, net deposits, accounts, fees, and product differentiation, particularly the lack of need for oracles and integration with Hyperliquid core."
-    },
-    {
-     "episode_id": "0YjNERA7ayY",
-     "episode_title": "The HYPE'r Elysium Opportunity, will my $1860 PT on ETH hold?",
-     "start_seconds": 8700.0,
-     "timestamp": "2:25:00",
-     "deep_link": "https://www.youtube.com/watch?v=0YjNERA7ayY&t=8700s",
-     "kind": "analysis",
-     "note": "Speaker analyzes Elysium's tokenomics and circulation: approximately 56% circulating supply, market cap of 1.3 million with roughly 750-800K circulating, notes lack of product traction data, and adds it to a watch list for monitoring."
-    },
-    {
-     "episode_id": "8tP90A-LpzY",
-     "episode_title": "\ud83d\udd34 LIVE: $1B+ Liquidated as Crypto Nukes | Jensen Huang Drama | Should You Sell It All?",
-     "start_seconds": 5613.0,
-     "timestamp": "1:33:33",
-     "deep_link": "https://www.youtube.com/watch?v=8tP90A-LpzY&t=5613s",
-     "kind": "analysis",
-     "note": "Speaker discusses Elysium positioning, noting it had pullbacks and sell-the-news reaction on mainnet launch similar to Robinhood, describing it as a buying opportunity."
-    },
-    {
-     "episode_id": "8tP90A-LpzY",
-     "episode_title": "\ud83d\udd34 LIVE: $1B+ Liquidated as Crypto Nukes | Jensen Huang Drama | Should You Sell It All?",
-     "start_seconds": 7809.0,
-     "timestamp": "2:10:09",
-     "deep_link": "https://www.youtube.com/watch?v=8tP90A-LpzY&t=7809s",
-     "kind": "analysis",
-     "note": "Discussed as a chain launching in December with a large network upgrade that will connect to Hyperliquid infrastructure; speaker analyzes the difference between its public testnet launch (causing sell-the-news) versus Robinhood's surprise launch."
-    },
-    {
-     "episode_id": "9ndpZl__cyk",
-     "episode_title": "\ud83d\udd34 LIVE: Cyberattacks Hit Banks & Governments | Stocks Extend Rally | ETH Leads (Presented by @fomo)",
-     "start_seconds": 2336.0,
-     "timestamp": "38:56",
-     "deep_link": "https://www.youtube.com/watch?v=9ndpZl__cyk&t=2336s",
-     "kind": "analysis",
-     "note": "Elysium had a hot season; it is a Hyperliquid layer also building on top of Hyperliquid."
-    },
-    {
-     "episode_id": "9ndpZl__cyk",
-     "episode_title": "\ud83d\udd34 LIVE: Cyberattacks Hit Banks & Governments | Stocks Extend Rally | ETH Leads (Presented by @fomo)",
-     "start_seconds": 2672.0,
-     "timestamp": "44:32",
-     "deep_link": "https://www.youtube.com/watch?v=9ndpZl__cyk&t=2672s",
-     "kind": "analysis",
-     "note": "Discussed as the blockchain that Equator chose to build on; has a gap in borrowing and lending market that Equator is targeting; has pre-compiles enabling order book feeds from Hyperliquid."
-    },
-    {
-     "episode_id": "DCxwABH6umU",
-     "episode_title": "\ud83d\udd34 LIVE: Crypto + Robinhood Chain Bottom In? | Elysium Launch Incoming | Exact 90-Day Plan",
-     "start_seconds": 6809.0,
-     "timestamp": "1:53:29",
-     "deep_link": "https://www.youtube.com/watch?v=DCxwABH6umU&t=6809s",
-     "kind": "analysis",
-     "note": "Speakers plan an Elysium ecosystem day with multiple projects from the chain. Discussion covers that Elysium will launch with significant hype but will attract LARPs and scammers, with speaker predicting 99% of launches will go to zero."
-    },
-    {
-     "episode_id": "DCxwABH6umU",
-     "episode_title": "\ud83d\udd34 LIVE: Crypto + Robinhood Chain Bottom In? | Elysium Launch Incoming | Exact 90-Day Plan",
-     "start_seconds": 13001.0,
-     "timestamp": "3:36:41",
-     "deep_link": "https://www.youtube.com/watch?v=DCxwABH6umU&t=13001s",
-     "kind": "analysis",
-     "note": "Discussed as an L2 built by Kinetic (the staking provider) that will drive value to Hyperliquid; enabling DeFi experiments like options order books, AMMs, and using Hyperliquid as native oracle."
-    },
-    {
-     "episode_id": "Dnq3syaZgUc",
-     "episode_title": "\ud83d\udd34 LIVE: The Inverse Santa Rally | BTC Capitulating, Extreme Fear, Stocks Dump (Presented by @fomo)",
-     "start_seconds": 8236.0,
-     "timestamp": "2:17:16",
-     "deep_link": "https://www.youtube.com/watch?v=Dnq3syaZgUc&t=8236s",
-     "kind": "analysis",
-     "note": "Elysium showing rough price action; speaker indicates it had a poor look and explains why they sold earlier."
-    },
-    {
-     "episode_id": "GEeZzUbJljY",
-     "episode_title": "This New Elysium App Has an AI Coach That Tracks Your Trades | Pocket Perps",
-     "start_seconds": 1969.0,
-     "timestamp": "32:49",
-     "deep_link": "https://www.youtube.com/watch?v=GEeZzUbJljY&t=1969s",
-     "kind": "analysis",
-     "note": "Positioned as a conduit for connecting apps to Hyperliquid infrastructure; discussed as the next evolutionary step for the ecosystem with good tokenomics and team composition."
-    },
-    {
-     "episode_id": "IdN9O-XqlnQ",
-     "episode_title": "\ud83d\udd34 LIVE: Crypto Rebounds After Midterms | What to Do Now",
-     "start_seconds": 1901.0,
-     "timestamp": "31:41",
-     "deep_link": "https://www.youtube.com/watch?v=IdN9O-XqlnQ&t=1901s",
-     "kind": "analysis",
-     "note": "Discussed as an interesting chain attracting money from Hyperliquid wealth effect; viewed as potentially a sell-the-news event initially, but offering good early opportunities due to wealthy Hyperliquid users looking to rotate to betas and people who missed Hyperliquid wanting ecosystem involvement."
-    },
-    {
-     "episode_id": "LW68UF8qOFc",
-     "episode_title": "\ud83d\udd34 LIVE: AI Quantum Fears Send Bitcoin to New Lows | Stocks Diverge (Present by @fomo)",
-     "start_seconds": 5221.0,
-     "timestamp": "1:27:01",
-     "deep_link": "https://www.youtube.com/watch?v=LW68UF8qOFc&t=5221s",
-     "kind": "analysis",
-     "note": "Extensive discussion of Elysium as an L2 with precompiles providing read/write access to Hyperliquid, including analysis of launch timing, liquidity challenges, and successful projects like Mantra and Liquid V."
-    },
-    {
-     "episode_id": "SuB8fg9Xg6g",
-     "episode_title": "\ud83d\udd34 LIVE: AI Threats Intensify + Elysium Chain Momentum | What It Means for Crypto & Markets",
-     "start_seconds": 212.0,
-     "timestamp": "3:32",
-     "deep_link": "https://www.youtube.com/watch?v=SuB8fg9Xg6g&t=212s",
-     "kind": "analysis",
-     "note": "Described as performing well over the holiday weekend; discussed as a new trading opportunity and 'new game' to play in the current market environment."
-    },
-    {
-     "episode_id": "SuB8fg9Xg6g",
-     "episode_title": "\ud83d\udd34 LIVE: AI Threats Intensify + Elysium Chain Momentum | What It Means for Crypto & Markets",
-     "start_seconds": 1255.0,
-     "timestamp": "20:55",
-     "deep_link": "https://www.youtube.com/watch?v=SuB8fg9Xg6g&t=1255s",
-     "kind": "analysis",
-     "note": "Speaker has been trading Elysium and is tracking transaction volume which has gone vertical; transactions were initially low while charts started performing well, presented as a positioning catalyst around November 20th."
-    },
-    {
-     "episode_id": "SuB8fg9Xg6g",
-     "episode_title": "\ud83d\udd34 LIVE: AI Threats Intensify + Elysium Chain Momentum | What It Means for Crypto & Markets",
-     "start_seconds": 2108.0,
-     "timestamp": "35:08",
-     "deep_link": "https://www.youtube.com/watch?v=SuB8fg9Xg6g&t=2108s",
-     "kind": "analysis",
-     "note": "New launchpad/ecosystem being compared to Robinhood chain; discussed as potentially competing for volume, described as hyper-liquid focused, and noted to have caused some token pumps on Robinhood with no follow-through."
-    },
-    {
-     "episode_id": "TntccDIc4r8",
-     "episode_title": "How to Find the Next Big Crypto Opportunities on Elysium Before 2027 | @that1618guy on MCG",
-     "start_seconds": 2407.0,
-     "timestamp": "40:07",
-     "deep_link": "https://www.youtube.com/watch?v=TntccDIc4r8&t=2407s",
-     "kind": "analysis",
-     "note": "Discussed as an L2 built on Hyperliquid that has attracted more usage than Hyper EVM, with performance tied to Hyperliquid's price movements."
-    },
-    {
-     "episode_id": "VgNa1gilw74",
-     "episode_title": "\ud83d\udd34 LIVE: Is Crypto Worth Trading? | Onchain Reality Check",
-     "start_seconds": 2588.0,
-     "timestamp": "43:08",
-     "deep_link": "https://www.youtube.com/watch?v=VgNa1gilw74&t=2588s",
-     "kind": "analysis",
-     "note": "Extended discussion of Elysium thesis including 300 million index volume in two days post-launch, DeFi experiments leveraging Hyperliquid infrastructure, and speaker's decision to stay flat on the chain due to FUD and poor sentiment."
-    },
-    {
-     "episode_id": "_mLaSJLAPJs",
-     "episode_title": "\ud83d\udd34 LIVE: Crypto is Crashing | Here\u2019s Exactly What to Do Right Now",
-     "start_seconds": 7641.0,
-     "timestamp": "2:07:21",
-     "deep_link": "https://www.youtube.com/watch?v=_mLaSJLAPJs&t=7641s",
-     "kind": "analysis",
-     "note": "Speakers mention they did a detailed breakdown of Elysium last Friday and discuss it as a potential opportunity to speculate on coinciding with its launch alongside Hyperliquid strength."
-    },
-    {
-     "episode_id": "a3pd6S_aNXk",
-     "episode_title": "\ud83d\udd34 LIVE: Cloudflare CEO vs Crypto | FOMC Day | Was $41K the Bitcoin Bottom? (Presented by @fomo)",
-     "start_seconds": 12182.0,
-     "timestamp": "3:23:02",
-     "deep_link": "https://www.youtube.com/watch?v=a3pd6S_aNXk&t=12182s",
-     "kind": "analysis",
-     "note": "Speaker indicates Elysium has bottomed on-chain and mentions having done well trading it over Thanksgiving weekend, but notes performance has been poor since then."
-    },
-    {
-     "episode_id": "aLKRCXg5cmQ",
-     "episode_title": "\ud83d\udd34 LIVE: Is Michael Saylor Cooked? | Analyzing Traders on Fomo, Silver Trade ( Presented by @fomo )",
-     "start_seconds": 554.0,
-     "timestamp": "9:14",
-     "deep_link": "https://www.youtube.com/watch?v=aLKRCXg5cmQ&t=554s",
-     "kind": "analysis",
-     "note": "Speaker mentions Elysium received a bounce, notes seeing uptick in on-chain volume after calling it out earlier in the week on Monday, and later states they think Elysium is going to get interesting again."
-    },
-    {
-     "episode_id": "biGatOs9xhQ",
-     "episode_title": "\ud83d\udd34 LIVE: Coinbase CEO: \"Speculation Over\" | Will Satoshi Move Coins? | Base Szn? (Presented by fomo)",
-     "start_seconds": 5591.0,
-     "timestamp": "1:33:11",
-     "deep_link": "https://www.youtube.com/watch?v=biGatOs9xhQ&t=5591s",
-     "kind": "mention",
-     "note": "Named as one of several new ecosystems emerging in the bear market."
-    },
-    {
-     "episode_id": "fHrSMN0VKHw",
-     "episode_title": "\ud83d\udd34 LIVE: Markets Are Dead\u2026 Time for GTA6? | Market Update",
-     "start_seconds": 1923.0,
-     "timestamp": "32:03",
-     "deep_link": "https://www.youtube.com/watch?v=fHrSMN0VKHw&t=1923s",
-     "kind": "analysis",
-     "note": "Speaker states they still think the Elysium ecosystem is worth keeping an eye on and has potential, but questions what that potential is."
-    },
-    {
-     "episode_id": "fHrSMN0VKHw",
-     "episode_title": "\ud83d\udd34 LIVE: Markets Are Dead\u2026 Time for GTA6? | Market Update",
-     "start_seconds": 4428.0,
-     "timestamp": "1:13:48",
-     "deep_link": "https://www.youtube.com/watch?v=fHrSMN0VKHw&t=4428s",
-     "kind": "analysis",
-     "note": "Speaker notes not much getting traded on Elysium and adds it to a multi-chart watch list to monitor the on-chain infrastructure for AI agents ecosystem."
-    },
-    {
-     "episode_id": "hdP0OzGzatY",
-     "episode_title": "\ud83d\udd34 LIVE: Crypto Sell Off Continues | Bull Market Cancelled?",
-     "start_seconds": 5337.0,
-     "timestamp": "1:28:57",
-     "deep_link": "https://www.youtube.com/watch?v=hdP0OzGzatY&t=5337s",
-     "kind": "analysis",
-     "note": "Positioned as a chain that serves as a conduit connecting various apps to Hyperliquid as the backend infrastructure; discussed as the next step in ecosystem development."
-    },
-    {
-     "episode_id": "lE8izwY7wSA",
-     "episode_title": "\ud83d\udd34 LIVE: Did AI Labs Tell Staff to Exit Crypto? | State of Bitcoin & AI Stocks (Presented by @fomo)",
-     "start_seconds": 10595.0,
-     "timestamp": "2:56:35",
-     "deep_link": "https://www.youtube.com/watch?v=lE8izwY7wSA&t=10595s",
-     "kind": "mention",
-     "note": "Mentioned as one of Cool Crypto's recent bullish positions alongside Hyperliquid."
-    },
-    {
-     "episode_id": "lvJUv0oOi-4",
-     "episode_title": "How Two Multi-Million Dollar Fomo Whales Trade the Market | Simple Farmer and AverageJoesCrypto",
-     "start_seconds": 5380.0,
-     "timestamp": "1:29:40",
-     "deep_link": "https://www.youtube.com/watch?v=lvJUv0oOi-4&t=5380s",
-     "kind": "analysis",
-     "note": "Described as having done decently well for a little bit, with directional capability to create on-chain products interfacing with Hyperliquid stack."
-    },
-    {
-     "episode_id": "mU_WCRYy8YY",
-     "episode_title": "\ud83d\udd34 LIVE: Did Anthropic Just Save Crypto? | Onchain Wakes Up as $ANT Rips 10% (Presented by @fomo)",
-     "start_seconds": 1290.0,
-     "timestamp": "21:30",
-     "deep_link": "https://www.youtube.com/watch?v=mU_WCRYy8YY&t=1290s",
-     "kind": "analysis",
-     "note": "Speaker mentions Elysium has 6,000 active addresses and states being more bullish on Elysium than Ink Chain."
-    },
-    {
-     "episode_id": "mU_WCRYy8YY",
-     "episode_title": "\ud83d\udd34 LIVE: Did Anthropic Just Save Crypto? | Onchain Wakes Up as $ANT Rips 10% (Presented by @fomo)",
-     "start_seconds": 8238.0,
-     "timestamp": "2:17:18",
-     "deep_link": "https://www.youtube.com/watch?v=mU_WCRYy8YY&t=8238s",
-     "kind": "analysis",
-     "note": "Speaker recommends a 40% portfolio allocation to Elysium, increasing from an initial consideration of 25%."
-    },
-    {
-     "episode_id": "oh-PMIoVOVw",
-     "episode_title": "Kinetiq Did It Again | Inside Elysium, the L2 Breaking Every Norm | Exclusive ELYSIUM Team interview",
-     "start_seconds": 477.0,
-     "timestamp": "7:57",
-     "deep_link": "https://www.youtube.com/watch?v=oh-PMIoVOVw&t=477s",
-     "kind": "analysis",
-     "note": "Presented as a fast blockchain with 100 millisecond block times and general-purpose block space, solving HyperVM's performance issues. Shipping within four to six weeks and enables smart contracts to compose with Hyperliquid security directly through precompiles."
-    },
-    {
-     "episode_id": "uzYSnEOqvt4",
-     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
-     "start_seconds": 914.0,
-     "timestamp": "15:14",
-     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=914s",
-     "kind": "mention",
-     "note": "Noted as interesting with their work on Hyperliquid."
-    }
-   ],
-   "episode_count": 23,
    "single_reference": false
   },
   {
@@ -131605,6 +132012,269 @@
    "single_reference": false
   },
   {
+   "symbol": "OM",
+   "name": "Mantra",
+   "asset_class": "crypto",
+   "mentions": 28,
+   "analysis": 25,
+   "moments": [
+    {
+     "episode_id": "0YjNERA7ayY",
+     "episode_title": "The HYPE'r Elysium Opportunity, will my $1860 PT on ETH hold?",
+     "start_seconds": 4638.0,
+     "timestamp": "1:17:18",
+     "deep_link": "https://www.youtube.com/watch?v=0YjNERA7ayY&t=4638s",
+     "kind": "analysis",
+     "note": "Discussion of investment in Mantra on their launch, competitive relationship with Ascend, and speaker's acknowledgment of mistakes in prior interactions between the two projects."
+    },
+    {
+     "episode_id": "0YjNERA7ayY",
+     "episode_title": "The HYPE'r Elysium Opportunity, will my $1860 PT on ETH hold?",
+     "start_seconds": 5971.0,
+     "timestamp": "1:39:31",
+     "deep_link": "https://www.youtube.com/watch?v=0YjNERA7ayY&t=5971s",
+     "kind": "analysis",
+     "note": "Discussed as a competitor at the time with good alignments; mentioned that the speaker is one of the top tokens on Mantra with a market cap that almost reached 300-400K."
+    },
+    {
+     "episode_id": "51Gq2ynLdOg",
+     "episode_title": "Only Launchpad That Doesn\u2019t Extract From Traders | Ascend x Elysium",
+     "start_seconds": 1199.0,
+     "timestamp": "19:59",
+     "deep_link": "https://www.youtube.com/watch?v=51Gq2ynLdOg&t=1199s",
+     "kind": "analysis",
+     "note": "Discussed a conflict situation between Ascend and Mantra involving a DDoS attack on Ascend's launch day, with strategic investment considerations mentioned."
+    },
+    {
+     "episode_id": "51Gq2ynLdOg",
+     "episode_title": "Only Launchpad That Doesn\u2019t Extract From Traders | Ascend x Elysium",
+     "start_seconds": 1438.0,
+     "timestamp": "23:58",
+     "deep_link": "https://www.youtube.com/watch?v=51Gq2ynLdOg&t=1438s",
+     "kind": "analysis",
+     "note": "Speaker mentions Mantra team and model, describing it as beneficial to the ecosystem and competing positively with Ascend."
+    },
+    {
+     "episode_id": "9DG7UtBDWnM",
+     "episode_title": "From Cash Cat to Montra: Spinor on Building Through Every Marke",
+     "start_seconds": 2228.0,
+     "timestamp": "37:08",
+     "deep_link": "https://www.youtube.com/watch?v=9DG7UtBDWnM&t=2228s",
+     "kind": "analysis",
+     "note": "Speakers discuss Mantra as a launch pad platform, mention it has done just about $100 million in volume, discuss its team and projects launched on it, and express enthusiasm about its future despite market conditions."
+    },
+    {
+     "episode_id": "9DG7UtBDWnM",
+     "episode_title": "From Cash Cat to Montra: Spinor on Building Through Every Marke",
+     "start_seconds": 3173.0,
+     "timestamp": "52:53",
+     "deep_link": "https://www.youtube.com/watch?v=9DG7UtBDWnM&t=3173s",
+     "kind": "analysis",
+     "note": "Described as 'extremely impressive' in the context of a Hyperliquid-based product and launchpad."
+    },
+    {
+     "episode_id": "9DG7UtBDWnM",
+     "episode_title": "From Cash Cat to Montra: Spinor on Building Through Every Marke",
+     "start_seconds": 3472.0,
+     "timestamp": "57:52",
+     "deep_link": "https://www.youtube.com/watch?v=9DG7UtBDWnM&t=3472s",
+     "kind": "analysis",
+     "note": "Discussed as a blockchain and launchpad emphasizing permissionlessness; tokenomics and fee structure explained, with an economic engine involving buybacks and burning paired with KNTQ."
+    },
+    {
+     "episode_id": "9DG7UtBDWnM",
+     "episode_title": "From Cash Cat to Montra: Spinor on Building Through Every Marke",
+     "start_seconds": 3787.0,
+     "timestamp": "1:03:07",
+     "deep_link": "https://www.youtube.com/watch?v=9DG7UtBDWnM&t=3787s",
+     "kind": "analysis",
+     "note": "Discussed as a token that will accrue value to the ecosystem and creators; fees are used to buy back and burn Mantra tokens."
+    },
+    {
+     "episode_id": "Dnq3syaZgUc",
+     "episode_title": "\ud83d\udd34 LIVE: The Inverse Santa Rally | BTC Capitulating, Extreme Fear, Stocks Dump (Presented by @fomo)",
+     "start_seconds": 8421.0,
+     "timestamp": "2:20:21",
+     "deep_link": "https://www.youtube.com/watch?v=Dnq3syaZgUc&t=8421s",
+     "kind": "analysis",
+     "note": "Mantra started to bounce, which influenced Elysium bouncing across the board."
+    },
+    {
+     "episode_id": "HhN5Rgq7zlo",
+     "episode_title": "Would You Trade With 1000x Leverage? | Hermes on MCG Live",
+     "start_seconds": 1480.0,
+     "timestamp": "24:40",
+     "deep_link": "https://www.youtube.com/watch?v=HhN5Rgq7zlo&t=1480s",
+     "kind": "analysis",
+     "note": "They launched on Mantra, which holds 95% market share on Elysium and has been supportive of their product; Mantra connected them with the Elysium team."
+    },
+    {
+     "episode_id": "LEsJi2yT0aQ",
+     "episode_title": "\ud83d\udd34 LIVE: December Rally Watch | Warren Buffett\u2019s Passing & Market Outlook (Presented by@fomo )",
+     "start_seconds": 5077.0,
+     "timestamp": "1:24:37",
+     "deep_link": "https://www.youtube.com/watch?v=LEsJi2yT0aQ&t=5077s",
+     "kind": "analysis",
+     "note": "Discussed as a leading launch pad platform on Elysium experiencing a pullback; speakers discuss whether it represents a buying opportunity, mention it went up 21X from bottom in 10 days, compare it to Ascend as a competitor, and note it recently introduced mantra staking and M yield."
+    },
+    {
+     "episode_id": "LEsJi2yT0aQ",
+     "episode_title": "\ud83d\udd34 LIVE: December Rally Watch | Warren Buffett\u2019s Passing & Market Outlook (Presented by@fomo )",
+     "start_seconds": 5379.0,
+     "timestamp": "1:29:39",
+     "deep_link": "https://www.youtube.com/watch?v=LEsJi2yT0aQ&t=5379s",
+     "kind": "analysis",
+     "note": "Speaker discusses missing the initial run-up on Mantra, evaluating whether current dip represents good value entry based on fundamentals like volume and revenue, and considers DCA strategy for entry."
+    },
+    {
+     "episode_id": "LEsJi2yT0aQ",
+     "episode_title": "\ud83d\udd34 LIVE: December Rally Watch | Warren Buffett\u2019s Passing & Market Outlook (Presented by@fomo )",
+     "start_seconds": 6876.0,
+     "timestamp": "1:54:36",
+     "deep_link": "https://www.youtube.com/watch?v=LEsJi2yT0aQ&t=6876s",
+     "kind": "analysis",
+     "note": "Speaker discusses a wealth effect happening on Elysium due to the price of Mantra going up, and suggests that as Mantra continues to make new highs, capital will rotate to other ecosystem projects."
+    },
+    {
+     "episode_id": "LEsJi2yT0aQ",
+     "episode_title": "\ud83d\udd34 LIVE: December Rally Watch | Warren Buffett\u2019s Passing & Market Outlook (Presented by@fomo )",
+     "start_seconds": 10588.0,
+     "timestamp": "2:56:28",
+     "deep_link": "https://www.youtube.com/watch?v=LEsJi2yT0aQ&t=10588s",
+     "kind": "analysis",
+     "note": "Discussed as experiencing significant volatility; went up thousands of percent in 10 days and pulled back approximately 57-60 percent; described as having long-term conviction tied to its launchpad."
+    },
+    {
+     "episode_id": "LEsJi2yT0aQ",
+     "episode_title": "\ud83d\udd34 LIVE: December Rally Watch | Warren Buffett\u2019s Passing & Market Outlook (Presented by@fomo )",
+     "start_seconds": 10768.0,
+     "timestamp": "2:59:28",
+     "deep_link": "https://www.youtube.com/watch?v=LEsJi2yT0aQ&t=10768s",
+     "kind": "analysis",
+     "note": "Staking program introduced where users commit for 3, 7, 14, or 30 days to earn rewards in top 10 tokens and MYield; protocol directs 5% of fees to buy top 10 tokens; 70% of fees still used for buybacks to burn Mantra."
+    },
+    {
+     "episode_id": "P7o1Tx4vEgw",
+     "episode_title": "\ud83d\udd34 LIVE: AI & Chip Rally Lifts Stocks & Bitcoin | Relief Rally or Bottom? (Presented by @fomo)",
+     "start_seconds": 10392.0,
+     "timestamp": "2:53:12",
+     "deep_link": "https://www.youtube.com/watch?v=P7o1Tx4vEgw&t=10392s",
+     "kind": "analysis",
+     "note": "Speaker showed Mantra's dashboard tracking buybacks, burns, and revenue metrics; discussed an episode dropped November 20th that generated 120,000 views and helped the project reach 200-300 million in trading volume, crediting the founder's expertise."
+    },
+    {
+     "episode_id": "SuB8fg9Xg6g",
+     "episode_title": "\ud83d\udd34 LIVE: AI Threats Intensify + Elysium Chain Momentum | What It Means for Crypto & Markets",
+     "start_seconds": 1703.0,
+     "timestamp": "28:23",
+     "deep_link": "https://www.youtube.com/watch?v=SuB8fg9Xg6g&t=1703s",
+     "kind": "analysis",
+     "note": "Mantra bottomed at 48% market share on November 22nd and reached 92% market share by the following day; volume was only 4 million dollars at the bottom. Token launched on November 16th and experienced significant price swings from 8 million to as low as 4 million during drama with Ascend."
+    },
+    {
+     "episode_id": "TntccDIc4r8",
+     "episode_title": "How to Find the Next Big Crypto Opportunities on Elysium Before 2027 | @that1618guy on MCG",
+     "start_seconds": 1504.0,
+     "timestamp": "25:04",
+     "deep_link": "https://www.youtube.com/watch?v=TntccDIc4r8&t=1504s",
+     "kind": "analysis",
+     "note": "Discussed as the winning launchpad platform on Elysium; described as bringing in lucrative daily revenue and being ahead on metrics."
+    },
+    {
+     "episode_id": "TntccDIc4r8",
+     "episode_title": "How to Find the Next Big Crypto Opportunities on Elysium Before 2027 | @that1618guy on MCG",
+     "start_seconds": 2090.0,
+     "timestamp": "34:50",
+     "deep_link": "https://www.youtube.com/watch?v=TntccDIc4r8&t=2090s",
+     "kind": "analysis",
+     "note": "Speaker discusses sizing into Mantra based on due diligence with the founder Spinner, mentioning dashboards and fee metrics as part of conviction analysis."
+    },
+    {
+     "episode_id": "VgNa1gilw74",
+     "episode_title": "\ud83d\udd34 LIVE: Is Crypto Worth Trading? | Onchain Reality Check",
+     "start_seconds": 2807.0,
+     "timestamp": "46:47",
+     "deep_link": "https://www.youtube.com/watch?v=VgNa1gilw74&t=2807s",
+     "kind": "mention",
+     "note": "Speaker mentions that a lot of FUD came out with Mantra and other projects, with accusations of rugging and poor price action."
+    },
+    {
+     "episode_id": "eRJMVXqeC6Q",
+     "episode_title": "\ud83d\udd34 LIVE: The Singularity Is Here | AI Fears Crash Bitcoin + Stocks | Is It Over? (Presented by fomo)",
+     "start_seconds": 3884.0,
+     "timestamp": "1:04:44",
+     "deep_link": "https://www.youtube.com/watch?v=eRJMVXqeC6Q&t=3884s",
+     "kind": "analysis",
+     "note": "Discussed as having room to run with sustained buybacks and revenue; speaker expresses concern about 25% airdrop creating selling pressure on market cap."
+    },
+    {
+     "episode_id": "hVYPXz_ZjBo",
+     "episode_title": "This Web-3 Twitch Streamer Just Exposed TJR's Rug-Pull...",
+     "start_seconds": 2170.0,
+     "timestamp": "36:10",
+     "deep_link": "https://www.youtube.com/watch?v=hVYPXz_ZjBo&t=2170s",
+     "kind": "analysis",
+     "note": "Discussed as having room to run with sustained buybacks and revenue; speaker expresses concern about a 25% airdrop and potential selling pressure on token price."
+    },
+    {
+     "episode_id": "mU_WCRYy8YY",
+     "episode_title": "\ud83d\udd34 LIVE: Did Anthropic Just Save Crypto? | Onchain Wakes Up as $ANT Rips 10% (Presented by @fomo)",
+     "start_seconds": 8263.0,
+     "timestamp": "2:17:43",
+     "deep_link": "https://www.youtube.com/watch?v=mU_WCRYy8YY&t=8263s",
+     "kind": "analysis",
+     "note": "Included in portfolio allocation discussion; speaker mentions helping put Mantra on the map and that it was really good."
+    },
+    {
+     "episode_id": "oh-PMIoVOVw",
+     "episode_title": "Kinetiq Did It Again | Inside Elysium, the L2 Breaking Every Norm | Exclusive ELYSIUM Team interview",
+     "start_seconds": 1405.0,
+     "timestamp": "23:25",
+     "deep_link": "https://www.youtube.com/watch?v=oh-PMIoVOVw&t=1405s",
+     "kind": "mention",
+     "note": "Mentioned as a successful ecosystem project that has started integrating tokenized equity pairs."
+    },
+    {
+     "episode_id": "vBRvDqOdKwQ",
+     "episode_title": "\ud83d\udd34 LIVE: There Is No Ceiling | Market Update + Interviews",
+     "start_seconds": 9407.0,
+     "timestamp": "2:36:47",
+     "deep_link": "https://www.youtube.com/watch?v=vBRvDqOdKwQ&t=9407s",
+     "kind": "analysis",
+     "note": "OM token functionality is compared to DTF; the speaker notes that OM kept reserves of M and D, whereas the new protocol pairs DETF with a strategy vault rather than with D."
+    },
+    {
+     "episode_id": "vBRvDqOdKwQ",
+     "episode_title": "\ud83d\udd34 LIVE: There Is No Ceiling | Market Update + Interviews",
+     "start_seconds": 10269.0,
+     "timestamp": "2:51:09",
+     "deep_link": "https://www.youtube.com/watch?v=vBRvDqOdKwQ&t=10269s",
+     "kind": "mention",
+     "note": "Mentioned in passing alongside discussion of a token launch; speakers note Olympus DAO team connection."
+    },
+    {
+     "episode_id": "yENUHq-o9zQ",
+     "episode_title": "\ud83d\udd34 LIVE: Jensen Huang RETURNS! | NVIDIA +35%, Crypto Rallies | Are We Back?",
+     "start_seconds": 5010.0,
+     "timestamp": "1:23:30",
+     "deep_link": "https://www.youtube.com/watch?v=yENUHq-o9zQ&t=5010s",
+     "kind": "analysis",
+     "note": "Mantra interview was released and performed well up 130%; announced as the first native Enter Elysium token to become tradable on Hyperliquid; chart performance is discussed positively."
+    },
+    {
+     "episode_id": "yENUHq-o9zQ",
+     "episode_title": "\ud83d\udd34 LIVE: Jensen Huang RETURNS! | NVIDIA +35%, Crypto Rallies | Are We Back?",
+     "start_seconds": 7118.0,
+     "timestamp": "1:58:38",
+     "deep_link": "https://www.youtube.com/watch?v=yENUHq-o9zQ&t=7118s",
+     "kind": "analysis",
+     "note": "Discussed as similar protocol money to Ore; not on Aave but has its own native lending, though speaker finds this not compelling."
+    }
+   ],
+   "episode_count": 16,
+   "single_reference": false
+  },
+  {
    "symbol": "LONG",
    "name": "Long.xyz",
    "asset_class": "other",
@@ -132209,559 +132879,6 @@
     }
    ],
    "episode_count": 19,
-   "single_reference": false
-  },
-  {
-   "symbol": "OM",
-   "name": "Mantra",
-   "asset_class": "crypto",
-   "mentions": 27,
-   "analysis": 24,
-   "moments": [
-    {
-     "episode_id": "0YjNERA7ayY",
-     "episode_title": "The HYPE'r Elysium Opportunity, will my $1860 PT on ETH hold?",
-     "start_seconds": 4638.0,
-     "timestamp": "1:17:18",
-     "deep_link": "https://www.youtube.com/watch?v=0YjNERA7ayY&t=4638s",
-     "kind": "analysis",
-     "note": "Discussion of investment in Mantra on their launch, competitive relationship with Ascend, and speaker's acknowledgment of mistakes in prior interactions between the two projects."
-    },
-    {
-     "episode_id": "0YjNERA7ayY",
-     "episode_title": "The HYPE'r Elysium Opportunity, will my $1860 PT on ETH hold?",
-     "start_seconds": 5971.0,
-     "timestamp": "1:39:31",
-     "deep_link": "https://www.youtube.com/watch?v=0YjNERA7ayY&t=5971s",
-     "kind": "analysis",
-     "note": "Discussed as a competitor at the time with good alignments; mentioned that the speaker is one of the top tokens on Mantra with a market cap that almost reached 300-400K."
-    },
-    {
-     "episode_id": "51Gq2ynLdOg",
-     "episode_title": "Only Launchpad That Doesn\u2019t Extract From Traders | Ascend x Elysium",
-     "start_seconds": 1199.0,
-     "timestamp": "19:59",
-     "deep_link": "https://www.youtube.com/watch?v=51Gq2ynLdOg&t=1199s",
-     "kind": "analysis",
-     "note": "Discussed a conflict situation between Ascend and Mantra involving a DDoS attack on Ascend's launch day, with strategic investment considerations mentioned."
-    },
-    {
-     "episode_id": "51Gq2ynLdOg",
-     "episode_title": "Only Launchpad That Doesn\u2019t Extract From Traders | Ascend x Elysium",
-     "start_seconds": 1438.0,
-     "timestamp": "23:58",
-     "deep_link": "https://www.youtube.com/watch?v=51Gq2ynLdOg&t=1438s",
-     "kind": "analysis",
-     "note": "Speaker mentions Mantra team and model, describing it as beneficial to the ecosystem and competing positively with Ascend."
-    },
-    {
-     "episode_id": "9DG7UtBDWnM",
-     "episode_title": "From Cash Cat to Montra: Spinor on Building Through Every Marke",
-     "start_seconds": 2228.0,
-     "timestamp": "37:08",
-     "deep_link": "https://www.youtube.com/watch?v=9DG7UtBDWnM&t=2228s",
-     "kind": "analysis",
-     "note": "Speakers discuss Mantra as a launch pad platform, mention it has done just about $100 million in volume, discuss its team and projects launched on it, and express enthusiasm about its future despite market conditions."
-    },
-    {
-     "episode_id": "9DG7UtBDWnM",
-     "episode_title": "From Cash Cat to Montra: Spinor on Building Through Every Marke",
-     "start_seconds": 3173.0,
-     "timestamp": "52:53",
-     "deep_link": "https://www.youtube.com/watch?v=9DG7UtBDWnM&t=3173s",
-     "kind": "analysis",
-     "note": "Described as 'extremely impressive' in the context of a Hyperliquid-based product and launchpad."
-    },
-    {
-     "episode_id": "9DG7UtBDWnM",
-     "episode_title": "From Cash Cat to Montra: Spinor on Building Through Every Marke",
-     "start_seconds": 3472.0,
-     "timestamp": "57:52",
-     "deep_link": "https://www.youtube.com/watch?v=9DG7UtBDWnM&t=3472s",
-     "kind": "analysis",
-     "note": "Discussed as a blockchain and launchpad emphasizing permissionlessness; tokenomics and fee structure explained, with an economic engine involving buybacks and burning paired with KNTQ."
-    },
-    {
-     "episode_id": "9DG7UtBDWnM",
-     "episode_title": "From Cash Cat to Montra: Spinor on Building Through Every Marke",
-     "start_seconds": 3787.0,
-     "timestamp": "1:03:07",
-     "deep_link": "https://www.youtube.com/watch?v=9DG7UtBDWnM&t=3787s",
-     "kind": "analysis",
-     "note": "Discussed as a token that will accrue value to the ecosystem and creators; fees are used to buy back and burn Mantra tokens."
-    },
-    {
-     "episode_id": "Dnq3syaZgUc",
-     "episode_title": "\ud83d\udd34 LIVE: The Inverse Santa Rally | BTC Capitulating, Extreme Fear, Stocks Dump (Presented by @fomo)",
-     "start_seconds": 8421.0,
-     "timestamp": "2:20:21",
-     "deep_link": "https://www.youtube.com/watch?v=Dnq3syaZgUc&t=8421s",
-     "kind": "analysis",
-     "note": "Mantra started to bounce, which influenced Elysium bouncing across the board."
-    },
-    {
-     "episode_id": "LEsJi2yT0aQ",
-     "episode_title": "\ud83d\udd34 LIVE: December Rally Watch | Warren Buffett\u2019s Passing & Market Outlook (Presented by@fomo )",
-     "start_seconds": 5077.0,
-     "timestamp": "1:24:37",
-     "deep_link": "https://www.youtube.com/watch?v=LEsJi2yT0aQ&t=5077s",
-     "kind": "analysis",
-     "note": "Discussed as a leading launch pad platform on Elysium experiencing a pullback; speakers discuss whether it represents a buying opportunity, mention it went up 21X from bottom in 10 days, compare it to Ascend as a competitor, and note it recently introduced mantra staking and M yield."
-    },
-    {
-     "episode_id": "LEsJi2yT0aQ",
-     "episode_title": "\ud83d\udd34 LIVE: December Rally Watch | Warren Buffett\u2019s Passing & Market Outlook (Presented by@fomo )",
-     "start_seconds": 5379.0,
-     "timestamp": "1:29:39",
-     "deep_link": "https://www.youtube.com/watch?v=LEsJi2yT0aQ&t=5379s",
-     "kind": "analysis",
-     "note": "Speaker discusses missing the initial run-up on Mantra, evaluating whether current dip represents good value entry based on fundamentals like volume and revenue, and considers DCA strategy for entry."
-    },
-    {
-     "episode_id": "LEsJi2yT0aQ",
-     "episode_title": "\ud83d\udd34 LIVE: December Rally Watch | Warren Buffett\u2019s Passing & Market Outlook (Presented by@fomo )",
-     "start_seconds": 6876.0,
-     "timestamp": "1:54:36",
-     "deep_link": "https://www.youtube.com/watch?v=LEsJi2yT0aQ&t=6876s",
-     "kind": "analysis",
-     "note": "Speaker discusses a wealth effect happening on Elysium due to the price of Mantra going up, and suggests that as Mantra continues to make new highs, capital will rotate to other ecosystem projects."
-    },
-    {
-     "episode_id": "LEsJi2yT0aQ",
-     "episode_title": "\ud83d\udd34 LIVE: December Rally Watch | Warren Buffett\u2019s Passing & Market Outlook (Presented by@fomo )",
-     "start_seconds": 10588.0,
-     "timestamp": "2:56:28",
-     "deep_link": "https://www.youtube.com/watch?v=LEsJi2yT0aQ&t=10588s",
-     "kind": "analysis",
-     "note": "Discussed as experiencing significant volatility; went up thousands of percent in 10 days and pulled back approximately 57-60 percent; described as having long-term conviction tied to its launchpad."
-    },
-    {
-     "episode_id": "LEsJi2yT0aQ",
-     "episode_title": "\ud83d\udd34 LIVE: December Rally Watch | Warren Buffett\u2019s Passing & Market Outlook (Presented by@fomo )",
-     "start_seconds": 10768.0,
-     "timestamp": "2:59:28",
-     "deep_link": "https://www.youtube.com/watch?v=LEsJi2yT0aQ&t=10768s",
-     "kind": "analysis",
-     "note": "Staking program introduced where users commit for 3, 7, 14, or 30 days to earn rewards in top 10 tokens and MYield; protocol directs 5% of fees to buy top 10 tokens; 70% of fees still used for buybacks to burn Mantra."
-    },
-    {
-     "episode_id": "P7o1Tx4vEgw",
-     "episode_title": "\ud83d\udd34 LIVE: AI & Chip Rally Lifts Stocks & Bitcoin | Relief Rally or Bottom? (Presented by @fomo)",
-     "start_seconds": 10392.0,
-     "timestamp": "2:53:12",
-     "deep_link": "https://www.youtube.com/watch?v=P7o1Tx4vEgw&t=10392s",
-     "kind": "analysis",
-     "note": "Speaker showed Mantra's dashboard tracking buybacks, burns, and revenue metrics; discussed an episode dropped November 20th that generated 120,000 views and helped the project reach 200-300 million in trading volume, crediting the founder's expertise."
-    },
-    {
-     "episode_id": "SuB8fg9Xg6g",
-     "episode_title": "\ud83d\udd34 LIVE: AI Threats Intensify + Elysium Chain Momentum | What It Means for Crypto & Markets",
-     "start_seconds": 1703.0,
-     "timestamp": "28:23",
-     "deep_link": "https://www.youtube.com/watch?v=SuB8fg9Xg6g&t=1703s",
-     "kind": "analysis",
-     "note": "Mantra bottomed at 48% market share on November 22nd and reached 92% market share by the following day; volume was only 4 million dollars at the bottom. Token launched on November 16th and experienced significant price swings from 8 million to as low as 4 million during drama with Ascend."
-    },
-    {
-     "episode_id": "TntccDIc4r8",
-     "episode_title": "How to Find the Next Big Crypto Opportunities on Elysium Before 2027 | @that1618guy on MCG",
-     "start_seconds": 1504.0,
-     "timestamp": "25:04",
-     "deep_link": "https://www.youtube.com/watch?v=TntccDIc4r8&t=1504s",
-     "kind": "analysis",
-     "note": "Discussed as the winning launchpad platform on Elysium; described as bringing in lucrative daily revenue and being ahead on metrics."
-    },
-    {
-     "episode_id": "TntccDIc4r8",
-     "episode_title": "How to Find the Next Big Crypto Opportunities on Elysium Before 2027 | @that1618guy on MCG",
-     "start_seconds": 2090.0,
-     "timestamp": "34:50",
-     "deep_link": "https://www.youtube.com/watch?v=TntccDIc4r8&t=2090s",
-     "kind": "analysis",
-     "note": "Speaker discusses sizing into Mantra based on due diligence with the founder Spinner, mentioning dashboards and fee metrics as part of conviction analysis."
-    },
-    {
-     "episode_id": "VgNa1gilw74",
-     "episode_title": "\ud83d\udd34 LIVE: Is Crypto Worth Trading? | Onchain Reality Check",
-     "start_seconds": 2807.0,
-     "timestamp": "46:47",
-     "deep_link": "https://www.youtube.com/watch?v=VgNa1gilw74&t=2807s",
-     "kind": "mention",
-     "note": "Speaker mentions that a lot of FUD came out with Mantra and other projects, with accusations of rugging and poor price action."
-    },
-    {
-     "episode_id": "eRJMVXqeC6Q",
-     "episode_title": "\ud83d\udd34 LIVE: The Singularity Is Here | AI Fears Crash Bitcoin + Stocks | Is It Over? (Presented by fomo)",
-     "start_seconds": 3884.0,
-     "timestamp": "1:04:44",
-     "deep_link": "https://www.youtube.com/watch?v=eRJMVXqeC6Q&t=3884s",
-     "kind": "analysis",
-     "note": "Discussed as having room to run with sustained buybacks and revenue; speaker expresses concern about 25% airdrop creating selling pressure on market cap."
-    },
-    {
-     "episode_id": "hVYPXz_ZjBo",
-     "episode_title": "This Web-3 Twitch Streamer Just Exposed TJR's Rug-Pull...",
-     "start_seconds": 2170.0,
-     "timestamp": "36:10",
-     "deep_link": "https://www.youtube.com/watch?v=hVYPXz_ZjBo&t=2170s",
-     "kind": "analysis",
-     "note": "Discussed as having room to run with sustained buybacks and revenue; speaker expresses concern about a 25% airdrop and potential selling pressure on token price."
-    },
-    {
-     "episode_id": "mU_WCRYy8YY",
-     "episode_title": "\ud83d\udd34 LIVE: Did Anthropic Just Save Crypto? | Onchain Wakes Up as $ANT Rips 10% (Presented by @fomo)",
-     "start_seconds": 8263.0,
-     "timestamp": "2:17:43",
-     "deep_link": "https://www.youtube.com/watch?v=mU_WCRYy8YY&t=8263s",
-     "kind": "analysis",
-     "note": "Included in portfolio allocation discussion; speaker mentions helping put Mantra on the map and that it was really good."
-    },
-    {
-     "episode_id": "oh-PMIoVOVw",
-     "episode_title": "Kinetiq Did It Again | Inside Elysium, the L2 Breaking Every Norm | Exclusive ELYSIUM Team interview",
-     "start_seconds": 1405.0,
-     "timestamp": "23:25",
-     "deep_link": "https://www.youtube.com/watch?v=oh-PMIoVOVw&t=1405s",
-     "kind": "mention",
-     "note": "Mentioned as a successful ecosystem project that has started integrating tokenized equity pairs."
-    },
-    {
-     "episode_id": "vBRvDqOdKwQ",
-     "episode_title": "\ud83d\udd34 LIVE: There Is No Ceiling | Market Update + Interviews",
-     "start_seconds": 9407.0,
-     "timestamp": "2:36:47",
-     "deep_link": "https://www.youtube.com/watch?v=vBRvDqOdKwQ&t=9407s",
-     "kind": "analysis",
-     "note": "OM token functionality is compared to DTF; the speaker notes that OM kept reserves of M and D, whereas the new protocol pairs DETF with a strategy vault rather than with D."
-    },
-    {
-     "episode_id": "vBRvDqOdKwQ",
-     "episode_title": "\ud83d\udd34 LIVE: There Is No Ceiling | Market Update + Interviews",
-     "start_seconds": 10269.0,
-     "timestamp": "2:51:09",
-     "deep_link": "https://www.youtube.com/watch?v=vBRvDqOdKwQ&t=10269s",
-     "kind": "mention",
-     "note": "Mentioned in passing alongside discussion of a token launch; speakers note Olympus DAO team connection."
-    },
-    {
-     "episode_id": "yENUHq-o9zQ",
-     "episode_title": "\ud83d\udd34 LIVE: Jensen Huang RETURNS! | NVIDIA +35%, Crypto Rallies | Are We Back?",
-     "start_seconds": 5010.0,
-     "timestamp": "1:23:30",
-     "deep_link": "https://www.youtube.com/watch?v=yENUHq-o9zQ&t=5010s",
-     "kind": "analysis",
-     "note": "Mantra interview was released and performed well up 130%; announced as the first native Enter Elysium token to become tradable on Hyperliquid; chart performance is discussed positively."
-    },
-    {
-     "episode_id": "yENUHq-o9zQ",
-     "episode_title": "\ud83d\udd34 LIVE: Jensen Huang RETURNS! | NVIDIA +35%, Crypto Rallies | Are We Back?",
-     "start_seconds": 7118.0,
-     "timestamp": "1:58:38",
-     "deep_link": "https://www.youtube.com/watch?v=yENUHq-o9zQ&t=7118s",
-     "kind": "analysis",
-     "note": "Discussed as similar protocol money to Ore; not on Aave but has its own native lending, though speaker finds this not compelling."
-    }
-   ],
-   "episode_count": 15,
-   "single_reference": false
-  },
-  {
-   "symbol": "HERMES",
-   "name": "Hermes OS",
-   "asset_class": "crypto",
-   "mentions": 32,
-   "analysis": 23,
-   "moments": [
-    {
-     "episode_id": "5GIhPFF8hDg",
-     "episode_title": "\ud83d\udd34 LIVE on MCG: w/@EitherwayAI, @Wayland_Six, @litcoin_AI, @orgo",
-     "start_seconds": 5061.0,
-     "timestamp": "1:24:21",
-     "deep_link": "https://www.youtube.com/watch?v=5GIhPFF8hDg&t=5061s",
-     "kind": "analysis",
-     "note": "Hermes OS is a platform where users can deploy agents and participate in an ecosystem; the speaker discusses go-to-market strategy, community interest, and a free tier that provides free compute for token holders."
-    },
-    {
-     "episode_id": "5GIhPFF8hDg",
-     "episode_title": "\ud83d\udd34 LIVE on MCG: w/@EitherwayAI, @Wayland_Six, @litcoin_AI, @orgo",
-     "start_seconds": 5404.0,
-     "timestamp": "1:30:04",
-     "deep_link": "https://www.youtube.com/watch?v=5GIhPFF8hDg&t=5404s",
-     "kind": "analysis",
-     "note": "Hermes token described as an economy flywheel used within Hermes OS ecosystem, with plans for free tier access, token-holder discounts, and usage in operator packs and hivemind features."
-    },
-    {
-     "episode_id": "6GNhtKWZIp8",
-     "episode_title": "\ud83d\udd34 LIVE: GameFi and Solana active wallets up massively | Live Market Updates + Onchain Positioning",
-     "start_seconds": 4738.0,
-     "timestamp": "1:18:58",
-     "deep_link": "https://www.youtube.com/watch?v=6GNhtKWZIp8&t=4738s",
-     "kind": "mention",
-     "note": "Someone created a Hermes token after the speaker's viral game concept gained attention; the token creator gave the speaker all associated fees."
-    },
-    {
-     "episode_id": "6s2rJfz01jQ",
-     "episode_title": "\ud83d\udd34  LIVE: The First Pullback is Here. Time to Sell or Look For Entries? | Market Updates + Alpha",
-     "start_seconds": 10990.0,
-     "timestamp": "3:03:10",
-     "deep_link": "https://www.youtube.com/watch?v=6s2rJfz01jQ&t=10990s",
-     "kind": "mention",
-     "note": "Speakers discussed Hermes OS as a model/project, mentioning it was sub-300K when they had the creator on the show and has since moved up to around 800-900K, positioning it as a proxy with advantages over OpenAI offerings."
-    },
-    {
-     "episode_id": "6s2rJfz01jQ",
-     "episode_title": "\ud83d\udd34  LIVE: The First Pullback is Here. Time to Sell or Look For Entries? | Market Updates + Alpha",
-     "start_seconds": 11416.0,
-     "timestamp": "3:10:16",
-     "deep_link": "https://www.youtube.com/watch?v=6s2rJfz01jQ&t=11416s",
-     "kind": "mention",
-     "note": "Named as one of several projects recommended to add to a watchlist."
-    },
-    {
-     "episode_id": "CLdi8F5YXUY",
-     "episode_title": "\ud83d\udd34 LIVE: Market risk from STRC depeg? Hot GameFi tokens | Live Market Updates + Onchain Positioning",
-     "start_seconds": 10469.0,
-     "timestamp": "2:54:29",
-     "deep_link": "https://www.youtube.com/watch?v=CLdi8F5YXUY&t=10469s",
-     "kind": "analysis",
-     "note": "Trading at 1.5 million market cap; described as having 'candle up'; expected to have guest appearance on Monday."
-    },
-    {
-     "episode_id": "KXE20DkATGI",
-     "episode_title": "\ud83d\udd34 LIVE: Onchain is RIPPING! Base Szn + Memes Pumping | Market Alpha & Updates",
-     "start_seconds": 9302.0,
-     "timestamp": "2:35:02",
-     "deep_link": "https://www.youtube.com/watch?v=KXE20DkATGI&t=9302s",
-     "kind": "analysis",
-     "note": "Hermes OS is an agent launcher built on the Hermes model; speaker purchased it at 480-500K for a 2x gain; described as having 150+ live agents and positioned as capturing value from Hermes ecosystem growth through integrations."
-    },
-    {
-     "episode_id": "KXE20DkATGI",
-     "episode_title": "\ud83d\udd34 LIVE: Onchain is RIPPING! Base Szn + Memes Pumping | Market Alpha & Updates",
-     "start_seconds": 9744.0,
-     "timestamp": "2:42:24",
-     "deep_link": "https://www.youtube.com/watch?v=KXE20DkATGI&t=9744s",
-     "kind": "analysis",
-     "note": "Discussed as a technology layer built on top of or around Hermes agent, offering one-click deployment and free computer tier for token holders with scaling benefits based on token holdings."
-    },
-    {
-     "episode_id": "P7o1Tx4vEgw",
-     "episode_title": "\ud83d\udd34 LIVE: AI & Chip Rally Lifts Stocks & Bitcoin | Relief Rally or Bottom? (Presented by @fomo)",
-     "start_seconds": 5898.0,
-     "timestamp": "1:38:18",
-     "deep_link": "https://www.youtube.com/watch?v=P7o1Tx4vEgw&t=5898s",
-     "kind": "analysis",
-     "note": "Described as a DEX token on Elysium; speaker presented a detailed analysis noting potential rug risk, cautioning that projects can be created with AI-generated appearances, and emphasized examining trading volume stats as a due diligence metric."
-    },
-    {
-     "episode_id": "P7o1Tx4vEgw",
-     "episode_title": "\ud83d\udd34 LIVE: AI & Chip Rally Lifts Stocks & Bitcoin | Relief Rally or Bottom? (Presented by @fomo)",
-     "start_seconds": 6186.0,
-     "timestamp": "1:43:06",
-     "deep_link": "https://www.youtube.com/watch?v=P7o1Tx4vEgw&t=6186s",
-     "kind": "analysis",
-     "note": "Token that receives buybacks from trader losses (buyback rate mentioned as 2% or 15%, exact amount unclear); 26% of supply has been burned; market cap cited as 700K with ~400-450K circulating supply after excluding liquidity pool."
-    },
-    {
-     "episode_id": "P7o1Tx4vEgw",
-     "episode_title": "\ud83d\udd34 LIVE: AI & Chip Rally Lifts Stocks & Bitcoin | Relief Rally or Bottom? (Presented by @fomo)",
-     "start_seconds": 7587.0,
-     "timestamp": "2:06:27",
-     "deep_link": "https://www.youtube.com/watch?v=P7o1Tx4vEgw&t=7587s",
-     "kind": "analysis",
-     "note": "Speaker indicates preference for Hermes over Pocket Perps, noting it is cheaper with circulating supply around 500K and has demonstrated longer time in market."
-    },
-    {
-     "episode_id": "P7o1Tx4vEgw",
-     "episode_title": "\ud83d\udd34 LIVE: AI & Chip Rally Lifts Stocks & Bitcoin | Relief Rally or Bottom? (Presented by @fomo)",
-     "start_seconds": 7631.0,
-     "timestamp": "2:07:11",
-     "deep_link": "https://www.youtube.com/watch?v=P7o1Tx4vEgw&t=7631s",
-     "kind": "analysis",
-     "note": "Analyzed as owning its own liquidity pool where traders deposit and earn from trader losses; presented as having a liquidity moat that grows over time."
-    },
-    {
-     "episode_id": "P7o1Tx4vEgw",
-     "episode_title": "\ud83d\udd34 LIVE: AI & Chip Rally Lifts Stocks & Bitcoin | Relief Rally or Bottom? (Presented by @fomo)",
-     "start_seconds": 7948.0,
-     "timestamp": "2:12:28",
-     "deep_link": "https://www.youtube.com/watch?v=P7o1Tx4vEgw&t=7948s",
-     "kind": "analysis",
-     "note": "Developer wallet held 180 million Hermes tokens, all burned with zero sold; subsequent token buybacks and burns were conducted using vault revenue."
-    },
-    {
-     "episode_id": "RtFGR4MoJ7A",
-     "episode_title": "\ud83d\udd34 LIVE: PUMP burns airdrop supply?  HYPE over HOOD? | Live Market Updates + Onchain Positioning",
-     "start_seconds": 12209.0,
-     "timestamp": "3:23:29",
-     "deep_link": "https://www.youtube.com/watch?v=RtFGR4MoJ7A&t=12209s",
-     "kind": "mention",
-     "note": "Hermes OS is described as the most popular open source GitHub repo and the team is scheduled to appear on the show."
-    },
-    {
-     "episode_id": "ZHGRCslUV3E",
-     "episode_title": "\ud83d\udd34 LIVE: BASE ECO on fire while markets are melting!  | Live Market Updates + Onchain Positioning",
-     "start_seconds": 6149.0,
-     "timestamp": "1:42:29",
-     "deep_link": "https://www.youtube.com/watch?v=ZHGRCslUV3E&t=6149s",
-     "kind": "analysis",
-     "note": "Speaker discussed Hermes OS as a one-click Hermes agent deployer, the beta for Hermes which is now the top open source framework, previously reached 3 million market cap, and suggested potential entry points if their user numbers scale with Hermes growth."
-    },
-    {
-     "episode_id": "biGatOs9xhQ",
-     "episode_title": "\ud83d\udd34 LIVE: Coinbase CEO: \"Speculation Over\" | Will Satoshi Move Coins? | Base Szn? (Presented by fomo)",
-     "start_seconds": 8109.0,
-     "timestamp": "2:15:09",
-     "deep_link": "https://www.youtube.com/watch?v=biGatOs9xhQ&t=8109s",
-     "kind": "analysis",
-     "note": "On-chain asset on Elysium that the speaker is bullish on; noted for good revenue, 20% supply bought back and burned, and leverage of Hyperliquid infrastructure and order books."
-    },
-    {
-     "episode_id": "dfCW-ey0eAo",
-     "episode_title": "\ud83d\udd34 LIVE NOW: HYPE New ATH | Base Szn Continues? | Market Updates + Founder Interviews",
-     "start_seconds": 9807.0,
-     "timestamp": "2:43:27",
-     "deep_link": "https://www.youtube.com/watch?v=dfCW-ey0eAo&t=9807s",
-     "kind": "analysis",
-     "note": "Discussed as a long-term play; speaker notes it may have connection to VVV and that the Hermes model was highly used, allowing deployment via Hermes OS."
-    },
-    {
-     "episode_id": "gXIKrblKj60",
-     "episode_title": "\ud83d\udd34 LIVE: BTC Struggles | TCG Parabola Continues | Stocks Hit New ATH |Market Updates",
-     "start_seconds": 1670.0,
-     "timestamp": "27:50",
-     "deep_link": "https://www.youtube.com/watch?v=gXIKrblKj60&t=1670s",
-     "kind": "analysis",
-     "note": "Open-source framework that experienced explosive growth; Hermes OS provides one-click deployment of AI agents on Hermes and is currently retracing back to around 500k market cap."
-    },
-    {
-     "episode_id": "gXIKrblKj60",
-     "episode_title": "\ud83d\udd34 LIVE: BTC Struggles | TCG Parabola Continues | Stocks Hit New ATH |Market Updates",
-     "start_seconds": 1883.0,
-     "timestamp": "31:23",
-     "deep_link": "https://www.youtube.com/watch?v=gXIKrblKj60&t=1883s",
-     "kind": "analysis",
-     "note": "Discussed as an AI agent framework that had previously blown up; positioned as part of a broader agent economy strategy with Hermes OS aiming to be the primary platform for agent deployment, not limited to just Hermes agent."
-    },
-    {
-     "episode_id": "gXIKrblKj60",
-     "episode_title": "\ud83d\udd34 LIVE: BTC Struggles | TCG Parabola Continues | Stocks Hit New ATH |Market Updates",
-     "start_seconds": 2378.0,
-     "timestamp": "39:38",
-     "deep_link": "https://www.youtube.com/watch?v=gXIKrblKj60&t=2378s",
-     "kind": "analysis",
-     "note": "Token trades over half a million dollars, increased from 300K to 3 million following a previous interview, used as a payment method on the platform."
-    },
-    {
-     "episode_id": "gXIKrblKj60",
-     "episode_title": "\ud83d\udd34 LIVE: BTC Struggles | TCG Parabola Continues | Stocks Hit New ATH |Market Updates",
-     "start_seconds": 2543.0,
-     "timestamp": "42:23",
-     "deep_link": "https://www.youtube.com/watch?v=gXIKrblKj60&t=2543s",
-     "kind": "analysis",
-     "note": "Token used for holding to access compute, yearly payments (which are burned), and participation in a community economy where users can earn tokens through tasks and building operator packs; designed as a utility token for accessing services like hive mind agent networks."
-    },
-    {
-     "episode_id": "gXIKrblKj60",
-     "episode_title": "\ud83d\udd34 LIVE: BTC Struggles | TCG Parabola Continues | Stocks Hit New ATH |Market Updates",
-     "start_seconds": 3316.0,
-     "timestamp": "55:16",
-     "deep_link": "https://www.youtube.com/watch?v=gXIKrblKj60&t=3316s",
-     "kind": "analysis",
-     "note": "Discussed as a platform that has 10xed in agents and price; speakers evaluate its competitive position against foundational models and discuss potential integration with AON framework."
-    },
-    {
-     "episode_id": "gXIKrblKj60",
-     "episode_title": "\ud83d\udd34 LIVE: BTC Struggles | TCG Parabola Continues | Stocks Hit New ATH |Market Updates",
-     "start_seconds": 8542.0,
-     "timestamp": "2:22:22",
-     "deep_link": "https://www.youtube.com/watch?v=gXIKrblKj60&t=8542s",
-     "kind": "mention",
-     "note": "Speaker mentions Hermes OS token offers discounts to their platform but people do not engage with the feature."
-    },
-    {
-     "episode_id": "mU_WCRYy8YY",
-     "episode_title": "\ud83d\udd34 LIVE: Did Anthropic Just Save Crypto? | Onchain Wakes Up as $ANT Rips 10% (Presented by @fomo)",
-     "start_seconds": 384.0,
-     "timestamp": "6:24",
-     "deep_link": "https://www.youtube.com/watch?v=mU_WCRYy8YY&t=384s",
-     "kind": "mention",
-     "note": "Speaker states they have one trade open in Hermes on the FOMO account."
-    },
-    {
-     "episode_id": "mU_WCRYy8YY",
-     "episode_title": "\ud83d\udd34 LIVE: Did Anthropic Just Save Crypto? | Onchain Wakes Up as $ANT Rips 10% (Presented by @fomo)",
-     "start_seconds": 1190.0,
-     "timestamp": "19:50",
-     "deep_link": "https://www.youtube.com/watch?v=mU_WCRYy8YY&t=1190s",
-     "kind": "mention",
-     "note": "Speaker disclosed they are long Hermes and noted it is building an interesting trading business."
-    },
-    {
-     "episode_id": "mU_WCRYy8YY",
-     "episode_title": "\ud83d\udd34 LIVE: Did Anthropic Just Save Crypto? | Onchain Wakes Up as $ANT Rips 10% (Presented by @fomo)",
-     "start_seconds": 3130.0,
-     "timestamp": "52:10",
-     "deep_link": "https://www.youtube.com/watch?v=mU_WCRYy8YY&t=3130s",
-     "kind": "analysis",
-     "note": "Host mentions being long Hermes and describes it as one of the leaders building a really great on-chain trading business, with on-chain volumes growing on Elysium."
-    },
-    {
-     "episode_id": "mU_WCRYy8YY",
-     "episode_title": "\ud83d\udd34 LIVE: Did Anthropic Just Save Crypto? | Onchain Wakes Up as $ANT Rips 10% (Presented by @fomo)",
-     "start_seconds": 3883.0,
-     "timestamp": "1:04:43",
-     "deep_link": "https://www.youtube.com/watch?v=mU_WCRYy8YY&t=3883s",
-     "kind": "mention",
-     "note": "Speaker mentions being a Hermes full holder and one of the top ones on Fomo."
-    },
-    {
-     "episode_id": "mU_WCRYy8YY",
-     "episode_title": "\ud83d\udd34 LIVE: Did Anthropic Just Save Crypto? | Onchain Wakes Up as $ANT Rips 10% (Presented by @fomo)",
-     "start_seconds": 4425.0,
-     "timestamp": "1:13:45",
-     "deep_link": "https://www.youtube.com/watch?v=mU_WCRYy8YY&t=4425s",
-     "kind": "analysis",
-     "note": "Hermes token has burned 25 percent of total supply; has achieved over 1 million market cap and 230 million dollars in trading volume, with a current price showing around 571,000 (unclear unit)."
-    },
-    {
-     "episode_id": "mU_WCRYy8YY",
-     "episode_title": "\ud83d\udd34 LIVE: Did Anthropic Just Save Crypto? | Onchain Wakes Up as $ANT Rips 10% (Presented by @fomo)",
-     "start_seconds": 4973.0,
-     "timestamp": "1:22:53",
-     "deep_link": "https://www.youtube.com/watch?v=mU_WCRYy8YY&t=4973s",
-     "kind": "analysis",
-     "note": "Token that is in market and circulating at approximately 500k; mentioned as part of a trading platform with a product and token-based model."
-    },
-    {
-     "episode_id": "mU_WCRYy8YY",
-     "episode_title": "\ud83d\udd34 LIVE: Did Anthropic Just Save Crypto? | Onchain Wakes Up as $ANT Rips 10% (Presented by @fomo)",
-     "start_seconds": 5305.0,
-     "timestamp": "1:28:25",
-     "deep_link": "https://www.youtube.com/watch?v=mU_WCRYy8YY&t=5305s",
-     "kind": "analysis",
-     "note": "The speakers discuss Hermes as a token used in a perp trading protocol on Elysium, noting its liquidity pool size, buyback activity, trading experience, and potential for repricing if liquidity grows from 17k to 50-100k."
-    },
-    {
-     "episode_id": "mU_WCRYy8YY",
-     "episode_title": "\ud83d\udd34 LIVE: Did Anthropic Just Save Crypto? | Onchain Wakes Up as $ANT Rips 10% (Presented by @fomo)",
-     "start_seconds": 6276.0,
-     "timestamp": "1:44:36",
-     "deep_link": "https://www.youtube.com/watch?v=mU_WCRYy8YY&t=6276s",
-     "kind": "mention",
-     "note": "Mentioned as an asset that could build a liquidity pool owned by the protocol."
-    },
-    {
-     "episode_id": "oqhVVvYHbpM",
-     "episode_title": "\ud83d\udd34 LIVE: Neobanks Are Back | Pumpcade Pumping | Time to Lock In? Market Updates",
-     "start_seconds": 10377.0,
-     "timestamp": "2:52:57",
-     "deep_link": "https://www.youtube.com/watch?v=oqhVVvYHbpM&t=10377s",
-     "kind": "analysis",
-     "note": "Up 100% today and 300% the other day; described as a GameFi token that is going absolutely stupid in price action."
-    }
-   ],
-   "episode_count": 13,
    "single_reference": false
   },
   {
@@ -237406,10 +237523,10 @@
    "single_reference": true
   }
  ],
- "total_hits": 23280,
+ "total_hits": 23293,
  "dropped_low_confidence": 2712,
  "dropped_not_an_asset": 2564,
- "episodes_processed": 748,
+ "episodes_processed": 749,
  "episode_ids": [
   "-6Sccmoz7RQ",
   "-8z0M77EVZg",
@@ -237600,6 +237717,7 @@
   "H4kImk1Y7KQ",
   "H_V4t-9cOr0",
   "Hay-c-xxulQ",
+  "HhN5Rgq7zlo",
   "Hky6_7WLF1k",
   "Hm-JTnBqB4Q",
   "HogjZd5g3dY",

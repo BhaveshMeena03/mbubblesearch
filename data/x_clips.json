@@ -8635,5 +8635,20 @@
   "copies": 1,
   "heard_from": "audio",
   "placed": "2026-12-25"
+ },
+ "2136583895428760024": {
+  "account": "MCGlive",
+  "archive": "mcg",
+  "episode_id": "a3pd6S_aNXk",
+  "start": 6562,
+  "end": 6794,
+  "before": "manage a portfolio with an ALF, and basically have your ALF be your little prime broker in a bottle. You tell it to buy something, it will strategically execute and get you the best execution possible instead of just turbo blasting with 3% fees on whatever platform. So that's the goal, and I think we will get there quite quickly. So Grand",
+  "after": "You did mention perps. You mentioned hyper liquid. If I were to like, you know, zoom out thousand feet vision when when A16Z crypto gets back into it after they missed the boat on this run and they say, you know, we're going to make an allocation in the space. Our big thesis is obviously agents trading and retail and that kind of cross section. Do they look at, you know, Bun and UV and kind of what you're doing is like you guys are the next version of what we saw centralized exchanges being in 2015, 2016. Is it like I'm a user, I talk to my phone and my agent, and then it's executing through BUN infrastructure, and you guys essentially are the next Binance? Is that kind of what this looks like with all these elements? I mean, I don't want to talk on behalf of A16Z. I'm Canadian, sorry. Oh, hell yeah. A16Z, sorry. I mean, if I'm A16Z and I've talked to the A16Z guys, their big bet was on agentic payments, which to me is – and they were like, this is going to be a trillion-dollar market. And sure, to some extent, I kind of agree with that. It will happen, but it's very sci-fi. It's like the infrastructure is ready for it to happen, but it's still maybe a decade away from",
+  "after_at": 6796,
+  "duration": 233.2,
+  "matches": 496,
+  "copies": 2,
+  "heard_from": "audio",
+  "placed": "2026-12-26"
  }
 }
