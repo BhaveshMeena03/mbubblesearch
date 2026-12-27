@@ -8665,5 +8665,20 @@
   "copies": 1,
   "heard_from": "audio",
   "placed": "2026-12-26"
+ },
+ "2136947733667991626": {
+  "account": "MCGlive",
+  "archive": "mcg",
+  "episode_id": "mU_WCRYy8YY",
+  "start": 3621,
+  "end": 3680,
+  "before": "about that because early on uh you guys had someone was arbitraging uh the oracle and you were very quick to come in with a solution there to uh solve that problem do you want to just talk a bit about kind of like where the pricing comes from the importance of making sure that that is super kind of secure and whatnot yeah the the arbitrage problem was uh",
+  "after": "yeah uh median price is uh what what we're looking at i mean look i i've you know some who have watched mcg for some time i started working on arbitrum on derivatives in 2021 so i i probably have one of the most experienced people for on-chain trading far earlier than hyperliquid existed uh and so the importance of having these various oracles is it just makes sure that no one can arbitrage your pool versus some other pool where you're you know long on one platform short on the other so you're kind of delta neutral but you're just arbing it using automation uh this is uh can happen uh and so basically i want to also ask here is you have this 15 second um kind of minimum hold time so as soon as you enter a position you have to hold it for 15 seconds is that a mechanism that you introduced after kind of the arbitrage was happening and has that improved the profitability of the vault um it did and we yes we introduced it we already had it in place uh just because of this specific reason and for some reason this uh one to two second head start was enough for them so basically you said the arbitrage part on different exchanges and whatnot but you really need to keep in mind",
+  "after_at": 3680,
+  "duration": 61.5,
+  "matches": 69,
+  "copies": 2,
+  "heard_from": "audio",
+  "placed": "2026-12-27"
  }
 }
