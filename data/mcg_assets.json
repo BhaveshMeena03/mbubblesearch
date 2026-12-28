@@ -4,8 +4,8 @@
    "symbol": "BTC",
    "name": "Bitcoin",
    "asset_class": "crypto",
-   "mentions": 1783,
-   "analysis": 1021,
+   "mentions": 1785,
+   "analysis": 1023,
    "moments": [
     {
      "episode_id": "-8z0M77EVZg",
@@ -6945,6 +6945,24 @@
      "deep_link": "https://www.youtube.com/watch?v=TaEh6syo3GY&t=6967s",
      "kind": "mention",
      "note": "Mentioned in passing as something the speaker GPU mined in 2014."
+    },
+    {
+     "episode_id": "TcHKMwEflXM",
+     "episode_title": "Last week of 2026 was WILD for MCG...Here are our 15 BEST takes!",
+     "start_seconds": 307.0,
+     "timestamp": "5:07",
+     "deep_link": "https://www.youtube.com/watch?v=TcHKMwEflXM&t=307s",
+     "kind": "analysis",
+     "note": "Speaker discusses Bitcoin price action, potential capitulation, downside targets, and recovery timing in the context of quantum computing concerns and protocol upgrades."
+    },
+    {
+     "episode_id": "TcHKMwEflXM",
+     "episode_title": "Last week of 2026 was WILD for MCG...Here are our 15 BEST takes!",
+     "start_seconds": 417.0,
+     "timestamp": "6:57",
+     "deep_link": "https://www.youtube.com/watch?v=TcHKMwEflXM&t=417s",
+     "kind": "analysis",
+     "note": "Mentioned as an asset that would benefit from monetary expansion if rate hikes reverse and money flows into the system."
     },
     {
      "episode_id": "TntccDIc4r8",
@@ -16055,7 +16073,7 @@
      "note": "Speaker mentions companies using treasuries to buy Bitcoin."
     }
    ],
-   "episode_count": 432,
+   "episode_count": 433,
    "single_reference": false
   },
   {
@@ -103034,7 +103052,7 @@
    "symbol": "GOLD",
    "name": "Gold",
    "asset_class": "commodity",
-   "mentions": 87,
+   "mentions": 88,
    "analysis": 58,
    "moments": [
     {
@@ -103423,6 +103441,15 @@
      "deep_link": "https://www.youtube.com/watch?v=SuB8fg9Xg6g&t=11572s",
      "kind": "mention",
      "note": "Speaker mentioned being tempted to 'just blast it in the gold' and noted gold and silver have been reversing."
+    },
+    {
+     "episode_id": "TcHKMwEflXM",
+     "episode_title": "Last week of 2026 was WILD for MCG...Here are our 15 BEST takes!",
+     "start_seconds": 478.0,
+     "timestamp": "7:58",
+     "deep_link": "https://www.youtube.com/watch?v=TcHKMwEflXM&t=478s",
+     "kind": "mention",
+     "note": "Mentioned in passing as a physical precious metal people might buy."
     },
     {
      "episode_id": "TtKGrNY8Oa8",
@@ -103821,7 +103848,7 @@
      "note": "Gold mentioned as an example commodity asset that could be included in a custom ETF."
     }
    ],
-   "episode_count": 56,
+   "episode_count": 57,
    "single_reference": false
   },
   {
@@ -120680,8 +120707,8 @@
    "symbol": "SILVER",
    "name": "Silver",
    "asset_class": "commodity",
-   "mentions": 54,
-   "analysis": 32,
+   "mentions": 55,
+   "analysis": 33,
    "moments": [
     {
      "episode_id": "-iilkByxBa8",
@@ -120862,6 +120889,15 @@
      "deep_link": "https://www.youtube.com/watch?v=SuB8fg9Xg6g&t=11582s",
      "kind": "mention",
      "note": "Speaker mentioned gold and silver have been reversing."
+    },
+    {
+     "episode_id": "TcHKMwEflXM",
+     "episode_title": "Last week of 2026 was WILD for MCG...Here are our 15 BEST takes!",
+     "start_seconds": 478.0,
+     "timestamp": "7:58",
+     "deep_link": "https://www.youtube.com/watch?v=TcHKMwEflXM&t=478s",
+     "kind": "analysis",
+     "note": "Discussed as a physical precious metal that people may purchase; analyzed for supply deficit driven by industrial demand and Eastern physical restocking."
     },
     {
      "episode_id": "TtKGrNY8Oa8",
@@ -121170,7 +121206,7 @@
      "note": "Discussed as a safe-haven asset that failed to perform as expected; speakers noted a 67% decline from $120 to $40 over recent months, with the entire historic run-up being reversed."
     }
    ],
-   "episode_count": 40,
+   "episode_count": 41,
    "single_reference": false
   },
   {
@@ -122688,8 +122724,8 @@
    "symbol": "MU",
    "name": "Micron",
    "asset_class": "stock",
-   "mentions": 60,
-   "analysis": 29,
+   "mentions": 61,
+   "analysis": 30,
    "moments": [
     {
      "episode_id": "5PNFmBrXJEs",
@@ -122962,6 +122998,15 @@
      "note": "Tokenized MU equity listing on Sunrise DeFi quickly became one of the top traded assets, with MU and SpaceX together making up over 70% of recent daily volume on Sunrise."
     },
     {
+     "episode_id": "TcHKMwEflXM",
+     "episode_title": "Last week of 2026 was WILD for MCG...Here are our 15 BEST takes!",
+     "start_seconds": 743.0,
+     "timestamp": "12:23",
+     "deep_link": "https://www.youtube.com/watch?v=TcHKMwEflXM&t=743s",
+     "kind": "analysis",
+     "note": "Speakers discuss Micron generating roughly 500+ million dollars in daily profit on 700 million dollar daily revenue in its latest quarter, and they plan to do a full thesis breakdown on the company."
+    },
+    {
      "episode_id": "UbKsP6WCsPs",
      "episode_title": "\ud83d\udd34 LIVE: Market Cooling Off | Buy The Dip? | Market Update + Interviews",
      "start_seconds": 10368.0,
@@ -123232,7 +123277,7 @@
      "note": "Named as one of the AI names being discussed; described as not bullish."
     }
    ],
-   "episode_count": 32,
+   "episode_count": 33,
    "single_reference": false
   },
   {
@@ -157795,7 +157840,7 @@
    "symbol": "QQQ",
    "name": "QQQ (Nasdaq-100 ETF)",
    "asset_class": "index",
-   "mentions": 20,
+   "mentions": 21,
    "analysis": 10,
    "moments": [
     {
@@ -157851,6 +157896,15 @@
      "deep_link": "https://www.youtube.com/watch?v=IL0OeBGGeaY&t=4670s",
      "kind": "mention",
      "note": "Speaker mentions trading the Qs as a hypothetical example of what would be possible if you could earn yield on traditional market indexes."
+    },
+    {
+     "episode_id": "TcHKMwEflXM",
+     "episode_title": "Last week of 2026 was WILD for MCG...Here are our 15 BEST takes!",
+     "start_seconds": 127.0,
+     "timestamp": "2:07",
+     "deep_link": "https://www.youtube.com/watch?v=TcHKMwEflXM&t=127s",
+     "kind": "mention",
+     "note": "QQQ was mentioned as an example of a financial product that average users don't understand but still trust through abstraction."
     },
     {
      "episode_id": "VgNa1gilw74",
@@ -157979,7 +158033,7 @@
      "note": "Referenced as 'the Q's'; speaker noted down 2% along with S&P and Dow Jones in recent days while discussing equity market weakness."
     }
    ],
-   "episode_count": 17,
+   "episode_count": 18,
    "single_reference": false
   },
   {
@@ -169150,6 +169204,206 @@
    "single_reference": false
   },
   {
+   "symbol": "LUNA",
+   "name": "Terra Luna",
+   "asset_class": "crypto",
+   "mentions": 21,
+   "analysis": 6,
+   "moments": [
+    {
+     "episode_id": "-NmeR-pjLN8",
+     "episode_title": "AXIOM EXPOSED, @STREETFDN LAUNCHING MARCH, 10AM SLAM. w/@perena, @Axis_pizza, @wesplit_io",
+     "start_seconds": 7089.0,
+     "timestamp": "1:58:09",
+     "deep_link": "https://www.youtube.com/watch?v=-NmeR-pjLN8&t=7089s",
+     "kind": "analysis",
+     "note": "Jane Street is alleged to have front-run the collapse of Terra Luna in May 2022 using insider information, which wiped out $40 billion in value and triggered cascading failures including Celsius and FTX."
+    },
+    {
+     "episode_id": "03VnXSHNLkE",
+     "episode_title": "\ud83d\udd34 LIVE: Extreme Fear on CT While TradFi Accumulates Aggressively",
+     "start_seconds": 9942.0,
+     "timestamp": "2:45:42",
+     "deep_link": "https://www.youtube.com/watch?v=03VnXSHNLkE&t=9942s",
+     "kind": "analysis",
+     "note": "Terraform Labs bankruptcy administration filed an 83-page federal lawsuit against Jane Street alleging they used inside information to front-run the $40 billion Terra Luna collapse; alleged manipulation is blamed for the collapse."
+    },
+    {
+     "episode_id": "B_oZEneT4zI",
+     "episode_title": "\ud83d\udd34 LIVE NOW: DeFi Exploit, Onchain Cooked, Doom Loop Accelerates | Market Updates + Live Trading",
+     "start_seconds": 1179.0,
+     "timestamp": "19:39",
+     "deep_link": "https://www.youtube.com/watch?v=B_oZEneT4zI&t=1179s",
+     "kind": "mention",
+     "note": "Speaker referenced Luna collapsing to zero during the last bear market after Do Kwon said 'steady lads'."
+    },
+    {
+     "episode_id": "D9L8PotT5LE",
+     "episode_title": "PREPARING FOR AI 2028, MARKET ANALYSIS. w/@fittedcloset, @lumensmind",
+     "start_seconds": 1787.0,
+     "timestamp": "29:47",
+     "deep_link": "https://www.youtube.com/watch?v=D9L8PotT5LE&t=1787s",
+     "kind": "mention",
+     "note": "Jane Street allegedly facing legal trouble related to the Terra Luna crash and insider trading accusations."
+    },
+    {
+     "episode_id": "D9L8PotT5LE",
+     "episode_title": "PREPARING FOR AI 2028, MARKET ANALYSIS. w/@fittedcloset, @lumensmind",
+     "start_seconds": 2002.0,
+     "timestamp": "33:22",
+     "deep_link": "https://www.youtube.com/watch?v=D9L8PotT5LE&t=2002s",
+     "kind": "analysis",
+     "note": "Terra Luna collapse accused of erasing $40 billion in value overnight; Jane Street accused of insider trading during the collapse."
+    },
+    {
+     "episode_id": "D9L8PotT5LE",
+     "episode_title": "PREPARING FOR AI 2028, MARKET ANALYSIS. w/@fittedcloset, @lumensmind",
+     "start_seconds": 2241.0,
+     "timestamp": "37:21",
+     "deep_link": "https://www.youtube.com/watch?v=D9L8PotT5LE&t=2241s",
+     "kind": "analysis",
+     "note": "Discussed in context of 2022 market collapse; speaker mentions Terra Luna blowing up and forcing the market lower than it should have gone, and references the aftermath effects on the industry."
+    },
+    {
+     "episode_id": "Dnq3syaZgUc",
+     "episode_title": "\ud83d\udd34 LIVE: The Inverse Santa Rally | BTC Capitulating, Extreme Fear, Stocks Dump (Presented by @fomo)",
+     "start_seconds": 2013.0,
+     "timestamp": "33:33",
+     "deep_link": "https://www.youtube.com/watch?v=Dnq3syaZgUc&t=2013s",
+     "kind": "analysis",
+     "note": "Luna going down was described as the start of the fall of dominoes in the last bear market, before contagion spread to other financial firms and exchanges."
+    },
+    {
+     "episode_id": "Ei7BlWB6Ghg",
+     "episode_title": "COINBASE LISTING OWNERSHIP TOKENS? w/@reppo, @Bitdotlabs, @Solomon_labs on @MCGlive X @AssetDash",
+     "start_seconds": 11634.0,
+     "timestamp": "3:13:54",
+     "deep_link": "https://www.youtube.com/watch?v=Ei7BlWB6Ghg&t=11634s",
+     "kind": "mention",
+     "note": "Referenced as an example of a project that took six months to blow up."
+    },
+    {
+     "episode_id": "OfC91g3_3Hk",
+     "episode_title": "Foundry $FDRY : Internet Agentic Layer, Agents Browse Up To 100x Faster With Unbrowse | MCG Show",
+     "start_seconds": 218.0,
+     "timestamp": "3:38",
+     "deep_link": "https://www.youtube.com/watch?v=OfC91g3_3Hk&t=218s",
+     "kind": "mention",
+     "note": "Speaker mentioned being burned by Terra a few years ago and putting life savings in the Anchor protocol and losing the investment."
+    },
+    {
+     "episode_id": "QDQfkEd3Itw",
+     "episode_title": "Solomon Labs: Make every dollar earn. Built on Solana",
+     "start_seconds": 1000.0,
+     "timestamp": "16:40",
+     "deep_link": "https://www.youtube.com/watch?v=QDQfkEd3Itw&t=1000s",
+     "kind": "mention",
+     "note": "Mentioned as an example of a self-referential stablecoin backing model that failed."
+    },
+    {
+     "episode_id": "TcHKMwEflXM",
+     "episode_title": "Last week of 2026 was WILD for MCG...Here are our 15 BEST takes!",
+     "start_seconds": 230.0,
+     "timestamp": "3:50",
+     "deep_link": "https://www.youtube.com/watch?v=TcHKMwEflXM&t=230s",
+     "kind": "mention",
+     "note": "Luna was mentioned as an example of a major project that failed during the last bear market, preceding contagion."
+    },
+    {
+     "episode_id": "Vt0Mo32l1Zc",
+     "episode_title": "VALUABLE TOKENS THROUGH OWNERSHIP, LAUNCH UPDATES w/@MiyaHedge, @StreetFDN",
+     "start_seconds": 11721.0,
+     "timestamp": "3:15:21",
+     "deep_link": "https://www.youtube.com/watch?v=Vt0Mo32l1Zc&t=11721s",
+     "kind": "mention",
+     "note": "Jane Street was accused of crashing Luna on purpose in 2022."
+    },
+    {
+     "episode_id": "XB71vFeU2zA",
+     "episode_title": "\ud83d\udd34 LIVE: Largest Crypto Hack Ever | Binance Loses $6B | Is Crypto Cooked?",
+     "start_seconds": 3707.0,
+     "timestamp": "1:01:47",
+     "deep_link": "https://www.youtube.com/watch?v=XB71vFeU2zA&t=3707s",
+     "kind": "mention",
+     "note": "White Whale was built on top of Terra Luna and crashed when Terra Luna collapsed."
+    },
+    {
+     "episode_id": "Y-N0ElH4EpY",
+     "episode_title": "Pre show with $DUPE. ICM micro caps ft/ $DLMM @DLMMonSOL, $CITIES @network_cities_, $BUBL @BublPay",
+     "start_seconds": 5765.0,
+     "timestamp": "1:36:05",
+     "deep_link": "https://www.youtube.com/watch?v=Y-N0ElH4EpY&t=5765s",
+     "kind": "mention",
+     "note": "Named as an example of projects that have blown up in the past."
+    },
+    {
+     "episode_id": "YNbyFlm0-Kk",
+     "episode_title": "IS IT AN OWNERSHIP TOKEN? w/@LaunchOnSoar, @imtomcurry, @karmawallet on @MCGlive X @AssetDash",
+     "start_seconds": 12880.0,
+     "timestamp": "3:34:40",
+     "deep_link": "https://www.youtube.com/watch?v=YNbyFlm0-Kk&t=12880s",
+     "kind": "mention",
+     "note": "Referenced in comparison to stablecoin projects making large yield promises, with speaker noting it gives them PTSD regarding sustainability concerns."
+    },
+    {
+     "episode_id": "aLKRCXg5cmQ",
+     "episode_title": "\ud83d\udd34 LIVE: Is Michael Saylor Cooked? | Analyzing Traders on Fomo, Silver Trade ( Presented by @fomo )",
+     "start_seconds": 4798.0,
+     "timestamp": "1:19:58",
+     "deep_link": "https://www.youtube.com/watch?v=aLKRCXg5cmQ&t=4798s",
+     "kind": "mention",
+     "note": "Luna mentioned as early signal before major market contagion, referenced in lead-up to FTX collapse."
+    },
+    {
+     "episode_id": "kmZLpRLWeOs",
+     "episode_title": "SMART MONEY IS BUYING, NEW CRYPTO EQUITY STRUCTURES, RWA TVL UP w/@playdotfun, @nookplot",
+     "start_seconds": 4377.0,
+     "timestamp": "1:12:57",
+     "deep_link": "https://www.youtube.com/watch?v=kmZLpRLWeOs&t=4377s",
+     "kind": "mention",
+     "note": "Mentioned in context of a collapse that contributed to Jonathan owing more taxes than he earned after selling NFTs."
+    },
+    {
+     "episode_id": "p1DZ7LSLlNM",
+     "episode_title": "\ud83d\udd34 LIVE: Trading with onchain w/SPAWN Agents, MCG Trader Radio",
+     "start_seconds": 1358.0,
+     "timestamp": "22:38",
+     "deep_link": "https://www.youtube.com/watch?v=p1DZ7LSLlNM&t=1358s",
+     "kind": "analysis",
+     "note": "Described as offering 20% APR on stablecoins and characterized as an algorithmic stablecoin that threatened the US dollar in theory and marked the nail in the coffin for DeFi."
+    },
+    {
+     "episode_id": "qS9ddGA9Gzc",
+     "episode_title": "Nookplot $NOOK: emerges as the Settlement Layer for Agent Coordination as Meta Enters the Space",
+     "start_seconds": 3184.0,
+     "timestamp": "53:04",
+     "deep_link": "https://www.youtube.com/watch?v=qS9ddGA9Gzc&t=3184s",
+     "kind": "mention",
+     "note": "Mentioned in context of value destruction as a meaningful experiment alongside discussion of ponzi-like protocols from 2021."
+    },
+    {
+     "episode_id": "rv2UJghiFmM",
+     "episode_title": "THE AI META CONTINUES; BNKR WONT BE STOPPED w/@clawlancers @getFoundry @Claude_Memory @d33v33d0",
+     "start_seconds": 3666.0,
+     "timestamp": "1:01:06",
+     "deep_link": "https://www.youtube.com/watch?v=rv2UJghiFmM&t=3666s",
+     "kind": "mention",
+     "note": "Speaker mentioned being burnt by Terra a few years ago and putting life savings in the Anchor protocol."
+    },
+    {
+     "episode_id": "sQxgTxk1fbg",
+     "episode_title": "MET DHABI LIVE from @Solana Breakpoint w/@MeteoraAG on @MCGlive X @AssetDash",
+     "start_seconds": 13365.0,
+     "timestamp": "3:42:45",
+     "deep_link": "https://www.youtube.com/watch?v=sQxgTxk1fbg&t=13365s",
+     "kind": "mention",
+     "note": "Speaker briefly referenced Terra as one of the platforms from that era for those who remembered it."
+    }
+   ],
+   "episode_count": 19,
+   "single_reference": false
+  },
+  {
    "symbol": "NASDAQ",
    "name": "NASDAQ Index",
    "asset_class": "index",
@@ -169347,197 +169601,6 @@
     }
    ],
    "episode_count": 21,
-   "single_reference": false
-  },
-  {
-   "symbol": "LUNA",
-   "name": "Terra Luna",
-   "asset_class": "crypto",
-   "mentions": 20,
-   "analysis": 6,
-   "moments": [
-    {
-     "episode_id": "-NmeR-pjLN8",
-     "episode_title": "AXIOM EXPOSED, @STREETFDN LAUNCHING MARCH, 10AM SLAM. w/@perena, @Axis_pizza, @wesplit_io",
-     "start_seconds": 7089.0,
-     "timestamp": "1:58:09",
-     "deep_link": "https://www.youtube.com/watch?v=-NmeR-pjLN8&t=7089s",
-     "kind": "analysis",
-     "note": "Jane Street is alleged to have front-run the collapse of Terra Luna in May 2022 using insider information, which wiped out $40 billion in value and triggered cascading failures including Celsius and FTX."
-    },
-    {
-     "episode_id": "03VnXSHNLkE",
-     "episode_title": "\ud83d\udd34 LIVE: Extreme Fear on CT While TradFi Accumulates Aggressively",
-     "start_seconds": 9942.0,
-     "timestamp": "2:45:42",
-     "deep_link": "https://www.youtube.com/watch?v=03VnXSHNLkE&t=9942s",
-     "kind": "analysis",
-     "note": "Terraform Labs bankruptcy administration filed an 83-page federal lawsuit against Jane Street alleging they used inside information to front-run the $40 billion Terra Luna collapse; alleged manipulation is blamed for the collapse."
-    },
-    {
-     "episode_id": "B_oZEneT4zI",
-     "episode_title": "\ud83d\udd34 LIVE NOW: DeFi Exploit, Onchain Cooked, Doom Loop Accelerates | Market Updates + Live Trading",
-     "start_seconds": 1179.0,
-     "timestamp": "19:39",
-     "deep_link": "https://www.youtube.com/watch?v=B_oZEneT4zI&t=1179s",
-     "kind": "mention",
-     "note": "Speaker referenced Luna collapsing to zero during the last bear market after Do Kwon said 'steady lads'."
-    },
-    {
-     "episode_id": "D9L8PotT5LE",
-     "episode_title": "PREPARING FOR AI 2028, MARKET ANALYSIS. w/@fittedcloset, @lumensmind",
-     "start_seconds": 1787.0,
-     "timestamp": "29:47",
-     "deep_link": "https://www.youtube.com/watch?v=D9L8PotT5LE&t=1787s",
-     "kind": "mention",
-     "note": "Jane Street allegedly facing legal trouble related to the Terra Luna crash and insider trading accusations."
-    },
-    {
-     "episode_id": "D9L8PotT5LE",
-     "episode_title": "PREPARING FOR AI 2028, MARKET ANALYSIS. w/@fittedcloset, @lumensmind",
-     "start_seconds": 2002.0,
-     "timestamp": "33:22",
-     "deep_link": "https://www.youtube.com/watch?v=D9L8PotT5LE&t=2002s",
-     "kind": "analysis",
-     "note": "Terra Luna collapse accused of erasing $40 billion in value overnight; Jane Street accused of insider trading during the collapse."
-    },
-    {
-     "episode_id": "D9L8PotT5LE",
-     "episode_title": "PREPARING FOR AI 2028, MARKET ANALYSIS. w/@fittedcloset, @lumensmind",
-     "start_seconds": 2241.0,
-     "timestamp": "37:21",
-     "deep_link": "https://www.youtube.com/watch?v=D9L8PotT5LE&t=2241s",
-     "kind": "analysis",
-     "note": "Discussed in context of 2022 market collapse; speaker mentions Terra Luna blowing up and forcing the market lower than it should have gone, and references the aftermath effects on the industry."
-    },
-    {
-     "episode_id": "Dnq3syaZgUc",
-     "episode_title": "\ud83d\udd34 LIVE: The Inverse Santa Rally | BTC Capitulating, Extreme Fear, Stocks Dump (Presented by @fomo)",
-     "start_seconds": 2013.0,
-     "timestamp": "33:33",
-     "deep_link": "https://www.youtube.com/watch?v=Dnq3syaZgUc&t=2013s",
-     "kind": "analysis",
-     "note": "Luna going down was described as the start of the fall of dominoes in the last bear market, before contagion spread to other financial firms and exchanges."
-    },
-    {
-     "episode_id": "Ei7BlWB6Ghg",
-     "episode_title": "COINBASE LISTING OWNERSHIP TOKENS? w/@reppo, @Bitdotlabs, @Solomon_labs on @MCGlive X @AssetDash",
-     "start_seconds": 11634.0,
-     "timestamp": "3:13:54",
-     "deep_link": "https://www.youtube.com/watch?v=Ei7BlWB6Ghg&t=11634s",
-     "kind": "mention",
-     "note": "Referenced as an example of a project that took six months to blow up."
-    },
-    {
-     "episode_id": "OfC91g3_3Hk",
-     "episode_title": "Foundry $FDRY : Internet Agentic Layer, Agents Browse Up To 100x Faster With Unbrowse | MCG Show",
-     "start_seconds": 218.0,
-     "timestamp": "3:38",
-     "deep_link": "https://www.youtube.com/watch?v=OfC91g3_3Hk&t=218s",
-     "kind": "mention",
-     "note": "Speaker mentioned being burned by Terra a few years ago and putting life savings in the Anchor protocol and losing the investment."
-    },
-    {
-     "episode_id": "QDQfkEd3Itw",
-     "episode_title": "Solomon Labs: Make every dollar earn. Built on Solana",
-     "start_seconds": 1000.0,
-     "timestamp": "16:40",
-     "deep_link": "https://www.youtube.com/watch?v=QDQfkEd3Itw&t=1000s",
-     "kind": "mention",
-     "note": "Mentioned as an example of a self-referential stablecoin backing model that failed."
-    },
-    {
-     "episode_id": "Vt0Mo32l1Zc",
-     "episode_title": "VALUABLE TOKENS THROUGH OWNERSHIP, LAUNCH UPDATES w/@MiyaHedge, @StreetFDN",
-     "start_seconds": 11721.0,
-     "timestamp": "3:15:21",
-     "deep_link": "https://www.youtube.com/watch?v=Vt0Mo32l1Zc&t=11721s",
-     "kind": "mention",
-     "note": "Jane Street was accused of crashing Luna on purpose in 2022."
-    },
-    {
-     "episode_id": "XB71vFeU2zA",
-     "episode_title": "\ud83d\udd34 LIVE: Largest Crypto Hack Ever | Binance Loses $6B | Is Crypto Cooked?",
-     "start_seconds": 3707.0,
-     "timestamp": "1:01:47",
-     "deep_link": "https://www.youtube.com/watch?v=XB71vFeU2zA&t=3707s",
-     "kind": "mention",
-     "note": "White Whale was built on top of Terra Luna and crashed when Terra Luna collapsed."
-    },
-    {
-     "episode_id": "Y-N0ElH4EpY",
-     "episode_title": "Pre show with $DUPE. ICM micro caps ft/ $DLMM @DLMMonSOL, $CITIES @network_cities_, $BUBL @BublPay",
-     "start_seconds": 5765.0,
-     "timestamp": "1:36:05",
-     "deep_link": "https://www.youtube.com/watch?v=Y-N0ElH4EpY&t=5765s",
-     "kind": "mention",
-     "note": "Named as an example of projects that have blown up in the past."
-    },
-    {
-     "episode_id": "YNbyFlm0-Kk",
-     "episode_title": "IS IT AN OWNERSHIP TOKEN? w/@LaunchOnSoar, @imtomcurry, @karmawallet on @MCGlive X @AssetDash",
-     "start_seconds": 12880.0,
-     "timestamp": "3:34:40",
-     "deep_link": "https://www.youtube.com/watch?v=YNbyFlm0-Kk&t=12880s",
-     "kind": "mention",
-     "note": "Referenced in comparison to stablecoin projects making large yield promises, with speaker noting it gives them PTSD regarding sustainability concerns."
-    },
-    {
-     "episode_id": "aLKRCXg5cmQ",
-     "episode_title": "\ud83d\udd34 LIVE: Is Michael Saylor Cooked? | Analyzing Traders on Fomo, Silver Trade ( Presented by @fomo )",
-     "start_seconds": 4798.0,
-     "timestamp": "1:19:58",
-     "deep_link": "https://www.youtube.com/watch?v=aLKRCXg5cmQ&t=4798s",
-     "kind": "mention",
-     "note": "Luna mentioned as early signal before major market contagion, referenced in lead-up to FTX collapse."
-    },
-    {
-     "episode_id": "kmZLpRLWeOs",
-     "episode_title": "SMART MONEY IS BUYING, NEW CRYPTO EQUITY STRUCTURES, RWA TVL UP w/@playdotfun, @nookplot",
-     "start_seconds": 4377.0,
-     "timestamp": "1:12:57",
-     "deep_link": "https://www.youtube.com/watch?v=kmZLpRLWeOs&t=4377s",
-     "kind": "mention",
-     "note": "Mentioned in context of a collapse that contributed to Jonathan owing more taxes than he earned after selling NFTs."
-    },
-    {
-     "episode_id": "p1DZ7LSLlNM",
-     "episode_title": "\ud83d\udd34 LIVE: Trading with onchain w/SPAWN Agents, MCG Trader Radio",
-     "start_seconds": 1358.0,
-     "timestamp": "22:38",
-     "deep_link": "https://www.youtube.com/watch?v=p1DZ7LSLlNM&t=1358s",
-     "kind": "analysis",
-     "note": "Described as offering 20% APR on stablecoins and characterized as an algorithmic stablecoin that threatened the US dollar in theory and marked the nail in the coffin for DeFi."
-    },
-    {
-     "episode_id": "qS9ddGA9Gzc",
-     "episode_title": "Nookplot $NOOK: emerges as the Settlement Layer for Agent Coordination as Meta Enters the Space",
-     "start_seconds": 3184.0,
-     "timestamp": "53:04",
-     "deep_link": "https://www.youtube.com/watch?v=qS9ddGA9Gzc&t=3184s",
-     "kind": "mention",
-     "note": "Mentioned in context of value destruction as a meaningful experiment alongside discussion of ponzi-like protocols from 2021."
-    },
-    {
-     "episode_id": "rv2UJghiFmM",
-     "episode_title": "THE AI META CONTINUES; BNKR WONT BE STOPPED w/@clawlancers @getFoundry @Claude_Memory @d33v33d0",
-     "start_seconds": 3666.0,
-     "timestamp": "1:01:06",
-     "deep_link": "https://www.youtube.com/watch?v=rv2UJghiFmM&t=3666s",
-     "kind": "mention",
-     "note": "Speaker mentioned being burnt by Terra a few years ago and putting life savings in the Anchor protocol."
-    },
-    {
-     "episode_id": "sQxgTxk1fbg",
-     "episode_title": "MET DHABI LIVE from @Solana Breakpoint w/@MeteoraAG on @MCGlive X @AssetDash",
-     "start_seconds": 13365.0,
-     "timestamp": "3:42:45",
-     "deep_link": "https://www.youtube.com/watch?v=sQxgTxk1fbg&t=13365s",
-     "kind": "mention",
-     "note": "Speaker briefly referenced Terra as one of the platforms from that era for those who remembered it."
-    }
-   ],
-   "episode_count": 18,
    "single_reference": false
   },
   {
@@ -237523,10 +237586,10 @@
    "single_reference": true
   }
  ],
- "total_hits": 23293,
+ "total_hits": 23300,
  "dropped_low_confidence": 2712,
  "dropped_not_an_asset": 2564,
- "episodes_processed": 749,
+ "episodes_processed": 750,
  "episode_ids": [
   "-6Sccmoz7RQ",
   "-8z0M77EVZg",
@@ -237866,6 +237929,7 @@
   "TSC985j0dwY",
   "TSJslPanmbk",
   "TaEh6syo3GY",
+  "TcHKMwEflXM",
   "TdmDQSUx1ZY",
   "Tk-4wsuLgfQ",
   "TntccDIc4r8",
