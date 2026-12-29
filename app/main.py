@@ -127,7 +127,7 @@ from .summaries import SHIPPED as SUMMARIES_FILE
 from .summaries import SummaryStore, load_shipped
 from .traffic import Traffic
 from .usage import UsageLedger, writable_path
-from .youtube_map import upload_of, youtube_first, youtube_moment
+from .youtube_map import broadcast_of, upload_of, youtube_first, youtube_moment
 
 logging.basicConfig(level=logging.INFO)
 
@@ -1391,6 +1391,11 @@ async def episode_page(episode_id: str) -> HTMLResponse:
     found = (next((e for e in catalog if e["id"] == episode_id), None)
              if episode_pages.is_id(episode_id) else None)
     if found is None:
+        # Search cites a show by its YouTube upload as well, and the page is
+        # under the broadcast the upload was cut from.
+        live = broadcast_of(episode_id) if episode_pages.is_id(episode_id) else ""
+        if live and any(e["id"] == live for e in catalog):
+            return RedirectResponse(url=f"/episodes/{live}", status_code=302)
         # A 404 to anything that keeps score, and the way to the list for
         # a person who followed a link to an episode with no page.
         template = (_ROOT / "demo" / "episodes.html").read_text(encoding="utf-8")

@@ -145,6 +145,16 @@ def upload_of(episode_id: str) -> str:
     return max(counts, key=counts.get) if counts else ""
 
 
+def broadcast_of(video_id: str) -> str:
+    """The live broadcast a YouTube upload was cut from, or "". The other
+    way round from upload_of: the one most of the upload's anchors are in."""
+    counts = {live: sum(1 for row in rows
+                        if isinstance(row, (list, tuple)) and len(row) > 1 and row[1] == video_id)
+              for live, rows in _anchors().items() if isinstance(rows, list)}
+    best = max(counts, key=counts.get, default="")
+    return best if best and counts[best] else ""
+
+
 def summary_moments(episode_id: str, summary: str) -> dict[str, list]:
     """For each [h:mm:ss] in a summary: [youtube_id, second], where it maps."""
     out: dict[str, list] = {}

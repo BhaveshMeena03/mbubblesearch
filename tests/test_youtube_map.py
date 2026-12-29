@@ -79,6 +79,19 @@ def test_a_broadcast_names_the_upload_it_was_cut_into(monkeypatch):
     assert youtube_map.upload_of("x-two") == "LONG"
 
 
+def test_the_broadcast_an_upload_was_cut_from_is_found(monkeypatch):
+    _use(monkeypatch)
+    assert youtube_map.broadcast_of("YT1") == "x-live"
+    assert youtube_map.broadcast_of("nothing") == ""
+    # A re-upload of part of a show has a few of its anchors.
+    both = {"x-part": [[10, "LONG", 5]], "x-whole": [[20, "LONG", 15], [30, "LONG", 25], ["bad"], None],
+            "x-odd": "not a list"}
+    monkeypatch.setattr(youtube_map, "_anchors", lambda: both)
+    assert youtube_map.broadcast_of("LONG") == "x-whole"
+    monkeypatch.setattr(youtube_map, "_anchors", lambda: {})
+    assert youtube_map.broadcast_of("LONG") == ""
+
+
 # The other way, for our old posts that linked the upload: the broadcast's
 # second for a second of YouTube. Here the upload drops X's 590s to 800s.
 CUT = {"x-live": [[t, "YT1", t - 110] for t in range(100, 600, 10)]

@@ -11,7 +11,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from app import episode_pages as ep
-from app import main, seo
+from app import main, seo, youtube_map
 from app import traffic as tr
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -557,6 +557,18 @@ def test_an_episode_with_no_page_is_a_small_404_that_points_at_the_list(client, 
     assert '<a href="/episodes">See every episode</a>' in r.text
     assert len(r.text) < 6000 and 'class="row"' not in r.text
     assert re.findall(r"<script[^>]*>", r.text.lower()) == [ONLY_SCRIPT] and "zzzz" not in r.text
+
+
+def test_a_shows_youtube_upload_goes_to_the_shows_page(client):
+    """Search cites the upload as well as the broadcast, and the upload's
+    address was a 404."""
+    pages = {e["id"] for e in main._episode_catalog()}
+    r = client.get("/episodes/F4OhqZjtVkY", follow_redirects=False)
+    assert (r.status_code, r.headers["location"]) == (302, "/episodes/x-2057559650166559016")
+    uploads = {row[1] for rows in youtube_map._anchors().values() for row in rows}
+    for upload in uploads - pages:
+        went = client.get(f"/episodes/{upload}", follow_redirects=False)
+        assert went.status_code == 302 and went.headers["location"].split("/")[-1] in pages, upload
 
 
 def test_a_checker_asking_with_head_is_told_the_pages_are_there(client):
