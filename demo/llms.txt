@@ -46,8 +46,8 @@ Total: {{recordings|1,499}} recordings, {{hours|2,202}} hours.
 
 Also indexed: 2,853 vectors of Ansem's own posts, and asset indexes of
 every token, stock and index the shows discussed, ranked by how deeply
-each was covered and linked to the moment it came up. 2,121 assets across
-MCG, 374 across Market Bubble.
+each was covered and linked to the moment it came up. MCG, ThreadGuy and
+Market Bubble have one each.
 
 ## Inference
 
