@@ -65,6 +65,23 @@ FOUND = 0.80
 PARTIAL = 0.35
 
 
+# YouTube's captions write a swear as "[ __ ]", which is kept here as
+# "[expletive]" (app/captions.py). Somebody pasting the line writes the word
+# they heard, so a true quote broke at every one of them. The claim is read
+# a second time with its swears bleeped the same way. Only a bleep can match
+# that: where the transcript spells the word out, it still has to be the
+# same word.
+BLEEP = "expletive"
+_SWEAR = re.compile(
+    r"(?:mother)?fuck\w*|(?:bull|horse|dip)?shit(?:s|ty|ting|ted|head|heads)?"
+    r"|bitch\w*|(?:ass|arse)(?:hole|holes)?|cunts?|dicks?|dickheads?|puss(?:y|ies)")
+
+
+def bleeped(words: list[str]) -> list[str]:
+    """The same words, one for one, with any swear as the captions have it."""
+    return [BLEEP if _SWEAR.fullmatch(w) else w for w in words]
+
+
 def normalise(text: str) -> str:
     return _SPACE.sub(" ", _CLEAN.sub(" ", (text or "").lower())).strip()
 
@@ -180,21 +197,24 @@ def check(claim: str, episodes: list[dict],
                           f"shorter matches by chance",
                 "claim_words": len(words), "coverage": COVERAGE}
 
+    masked = bleeped(words)
+    readings = [words] if masked == words else [words, masked]
     best = None
     for episode in episodes:
         hay = Haystack(episode)
         if not hay.text:
             continue
-        # Anchor on the longest run, then score only the stretch of talk
-        # around it. Scoring the whole episode would let a common phrase
-        # from an unrelated hour top up a quote that was never said.
-        run, offset, start = _longest_run(words, hay.text)
-        if run < MIN_RUN:
-            continue
-        near = hay.text[max(0, offset - WINDOW):offset + WINDOW]
-        covered = max(run, _cover(words, near))
-        if not best or covered > best[0]:
-            best = (covered, offset, start, run, hay)
+        for reading in readings:
+            # Anchor on the longest run, then score only the stretch of talk
+            # around it. Scoring the whole episode would let a common phrase
+            # from an unrelated hour top up a quote that was never said.
+            run, offset, start = _longest_run(reading, hay.text)
+            if run < MIN_RUN:
+                continue
+            near = hay.text[max(0, offset - WINDOW):offset + WINDOW]
+            covered = max(run, _cover(reading, near))
+            if not best or covered > best[0]:
+                best = (covered, offset, start, run, hay)
 
     if not best or best[0] == 0:
         return {"verdict": "not_found", "matched_words": 0,

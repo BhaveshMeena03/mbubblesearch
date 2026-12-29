@@ -9,7 +9,7 @@ interjections in the middle, filler, no punctuation to lean on.
 
 from __future__ import annotations
 
-from app.quotes import MIN_WORDS, check
+from app.quotes import MIN_WORDS, bleeped, check
 
 
 def episode(episode_id: str, lines: list[tuple[float, str]]) -> dict:
@@ -110,6 +110,41 @@ class TestItRefusesWhatWasNot:
         r = check("about five years", ARCHIVE)
         assert r["verdict"] == "too_short"
         assert str(MIN_WORDS) in r["detail"]
+
+
+# Market Bubble #4 at 25:56, as YouTube's captions wrote it down.
+BLEEPED = [episode("ep4", [
+    (1540.0, "Are you serious right now or is this a bit?"),
+    (1556.68, "Well, bro, I said it last year, Ethereum is going to [expletive] zero, bro."),
+    (1570.0, "The [expletive] chart has been telling you the same thing."),
+])]
+
+
+class TestASwearTheCaptionsBleeped:
+    def test_the_word_he_said_finds_the_line(self):
+        for word in ("fuck", "fucking", "FUCKIN'"):
+            r = check(f"I said it last year, Ethereum is going to {word} zero, bro", BLEEPED)
+            assert r["verdict"] == "found", word
+            assert r["matched_share"] == 1.0
+            assert (r["episode_id"], r["seconds"]) == ("ep4", 1556.68)
+
+    def test_the_bleep_itself_still_finds_it(self):
+        r = check("Ethereum is going to [expletive] zero, bro.", BLEEPED)
+        assert r["verdict"] == "found"
+
+    def test_another_word_in_its_place_is_not_let_through_as_the_same(self):
+        r = check("Ethereum is going to probably zero, bro.", BLEEPED)
+        assert r["matched_share"] < 1.0
+
+    def test_a_swear_the_transcript_spells_out_has_to_be_the_same_one(self):
+        spelled = [episode("ep5", [(3.0, "Ethereum is going to fucking zero bro")])]
+        assert check("Ethereum is going to fucking zero bro", spelled)["matched_share"] == 1.0
+        assert check("Ethereum is going to bitch zero bro", spelled)["matched_share"] < 1.0
+
+    def test_ordinary_words_are_left_alone(self):
+        words = ["class", "assets", "pass", "shitake", "assume", "cocktail", "scunthorpe",
+                 "assassin", "dickens", "mishit"]
+        assert bleeped(words) == words
 
 
 class TestItDoesNotOverstateItself:
