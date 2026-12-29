@@ -328,7 +328,10 @@ class PostsIndex(PodcastIndex):
         super().__init__(ledger=ledger, namespace=NAMESPACE)
         self._system_prompt = POSTS_SYSTEM_PROMPT
 
-    async def retrieve(self, query: str, top_k: int | None = None) -> list[PodcastHit]:
+    async def retrieve(self, query: str, top_k: int | None = None,
+                       episode_id: str | None = None) -> list[PodcastHit]:
+        # The engine passes episode_id on every search. A post belongs to no
+        # episode, so there is nothing here to narrow to.
         return await self._retrieve(query, top_k or TOP_K)
 
     async def _retrieve(self, query: str, top_k: int) -> list[PodcastHit]:

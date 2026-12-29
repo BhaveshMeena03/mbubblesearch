@@ -377,6 +377,28 @@ def answering(monkeypatch, answer, rows=OLD):
 
 
 @pytest.mark.anyio
+async def test_a_question_goes_all_the_way_through_the_real_engine(monkeypatch):
+    """From 31 Oct to 29 Dec 2026 every question here was a 500. The engine
+    had started passing episode_id to retrieve(), this class did not take it,
+    and the tests below stand in for the engine, so none of them saw it.
+    Only the model is stood in for here."""
+    index = index_over(OLD, monkeypatch)
+    index._ledger = None
+
+    async def create(**request):
+        return SimpleNamespace(
+            model="m", usage=None, stop_reason="end_turn",
+            content=[SimpleNamespace(type="text", text='On 10 June 2026 he wrote "zcash".')])
+    client = SimpleNamespace(beta=SimpleNamespace(messages=SimpleNamespace(create=create)))
+    client.with_options = lambda **_: client
+    monkeypatch.setattr(PostsIndex, "_llm", lambda self: (client, "proxy", False))
+
+    result = await index.search("what did he write about zcash")
+    assert result.answer == 'On 10 June 2026 he wrote "zcash".'
+    assert len(result.hits) == 4
+
+
+@pytest.mark.anyio
 async def test_nothing_is_shown_under_an_answer_that_found_nothing(monkeypatch):
     """Ten posts beneath "I couldn't find that" read as if they were the
     answer, and the model added "He did not write about the weather in
