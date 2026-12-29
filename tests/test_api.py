@@ -94,6 +94,14 @@ class TestChat:
     def test_empty_message_rejected(self, client):
         assert client.post("/v1/chat", json={"message": ""}).status_code == 422
 
+    @pytest.mark.parametrize("path", [
+        "/v1/search", "/v1/podcast/search", "/v1/posts/search", "/v1/mcg/search",
+        "/v1/threadguy/search", "/v1/rasmr/search", "/v1/elon/search", "/v1/finance/search"])
+    def test_a_question_of_only_spaces_is_not_answered(self, client, path):
+        """It was searched for and sent to the model, like a real one."""
+        for blank in ("", "   ", "\n\t "):
+            assert client.post(path, json={"query": blank}).status_code == 422, path
+
     def test_oversized_message_rejected(self, client):
         r = client.post("/v1/chat", json={"message": "x" * 9000})
         assert r.status_code == 422

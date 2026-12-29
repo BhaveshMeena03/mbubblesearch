@@ -179,6 +179,15 @@ class PodcastSearchRequest(BaseModel):
     query: str = Field(..., min_length=1, max_length=2000)
     top_k: int | None = None
 
+    # A line of spaces was searched for and answered, at the cost of a
+    # real question.
+    @field_validator("query")
+    @classmethod
+    def _not_blank(cls, value: str) -> str:
+        if not value.strip():
+            raise ValueError("ask a question")
+        return value.strip()
+
 
 class InterviewAskRequest(BaseModel):
     """A question on the MCG interviews page, to all of them or to one."""
