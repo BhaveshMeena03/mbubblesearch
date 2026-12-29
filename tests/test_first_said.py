@@ -180,6 +180,17 @@ def test_the_person_is_named_only_when_somebody_looked():
     assert fs.on_the(shipped["hyperliquid"]) == "Joe McCann on Lightspeed"
 
 
+def test_the_records_guest_is_not_credited_with_the_words():
+    """Bitcoin's first is a Stanford interviewer putting it to Jamie Dimon,
+    and the page said "The Record (Jamie Dimon)"."""
+    asked = row("tradfi", "2017-11-09", 706.18, on="Jamie Dimon")
+    assert fs.on_the(asked) == "an episode of The Record with Jamie Dimon"
+    assert fs.on_the({**asked, "on": ""}) == "The Record"
+    assert fs.on_the({**asked, "by": "Jamie Dimon"}) == "Jamie Dimon"
+    subject = next(s for s in main._first_board()[0] if s["slug"] == "bitcoin")
+    assert fs.headline(subject) == ("An episode of The Record with Jamie Dimon, November 9, 2017.")
+
+
 def test_asked_about_ansem_it_says_whether_it_was_him():
     both = ("ansem", "podcast")
     text, _ = fs.answer(zcash({**ANSEM, "by": "Ansem"}, TG), BEGINS, both)

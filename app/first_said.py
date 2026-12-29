@@ -250,7 +250,9 @@ def on_the(row: dict) -> str:
     if row["show"] == "elon":
         return f"Elon Musk's interview with {on}" if on else "an Elon Musk interview"
     if row["show"] == "tradfi":
-        return f"The Record ({on})" if on else "The Record"
+        # Not "The Record (Jamie Dimon)", which reads as him saying it: the
+        # first mention of Bitcoin is a Stanford interviewer asking him.
+        return f"an episode of The Record with {on}" if on else "The Record"
     return SHOWS[row["show"]]
 
 
