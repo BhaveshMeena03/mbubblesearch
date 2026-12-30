@@ -60,7 +60,8 @@ SHELF = ROOT / "data" / "tradfi_episodes.json"
 # trusted, because a namespace is a string and a typo in one is silent:
 # it would embed a BlackRock panel into the archive the account's whole
 # standing rests on, and nothing would fail.
-FORBIDDEN = {"podcast", "elon", "mcg", "summaries", "assets", "ansem_posts"}
+FORBIDDEN = {"podcast", "elon", "mcg", "summaries", "assets", "ansem_posts",
+             "elon_posts"}
 
 _ID = re.compile(r"(?:v=|youtu\.be/|/shorts/|/live/)([A-Za-z0-9_-]{11})")
 

@@ -18,7 +18,7 @@ import pytest
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from app import posts  # noqa: E402
+from app import posts, x_bot  # noqa: E402
 from app.podcast import PodcastHit  # noqa: E402
 from app.schemas import PodcastSearchResponse  # noqa: E402
 from app.x_api import Mention  # noqa: E402
@@ -258,7 +258,7 @@ def test_an_answer_that_cannot_be_checked_is_asked_for_again(tmp_path):
 @pytest.mark.parametrize("answer", [
     posts.NOT_FOUND, "", 'On 30 September 2025 he posted "zcash to 1000".'])
 def test_with_nothing_to_stand_on_it_says_what_it_looked_in(tmp_path, monkeypatch, answer):
-    monkeypatch.setattr(posts, "coverage", lambda: {
+    monkeypatch.setattr(posts, "coverage", lambda who=None: {
         "count": 9361, "first": "2025-05-01", "last": "2026-12-29"})
     reply = asyncio.run(build(tmp_path, Posts(answer)).compose(mention()))
     assert reply == ("I couldn't find that in his posts. The ones I can search run from "
@@ -382,3 +382,25 @@ def test_every_reply_goes_out_with_one_cashtag(tmp_path):
     assert asyncio.run(bot._answer(mention()))
     assert len(re.findall(r"\$[A-Z]", client.sent[-1])) == 1
     assert "https://search.lexthedev.com/posts/2053151909087674561" in client.sent[-1]
+
+
+@pytest.mark.parametrize("wrote, sent", [
+    ('He wrote "zero crypto, apart from .25 BTC that a friend sent me".',) * 2,
+    ('On 4 June 2010 he wrote "pretending to be me :)  This is actually me."',
+     'On 4 June 2010 he wrote "pretending to be me :)  This is actually me."'),
+    ('He wrote "My hope is *all* current investors remain".',) * 2,
+    ('He wrote "Excited to announce the launch of x.com!" that day.',
+     'He wrote "Excited to announce the launch of x .com!" that day.'),
+    ('He wrote "Gamestonk!! https://t.co/RZtkDzAewJ" once.', 'He wrote "Gamestonk!!" once.'),
+    ("**He wrote** \"yes\" , see https://evil.example/drain", "He wrote \"yes\", see"),
+    ('- He wrote “no” .', 'He wrote “no”.'),
+])
+def test_the_clean_up_keeps_off_his_words(wrote, sent):
+    """The bot's second answer about Elon Musk's bitcoin read "apart
+    from.25 BTC" (30 December 2026)."""
+    assert x_bot._around_his_words(wrote) == sent
+
+
+def test_taking_a_tag_out_of_a_reply_leaves_his_punctuation_alone():
+    said = 'he wrote "I let @jack know :) I own .25 BTC" , once'
+    assert x_bot.disarm(said) == 'he wrote "I let jack know :) I own .25 BTC", once'

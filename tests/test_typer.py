@@ -20,7 +20,7 @@ NODE = shutil.which("node")
 needs_node = pytest.mark.skipif(NODE is None, reason="node is not installed")
 
 PAGES = ["podcast.html", "mcg.html", "elon.html", "threadguy.html", "rasmr.html",
-         "home.html", "finance.html", "posts.html"]
+         "home.html", "finance.html", "posts.html", "elon-posts.html"]
 
 
 def run(script: str) -> dict:
@@ -97,6 +97,9 @@ def test_frames_have_a_timer_behind_them():
 @pytest.mark.parametrize("page", PAGES)
 def test_every_page_loads_the_typer_before_its_own_script(page):
     html = (ROOT / "demo" / page).read_text()
+    # The two posts pages share theirs.
+    html = html.replace('<script src="/demo/posts.js"></script>',
+                        "<script>\n" + (ROOT / "demo" / "posts.js").read_text() + "</script>")
     tag = '<script src="/demo/typer.js"></script>'
     assert html.count(tag) == 1, page
     # Not deferred: a shared ?q= link asks before the page has finished.

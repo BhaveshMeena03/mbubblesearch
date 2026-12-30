@@ -128,16 +128,15 @@ async def compose(text: str, author: str | None) -> str | None:
                 follow(live._shelf_of(lambda who=who: live._streamer_episodes(who)))
             streamers[who] = {**spec, "index": index}
 
-    try:
-        his_posts = PostsIndex() if posts.coverage().get("count") else None
-    except Exception:                                           # noqa: BLE001
-        his_posts = None
+    his_posts = archive(PostsIndex, lambda: posts.coverage().get("count"))
+    elon_posts = archive(lambda: PostsIndex(who=posts.ELON),
+                         lambda: posts.coverage(posts.ELON).get("count"))
 
     bot = MentionBot(
         NoX(settings.x_bot_user_id), rooms["podcast"],
         elon_index=rooms["elon"], tradfi_index=rooms["tradfi"], mcg_index=rooms["mcg"],
         threadguy_index=rooms["threadguy"], rasmr_index=rooms["rasmr"],
-        streamers=streamers, posts_index=his_posts,
+        streamers=streamers, posts_index=his_posts, elon_posts_index=elon_posts,
         daily_reply_cap=settings.x_bot_daily_reply_cap,
         per_thread_cap=settings.x_bot_per_thread_cap,
         include_links=settings.x_bot_include_links,

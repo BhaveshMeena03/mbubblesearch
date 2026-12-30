@@ -30,6 +30,7 @@
   var TOOLS = [
     { href: "/calls",            name: "Calls board" },
     { href: "/posts",            name: "Ansem's posts" },
+    { href: "/elon/posts",       name: "Elon's posts" },
     { href: "/early",            name: "Who was early" },
     { href: "/first",            name: "Who said it first" },
     { href: "/demo/assets.html", name: "Market Bubble tokens" },
@@ -41,7 +42,9 @@
     var path = location.pathname.replace(/\/+$/, "") || "/";
     if (href === "/marketbubble") return path === href || /podcast\.html$/.test(path);
     if (href === "/finance") return /finance/.test(path);
-    if (href === "/elon") return /elon|musk/.test(path);
+    if (href === "/posts") return path === href || /\/posts\.html$/.test(path);
+    if (href === "/elon/posts") return path === href || /elon-posts\.html$/.test(path);
+    if (href === "/elon") return /elon|musk/.test(path) && !/posts/.test(path);
     if (href === "/mcg") return path === "/mcg" || /\/mcg\.html$/.test(path);
     if (href === "/threadguy") return /threadguy/.test(path);
     if (href === "/rasmr") return /rasmr/.test(path);
@@ -173,6 +176,7 @@
     TOOLS.forEach(function (tool) {
       var el = document.createElement("a");
       el.href = tool.href;
+      if (here(tool.href)) el.setAttribute("aria-current", "page");
       el.innerHTML = '<span class="n"></span>';
       el.firstChild.textContent = tool.name;
       menu.appendChild(el);

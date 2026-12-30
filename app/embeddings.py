@@ -103,6 +103,9 @@ async def embed_query(
 
 # ~24K chars ≈ 6-7K tokens — safely under the free tier's 10K TPM per call.
 BATCH_CHAR_BUDGET = 24_000
+# Voyage turns away more than a thousand at once. Whole transcripts never
+# get near it. Posts of three words do: 1,090 of them fitted in one batch.
+BATCH_TEXTS = 900
 MAX_RETRIES = 6
 
 
@@ -111,7 +114,7 @@ def _batches(texts: list[str], char_budget: int) -> list[list[str]]:
     current: list[str] = []
     size = 0
     for text in texts:
-        if current and size + len(text) > char_budget:
+        if current and (size + len(text) > char_budget or len(current) >= BATCH_TEXTS):
             batches.append(current)
             current, size = [], 0
         current.append(text)

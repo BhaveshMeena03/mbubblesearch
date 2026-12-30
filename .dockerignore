@@ -70,6 +70,9 @@ data/
 !data/posts_index.json
 # Which of his posts name what, by number (app/post_words.py).
 !data/terms_ansem_posts.json.gz
+# The same two for Elon Musk's.
+!data/elon_posts_index.json
+!data/terms_elon_posts.json.gz
 # Who said it first, built by scripts/build_first.py.
 !data/first_said.json
 # The guest pages, built by scripts/build_guests.py.

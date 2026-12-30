@@ -698,5 +698,6 @@ def test_a_card_that_cannot_be_drawn_falls_back_to_the_shared_one(client, monkey
 def test_the_pages_are_not_linked_from_anywhere_yet():
     """They go up for a look first. Linking them is a decision, and this
     test is the reminder to make it on purpose."""
-    for name in ("podcast.html", "home.html", "calls.html", "posts.html", "llms.txt"):
+    for name in ("podcast.html", "home.html", "calls.html", "posts.html", "elon-posts.html",
+                 "llms.txt"):
         assert "/guests" not in (ROOT / "demo" / name).read_text(), name

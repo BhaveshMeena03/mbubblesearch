@@ -19,14 +19,18 @@ PODCAST = (DEMO / "podcast.html").read_text()
 
 # Every page whose corner is the site's name, a slash, and its own.
 CRUMBED = ["mcg", "mcg-assets", "threadguy", "threadguy-assets", "rasmr", "elon", "finance",
-           "calls", "assets"]
-NAMED = ["mcg", "mcg-assets", "threadguy", "threadguy-assets", "rasmr", "elon", "calls", "assets"]
+           "calls", "assets", "posts", "elon-posts"]
+NAMED = ["mcg", "mcg-assets", "threadguy", "threadguy-assets", "rasmr", "elon", "calls", "assets",
+         "posts", "elon-posts"]
 LOCKUP = ('<a class="home-crumb" href="/home"><span class="w">Market Bubble</span>'
           '<span class="s">Search</span></a>')
 
 
 def page(name: str) -> str:
-    return (DEMO / f"{name}.html").read_text()
+    """A page as written, with the posts pages' shared stylesheet in it."""
+    html = (DEMO / f"{name}.html").read_text()
+    return html.replace('<link rel="stylesheet" href="/demo/posts.css">',
+                        f"<style>{(DEMO / 'posts.css').read_text()}</style>")
 
 
 def rule(css: str, selector: str) -> str:

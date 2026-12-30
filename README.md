@@ -166,6 +166,12 @@ nothing is written and the board on file stays.
   put a number on it, plus the same from Ansem's posts. Quoted word for
   word, linked to the second, priced from that day to today. Misses
   included; hedges and short-term trades are left off on purpose.
+- **Their posts** ([/posts](https://search.lexthedev.com/posts),
+  [/elon/posts](https://search.lexthedev.com/elon/posts)). What Ansem and
+  Elon Musk wrote on X, searched apart from what they said out loud. The
+  first, the latest and how many are read off the posts' own numbers, not
+  guessed from the nearest matches, and every answer quotes a post and
+  links to it.
 - **Who said it first** ([/first](https://search.lexthedev.com/first)). For
   each coin, stock and idea on the list, every show's earliest recording
   that names it, in one dated line: the words, the second, the price that
@@ -267,7 +273,8 @@ app/                  the backend
   attribution.py      refuses to put one host's words in the other's mouth
   calls.py            the calls board (pure: quotes, voices, tallies)
   call_prices.py      prices for the calls board
-  posts.py            search over Ansem's own posts
+  posts.py            search over Ansem's and Elon Musk's own posts
+  post_words.py       their first, latest and how many posts on a subject
   assets.py           token extraction and ranking
   clipper.py          captioned video clips
   x_bot.py            the X bot

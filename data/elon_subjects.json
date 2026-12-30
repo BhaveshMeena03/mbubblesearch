@@ -1,0 +1,1722 @@
+[
+ {
+  "slug": "tesla",
+  "name": "Tesla",
+  "symbol": "TSLA",
+  "kind": "company",
+  "said": "(?<!nikola )\\btesla(?:s|'s)?\\b|\\btsla\\b",
+  "also": [
+   "tsla",
+   "tesla motors"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "spacex",
+  "name": "SpaceX",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bspace ?x\\b",
+  "also": [
+   "space x"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "neuralink",
+  "name": "Neuralink",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bneura ?link\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "boring-company",
+  "name": "The Boring Company",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bboring (?:company|co)\\b",
+  "also": [
+   "boring company",
+   "boring co",
+   "the boring company"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "openai",
+  "name": "OpenAI",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bopen ?ai\\b",
+  "also": [
+   "open ai"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "xai",
+  "name": "xAI",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bx[ .]?ai\\b",
+  "also": [
+   "x ai",
+   "x.ai"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "grok",
+  "name": "Grok",
+  "symbol": "",
+  "kind": "product",
+  "said": "(?<!\\w)@grok\\b",
+  "also": [],
+  "dated": [
+   {
+    "said": "\\bgrok\\b",
+    "since": "2023-11-03"
+   }
+  ],
+  "exact": true
+ },
+ {
+  "slug": "solarcity",
+  "name": "SolarCity",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bsolar ?city\\b",
+  "also": [
+   "solar city"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "paypal",
+  "name": "PayPal",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bpay ?pal\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "zip2",
+  "name": "Zip2",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bzip ?2\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "starlink",
+  "name": "Starlink",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\bstarlinks?\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "starship",
+  "name": "Starship",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\bstarships?\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "falcon-9",
+  "name": "Falcon 9",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\bfalcon ?(?:9|nine)\\b|(?-i:\\bF9R?\\b)",
+  "also": [
+   "falcon9",
+   "falcon nine"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "falcon-heavy",
+  "name": "Falcon Heavy",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\bfalcon heavy\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "dragon",
+  "name": "Dragon",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\b(?:crew |cargo )?dragon\\b",
+  "also": [
+   "crew dragon",
+   "dragon capsule",
+   "dragon spacecraft"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "raptor",
+  "name": "Raptor",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\braptors?\\b",
+  "also": [
+   "raptor engine",
+   "raptor engines"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "super-heavy",
+  "name": "Super Heavy",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\bsuper heavy\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "starbase",
+  "name": "Starbase",
+  "symbol": "",
+  "kind": "place",
+  "said": "\\bstarbase\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "boca-chica",
+  "name": "Boca Chica",
+  "symbol": "",
+  "kind": "place",
+  "said": "\\bboca chica\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "mechazilla",
+  "name": "Mechazilla",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\bmechazilla\\b|\\bchopsticks?\\b",
+  "also": [
+   "chopsticks"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "model-s",
+  "name": "Model S",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\bmodel s\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "model-3",
+  "name": "Model 3",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\bmodel (?:3|three)\\b",
+  "also": [
+   "model three"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "model-x",
+  "name": "Model X",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\bmodel x\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "model-y",
+  "name": "Model Y",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\bmodel y\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "roadster",
+  "name": "Roadster",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\broadsters?\\b",
+  "also": [
+   "tesla roadster"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "cybertruck",
+  "name": "Cybertruck",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\bcyber ?trucks?\\b",
+  "also": [
+   "cyber truck"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "tesla-semi",
+  "name": "Tesla Semi",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\b(?:tesla|the) semi\\b",
+  "also": [
+   "semi truck",
+   "the semi"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "robotaxi",
+  "name": "Robotaxi",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\brobo ?tax(?:i|is|y)\\b|\\bcyber ?cabs?\\b",
+  "also": [
+   "robotaxis",
+   "robo taxi",
+   "cybercab"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "optimus",
+  "name": "Optimus",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\boptimus\\b|\\btesla ?bots?\\b",
+  "also": [
+   "optimus robot",
+   "tesla bot",
+   "teslabot"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "fsd",
+  "name": "Full Self-Driving",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\bfsd\\b|\\bfull[- ]self[- ]driving\\b",
+  "also": [
+   "fsd",
+   "full self driving"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "autopilot",
+  "name": "Autopilot",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\bauto ?pilot\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "powerwall",
+  "name": "Powerwall",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\bpower ?walls?\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "supercharger",
+  "name": "Superchargers",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\bsuper ?chargers?\\b",
+  "also": [
+   "supercharger"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "gigafactory",
+  "name": "Gigafactory",
+  "symbol": "",
+  "kind": "place",
+  "said": "\\bgiga ?factor(?:y|ies)\\b",
+  "also": [
+   "gigafactories"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "dojo",
+  "name": "Dojo",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\bdojo\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "hyperloop",
+  "name": "Hyperloop",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\bhyper ?loop\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "flamethrower",
+  "name": "the flamethrower",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\bflame ?thrower(?:s)?\\b",
+  "also": [
+   "flamethrower",
+   "flamethrowers",
+   "not a flamethrower"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "burnt-hair",
+  "name": "Burnt Hair",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\bburnt hair\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "everything-app",
+  "name": "the everything app",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\beverything app\\b",
+  "also": [
+   "everything app"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "x-com",
+  "name": "X.com",
+  "symbol": "",
+  "kind": "company",
+  "said": "(?<![\\w/.@])x\\.com\\b(?!/)",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "twitter-blue",
+  "name": "Twitter Blue",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\btwitter blue\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "blue-check",
+  "name": "blue checkmarks",
+  "symbol": "",
+  "kind": "subject",
+  "said": "\\bblue check ?marks?\\b|\\bblue checks?\\b",
+  "also": [
+   "blue check",
+   "blue checkmark",
+   "blue checks"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "twitter-files",
+  "name": "The Twitter Files",
+  "symbol": "",
+  "kind": "subject",
+  "said": "\\btwitter files\\b",
+  "also": [
+   "twitter files",
+   "the twitter files"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "community-notes",
+  "name": "Community Notes",
+  "symbol": "",
+  "kind": "product",
+  "said": "\\bcommunity ?notes?\\b",
+  "also": [
+   "community note"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "twitter",
+  "name": "Twitter",
+  "symbol": "",
+  "kind": "company",
+  "said": "(?<![/.])\\btwitter(?:'s)?\\b(?!\\.com)",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "dogecoin",
+  "name": "Dogecoin",
+  "symbol": "",
+  "kind": "token",
+  "said": "\\bdoge ?coin\\b|\\$doge\\b",
+  "also": [
+   "doge",
+   "$doge",
+   "doge coin"
+  ],
+  "dated": [
+   {
+    "said": "\\bdoge\\b",
+    "until": "2024-08-18"
+   }
+  ],
+  "exact": true
+ },
+ {
+  "slug": "doge-department",
+  "name": "the Department of Government Efficiency",
+  "symbol": "",
+  "kind": "subject",
+  "said": "\\bdepartment of government efficiency\\b|\\bgovernment efficiency (?:commission|department)\\b|\\bD\\.O\\.G\\.E\\b",
+  "also": [
+   "department of government efficiency",
+   "government efficiency",
+   "doge department",
+   "department of doge"
+  ],
+  "dated": [
+   {
+    "said": "(?<!\\$)\\bdoge\\b(?! ?coin)",
+    "since": "2024-08-19"
+   }
+  ],
+  "exact": true
+ },
+ {
+  "slug": "bitcoin",
+  "name": "Bitcoin",
+  "symbol": "",
+  "kind": "token",
+  "said": "\\bbitcoins?\\b|\\bbtc\\b",
+  "also": [
+   "btc"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "ethereum",
+  "name": "Ethereum",
+  "symbol": "",
+  "kind": "token",
+  "said": "\\b(?:ethereum|ether)\\b|\\beth\\b",
+  "also": [
+   "eth"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "solana",
+  "name": "Solana",
+  "symbol": "",
+  "kind": "token",
+  "said": "\\bsolana\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "shiba-inu",
+  "name": "Shiba Inu",
+  "symbol": "",
+  "kind": "token",
+  "said": "\\bshiba(?: inu)?\\b",
+  "also": [
+   "shib",
+   "shiba"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "crypto",
+  "name": "crypto",
+  "symbol": "",
+  "kind": "subject",
+  "said": "\\bcrypto(?:s|currenc(?:y|ies))?\\b",
+  "also": [
+   "cryptocurrency",
+   "crypto currency",
+   "cryptocurrencies"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "nfts",
+  "name": "NFTs",
+  "symbol": "",
+  "kind": "subject",
+  "said": "\\bnfts?\\b",
+  "also": [
+   "nft"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "nvidia",
+  "name": "Nvidia",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bnvidia\\b|\\bnvda\\b",
+  "also": [
+   "nvda"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "apple",
+  "name": "Apple",
+  "symbol": "",
+  "kind": "company",
+  "said": "(?-i:\\bApple\\b)|\\baapl\\b",
+  "also": [
+   "aapl"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "google",
+  "name": "Google",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bgoogle\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "microsoft",
+  "name": "Microsoft",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bmicrosoft\\b|\\bmsft\\b",
+  "also": [
+   "msft"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "amazon",
+  "name": "Amazon",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bamazon\\b(?! (?:rain|jungle|river))",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "facebook",
+  "name": "Facebook",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bfacebook\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "instagram",
+  "name": "Instagram",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\binstagram\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "tiktok",
+  "name": "TikTok",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\btik ?tok\\b",
+  "also": [
+   "tik tok"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "boeing",
+  "name": "Boeing",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bboeing\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "blue-origin",
+  "name": "Blue Origin",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bblue origin\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "nasa",
+  "name": "NASA",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bnasa\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "anthropic",
+  "name": "Anthropic",
+  "symbol": "",
+  "kind": "company",
+  "said": "(?<!@)\\banthropic\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "chatgpt",
+  "name": "ChatGPT",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bchat ?gpt\\b",
+  "also": [
+   "chat gpt"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "deepseek",
+  "name": "DeepSeek",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bdeep ?seek\\b",
+  "also": [
+   "deep seek"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "wikipedia",
+  "name": "Wikipedia",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bwikipedia\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "gamestop",
+  "name": "GameStop",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bgame ?stop\\b|\\bgamestonk\\b",
+  "also": [
+   "gamestonk",
+   "game stop",
+   "gme"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "disney",
+  "name": "Disney",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bdisney\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "sec",
+  "name": "the SEC",
+  "symbol": "",
+  "kind": "company",
+  "said": "(?-i:\\bSEC\\b)",
+  "also": [
+   "the sec",
+   "sec"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "robinhood",
+  "name": "Robinhood",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\brobinhood\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "coinbase",
+  "name": "Coinbase",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bcoinbase\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "rivian",
+  "name": "Rivian",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\brivian\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "ford",
+  "name": "Ford",
+  "symbol": "",
+  "kind": "company",
+  "said": "(?-i:\\bFord\\b)",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "toyota",
+  "name": "Toyota",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\btoyota\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "byd",
+  "name": "BYD",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bbyd\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "waymo",
+  "name": "Waymo",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bwaymo\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "palantir",
+  "name": "Palantir",
+  "symbol": "",
+  "kind": "company",
+  "said": "\\bpalantir\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "donald-trump",
+  "name": "Donald Trump",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\btrump(?:'s)?\\b(?! vance)|\\btrump vance\\b|@realdonaldtrump\\b",
+  "also": [
+   "trump",
+   "president trump",
+   "donald trump",
+   "donald j trump"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "joe-biden",
+  "name": "Joe Biden",
+  "symbol": "",
+  "kind": "person",
+  "said": "(?<!hunter )\\bbiden(?:'s)?\\b|@joebiden\\b",
+  "also": [
+   "biden",
+   "president biden"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "hunter-biden",
+  "name": "Hunter Biden",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bhunter biden\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "kamala-harris",
+  "name": "Kamala Harris",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bkamala\\b|@kamalaharris\\b",
+  "also": [
+   "kamala"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "sam-altman",
+  "name": "Sam Altman",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\baltman\\b|@sama\\b",
+  "also": [
+   "altman",
+   "sam altman",
+   "scam altman"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "sam-harris",
+  "name": "Sam Harris",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bsam harris\\b|@samharris(?:org)?\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "sbf",
+  "name": "Sam Bankman-Fried",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bsbf\\b|\\bbankman\\b|@sbf_ftx\\b",
+  "also": [
+   "sbf",
+   "sam bankman-fried",
+   "sam bankman fried",
+   "bankman-fried",
+   "bankman fried"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "jeff-bezos",
+  "name": "Jeff Bezos",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bbe[zs]os\\b|@jeffbezos\\b",
+  "also": [
+   "bezos"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "mark-zuckerberg",
+  "name": "Mark Zuckerberg",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bzuck(?:erberg)?(?:'s)?\\b|@finkd\\b",
+  "also": [
+   "zuckerberg",
+   "zuck"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "bill-gates",
+  "name": "Bill Gates",
+  "symbol": "",
+  "kind": "person",
+  "said": "(?-i:\\bGates\\b)|\\bbill gates\\b|@billgates\\b",
+  "also": [
+   "gates"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "tim-cook",
+  "name": "Tim Cook",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\btim cook\\b|(?-i:\\bCook & I\\b)|@tim_cook\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "warren-buffett",
+  "name": "Warren Buffett",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bbuffett\\b|\\bwarren buffet\\b|@warrenbuffett\\b",
+  "also": [
+   "buffett",
+   "buffet",
+   "warren buffet"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "george-soros",
+  "name": "George Soros",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bsoros\\b",
+  "also": [
+   "soros"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "joe-rogan",
+  "name": "Joe Rogan",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\brogan\\b|@joerogan\\b",
+  "also": [
+   "rogan"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "vitalik",
+  "name": "Vitalik Buterin",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bvitalik\\b|@vitalikbuterin\\b",
+  "also": [
+   "vitalik",
+   "buterin"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "jack-dorsey",
+  "name": "Jack Dorsey",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bdorsey\\b|(?<!\\w)@jack\\b",
+  "also": [
+   "dorsey",
+   "@jack"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "mark-cuban",
+  "name": "Mark Cuban",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bmark cuban\\b|(?-i:\\bCuban (?:arguing|gets)\\b)|@mcuban\\b",
+  "also": [
+   "cuban"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "elizabeth-warren",
+  "name": "Elizabeth Warren",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\belizabeth warren\\b|\\bsenator (?:karen|warren)\\b|@senwarren\\b|@ewarren\\b",
+  "also": [
+   "senator warren"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "bernie-sanders",
+  "name": "Bernie Sanders",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bbernie\\b(?!'s literally|’s literally)|@sensanders\\b|@berniesanders\\b",
+  "also": [
+   "bernie",
+   "senator sanders"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "aoc",
+  "name": "Alexandria Ocasio-Cortez",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\baoc\\b|\\bocasio\\b|@aoc\\b",
+  "also": [
+   "aoc",
+   "alexandria ocasio cortez",
+   "ocasio-cortez"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "vivek",
+  "name": "Vivek Ramaswamy",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bvivek\\b|\\bramaswamy\\b|@vivekgramaswamy\\b",
+  "also": [
+   "vivek",
+   "ramaswamy"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "jd-vance",
+  "name": "JD Vance",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\btrump ?/? ?vance\\b|\\bjd vance\\b|(?<!ashlee )(?-i:\\bVance\\b)(?! article)|@jdvance1?\\b",
+  "also": [
+   "vance",
+   "j d vance",
+   "jd"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "tucker-carlson",
+  "name": "Tucker Carlson",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\btucker\\b|@tuckercarlson\\b",
+  "also": [
+   "tucker"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "fauci",
+  "name": "Anthony Fauci",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bfauci\\b",
+  "also": [
+   "fauci",
+   "dr fauci"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "obama",
+  "name": "Barack Obama",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bobama(?:'s)?\\b|@barackobama\\b",
+  "also": [
+   "obama",
+   "president obama"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "putin",
+  "name": "Vladimir Putin",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bputin(?:'s)?\\b|@kremlinrussia_e\\b",
+  "also": [
+   "putin"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "zelensky",
+  "name": "Volodymyr Zelensky",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bzelensk\\w*|@zelenskyyua\\b",
+  "also": [
+   "zelensky",
+   "zelenskyy",
+   "zelenskiy"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "hillary-clinton",
+  "name": "Hillary Clinton",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bhillary\\b|@hillaryclinton\\b",
+  "also": [
+   "hillary"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "gavin-newsom",
+  "name": "Gavin Newsom",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bnewsom\\b|@gavinnewsom\\b|@cagovernor\\b",
+  "also": [
+   "newsom"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "don-lemon",
+  "name": "Don Lemon",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bdon lemon\\b|@donlemon\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "taylor-swift",
+  "name": "Taylor Swift",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\btaylor swift\\b|@taylorswift\\w*",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "kanye-west",
+  "name": "Kanye West",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bkanye\\b|@kanyewest\\b|\\btalked to ye\\b|(?-i:\\bYe’s account\\b)",
+  "also": [
+   "kanye"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "parag-agrawal",
+  "name": "Parag Agrawal",
+  "symbol": "",
+  "kind": "person",
+  "said": "(?-i:\\bParag\\b)|\\bagrawal\\b|@paraga\\b",
+  "also": [
+   "parag"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "linda-yaccarino",
+  "name": "Linda Yaccarino",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\byaccarino\\b|\\blinda\\b|@lindayax\\w*",
+  "also": [
+   "yaccarino"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "larry-page",
+  "name": "Larry Page",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\blarry page\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "satya-nadella",
+  "name": "Satya Nadella",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bsatya\\b|\\bnadella\\b|@satyanadella\\b",
+  "also": [
+   "satya",
+   "nadella"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "jensen-huang",
+  "name": "Jensen Huang",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bjensen\\b",
+  "also": [
+   "jensen"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "grimes",
+  "name": "Grimes",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bgrimes\\b|@grimezsz\\b",
+  "also": [
+   "grimes"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "peter-thiel",
+  "name": "Peter Thiel",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bthiel\\b",
+  "also": [
+   "thiel"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "cathie-wood",
+  "name": "Cathie Wood",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bcathie\\b|@cathiedwood\\b",
+  "also": [
+   "cathie"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "michael-saylor",
+  "name": "Michael Saylor",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bsaylor\\b|@michael_saylor\\b|@saylor\\b",
+  "also": [
+   "saylor"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "milei",
+  "name": "Javier Milei",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bmilei\\b|@jmilei\\b",
+  "also": [
+   "milei"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "ron-desantis",
+  "name": "Ron DeSantis",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bdesantis\\b|@rondesantis\\b|@govrondesantis\\b",
+  "also": [
+   "desantis"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "rfk-jr",
+  "name": "Robert F. Kennedy Jr.",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\brfk\\b|@robertkennedyjr\\b",
+  "also": [
+   "rfk",
+   "rfk jr",
+   "robert kennedy",
+   "robert f kennedy",
+   "robert kennedy jr"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "geoffrey-hinton",
+  "name": "Geoffrey Hinton",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bhinton\\b|@geoffreyhinton\\b",
+  "also": [
+   "hinton"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "keir-starmer",
+  "name": "Keir Starmer",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bstarmer\\b|@keir_starmer\\b",
+  "also": [
+   "starmer"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "stephen-king",
+  "name": "Stephen King",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bstephen king\\b|@stephenking\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "jim-cramer",
+  "name": "Jim Cramer",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bcramer\\b|@jimcramer\\b",
+  "also": [
+   "cramer"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "tim-walz",
+  "name": "Tim Walz",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bwalz\\b|@tim_walz\\b|@govtimwalz\\b",
+  "also": [
+   "walz"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "chuck-schumer",
+  "name": "Chuck Schumer",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bschumer\\b|@senschumer\\b|@chuckschumer\\b",
+  "also": [
+   "schumer"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "adam-schiff",
+  "name": "Adam Schiff",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bschiff\\b|@adamschiff\\b|@repadamschiff\\b",
+  "also": [
+   "schiff"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "john-carmack",
+  "name": "John Carmack",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bcarmack\\b|@id_aa_carmack\\b",
+  "also": [
+   "carmack"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "george-orwell",
+  "name": "George Orwell",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\borwell\\b",
+  "also": [
+   "orwell"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "isaac-asimov",
+  "name": "Isaac Asimov",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\basimov\\b",
+  "also": [
+   "asimov"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "de-moraes",
+  "name": "Alexandre de Moraes",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bmoraes\\b|@?\\balexandre\\b",
+  "also": [
+   "moraes",
+   "de moraes",
+   "alexandre"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "alex-jones",
+  "name": "Alex Jones",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\balex jones\\b|@realalexjones\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "lex-fridman",
+  "name": "Lex Fridman",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bfridman\\b|@lexfridman\\b",
+  "also": [
+   "lex",
+   "fridman"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "marc-andreessen",
+  "name": "Marc Andreessen",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bandreessen\\b|@pmarca\\b",
+  "also": [
+   "andreessen"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "greta-thunberg",
+  "name": "Greta Thunberg",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bgreta\\b|\\bthunberg\\b",
+  "also": [
+   "greta",
+   "thunberg"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "martin-eberhard",
+  "name": "Martin Eberhard",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\beberhard\\b",
+  "also": [
+   "eberhard"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "gwynne-shotwell",
+  "name": "Gwynne Shotwell",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bgwynne\\b|\\bshotwell\\b",
+  "also": [
+   "gwynne",
+   "shotwell"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "netanyahu",
+  "name": "Benjamin Netanyahu",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bnetanyahu\\b",
+  "also": [
+   "netanyahu"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "nikola-tesla",
+  "name": "Nikola Tesla",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bnikola tesla\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "kekius-maximus",
+  "name": "Kekius Maximus",
+  "symbol": "",
+  "kind": "person",
+  "said": "\\bkekius\\b",
+  "also": [
+   "kekius"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "mars",
+  "name": "Mars",
+  "symbol": "",
+  "kind": "subject",
+  "said": "(?-i:\\bM(?:ars|ARS)\\b)",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "the-moon",
+  "name": "the Moon",
+  "symbol": "",
+  "kind": "subject",
+  "said": "\\bmoon\\b",
+  "also": [
+   "moon",
+   "the moon"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "ai",
+  "name": "AI",
+  "symbol": "",
+  "kind": "subject",
+  "said": "\\bAI\\b|\\bartificial (?:super ?|general )?intelligence\\b",
+  "also": [
+   "ai",
+   "artificial intelligence"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "agi",
+  "name": "AGI",
+  "symbol": "",
+  "kind": "subject",
+  "said": "\\bAGI\\b",
+  "also": [
+   "agi"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "free-speech",
+  "name": "free speech",
+  "symbol": "",
+  "kind": "subject",
+  "said": "\\bfree speech\\b|\\bfreedom of speech\\b",
+  "also": [
+   "freedom of speech"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "birth-rate",
+  "name": "birth rates",
+  "symbol": "",
+  "kind": "subject",
+  "said": "\\bbirth ?rates?\\b",
+  "also": [
+   "birth rate",
+   "birthrate",
+   "birthrates"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "population-collapse",
+  "name": "population collapse",
+  "symbol": "",
+  "kind": "subject",
+  "said": "\\bpopulation collapse\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "covid",
+  "name": "COVID",
+  "symbol": "",
+  "kind": "subject",
+  "said": "\\bcovid(?:[- ]?19)?\\b|\\bcorona ?virus\\b|(?-i:\\bC19\\b)",
+  "also": [
+   "covid",
+   "covid 19",
+   "coronavirus"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "climate-change",
+  "name": "climate change",
+  "symbol": "",
+  "kind": "subject",
+  "said": "\\bclimate change\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "global-warming",
+  "name": "global warming",
+  "symbol": "",
+  "kind": "subject",
+  "said": "\\bglobal warming\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "diablo",
+  "name": "Diablo",
+  "symbol": "",
+  "kind": "subject",
+  "said": "\\bdiablo\\b",
+  "also": [
+   "diablo 4",
+   "diablo iv"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "elden-ring",
+  "name": "Elden Ring",
+  "symbol": "",
+  "kind": "subject",
+  "said": "\\belden ring\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "usaid",
+  "name": "USAID",
+  "symbol": "",
+  "kind": "subject",
+  "said": "\\busaid\\b",
+  "also": [],
+  "exact": true
+ },
+ {
+  "slug": "dei",
+  "name": "DEI",
+  "symbol": "",
+  "kind": "subject",
+  "said": "(?-i:\\bDEI\\b)",
+  "also": [
+   "dei"
+  ],
+  "exact": true
+ },
+ {
+  "slug": "memecoins",
+  "name": "memecoins",
+  "symbol": "",
+  "kind": "subject",
+  "said": "\\bmeme ?coins?\\b",
+  "also": [
+   "memecoin",
+   "meme coin",
+   "meme coins"
+  ],
+  "exact": true
+ }
+]

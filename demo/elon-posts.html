@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/png" sizes="48x48" href="/demo/icon-48.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/demo/icon-512.png">
+<link rel="apple-touch-icon" href="/demo/icon-180.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://search.lexthedev.com/demo/elon-posts.html">
+<title>Market Bubble · search Elon Musk's tweets</title>
+<meta name="description" content="Search Elon Musk's own posts on X, back to his first in 2010. Every answer is taken from the posts themselves, quoted as he wrote them, dated and linked.">
+<meta property="og:title" content="Search Elon Musk's tweets">
+<meta property="og:description" content="Search Elon Musk's own posts on X, back to his first in 2010. Quoted as he wrote them, dated and linked.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://search.lexthedev.com/elon/posts">
+<meta property="og:image" content="https://search.lexthedev.com/demo/og-elon-posts.png?v=1">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1260">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Search Elon Musk's tweets">
+<meta name="twitter:description" content="Search Elon Musk's own posts on X, back to his first in 2010. Quoted as he wrote them, dated and linked.">
+<meta name="twitter:image" content="https://search.lexthedev.com/demo/og-elon-posts.png?v=1">
+<link rel="stylesheet" href="/demo/ui.css">
+<link rel="stylesheet" href="/demo/posts.css">
+<style>
+  /* The Musk Record's room: true black, and its crimson. */
+  :root{--bg:#000;--deck:#101215;--deck-2:#16181c;--edge:#26292d;--edge-2:#3a3f45;
+    --ink:#e7e9ea;--accent:#d93a4f;--on-accent:#fff}
+</style>
+<script src="/demo/nav.js" defer></script>
+</head>
+<body data-api="/v1/elon/posts" data-path="/elon/posts" data-handle="elonmusk">
+<div class="wrap">
+  <header class="rise" style="animation-delay:.02s">
+    <span class="brandline"><a class="home-crumb" href="/home"><span class="w">Market Bubble</span><span class="s">Search</span></a><span class="home-sep" aria-hidden="true">/</span>
+      <a class="mark" href="/elon/posts"><b>Elon Musk</b><span>posts</span></a>
+    </span>
+    <nav>
+      <a href="/elon">&larr; Interviews</a>
+      <span data-archives></span>
+    </nav>
+  </header>
+
+  <!-- Filled from /v1/elon/posts/archive, so no figure here is one somebody has to
+       retype after more posts are added. -->
+  <div class="strip rise" style="animation-delay:.05s">
+    <div><span>posts</span><b id="s-count">&middot;</b></div>
+    <div><span>of them replies</span><b id="s-replies">&middot;</b></div>
+    <div><span>from</span><b id="s-first">&middot;</b></div>
+    <div><span>to</span><b id="s-last">&middot;</b></div>
+  </div>
+
+  <section class="hero">
+    <div>
+      <h1 class="rise" style="animation-delay:.09s">Elon tweeted it. <em>Find it.</em></h1>
+      <p class="lede rise" style="animation-delay:.13s">The interviews are what he says out loud. This
+        is what he posted on X. Ask anything and the answer is taken from the posts
+        themselves, quoted as he wrote them, each with its date and a link to it.</p>
+      <form id="f" autocomplete="off" class="rise" style="animation-delay:.17s">
+        <input id="q" name="q" type="search" placeholder="what did he write about mars"
+               maxlength="300" aria-label="Ask about his posts">
+        <button id="go" type="submit">Ask</button>
+      </form>
+      <div class="tries rise" id="tries" style="animation-delay:.21s">
+        <span class="lbl">Try asking</span>
+        <button type="button" class="try">when did he first post about dogecoin</button>
+        <button type="button" class="try">what did he say about buying twitter before he bought it</button>
+        <button type="button" class="try">how many times has he posted about mars</button>
+      </div>
+    </div>
+
+    <aside class="beside rise" id="beside" style="animation-delay:.2s" hidden>
+      <h2>from the archive</h2>
+      <div id="side"></div>
+    </aside>
+  </section>
+
+  <section class="answer" id="answer" aria-live="polite">
+    <h3 id="answer-head">Answer<button type="button" class="share" id="share" hidden>share link</button></h3>
+    <div class="reading" id="reading" hidden>
+      <span class="bars" aria-hidden="true"><s></s><s></s><s></s><s></s></span>
+      <span>Reading his posts</span>
+    </div>
+    <div class="said" id="said"></div>
+  </section>
+  <section class="hits" id="hits" hidden>
+    <h3 id="from">The posts this was written from</h3>
+    <div id="posts"></div>
+  </section>
+
+  <p class="note">These are <b>his posts, not the interviews</b>, and they are his view on the
+    day he wrote each one. Replies are here when they say something, and a reply or a quote is
+    shown <b>without the post it answered</b>. Not everything he posted is here, and a post he
+    has deleted never is. Which posts there are comes from <a href="https://doi.org/10.5281/zenodo.15062791" target="_blank" rel="noopener">Jones
+    and Mikros</a> (CC BY 4.0) and a
+    <a href="https://www.kaggle.com/datasets/dadalyndell/elon-musk-tweets-2010-to-2025-march" target="_blank" rel="noopener">public
+    list by dadalyndell</a>, and every word of them from X. Nothing here is advice.</p>
+
+  <footer>
+    <div class="fine">
+      Free, no login. Informational only, and not financial advice.
+      An independent project, not affiliated with Elon Musk or X.
+    </div>
+    <nav>
+      <a href="/home">All archives</a><a href="/elon">Elon Musk interviews</a>
+      <a href="/marketbubble">Market Bubble</a><a href="/posts">Ansem's posts</a>
+    </nav>
+  </footer>
+</div>
+
+<script src="/demo/typer.js"></script>
+<script src="/demo/posts.js"></script>
+<script src="/demo/seen.js" defer></script>
+</body>
+</html>

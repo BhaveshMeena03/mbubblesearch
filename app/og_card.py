@@ -22,7 +22,7 @@ import unicodedata
 from functools import lru_cache
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageColor, ImageDraw, ImageFont
 
 _ROOT = Path(__file__).resolve().parent.parent
 _FONTS = _ROOT / "demo" / "fonts"
@@ -320,9 +320,12 @@ def _drawable(text: object) -> str:
     return _one_line(kept)
 
 
-def render_post(when: str, kind: str, words: str) -> bytes:
-    """A 1200x630 PNG for one of Ansem's posts: his words, as big as they
-    fit, and the day he wrote them."""
+def render_post(when: str, kind: str, words: str, *, by: str = "Ansem on X",
+                accent: str | None = None, site: str = "search.lexthedev.com/posts") -> bytes:
+    """A 1200x630 PNG for one of his posts: his words, as big as they fit,
+    and the day he wrote them. `accent` is the colour of whose posts they
+    are."""
+    lit = ImageColor.getrgb(accent) if accent else GREEN
     when, kind, words = _drawable(when), _drawable(kind), _drawable(words)
     img = Image.new("RGB", (W, H), BG)
     draw = ImageDraw.Draw(img)
@@ -345,21 +348,20 @@ def render_post(when: str, kind: str, words: str) -> bytes:
             break
     y = 140 + max(0, (300 - len(lines) * pitch) // 2)
     if lines:
-        draw.rectangle((x, y + 8, x + 4, y + len(lines) * pitch - 4), fill=GREEN)
+        draw.rectangle((x, y + 8, x + 4, y + len(lines) * pitch - 4), fill=lit)
     for line in lines:
         draw.text((x + 30, y), line, font=said, fill=TEXT)
         y += pitch
 
-    by = _inter(28, 700)
-    draw.text((x, 486), "Ansem on X", font=by, fill=GREEN)
-    bw = draw.textlength("Ansem on X  ", font=by)
+    name = _inter(28, 700)
+    draw.text((x, 486), by, font=name, fill=lit)
+    bw = draw.textlength(f"{by}  ", font=name)
     draw.text((x + bw, 486), "·  ".join(v for v in (f"{when}  ", kind) if v.strip()).rstrip(),
               font=_inter(28), fill=TEXT)
 
     foot = _inter(21, 600)
     draw.line((x, 556, x + wide, 556), fill=LINE, width=2)
     draw.text((x, 576), "as he wrote it, with its date", font=foot, fill=MUTED)
-    site = "search.lexthedev.com/posts"
     draw.text((x + wide - draw.textlength(site, font=foot), 576), site, font=foot, fill=MUTED)
 
     out = io.BytesIO()

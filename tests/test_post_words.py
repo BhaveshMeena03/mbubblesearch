@@ -101,7 +101,7 @@ def test_a_post_names_a_subject_the_way_he_types_it(slug, text, named):
     ("just add $ANSEM as like 2% of your portfolio", False),
 ])
 def test_a_post_that_only_waves_at_a_coin_is_told_from_one_about_it(text, little):
-    from scripts.index_ansem_posts import says_little
+    from scripts.index_posts import says_little
     assert says_little({"text": text}) is little
 
 
@@ -244,7 +244,7 @@ def index(listed, monkeypatch):
         made._index.searched.append(text)
         return [0.0]
     monkeypatch.setattr(posts, "embed_query", embedded)
-    monkeypatch.setattr(posts, "coverage", lambda: {"count": 13, "first": FIRST, "last": LAST})
+    monkeypatch.setattr(posts, "coverage", lambda who=None: {"count": 13, "first": FIRST, "last": LAST})
     return made
 
 

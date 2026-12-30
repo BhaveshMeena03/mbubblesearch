@@ -1,0 +1,209 @@
+/* The pages that search what somebody wrote on X: Ansem's (posts.html)
+ * and Elon Musk's (elon-posts.html).
+ *
+ * The room is the Market Bubble page's (podcast.html): a strip of figures,
+ * the question on the left with a few posts beside it, the answer and what
+ * it was written from underneath. The first version of this page was a
+ * narrow column of its own and looked like another site. Each page sets
+ * --accent, --bg and the few tones that go with them, and nothing else.
+ */
+:root{
+  --bg:#0b0e11;--deck:#12161c;--deck-2:#161b23;--edge:#232a33;--edge-2:#33404d;
+  --ink:#e6e8ea;--ink-2:#aab3bd;--ink-3:#8a939e;
+  --accent:#16c784;--on-accent:#06210f;--amber:#e8c157;
+  --green:var(--accent);--card:var(--deck-2);
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --ease:cubic-bezier(.22,.78,.24,1);--quick:.22s;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+  font-size:15px;line-height:1.55;font-feature-settings:"tnum" 1;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:
+    radial-gradient(720px 420px at 30% 12%,
+      color-mix(in srgb,var(--accent) 9%,transparent), transparent 68%),
+    radial-gradient(900px 500px at 50% 0%,rgba(255,255,255,.028), transparent 70%)}
+.wrap{position:relative;z-index:1;max-width:1320px;margin:0 auto;
+  padding:0 clamp(20px,3.4vw,52px)}
+a{color:inherit}
+button{font-family:inherit}
+
+/* ── the header every room has ──────────────────────────────────── */
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:26px 0 18px;border-bottom:1px solid var(--edge);position:relative;z-index:80}
+.mark{display:flex;align-items:baseline;gap:11px;text-decoration:none;color:inherit}
+.mark b{font-family:var(--display);font-weight:400;font-size:22px}
+.mark span{font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--accent)}
+header nav{display:flex;align-items:center;gap:20px;font-family:var(--mono);
+  font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+header nav > a{color:var(--ink-2);text-decoration:none;
+  transition:color var(--quick) var(--ease)}
+header nav > a:hover{color:var(--ink)}
+@media (max-width:560px){ header nav > a{display:none} }
+
+/* ── the figures ────────────────────────────────────────────────── */
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  border-bottom:1px solid var(--edge)}
+.strip div{padding:16px 0 18px 18px;border-left:1px solid var(--edge)}
+.strip div:first-child{border-left:0;padding-left:0}
+.strip span{display:block;font-family:var(--mono);font-size:10px;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3)}
+.strip b{display:block;margin-top:8px;font-family:var(--display);
+  font-weight:400;font-size:30px;line-height:1;color:var(--ink);
+  font-variant-numeric:tabular-nums}
+
+/* ── the question, and a few posts beside it ────────────────────── */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,400px);
+  gap:clamp(36px,5vw,72px);align-items:start;padding:52px 0 0}
+h1{font-family:var(--display);font-weight:400;
+  font-size:clamp(40px,5vw,72px);line-height:1.0;letter-spacing:-1.1px;
+  margin:0;padding-bottom:.08em}
+h1 em{font-style:italic;color:var(--accent)}
+.lede{color:var(--ink-2);font-size:17px;max-width:54ch;margin:18px 0 0}
+
+#f{display:flex;margin:30px 0 0;max-width:640px;
+  border:1px solid var(--edge-2);border-radius:3px;background:var(--deck);
+  transition:border-color var(--quick) var(--ease),box-shadow var(--quick) var(--ease)}
+#f:focus-within{border-color:var(--accent);
+  box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 14%,transparent)}
+#q{flex:1;min-width:0;background:transparent;color:var(--ink);border:0;
+  padding:18px 20px;font:inherit;font-size:17px;outline:none}
+#q::placeholder{color:var(--ink-3)}
+#go{background:var(--accent);color:var(--on-accent);border:0;padding:0 24px;
+  font-family:var(--mono);font-weight:600;font-size:14px;letter-spacing:.18em;
+  text-transform:uppercase;cursor:pointer;transition:filter var(--quick) var(--ease)}
+#go:hover:not(:disabled){filter:brightness(1.1)}
+#go:disabled{background:var(--edge-2);color:var(--ink-3);cursor:default}
+
+.tries{display:flex;flex-direction:column;align-items:flex-start;gap:2px;
+  margin:18px 0 0;max-width:640px}
+.tries .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--ink-3);margin:0 0 6px}
+.try{display:flex;align-items:baseline;background:transparent;border:0;
+  color:var(--ink-2);padding:6px 0;
+  font:inherit;font-size:14.5px;cursor:pointer;text-align:left;
+  transition:color var(--quick) var(--ease)}
+.try::before{content:"\2192";color:var(--accent);margin-right:10px;flex:none}
+.try:hover{color:var(--ink)}
+
+.beside[hidden]{display:none!important}
+.beside h2{font-family:var(--mono);font-size:10.5px;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--ink-3);font-weight:500;margin:4px 0 12px}
+.side{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;
+  padding:13px 14px;border:1px solid var(--edge);border-radius:3px;
+  background:var(--deck);margin-bottom:8px;text-decoration:none;
+  transition:border-color var(--quick) var(--ease),background var(--quick) var(--ease),
+             transform var(--quick) var(--ease)}
+.side:hover{border-color:var(--edge-2);background:var(--deck-2);transform:translateX(-2px)}
+.side .when{text-align:center;border-right:1px solid var(--edge);padding-right:12px}
+.side .when b{display:block;font-family:var(--display);
+  font-weight:400;font-size:28px;line-height:1;color:var(--ink)}
+.side .when span{display:block;margin-top:4px;font-family:var(--mono);font-size:9.5px;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
+.side .t{align-self:start;font-size:13.5px;line-height:1.42;color:var(--ink);overflow-wrap:anywhere;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+
+/* ── the answer ─────────────────────────────────────────────────── */
+.answer{display:none;margin:48px 0 0;scroll-margin-top:76px}
+.answer.on{display:block}
+.answer h3,.hits > h3{display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  font-family:var(--mono);font-size:11px;letter-spacing:.16em;font-weight:500;
+  text-transform:uppercase;color:var(--ink-3);margin:0 0 14px}
+/* A display rule beats [hidden]. Said again here, so it does not. */
+.answer h3[hidden],.reading[hidden],.hits[hidden],.share[hidden]{display:none!important}
+.reading{display:flex;align-items:center;gap:10px;margin:0 0 12px;
+  font-family:var(--mono);font-size:11px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--accent)}
+.bars{display:inline-flex;gap:2px;align-items:flex-end;height:11px}
+.bars s{width:2px;height:4px;background:var(--accent);display:block;
+  animation:eq .9s ease-in-out infinite}
+.bars s:nth-child(2){animation-delay:.15s}
+.bars s:nth-child(3){animation-delay:.3s}
+.bars s:nth-child(4){animation-delay:.45s}
+@keyframes eq{0%,100%{height:4px}50%{height:11px}}
+.said{--caret:var(--accent);font-size:17px;line-height:1.65;overflow-wrap:anywhere}
+.said p{margin:0 0 12px}
+.said p:last-child{margin-bottom:0}
+.share{margin-left:auto;background:transparent;color:var(--ink-3);
+  border:1px solid var(--edge-2);border-radius:99px;font-family:var(--mono);
+  font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;padding:3px 10px;
+  cursor:pointer;transition:color var(--quick) var(--ease),border-color var(--quick) var(--ease)}
+.share:hover{color:var(--accent);border-color:var(--accent)}
+
+/* One post: the day and what kind it was, his words, the way to it. */
+.hits{margin:26px 0 0;scroll-margin-top:76px}
+.post{background:var(--deck);border:1px solid var(--edge);border-radius:3px;
+  padding:14px 16px 13px;margin-bottom:8px;transition:border-color var(--quick) var(--ease)}
+.post:hover{border-color:var(--edge-2)}
+.meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:7px}
+.meta b{font-family:var(--mono);font-size:12.5px;font-weight:500;color:var(--accent);
+  white-space:nowrap;background:color-mix(in srgb,var(--accent) 10%,transparent);
+  border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);
+  padding:3px 8px;border-radius:3px}
+.tag{font-family:var(--mono);font-size:11px;color:var(--ink-3);overflow-wrap:anywhere}
+.words{font-size:14.5px;line-height:1.55;color:var(--ink-2);overflow-wrap:anywhere;
+  white-space:pre-wrap;margin:0;max-width:92ch}
+.open{margin-left:auto;color:var(--ink-3);font-size:12px;white-space:nowrap;
+  text-decoration:none}
+.open:hover{color:var(--accent)}
+
+.note{margin:44px 0 0;max-width:78ch;color:var(--ink-3);font-size:13px;
+  border-left:2px solid var(--edge-2);padding:2px 0 2px 14px}
+.note b{color:var(--ink);font-weight:500}
+.note a{color:var(--ink-2)}
+
+/* ── the foot ───────────────────────────────────────────────────── */
+footer{margin:64px 0 46px;border-top:1px solid var(--edge);padding-top:22px;
+  display:grid;grid-template-columns:1fr auto;gap:16px 20px;align-items:end;
+  font-family:var(--mono);font-size:11px;color:var(--ink-3)}
+footer .fine{max-width:64ch;line-height:1.7}
+footer .fine a{color:var(--ink-2)}
+footer nav{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end}
+footer nav a{text-decoration:none;color:var(--ink-2);
+  transition:color var(--quick) var(--ease)}
+footer nav a:hover{color:var(--accent)}
+
+.try:focus-visible,#go:focus-visible,.share:focus-visible,.open:focus-visible,
+.side:focus-visible,header nav > a:focus-visible,footer a:focus-visible,
+.archsw>summary:focus-visible{
+  outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+.rise{opacity:0;transform:translateY(12px);animation:rise .7s var(--ease) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+  .rise{animation:none;opacity:1;transform:none}
+  .bars s{animation:none}
+}
+/* In one column those posts sit between the question and its answer, so
+   they make way once there is one. */
+@media(max-width:980px){
+  .hero{grid-template-columns:1fr;gap:34px}
+  .asked .beside{display:none}
+}
+/* 16px on a phone: iOS Safari zooms the page when a field with smaller
+   text takes focus, and does not zoom back. */
+@media (max-width:760px){ #q{font-size:16px} }
+@media(max-width:720px){
+  footer{grid-template-columns:1fr}
+  footer nav{justify-content:flex-start}
+}
+@media(max-width:620px){
+  .hero{padding-top:36px}
+  .strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .strip div:nth-child(3){border-left:0;padding-left:0}
+  .strip div:nth-child(n+3){border-top:1px solid var(--edge)}
+  .strip b{font-size:24px}
+  #f{flex-direction:column}
+  #go{padding:15px}
+}
+/* The bar stays at the top of a phone screen (nav.js) with the page's flat
+   colour behind it, so the pool of light starts under it. */
+@media (max-width:560px){
+  body::before{background:
+    linear-gradient(to bottom,var(--bg) 0,var(--bg) 60px,transparent 170px),
+    radial-gradient(720px 420px at 50% 18%,
+      color-mix(in srgb,var(--accent) 9%,transparent), transparent 68%),
+    radial-gradient(900px 500px at 50% 0%,rgba(255,255,255,.028), transparent 70%)}
+}

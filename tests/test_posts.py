@@ -11,6 +11,7 @@ import asyncio
 import json
 import re
 import sys
+from dataclasses import replace
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -232,7 +233,7 @@ def index_over(rows, monkeypatch, newest="2026-09-25"):
         return [0.0]
     monkeypatch.setattr(posts, "embed_query", embedded)
     monkeypatch.setattr(posts, "coverage",
-                        lambda: {"count": len(rows), "last": newest} if newest else {})
+                        lambda who=None: {"count": len(rows), "last": newest} if newest else {})
     return index
 
 
@@ -527,12 +528,12 @@ def test_posts_stay_out_of_the_front_door_and_the_bot_asks_only_when_asked():
     # One way in, behind the question that decides it.
     assert bot.count("posts.answered(") == 1
     assert bot.count("await self._from_his_posts(") == 1
-    assert 'surface="posts"' in main
 
 
 def test_an_answer_about_this_week_is_not_kept_for_a_day():
     main = (ROOT / "app" / "main.py").read_text()
-    assert 'make_key(_timed(body.query), surface="posts"' in main
+    routes = main.split("def _posts_routes(")[1].split("\n_posts_routes(")[0]
+    assert "make_key(_timed(body.query), surface=slug" in routes
 
 
 # --- what ships ----------------------------------------------------------------
@@ -545,46 +546,93 @@ def test_the_coverage_file_says_what_the_index_holds():
     assert posts.coverage() == found
 
 
-def test_a_missing_or_broken_coverage_file_is_an_empty_one(monkeypatch, tmp_path):
-    monkeypatch.setattr(posts, "COVERAGE", tmp_path / "nothing.json")
-    assert posts.coverage() == {}
+def test_a_missing_or_broken_coverage_file_is_an_empty_one(tmp_path):
+    def covers(name):
+        return posts.coverage(replace(posts.ANSEM, covers=tmp_path / name))
+
+    assert covers("nothing.json") == {}
     (tmp_path / "bad.json").write_text("[not an object")
-    monkeypatch.setattr(posts, "COVERAGE", tmp_path / "bad.json")
-    assert posts.coverage() == {}
+    assert covers("bad.json") == {}
     (tmp_path / "list.json").write_text("[1, 2]")
-    monkeypatch.setattr(posts, "COVERAGE", tmp_path / "list.json")
-    assert posts.coverage() == {}
+    assert covers("list.json") == {}
 
 
 def test_the_posts_themselves_are_not_in_the_repo():
     """Somebody else's timeline, fetched and paid for. The index holds it."""
     ignored = (ROOT / ".gitignore").read_text()
-    assert "data/ansem_posts.json" in ignored
+    assert {"data/ansem_posts.json", "data/elon_posts.json"} <= set(ignored.splitlines())
 
 
 PAGE = (ROOT / "demo" / "posts.html").read_text()
+ELONS = (ROOT / "demo" / "elon-posts.html").read_text()
+BOTH = pytest.mark.parametrize("page", [PAGE, ELONS], ids=["ansem", "elon"])
+SCRIPT = (ROOT / "demo" / "posts.js").read_text()
+STYLE = (ROOT / "demo" / "posts.css").read_text()
 
 
-def test_the_page_carries_no_figure_that_can_go_stale():
-    visible = re.sub(r"<(script|style)\b.*?</\1>", "", PAGE, flags=re.S)
-    # The example questions are questions, and one of them is about 600.
-    visible = re.sub(r"<button class=\"chip\".*?</button>", "", visible, flags=re.S)
+@BOTH
+def test_the_page_carries_no_figure_that_can_go_stale(page):
+    visible = re.sub(r"<(script|style|title)\b.*?</\1>|<!--.*?-->", "", page, flags=re.S)
+    # The example questions are questions, and one of them names a year.
+    visible = re.sub(r"<button type=\"button\" class=\"try\".*?</button>", "", visible, flags=re.S)
     visible = re.sub(r"<[^>]+>", " ", visible)
     assert not re.search(r"\d{3,}", visible)
-    assert 'fetch(API + "/v1/posts/archive")' in PAGE
+    assert 'fetch(POSTS + "/archive")' in SCRIPT
 
 
-def test_the_page_says_what_these_are_and_are_not():
-    assert "his posts, not the show" in PAGE
-    assert "without the post it" in PAGE and "Nothing here is advice." in PAGE
+@BOTH
+def test_the_page_says_what_these_are_and_are_not(page):
+    said = " ".join(re.sub(r"<[^>]+>", " ", page).split())
+    assert ("his posts, not the show" in said) or ("his posts, not the interviews" in said)
+    assert "without the post it answered" in said and "Nothing here is advice." in said
+
+
+def test_the_elon_page_credits_the_lists_the_posts_were_found_with():
+    """CC BY 4.0 asks for it."""
+    assert "https://doi.org/10.5281/zenodo.15062791" in ELONS and "CC BY 4.0" in ELONS
+    assert "Jones" in ELONS and "Mikros" in ELONS and "dadalyndell" in ELONS
+
+
+@BOTH
+def test_both_pages_are_one_layout_and_the_site_s_own(page):
+    """The posts page was a narrow column with pills and rounded buttons,
+    and looked like another site (30 Dec 2026). Both now draw from one
+    stylesheet and one script, in the Market Bubble page's room."""
+    assert page.count('<link rel="stylesheet" href="/demo/posts.css">') == 1
+    assert page.count('<script src="/demo/posts.js"></script>') == 1
+    assert "<script>" not in page
+    own = re.findall(r"<style>(.*?)</style>", page, re.S)
+    assert all(set(re.findall(r"([.#\w][\w-]*)\{", css)) <= {"root"} for css in own)
+    broadcast = (ROOT / "demo" / "podcast.html").read_text()
+    for rule in ("max-width:1320px", "padding:0 clamp(20px,3.4vw,52px)", "font-size:clamp(40px,5vw,72px)",
+                 "border:1px solid var(--edge-2);border-radius:3px"):
+        assert rule in STYLE and rule in broadcast, rule
+    # The same parts on both, so the script finds every one it asks for.
+    for name in set(re.findall(r'\$\("([\w-]+)"\)', SCRIPT)):
+        assert page.count(f'id="{name}"') == 1, name
+
+
+def test_on_a_phone_the_answer_is_not_under_five_other_posts():
+    """It was: the rail loaded after the page had scrolled to the answer
+    and pushed it off the screen (30 Dec 2026)."""
+    assert ".asked .beside{display:none}" in STYLE.split("@media(max-width:980px){")[1].split("\n}")[0]
+    assert 'document.body.classList.add("asked")' in SCRIPT.split("function show(")[1].split("\n}")[0]
+
+
+def test_each_page_asks_for_its_own_posts():
+    assert '<body data-api="/v1/posts" data-path="/posts" data-handle="blknoiz06">' in PAGE
+    assert '<body data-api="/v1/elon/posts" data-path="/elon/posts" data-handle="elonmusk">' in ELONS
 
 
 def test_the_page_only_ever_links_to_a_post_on_x_and_escapes_what_it_shows():
-    assert 'p.hostname === "x.com"' in PAGE and r"\/status\/\d+$" in PAGE
-    card = PAGE.split("function card(p){")[1].split("function covers(c){")[0]
-    assert "esc(p.text)" in card and "esc(day(p.date))" in card and "esc(href)" in card
-    assert not re.search(r"\+\s*p\.(?:text|date|url|kind)\b", card)
-    assert 'return "<p>" + esc(x.trim()) + "</p>"' in PAGE
+    assert 'p.hostname === "x.com"' in SCRIPT and r"\/status\/\d+$" in SCRIPT
+    cards = SCRIPT.split("function card(p){")[1].split("function covers(c){")[0]
+    assert cards.count("esc(p.text)") == 2 and "esc(day(p.date))" in cards and cards.count("esc(href)") == 2
+    assert "esc(what)" in cards
+    # Nothing from a post is put on the page outside an esc().
+    raw = re.sub(r"esc\((?:[^()]|\([^()]*\))*\)", "", cards)
+    assert not re.search(r"\+\s*(?:p\.\w+|href|what|t\.\w+)\b", raw)
+    assert 'return "<p>" + esc(x.trim()) + "</p>"' in SCRIPT
 
 
 def test_the_page_is_launched_and_reachable():
@@ -679,11 +727,12 @@ def test_a_card_draws_any_post_he_could_write():
 
 
 def test_the_page_opens_one_post_from_its_address():
-    assert r"/^\/posts\/(\d{5,25})\/?$/.exec(location.pathname)" in PAGE
-    assert 'fetch(API + "/v1/posts/" + id)' in PAGE
+    assert r"/^(\d{5,25})\/?$/.exec(location.pathname.slice(HOME.length + 1))" in SCRIPT
+    assert 'fetch(POSTS + "/" + id)' in SCRIPT
 
 
-def test_the_page_has_no_em_dashes_and_does_not_zoom_an_iphone():
-    assert "—" not in PAGE
-    assert "@media (max-width:760px){ #q{font-size:16px} }" in PAGE
-    assert '<meta name="viewport" content="width=device-width,initial-scale=1">' in PAGE
+@BOTH
+def test_the_page_has_no_em_dashes_and_does_not_zoom_an_iphone(page):
+    assert not {"\u2014", "\u2013"} & set(page + SCRIPT + STYLE)
+    assert "@media (max-width:760px){ #q{font-size:16px} }" in STYLE
+    assert '<meta name="viewport" content="width=device-width,initial-scale=1">' in page

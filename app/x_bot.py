@@ -1889,6 +1889,28 @@ _AFTER_A_QUOTE = re.compile(
     r'(?<=")\s+(?=(?:On|Also|Earlier|Later|Then|By|He|His|Above|Before|After|In|That|The|A|Same)\b)')
 
 
+_A_QUOTATION = re.compile(r'"[^"]+"|“[^”]+”')
+_A_SITE = re.compile(r"(?<=\w)\.(?=(?:com|org|net|ai|io|gg|la|co|gov|xyz)\b)", re.I)
+
+
+def _around_his_words(answer: str) -> str:
+    """The clean-up every answer gets, kept off what he is quoted as writing.
+
+    It turned "apart from .25 BTC" into "from.25 BTC", took the stars off
+    "*all* current investors", and dropped the end of "the launch of x.com"
+    as a link. A link inside a quotation goes, because the reply has one of
+    its own. A site he named stays, with a space so X does not link it."""
+    kept: list[str] = []
+
+    def put_by(m: re.Match) -> str:
+        words = re.sub(r"\s*https?://[^\s\"”]+", "", m.group(0))
+        kept.append(_A_SITE.sub(" .", words))
+        return f"\x02{len(kept) - 1}\x02"
+    text = _A_QUOTATION.sub(put_by, answer or "")
+    text = plain_text(strip_urls(strip_model_links(text)), keep_breaks=True)
+    return re.sub(r"\x02(\d+)\x02", lambda m: kept[int(m.group(1))], text)
+
+
 def _a_post_a_paragraph(text: str) -> str:
     """An answer from his posts, one post to a paragraph.
 
@@ -2941,7 +2963,7 @@ def strip_model_links(answer: str) -> str:
     for word in (answer or "").split(" "):
         cleaned.append("" if looks_like_a_link(word) else word)
     out = " ".join(w for w in cleaned if w)
-    return re.sub(r" +([,.;:!?])", r"\1", out).strip()
+    return re.sub(r" +([,.!?](?=[\s\"'”’)]|$)|[:;](?=[\s\"'”’]|$))", r"\1", out).strip()
 
 
 # Two more things a model can be talked into writing that no answer from
@@ -2966,7 +2988,8 @@ def disarm(text: str, own_address: str | None = None) -> str:
     if out == text:
         return text
     out = re.sub(r"[ \t]{2,}", " ", out)
-    return re.sub(r"[ \t]+([,.;:!?])", r"\1", out).strip()
+    # Not "apart from .25 BTC" or "me :)", which lose nothing by the gap.
+    return re.sub(r"[ \t]+([,.!?](?=[\s\"'”’)]|$)|[:;](?=[\s\"'”’]|$))", r"\1", out).strip()
 
 
 # X takes one cashtag in a post made through its API and refuses a second:
@@ -4084,11 +4107,10 @@ def corpus_for(question: str) -> str:
 
 # --- what he posted, as against what he said ------------------------------
 #
-# Ansem's own posts are a source of their own (app/posts.py), and a question
-# goes there only when it asks for what he wrote: "what did ansem tweet
-# about zcash", "ansem's posts on hype", "what has ansem said on x". Asked
-# what he SAID, the show answers, as it always has.
-_HIM = r"(?:ansem|blknoiz\d*)"
+# Ansem's own posts are a source of their own (app/posts.py), and so are Elon
+# Musk's. A question goes there only when it asks for what he wrote: "what did
+# ansem tweet about zcash", "elon's posts on mars", "what has ansem said on
+# x". Asked what he SAID, the show answers, or the interviews do, as always.
 _LATELY = (r"(?:(?:ever|first|last|once|actually|really|also|already|recently"
            r"|just|even|originally|publicly|still|has|have|had|been|start(?:ed)?"
            r"|begin|began|keep|kept|stop(?:ped)?)\s+){0,3}")
@@ -4099,15 +4121,6 @@ _ON_HIS_TIMELINE = (
     r"\b(?:on\s+(?:x|twitter|(?:his|the)\s+(?:x|twitter|timeline|tl|feed))"
     r"|in\s+(?:his|a|any|one)\s+(?:of\s+his\s+)?(?:own\s+)?(?:tweets?|posts?))\b"
     r"(?!\s+(?:broadcasts?|spaces?|live|streams?))")
-# He is the one writing. Nothing else in the question changes that.
-_HE_WROTE = re.compile(rf"(?i)\b{_HIM}\s+{_LATELY}{_WROTE}")
-# His posts, named as a thing. "What did he say on the show about his
-# tweet" names them too, and is about the show.
-_HIS_POSTS = re.compile(
-    rf"(?i)\b{_HIM}(?:['’]?s)?\s+{_WHICH}(?:tweets?|posts?|timeline|tl|feed|twitter)\b"
-    rf"|\b(?:tweets?|posts?)\s+(?:by|from|of|where|when|that|which|in\s+which)\s+{_HIM}\b"
-    rf"|\b(?:the|that|this|a|what|which)\s+(?:tweet|post)\s+{_HIM}\b"
-    rf"|\b{_HIM}\b[^.?!\n]{{0,80}}?{_ON_HIS_TIMELINE}")
 # In a thread of his, "he" is him.
 _HE_WROTE_HERE = re.compile(
     rf"(?i)\bhe\s+{_LATELY}{_WROTE}"
@@ -4119,48 +4132,76 @@ _ON_AIR = re.compile(
     r"|\b(?:last|latest|this|that)\s+(?:episode|ep|show|stream|broadcast)\b")
 _SPEAKING = re.compile(r"(?i)\b(?:say|said|saying|talk(?:ed|ing)?|mention(?:ed)?"
                        r"|discuss(?:ed)?|explain(?:ed)?)\b")
-# Somebody else who could be the one speaking. Named ahead of him, the
-# question is about them: "what did banks say about ansem's tweet".
-_ANOTHER_SPEAKER = re.compile(
-    r"(?i)\b(?:(?:faze\s*)?banks|elon(?:\s*musk)?|musk|(?:not)?thread\s?guy"
-    r"|rasmr(?:_eth)?|(?:crypto\s?)?zach(?:la)?)\b")
-_HIS_HANDLE = re.compile(r"(?i)@blknoiz06\b")
-# Asking for something without a question in it. "ansem tweets about zec",
-# typed the way people type into a search box, is one of these.
-_WANTS_TO_SEE = re.compile(
-    rf"(?i)^\W*(?:(?:pls|please|yo|hey|can\s+you)\s+)?"
-    rf"(?:(?:show|find|get|give|pull|search|list|link|quote)\b"
-    rf"|(?:has|have|had)\s+{_HIM}\b"
-    rf"|(?:all\s+)?{_HIM}(?:['’]?s)?\s+{_WHICH}(?:tweets?|posts?)\s+(?:about|on|for|from)\b"
-    rf"|(?:all\s+)?(?:tweets?|posts?)\s+(?:by|from|of)\s+{_HIM}\b)")
+_ELSE = (r"(?:faze\s*)?banks", r"(?:not)?thread\s?guy", r"rasmr(?:_eth)?",
+         r"(?:crypto\s?)?zach(?:la)?")
 
 
-def asks_for_his_posts(question: str, mention_text: str = "") -> bool:
-    """Is this about what Ansem wrote on X, rather than what he said?
+class _Writer:
+    """How a question names one person whose posts are searchable, and how
+    it asks for them."""
+
+    def __init__(self, him: str, handle: str, others: tuple[str, ...]) -> None:
+        self.him = re.compile(rf"(?i)\b{him}(?:['’]?s)?\b")
+        self.handle = re.compile(rf"(?i)@{handle}\b")
+        # Somebody else who could be the one speaking. Named ahead of him,
+        # the question is about them: "what did banks say about ansem's tweet".
+        self.another = re.compile(rf"(?i)\b(?:{'|'.join((*others, *_ELSE))})(?:['’]?s)?\b")
+        # He is the one writing. Nothing else in the question changes that.
+        self.wrote = re.compile(rf"(?i)\b{him}\s+{_LATELY}{_WROTE}")
+        # His posts, named as a thing. "What did he say on the show about
+        # his tweet" names them too, and is about the show.
+        self.posts = re.compile(
+            rf"(?i)\b{him}(?:['’]?s)?\s+{_WHICH}(?:tweets?|posts?|timeline|tl|feed|twitter)\b"
+            rf"|\b(?:tweets?|posts?)\s+(?:by|from|of|where|when|that|which|in\s+which)\s+{him}\b"
+            rf"|\b(?:the|that|this|a|what|which)\s+(?:tweet|post)\s+{him}\b"
+            rf"|\b{him}\b[^.?!\n]{{0,80}}?{_ON_HIS_TIMELINE}"
+            rf"|\b(?:according\s+to|based\s+on|going\s+by|judging\s+by)\s+(?:his|{him}(?:['’]?s)?)\s+"
+            rf"(?:own\s+)?(?:tweets?|posts?|timeline)\b")
+        # Asking for something without a question in it. "ansem tweets about
+        # zec", typed the way people type into a search box, is one of these.
+        self.wants_to_see = re.compile(
+            rf"(?i)^\W*(?:(?:pls|please|yo|hey|can\s+you)\s+)?"
+            rf"(?:(?:show|find|get|give|pull|search|list|link|quote)\b"
+            rf"|(?:has|have|had)\s+{him}\b"
+            rf"|(?:all\s+)?{him}(?:['’]?s)?\s+{_WHICH}(?:tweets?|posts?)\s+(?:about|on|for|from)\b"
+            rf"|(?:all\s+)?(?:tweets?|posts?)\s+(?:by|from|of)\s+{him}\b)")
+
+
+_ANSEM_NAMED = r"(?:ansem|blknoiz\d*)"
+_ELON_NAMED = r"(?:elon(?:\s*musk)?|musk)"
+_WRITERS = {
+    "ansem": _Writer(_ANSEM_NAMED, "blknoiz06", (_ELON_NAMED,)),
+    "elon": _Writer(_ELON_NAMED, "elonmusk", (_ANSEM_NAMED,)),
+}
+
+
+def asks_for_his_posts(question: str, mention_text: str = "", who: str = "ansem") -> bool:
+    """Is this about what he wrote on X, rather than what he said?
 
     `question` is the parsed one, with handles turned into names and his
     own "i" turned into his. `mention_text` is read only for the handles X
     puts in front of a reply: under one of his posts, "did he tweet about
     this before" is about him.
     """
+    writer = _WRITERS[who]
     text = _OWN_HANDLE.sub(" ", question or "")
-    if not (asks_something(text) or _WANTS_TO_SEE.search(text)):
+    if not (asks_something(text) or writer.wants_to_see.search(text)):
         return False
     said_on_air = bool(_ON_AIR.search(text) and _SPEAKING.search(text))
-    him = re.search(rf"(?i)\b{_HIM}", text)
+    him = writer.him.search(text)
     if him:
-        other = _ANOTHER_SPEAKER.search(text)
+        other = writer.another.search(text)
         if other and other.start() < him.start():
             return False
-        if _HE_WROTE.search(text):
+        if writer.wrote.search(text):
             return True
-        return bool(_HIS_POSTS.search(text)) and not said_on_air
+        return bool(writer.posts.search(text)) and not said_on_air
     lead = _LEADING_HANDLES.match(mention_text or "")
-    if not lead or not _HIS_HANDLE.search(lead.group(0)):
+    if not lead or not writer.handle.search(lead.group(0)):
         return False
     tagged = lead.group(0)
     if (_THREADGUY_HANDLES.search(tagged) or _RASMR_HANDLES.search(tagged)
-            or _ANOTHER_SPEAKER.search(tagged) or routed_on_evidence(text)):
+            or writer.another.search(tagged) or routed_on_evidence(text)):
         return False
     return bool(_HE_WROTE_HERE.search(text)) and not said_on_air
 
@@ -4232,8 +4273,9 @@ class MentionBot:
                  # Streamers' own archives (STREAMERS in app/main.py):
                  # slug -> {"index", "name", "x_id", "x_handle", "called"}.
                  streamers: dict | None = None,
-                 # What Ansem wrote on X (app/posts.py).
+                 # What Ansem and Elon Musk wrote on X (app/posts.py).
                  posts_index=None,
+                 elon_posts_index=None,
                  state_path: Path = STATE_PATH) -> None:
         self._client = client
         self._index = index
@@ -4257,6 +4299,7 @@ class MentionBot:
         # His posts. Optional like the rest, and never a shelf for a
         # question that did not ask for them: see asks_for_his_posts.
         self._posts_index = posts_index
+        self._elon_posts_index = elon_posts_index
         self.cap = daily_reply_cap
         self.include_links = include_links
         self._min_question = min_question_chars
@@ -4935,7 +4978,7 @@ class MentionBot:
 
         # Asked for what he posted. "What was ansem's last tweet" is not a
         # request for the latest episode, so the lookups below stand aside.
-        his_posts = self._wants_his_posts(question, mention.text)
+        his_posts = self._whose_posts(question, mention.text) is not None
 
         if asks_for_a_joke(question) and not his_posts:
             found = self._next_highlight(mention.id, kind="funny")
@@ -5182,8 +5225,9 @@ class MentionBot:
 
         # Read again rather than reused: "try again" put an earlier question
         # in its place.
-        if self._wants_his_posts(question, mention.text):
-            reply = await self._from_his_posts(mention, question)
+        whose = self._whose_posts(question, mention.text)
+        if whose is not None:
+            reply = await self._from_his_posts(mention, question, whose)
             return f"{lead}\n\n{reply}" if lead and reply else reply
 
         # "that episode" means the one this account just cited in this
@@ -5478,12 +5522,17 @@ class MentionBot:
             return f"{lead}\n\n{reply}"
         return reply
 
-    def _wants_his_posts(self, question: str, mention_text: str) -> bool:
-        return (getattr(self, "_posts_index", None) is not None
-                and asks_for_his_posts(question, mention_text))
+    def _whose_posts(self, question: str, mention_text: str):
+        """The posts a question asks for, or None when it asks for none, or
+        for some that are not loaded."""
+        for who, index in (("ansem", getattr(self, "_posts_index", None)),
+                           ("elon", getattr(self, "_elon_posts_index", None))):
+            if index is not None and asks_for_his_posts(question, mention_text, who):
+                return index
+        return None
 
-    async def _from_his_posts(self, mention: Mention, question: str) -> str | None:
-        """What Ansem wrote on X about this, quoted, dated and linked.
+    async def _from_his_posts(self, mention: Mention, question: str, index) -> str | None:
+        """What he wrote on X about this, quoted, dated and linked.
 
         A post has no timestamp, so the gate the show's answers go through
         cannot judge one. This has its own: every quotation has to be in
@@ -5492,8 +5541,9 @@ class MentionBot:
         # A link under the question is not part of it. Searched for with the
         # rest, it left one post about eth where there were seven.
         question = " ".join(re.sub(r"https?://\S+", " ", question).split())
+        who = getattr(index, "who", posts.ANSEM)
         result, cited = await posts.answered(
-            self._posts_index, question, tries=3, masked=soften,
+            index, question, tries=3, masked=soften,
             instruction=posts_style(self._post_limit), model=self._search_model)
         if cited is None:
             conversation = str(mention.conversation_id or mention.id)
@@ -5501,18 +5551,18 @@ class MentionBot:
                 logger.info("%s: nothing in his posts, in a thread already "
                             "answered, staying quiet", mention.id)
                 return None
-            return posts.not_found_reply()
+            return posts.not_found_reply(who)
 
         logger.info("%s: answering from his post %s", mention.id, cited.episode_id)
-        answer = _a_post_a_paragraph(soften(plain_text(
-            strip_urls(strip_model_links(result.answer)), keep_breaks=True)))
+        answer = _a_post_a_paragraph(soften(_around_his_words(result.answer)))
         site = (self._site or "search.lexthedev.com").strip().rstrip("/")
-        # Our page for the post, not the post itself. X shows a link to a
-        # post as a quote of it, and took quoting away from apps like this
-        # one in April 2026. It would also notify him on a stranger's
-        # say-so every time somebody asked.
+        # Our address for the post, which opens the post itself on X
+        # (posts.render_page). X shows a link straight to a post as a quote
+        # of it, and took quoting away from apps like this one in April
+        # 2026. It would also notify him on a stranger's say-so every time
+        # somebody asked.
         lead = "His post:"
-        tail = f"\n\n{lead}\nhttps://{site}/posts/{cited.episode_id}"
+        tail = f"\n\n{lead}\nhttps://{site}{who.path}/{cited.episode_id}"
         body = _paragraphs(_fit(answer, self._post_limit - len(lead) - URL_WEIGHT - 3))
         return _within(body, tail, self._post_limit)
 

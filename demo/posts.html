@@ -22,100 +22,12 @@
 <meta name="twitter:description" content="Search Ansem's own posts on X. Quoted as he wrote them, dated and linked.">
 <meta name="twitter:image" content="https://search.lexthedev.com/demo/og-posts.png?v=2">
 <link rel="stylesheet" href="/demo/ui.css">
-<style>
-  :root{
-    --bg:#0b0e11;--panel:#12161c;--line:#232a33;--text:#e6e8ea;
-    --muted:#8a939e;--green:#16c784;--amber:#e8c157;--card:#161b23;
-    --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{background:var(--bg);color:var(--text);min-height:100vh;
-    font:15px/1.55 var(--sans);font-feature-settings:"tnum" 1;
-    padding:0 20px 60px}
-  .wrap{max-width:780px;margin:0 auto}
-  /* The header every room has, as on the calls board. */
-  header{display:flex;align-items:center;justify-content:space-between;gap:16px;
-    padding:26px 0 18px;border-bottom:1px solid var(--line);margin-bottom:38px;
-    position:relative;z-index:80}
-  .mark{display:flex;align-items:baseline;gap:11px;text-decoration:none;color:inherit}
-  .mark b{font-family:var(--display);font-weight:400;font-size:22px}
-  .mark span{font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;
-    text-transform:uppercase;color:var(--green)}
-  header nav{display:flex;align-items:center;gap:20px;font-family:var(--mono);
-    font-size:11px;letter-spacing:.1em;text-transform:uppercase}
-  header nav > a{color:var(--muted);text-decoration:none}
-  header nav > a:hover{color:var(--text)}
-  header nav > a:focus-visible,.archsw>summary:focus-visible{
-    outline:2px solid var(--green);outline-offset:3px;border-radius:2px}
-  h1{font-family:var(--display);font-weight:400;font-size:46px;
-    line-height:1.08;letter-spacing:-.01em;margin-bottom:12px}
-  h1 em{color:var(--green);font-style:normal}
-  .sub{color:var(--muted);margin-bottom:8px;max-width:640px}
-  .covers{color:var(--muted);font-size:12.5px;margin-bottom:20px;min-height:19px}
-  .covers b{color:var(--text);font-weight:500}
-
-  form{display:flex;gap:10px;margin-bottom:12px}
-  #q{flex:1;min-width:0;background:var(--panel);border:1px solid var(--line);
-    border-radius:12px;color:var(--text);padding:13px 15px;font:inherit;
-    font-size:17px;outline:none}
-  #q:focus{border-color:var(--green)}
-  #go{font:inherit;font-weight:650;font-size:14px;background:var(--green);
-    color:#06140d;border:0;border-radius:12px;padding:0 20px;cursor:pointer;
-    white-space:nowrap}
-  #go:disabled{opacity:.55;cursor:default}
-  #go:focus-visible,.chip:focus-visible{outline:2px solid var(--green);outline-offset:2px}
-  .tries{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
-  .chip{font:inherit;font-size:14.5px;background:transparent;color:var(--muted);
-    border:1px solid var(--line);border-radius:16px;padding:6px 13px;cursor:pointer;
-    text-align:left}
-  .chip:hover{border-color:var(--green);color:var(--green)}
-
-  .answer{display:none;border-top:1px solid var(--line);padding:20px 0 6px}
-  .answer.on{display:block}
-  .asked{color:var(--muted);font-size:12.5px;margin-bottom:8px;overflow-wrap:anywhere}
-  .said{font:400 21px/1.42 var(--display);color:#dfe3e6;overflow-wrap:anywhere;
-    --caret:var(--green)}
-  .said p + p{margin-top:12px}
-  .wait{color:var(--muted)}
-
-  .from{display:none;color:var(--muted);font-size:11px;text-transform:uppercase;
-    letter-spacing:.7px;margin:26px 0 2px}
-  .from.on{display:block}
-  /* One post. His words in the reading face, the date and what kind of
-     post it was above them, the way out to X below. */
-  .post{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;
-    padding:15px 0 14px;border-top:1px solid var(--line)}
-  .post:last-child{border-bottom:1px solid var(--line)}
-  .meta{display:flex;gap:9px;align-items:baseline;flex-wrap:wrap;
-    color:var(--muted);font-size:12.5px}
-  .meta b{color:var(--text);font-weight:600}
-  .tag{font-size:10.5px;letter-spacing:.6px;text-transform:uppercase;
-    border:1px solid var(--line);color:var(--muted);border-radius:9px;
-    padding:1px 7px;white-space:nowrap}
-  .tag.half{border-color:#e8c15755;color:var(--amber)}
-  .words{font-size:14.5px;line-height:1.55;color:#d4d8dc;overflow-wrap:anywhere;
-    white-space:pre-wrap}
-  .open{color:var(--green);font-weight:600;font-size:12.5px;text-decoration:none;
-    justify-self:start}
-  .open:hover{text-decoration:underline}
-
-  .note{border:1px solid var(--line);color:var(--muted);border-radius:12px;
-    padding:13px 16px;font-size:12.5px;margin-top:30px}
-  .note b{color:var(--text);font-weight:500}
-
-  @media(max-width:700px){
-    h1{font-size:34px}
-    .said{font-size:19px}
-  }
-  /* 16px on a phone: iOS Safari zooms the page when a field with smaller
-     text takes focus, and does not zoom back. */
-  @media (max-width:760px){ #q{font-size:16px} }
-</style>
+<link rel="stylesheet" href="/demo/posts.css">
 <script src="/demo/nav.js" defer></script>
 </head>
-<body>
+<body data-api="/v1/posts" data-path="/posts" data-handle="blknoiz06">
 <div class="wrap">
-  <header>
+  <header class="rise" style="animation-delay:.02s">
     <span class="brandline"><a class="home-crumb" href="/home"><span class="w">Market Bubble</span><span class="s">Search</span></a><span class="home-sep" aria-hidden="true">/</span>
       <a class="mark" href="/posts"><b>Ansem</b><span>posts</span></a>
     </span>
@@ -126,167 +38,71 @@
     </nav>
   </header>
 
-  <h1>Ansem tweeted it. <em>Find it.</em></h1>
-  <p class="sub">The show is what he says out loud. This is what he posted on
-    X. Ask anything and the answer is taken from the posts themselves, quoted
-    as he wrote them, each with its date and a link to it.</p>
-  <p class="covers" id="covers"></p>
-
-  <form id="ask" autocomplete="off">
-    <input id="q" name="q" placeholder="what did he write about zcash" maxlength="300" aria-label="Ask about his posts">
-    <button id="go" type="submit">Ask</button>
-  </form>
-  <div class="tries" id="tries">
-    <button class="chip" type="button">how many times has he posted about hyperliquid</button>
-    <button class="chip" type="button">when did he first post about zcash</button>
-    <button class="chip" type="button">what did he post on 10 october 2025</button>
+  <!-- Filled from /v1/posts/archive, so no figure here is one somebody has to
+       retype after more posts are added. -->
+  <div class="strip rise" style="animation-delay:.05s">
+    <div><span>posts</span><b id="s-count">&middot;</b></div>
+    <div><span>of them replies</span><b id="s-replies">&middot;</b></div>
+    <div><span>from</span><b id="s-first">&middot;</b></div>
+    <div><span>to</span><b id="s-last">&middot;</b></div>
   </div>
 
+  <section class="hero">
+    <div>
+      <h1 class="rise" style="animation-delay:.09s">Ansem tweeted it. <em>Find it.</em></h1>
+      <p class="lede rise" style="animation-delay:.13s">The show is what he says out loud. This is
+        what he posted on X. Ask anything and the answer is taken from the posts themselves,
+        quoted as he wrote them, each with its date and a link to it.</p>
+      <form id="f" autocomplete="off" class="rise" style="animation-delay:.17s">
+        <input id="q" name="q" type="search" placeholder="what did he write about zcash"
+               maxlength="300" aria-label="Ask about his posts">
+        <button id="go" type="submit">Ask</button>
+      </form>
+      <div class="tries rise" id="tries" style="animation-delay:.21s">
+        <span class="lbl">Try asking</span>
+        <button type="button" class="try">how many times has he posted about hyperliquid</button>
+        <button type="button" class="try">when did he first post about zcash</button>
+        <button type="button" class="try">what did he post on 10 october 2025</button>
+      </div>
+    </div>
+
+    <aside class="beside rise" id="beside" style="animation-delay:.2s" hidden>
+      <h2>latest posts</h2>
+      <div id="side"></div>
+    </aside>
+  </section>
+
   <section class="answer" id="answer" aria-live="polite">
-    <p class="asked" id="asked"></p>
+    <h3 id="answer-head">Answer<button type="button" class="share" id="share" hidden>share link</button></h3>
+    <div class="reading" id="reading" hidden>
+      <span class="bars" aria-hidden="true"><s></s><s></s><s></s><s></s></span>
+      <span>Reading his posts</span>
+    </div>
     <div class="said" id="said"></div>
   </section>
-  <p class="from" id="from">The posts this was written from</p>
-  <div id="posts"></div>
+  <section class="hits" id="hits" hidden>
+    <h3 id="from">The posts this was written from</h3>
+    <div id="posts"></div>
+  </section>
 
-  <p class="note">
-    These are <b>his posts, not the show</b>, and they are his view on the day
+  <p class="note">These are <b>his posts, not the show</b>, and they are his view on the day
     he wrote each one. A reply or a quote is shown <b>without the post it
-    answered</b>, because only his half is kept. Nothing here is advice.
-  </p>
+    answered</b>, because only his half is kept. Nothing here is advice.</p>
+
+  <footer>
+    <div class="fine">
+      Free, no login. Informational only, and not financial advice.
+      An independent project, not affiliated with Ansem or Market Bubble.
+    </div>
+    <nav>
+      <a href="/home">All archives</a><a href="/marketbubble">Market Bubble</a>
+      <a href="/calls">Calls board</a><a href="/elon/posts">Elon's posts</a>
+    </nav>
+  </footer>
 </div>
 
 <script src="/demo/typer.js"></script>
-<script>
-var API = "";
-var BUSY = false;
-
-function esc(s){ return String(s == null ? "" : s)
-  .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
-  .replace(/"/g,"&quot;").replace(/'/g,"&#39;"); }
-
-/* Only ever a link to a post on x.com. Anything else from the data is not
-   somewhere a visitor is sent. */
-function postUrl(u){
-  try{ var p = new URL(u);
-       return (p.protocol === "https:" && p.hostname === "x.com" &&
-               /^\/[A-Za-z0-9_]{1,15}\/status\/\d+$/.test(p.pathname)) ? p.href : "";
-  }catch(e){ return ""; }
-}
-function day(iso){
-  var p = String(iso || "").slice(0, 10).split("-");
-  if (p.length !== 3) return "";
-  var m = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+p[1] - 1];
-  return m ? (m + " " + (+p[2]) + ", " + p[0]) : "";
-}
-
-var KIND = {reply: "a reply", quote: "above a post he quoted"};
-
-function card(p){
-  var href = postUrl(p.url), kind = KIND[p.kind];
-  return "<article class='post'>" +
-    "<div class='meta'><b>" + esc(day(p.date)) + "</b>" +
-      (kind ? "<span class='tag half'>" + esc(kind) + "</span>" : "") + "</div>" +
-    "<p class='words'>" + esc(p.text) + "</p>" +
-    (href ? "<a class='open' href='" + esc(href) + "' target='_blank' rel='noopener'>Open on X</a>" : "") +
-    "</article>";
-}
-
-function covers(c){
-  if (!c || !c.count || !c.first || !c.last) return;
-  document.getElementById("covers").innerHTML =
-    "<b>" + Number(c.count).toLocaleString("en-US") + "</b> of his posts, from <b>" +
-    esc(day(c.first)) + "</b> to <b>" + esc(day(c.last)) + "</b>.";
-}
-
-function show(question, html, posts){
-  document.getElementById("asked").textContent = question;
-  document.getElementById("said").innerHTML = html;
-  document.getElementById("answer").classList.add("on");
-  document.getElementById("from").textContent = "The posts this was written from";
-  document.getElementById("from").classList.toggle("on", posts.length > 0);
-  document.getElementById("posts").innerHTML = posts.map(card).join("");
-}
-
-// The answer being typed now (/demo/typer.js), so a newer question can
-// stop it.
-var TYPING = null;
-function stopTyping(){
-  if (TYPING) { TYPING.stop(); TYPING = null; }
-  document.getElementById("said").classList.remove("typing");
-}
-
-// Paragraphs, each escaped: the answer is his posts quoted, never markup.
-function paragraphs(text){
-  return String(text || "").split(/\n{2,}/).filter(function(x){ return x.trim(); })
-    .map(function(x){ return "<p>" + esc(x.trim()) + "</p>"; }).join("");
-}
-
-function ask(question){
-  question = String(question || "").trim();
-  if (!question || BUSY) return;
-  stopTyping();
-  BUSY = true;
-  document.getElementById("go").disabled = true;
-  document.getElementById("q").value = question;
-  show(question, "<p class='wait'>Reading his posts…</p>", []);
-  fetch(API + "/v1/posts/search", {
-    method: "POST", headers: {"content-type": "application/json"},
-    body: JSON.stringify({query: question})
-  }).then(function(r){
-    if (r.status === 429) throw new Error("busy");
-    if (!r.ok) throw new Error("down");
-    return r.json();
-  }).then(function(d){
-    // It arrives whole, checked against the posts before it is sent, and
-    // is typed out at the Market Bubble page's pace rather than landing
-    // as a block.
-    show(question, "", Array.isArray(d.posts) ? d.posts : []);
-    covers(d.coverage);
-    var said = document.getElementById("said");
-    said.classList.add("typing");
-    TYPING = Typer(function(text){ said.innerHTML = paragraphs(text); });
-    TYPING.push(String(d.answer || ""));
-    TYPING.finish(function(){ said.classList.remove("typing"); });
-  }).catch(function(e){
-    stopTyping();
-    show(question, "<p class='wait'>" + (e.message === "busy"
-      ? "Too many questions right now. Try again in a minute."
-      : "That did not go through. Try again in a minute.") + "</p>", []);
-  }).then(function(){
-    BUSY = false;
-    document.getElementById("go").disabled = false;
-  });
-}
-
-document.getElementById("ask").addEventListener("submit", function(e){
-  e.preventDefault(); ask(document.getElementById("q").value);
-});
-document.getElementById("tries").addEventListener("click", function(e){
-  var b = e.target.closest(".chip"); if (b) ask(b.textContent);
-});
-
-fetch(API + "/v1/posts/archive").then(function(r){ return r.ok ? r.json() : null; })
-  .then(covers).catch(function(){});
-
-/* A link in one of the bot's replies opens one post. */
-function open1(id){
-  fetch(API + "/v1/posts/" + id).then(function(r){ return r.ok ? r.json() : null; })
-    .then(function(p){
-      // A question asked meanwhile has the page.
-      if (!p || BUSY || document.getElementById("answer").classList.contains("on")) return;
-      document.getElementById("from").textContent = "The post that was quoted";
-      document.getElementById("from").classList.add("on");
-      document.getElementById("posts").innerHTML = card(p);
-    }).catch(function(){});
-}
-
-/* A shared link can carry its question. */
-var asked = new URLSearchParams(location.search).get("q");
-var one = /^\/posts\/(\d{5,25})\/?$/.exec(location.pathname);
-if (asked) ask(asked.slice(0, 300));
-else if (one) open1(one[1]);
-</script>
+<script src="/demo/posts.js"></script>
 <script src="/demo/seen.js" defer></script>
 </body>
 </html>

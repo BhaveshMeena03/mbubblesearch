@@ -336,6 +336,7 @@ async def _run_x_bot(app: FastAPI, settings) -> None:
         # What Ansem wrote on X. Asked only when the question is about what
         # he posted: see asks_for_his_posts.
         posts_index=getattr(app.state, "posts", None),
+        elon_posts_index=getattr(app.state, "elon_posts", None),
         daily_reply_cap=settings.x_bot_daily_reply_cap,
         per_thread_cap=settings.x_bot_per_thread_cap,
         include_links=settings.x_bot_include_links,
@@ -522,15 +523,18 @@ async def lifespan(app: FastAPI):
         except Exception as exc:                                # noqa: BLE001
             logger.warning("the %s archive did not start: %s", _who, exc)
 
-    # What Ansem wrote on X, as a source of its own. Built only when the
-    # index has been filled, which the coverage file is the record of.
-    # The bot is given it, the front door is not: see app/posts.py.
-    try:
-        app.state.posts = (PostsIndex(ledger=app.state.usage)
-                           if posts_page.coverage().get("count") else None)
-    except Exception as exc:                                    # noqa: BLE001
-        logger.warning("the posts index did not start: %s", exc)
-        app.state.posts = None
+    # What Ansem and Elon Musk wrote on X, each a source of its own. Built
+    # only when the index has been filled, which the coverage file is the
+    # record of. The bot is given them, the front door is not: see
+    # app/posts.py.
+    for _who in posts_page.ACCOUNTS.values():
+        _posts = None
+        try:
+            if posts_page.coverage(_who).get("count"):
+                _posts = PostsIndex(ledger=app.state.usage, who=_who)
+        except Exception as exc:                                # noqa: BLE001
+            logger.warning("%s's posts did not start: %s", _who.name, exc)
+        setattr(app.state, _POSTS_STATE[_who.slug], _posts)
 
     # MCG's interviews from MCG's own transcripts, on a private page. Only
     # where both its settings are: see app/mcg_interviews.py.
@@ -1756,11 +1760,11 @@ _OTHER_HOSTS = frozenset({"concierge.lexthedev.com", "support.lexthedev.com",
 @app.middleware("http")
 async def one_address(request: Request, call_next):
     path = request.url.path
-    if (path.startswith(("/episodes", "/first", "/posts"))
+    if (path.startswith(("/episodes", "/first", "/posts", "/elon/posts"))
             and request.method in ("GET", "HEAD")
             and (request.headers.get("host") or "").split(":")[0].lower() in _OTHER_HOSTS):
         # Only a path a page could have. Anything else is a 404 here.
-        if re.fullmatch(r"/(?:episodes|first|posts)(?:/[\w-]{1,40})?/?", path):
+        if re.fullmatch(r"/(?:episodes|first|posts|elon/posts)(?:/[\w-]{1,40})?/?", path):
             return RedirectResponse(url=f"{seo.SITE}{path}", status_code=301)
     return await call_next(request)
 
@@ -2012,6 +2016,7 @@ for _path, _target in (("/home", "/demo/home.html"),
                        ("/sponsors", "/demo/sponsors.html"),
                        ("/metrics", "/demo/metrics.html"),
                        ("/posts", "/demo/posts.html"),
+                       ("/elon/posts", "/demo/elon-posts.html"),
                        ("/method", "/demo/how-it-works.html"),
                        ("/extension/privacy", "/demo/extension-privacy.html")):
     _shortcut(_path, _target)
@@ -3771,68 +3776,31 @@ def _elon_payload(question: str, result) -> dict:
 
 # --- his posts -----------------------------------------------------------------
 #
-# Search over what Ansem wrote on X. A source of its own with a page of its
-# own: the front door does not ask it, and the bot only when it is asked
-# what he posted, because "he said it on the show" and "he posted it" are
-# different claims.
+# Search over what somebody wrote on X: Ansem, and Elon Musk. Each a source
+# of its own with a page of its own. The front door does not ask them, and
+# the bot only when it is asked what he posted, because "he said it on the
+# show" and "he posted it" are different claims.
 
-def _posts_coverage() -> dict:
-    found = posts_page.coverage()
+# Where each one's index sits on app.state.
+_POSTS_STATE = {"ansem": "posts", "elon": "elon_posts"}
+
+
+def _posts_index(request: Request, who: posts_page.Account):
+    return getattr(request.app.state, _POSTS_STATE[who.slug], None)
+
+
+def _posts_coverage(who: posts_page.Account) -> dict:
+    found = posts_page.coverage(who)
     return {key: found.get(key) for key in
             ("author", "handle", "count", "first", "last", "kinds")}
 
 
-@app.get("/v1/posts/archive", dependencies=[Depends(public_rate_limit)])
-async def posts_archive(request: Request) -> dict:
-    """Whose posts are searchable, how many, and between which days."""
-    found = _posts_coverage()
-    if not found.get("count") or getattr(request.app.state, "posts", None) is None:
-        raise HTTPException(status_code=503, detail="unavailable")
-    return found
-
-
-@app.post("/v1/posts/search",
-          dependencies=[Depends(public_rate_limit), Depends(global_rate_limit),
-                        Depends(per_client_daily), Depends(daily_budget)])
-async def posts_search(
-    body: PodcastSearchRequest,
-    request: Request,
-    answers: AnswerCache = Depends(get_answers),
-) -> dict:
-    """Ask what he wrote. Same engine as the archives, different rules."""
-    _track("posts_searches", q=body.query[:120])
-    index = getattr(request.app.state, "posts", None)
-    if index is None:
-        raise HTTPException(status_code=503, detail="The posts are not loaded.")
-
-    # Its own surface, so an answer about a post can never be served to
-    # somebody who asked an archive the same words, or the other way round.
-    key = make_key(_timed(body.query), surface="posts", top_k=body.top_k)
-    cached = answers.get(key)
-    if cached is not None:
-        _refund_budgets(request)
-        return _posts_payload(body.query, cached)
-
-    try:
-        result = await posts_page.for_the_page(index, body.query, body.top_k, _starred)
-    except anthropic.RateLimitError as exc:
-        raise HTTPException(status_code=429,
-                            detail="Rate limited; retry shortly.") from exc
-    except anthropic.APIError as exc:
-        logger.error("Anthropic error on the posts index: %s",
-                     type(exc).__name__)
-        raise HTTPException(status_code=502,
-                            detail="Model provider error.") from exc
-    answers.put(key, result)
-    return _posts_payload(body.query, result)
-
-
-def _posts_payload(question: str, result) -> dict:
+def _posts_payload(who: posts_page.Account, question: str, result) -> dict:
     """What the page renders: the answer, and every post it was written
     from with its date, its kind and where it lives."""
     return {"question": question, "answer": result.answer,
             "posts": [posts_page.as_post(hit) for hit in (result.hits or [])],
-            "coverage": _posts_coverage()}
+            "coverage": _posts_coverage(who)}
 
 
 def _starred(text: str) -> str:
@@ -3848,11 +3816,13 @@ def _starred(text: str) -> str:
 # the link would carry no picture.
 _post_reads = RateLimiter(rpm=240, burst=80)
 
+_POST_CARDS: dict[tuple[str, str], bytes] = {}
 
-async def _one_post(request: Request, post_id: str):
+
+async def _one_post(request: Request, who: posts_page.Account, post_id: str):
     """One of his posts by its number, or None. A failed lookup is a 503:
     "not there" and "could not look" are different answers."""
-    index = getattr(request.app.state, "posts", None)
+    index = _posts_index(request, who)
     if index is None or not re.fullmatch(r"\d{5,25}", post_id):
         return None
     try:
@@ -3862,49 +3832,108 @@ async def _one_post(request: Request, post_id: str):
         raise HTTPException(status_code=503, detail="Try again in a minute.") from exc
 
 
-@app.get("/v1/posts/{post_id}", dependencies=[Depends(_post_reads)])
-async def one_post(post_id: str, request: Request) -> dict:
-    """One post, as the page shows it."""
-    hit = await _one_post(request, post_id)
-    if hit is None:
-        raise HTTPException(status_code=404, detail="No post by that number here.")
-    return posts_page.as_post(hit)
+def _posts_routes(who: posts_page.Account, api: str, picture: str) -> None:
+    """The search, the page for one post and its card, for one person."""
+    slug = "posts" if who is posts_page.ANSEM else f"{who.slug}-posts"
 
+    @app.get(f"{api}/archive", dependencies=[Depends(public_rate_limit)],
+             name=f"{slug}-archive")
+    async def archive(request: Request) -> dict:
+        """Whose posts are searchable, how many, and between which days."""
+        found = _posts_coverage(who)
+        if not found.get("count") or _posts_index(request, who) is None:
+            raise HTTPException(status_code=503, detail="unavailable")
+        return found
 
-@app.api_route("/posts/{post_id}", methods=["GET", "HEAD"], include_in_schema=False,
-               dependencies=[Depends(_post_reads)])
-async def one_post_page(post_id: str, request: Request):
-    """Where the bot sends somebody for a post it quoted."""
-    hit = await _one_post(request, post_id)
-    if hit is None:
-        return RedirectResponse(url="/posts", status_code=302)
-    template = (_ROOT / "demo" / "posts.html").read_text(encoding="utf-8")
-    return HTMLResponse(posts_page.render_page(template, hit, seo.SITE, _starred),
-                        headers={"Cache-Control": "no-cache"})
+    @app.get(f"{api}/shown", dependencies=[Depends(_post_reads)], name=f"{slug}-shown")
+    async def shown(request: Request) -> dict:
+        """The few posts beside the question. No model, and read once."""
+        index = _posts_index(request, who)
+        if index is None:
+            raise HTTPException(status_code=503, detail="unavailable")
+        return {"posts": [posts_page.as_post(hit) for hit in await index.shown()]}
 
+    @app.post(f"{api}/search", name=f"{slug}-search",
+              dependencies=[Depends(public_rate_limit), Depends(global_rate_limit),
+                            Depends(per_client_daily), Depends(daily_budget)])
+    async def search(
+        body: PodcastSearchRequest,
+        request: Request,
+        answers: AnswerCache = Depends(get_answers),
+    ) -> dict:
+        """Ask what he wrote. Same engine as the archives, different rules."""
+        _track(f"{slug.replace('-', '_')}_searches", q=body.query[:120])
+        index = _posts_index(request, who)
+        if index is None:
+            raise HTTPException(status_code=503, detail="The posts are not loaded.")
 
-_POST_CARDS: dict[str, bytes] = {}
+        # Its own surface, so an answer about a post can never be served to
+        # somebody who asked an archive the same words, or the other way round.
+        key = make_key(_timed(body.query), surface=slug, top_k=body.top_k)
+        cached = answers.get(key)
+        if cached is not None:
+            _refund_budgets(request)
+            return _posts_payload(who, body.query, cached)
 
-
-@app.get("/og/post/{post_id}.png", include_in_schema=False,
-         dependencies=[Depends(_post_reads)])
-async def post_card(post_id: str, request: Request):
-    """The picture a link to one post gets: his words and the day."""
-    hit = await _one_post(request, post_id)
-    if hit is None:
-        return RedirectResponse("/demo/og-posts.png", status_code=302)
-    if post_id not in _POST_CARDS:
         try:
-            png = await asyncio.to_thread(og_card.render_post,
-                                          *posts_page.card_words(hit, _starred))
-        except Exception:                                       # noqa: BLE001
-            logger.exception("post card render failed")
-            return RedirectResponse("/demo/og-posts.png", status_code=302)
-        if len(_POST_CARDS) >= 100:
-            _POST_CARDS.pop(next(iter(_POST_CARDS)))
-        _POST_CARDS[post_id] = png
-    return Response(_POST_CARDS[post_id], media_type="image/png",
-                    headers={"Cache-Control": "public, max-age=86400"})
+            result = await posts_page.for_the_page(index, body.query, body.top_k, _starred)
+        except anthropic.RateLimitError as exc:
+            raise HTTPException(status_code=429,
+                                detail="Rate limited; retry shortly.") from exc
+        except anthropic.APIError as exc:
+            logger.error("Anthropic error on the posts index: %s",
+                         type(exc).__name__)
+            raise HTTPException(status_code=502,
+                                detail="Model provider error.") from exc
+        answers.put(key, result)
+        return _posts_payload(who, body.query, result)
+
+    @app.get(f"{api}/{{post_id}}", dependencies=[Depends(_post_reads)], name=f"{slug}-one")
+    async def one_post(post_id: str, request: Request) -> dict:
+        """One post, as the page shows it."""
+        hit = await _one_post(request, who, post_id)
+        if hit is None:
+            raise HTTPException(status_code=404, detail="No post by that number here.")
+        return posts_page.as_post(hit)
+
+    @app.api_route(f"{who.path}/{{post_id}}", methods=["GET", "HEAD"], include_in_schema=False,
+                   dependencies=[Depends(_post_reads)], name=f"{slug}-page")
+    async def one_post_page(post_id: str, request: Request):
+        """Where the bot sends somebody for a post it quoted: through here,
+        for the preview, to the post itself on X."""
+        hit = await _one_post(request, who, post_id)
+        if hit is None:
+            return RedirectResponse(url=who.path, status_code=302)
+        template = (_ROOT / "demo" / who.page).read_text(encoding="utf-8")
+        return HTMLResponse(posts_page.render_page(template, hit, seo.SITE, _starred, who),
+                            headers={"Cache-Control": "no-cache"})
+
+    @app.get(f"{picture}/{{post_id}}.png", include_in_schema=False,
+             dependencies=[Depends(_post_reads)], name=f"{slug}-card")
+    async def post_card(post_id: str, request: Request):
+        """The picture a link to one post gets: his words and the day."""
+        hit = await _one_post(request, who, post_id)
+        if hit is None:
+            return RedirectResponse(f"/demo/{who.card}", status_code=302)
+        key = (who.slug, post_id)
+        if key not in _POST_CARDS:
+            try:
+                png = await asyncio.to_thread(
+                    og_card.render_post, *posts_page.card_words(hit, _starred, who),
+                    by=who.base, accent=who.accent,
+                    site=f"{seo.SITE.removeprefix('https://')}{who.path}")
+            except Exception:                                   # noqa: BLE001
+                logger.exception("post card render failed")
+                return RedirectResponse(f"/demo/{who.card}", status_code=302)
+            if len(_POST_CARDS) >= 100:
+                _POST_CARDS.pop(next(iter(_POST_CARDS)))
+            _POST_CARDS[key] = png
+        return Response(_POST_CARDS[key], media_type="image/png",
+                        headers={"Cache-Control": "public, max-age=86400"})
+
+
+_posts_routes(posts_page.ANSEM, "/v1/posts", "/og/post")
+_posts_routes(posts_page.ELON, "/v1/elon/posts", "/og/post/elon")
 
 
 @app.get("/v1/finance/archive", dependencies=[Depends(public_rate_limit)])

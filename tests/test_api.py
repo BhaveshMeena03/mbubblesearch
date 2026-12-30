@@ -95,7 +95,8 @@ class TestChat:
         assert client.post("/v1/chat", json={"message": ""}).status_code == 422
 
     @pytest.mark.parametrize("path", [
-        "/v1/search", "/v1/podcast/search", "/v1/posts/search", "/v1/mcg/search",
+        "/v1/search", "/v1/podcast/search", "/v1/posts/search", "/v1/elon/posts/search",
+        "/v1/mcg/search",
         "/v1/threadguy/search", "/v1/rasmr/search", "/v1/elon/search", "/v1/finance/search"])
     def test_a_question_of_only_spaces_is_not_answered(self, client, path):
         """It was searched for and sent to the model, like a real one."""

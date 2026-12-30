@@ -9,11 +9,10 @@ own headline; what a reader reads is now one size everywhere:
     answer 17, search box 17, passages 14.5, example questions 14.5,
     Ask button 14.
 
-The posts page is the one exception, on purpose: its answer is his own
-words set in the display serif at 21px, and 17px of that face reads
-smaller than 17px of Inter. Phones keep their own rules (16px boxes,
-so iOS does not zoom), which is why these are checked as written rather
-than appended as overrides.
+The two posts pages share a stylesheet, demo/posts.css, and are held to it
+there. Phones keep their own rules (16px boxes, so iOS does not zoom),
+which is why these are checked as written rather than appended as
+overrides.
 """
 
 from pathlib import Path
@@ -58,10 +57,11 @@ SCALE = {
                      "font: inherit; font-size: 14.5px; cursor: pointer;",
                      ".answer .said { --caret: var(--accent); font-size: 17px;",
                      ".cite p { margin: 0; color: var(--ink-2); font-size: 14.5px;"],
-    "posts.html": ["font:inherit;\n    font-size:17px;outline:none}",
-                   "#go{font:inherit;font-weight:650;font-size:14px;",
-                   ".chip{font:inherit;font-size:14.5px;",
-                   ".words{font-size:14.5px;"],
+    "posts.css": ["padding:18px 20px;font:inherit;font-size:17px;",
+                  "font-weight:600;font-size:14px;letter-spacing:.18em;",
+                  "font:inherit;font-size:14.5px;cursor:pointer;",
+                  ".said{--caret:var(--accent);font-size:17px;line-height:1.65;",
+                  ".words{font-size:14.5px;"],
 }
 
 
@@ -72,6 +72,6 @@ def test_every_page_reads_at_one_scale(page, rules):
         assert rule in css, f"{page}: {rule}"
 
 
-@pytest.mark.parametrize("page", ["elon.html", "posts.html"])
+@pytest.mark.parametrize("page", ["elon.html", "posts.css"])
 def test_phones_keep_a_box_big_enough_that_ios_does_not_zoom(page):
     assert "#q{font-size:16px" in (ROOT / "demo" / page).read_text()

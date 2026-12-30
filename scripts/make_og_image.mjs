@@ -25,6 +25,7 @@ const PAGES = {
   threadguy: universal("threadguy", "og-threadguy.png"),
   calls: universal("calls", "og-calls.png"),
   posts: universal("posts", "og-posts.png"),
+  elonposts: universal("elonposts", "og-elon-posts.png"),
   guests: universal("guests", "og-guests.png"),
   rasmr: universal("rasmr", "og-rasmr.png"),
   early: universal("early", "og-early.png"),

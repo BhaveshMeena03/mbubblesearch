@@ -1255,6 +1255,23 @@ def is_market_call(question: str) -> bool:
     return bool(_MARKET_CALL.search(question or ""))
 
 
+# Asked about Elon Musk, the moon is a place, and selling his houses in
+# California is something he did. "I can't tell you what to buy or sell"
+# opened the answer to both (30 December 2026). In his archives it is said
+# to somebody asking what to do themselves, and to nobody else.
+_ADVICE = re.compile(
+    r"\b(?:should|shall|can|could) (?:i|we) (?:\w+ )?(?:buy|sell|short|long|ape|hold|invest|allocate|dca)\b"
+    r"|\bwhat (?:should|would) (?:i|you) (?:buy|sell|invest|allocate)\b"
+    r"|\b(?:good|bad|right) (?:buy|investment|time to (?:buy|sell|invest))\b"
+    r"|\bworth (?:buying|selling|investing|a buy)\b|\bprice target\b"
+    r"|\b(?:will|is|are|when)\b.{0,25}\b(?:doge\w*|shib|bitcoin|btc|eth|coins?|tokens?|crypto|stock|shares|tsla)\b"
+    r".{0,25}\b(?:moon|pump|go up|10x|100x)\b", re.I)
+
+
+def asks_for_advice(question: str) -> bool:
+    return bool(_ADVICE.search(question or ""))
+
+
 def already_declines(answer: str) -> bool:
     """Has the answer opened by declining on its own?
 
@@ -1867,6 +1884,11 @@ class PodcastIndex:
         return len(vectors)
 
     # -- search -------------------------------------------------------------
+    def wants_a_call(self, query: str) -> bool:
+        """Does the answer open by declining to say what to buy?"""
+        return (asks_for_advice(query) if self._namespace.startswith("elon")
+                else is_market_call(query))
+
     async def _add_exact_matches(
         self, query: str, hits: list[PodcastHit]
     ) -> list[PodcastHit]:
@@ -2544,7 +2566,7 @@ class PodcastIndex:
         # still follows -- what was said is worth knowing on a show about
         # markets -- but the framing is not left to a model that gets it
         # right most of the time.
-        if is_market_call(query) and not already_declines(answer):
+        if self.wants_a_call(query) and not already_declines(answer):
             logger.info("market-call question — prefixing the decline")
             answer = f"{MARKET_CALL_PREFIX}\n\n{answer}"
         return PodcastSearchResponse(answer=answer, hits=hits, model=response.model)
