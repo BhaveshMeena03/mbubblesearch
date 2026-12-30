@@ -297,6 +297,17 @@ class Mention:
     carried: bool = False
 
 
+def full_text(post: dict) -> str:
+    """Everything a post says. X cuts `text` short at 280 characters and
+    puts the whole of a longer post in `note_tweet`, when it is asked for.
+
+    On 30 Dec 2026 the dev put a question to this account 325 characters
+    into a post. What arrived stopped before it, tagged Ansem, asked
+    nothing, and was met with silence.
+    """
+    return (post.get("note_tweet") or {}).get("text") or post.get("text") or ""
+
+
 def only_carried(post: dict, our_id: str) -> bool:
     """Whether a post reaches this account only by inheriting its handle.
 
@@ -317,9 +328,22 @@ def only_carried(post: dict, our_id: str) -> bool:
     span = post.get("display_text_range") or []
     if len(span) != 2 or not our_id:
         return False
-    ours = [m for m in (post.get("entities") or {}).get("mentions") or []
-            if str(m.get("id", "")) == str(our_id)]
-    return bool(ours) and all(int(m.get("end", 0)) <= int(span[0]) for m in ours)
+
+    def ours(entities: dict | None) -> list[dict]:
+        return [m for m in (entities or {}).get("mentions") or []
+                if str(m.get("id", "")) == str(our_id)]
+
+    begins = int(span[0])
+    # Past the cut in a long post, a mention is only in the full version.
+    # That may or may not repeat the handles in front, so where the typed
+    # part begins is worked out for it separately.
+    note = post.get("note_tweet") or {}
+    front = (post.get("text") or "")[:begins].strip()
+    typed_from = begins if front and (note.get("text") or "").startswith(front) else 0
+    if any(int(m.get("end", 0)) > typed_from for m in ours(note.get("entities"))):
+        return False
+    short = ours(post.get("entities"))
+    return bool(short) and all(int(m.get("end", 0)) <= begins for m in short)
 
 
 class XCredentials:
@@ -477,7 +501,7 @@ class XClient:
             "max_results": str(max(5, min(limit, 100))),
             "tweet.fields": ("author_id,conversation_id,created_at,"
                              "in_reply_to_user_id,referenced_tweets,"
-                             "display_text_range,entities"),
+                             "display_text_range,entities,note_tweet"),
             # The author comes back in the same response rather than needing
             # a lookup per mention. Repeat askers are deduplicated within the
             # UTC day like everything else, so a regular costs nothing after
@@ -508,7 +532,7 @@ class XClient:
         self.spent_usd += len(authors) * PRICE_USER_READ
         return [
             Mention(
-                id=m["id"], text=m.get("text", ""),
+                id=m["id"], text=full_text(m),
                 author_id=m.get("author_id", ""),
                 conversation_id=m.get("conversation_id", m["id"]),
                 created_at=m.get("created_at", ""),
@@ -572,7 +596,7 @@ class XClient:
         url = f"{API}/tweets"
         params = {
             "ids": post_id,
-            "tweet.fields": "author_id,conversation_id,created_at",
+            "tweet.fields": "author_id,conversation_id,created_at,note_tweet",
             # Media too, because a clipper's post is often a video and
             # nothing else. Asked "what are they talking about" under a
             # clip captioned "must watch", the bot fell through to the
@@ -613,7 +637,7 @@ class XClient:
         author = users.get(post.get("author_id", ""), {})
         return {
             "id": post.get("id", ""),
-            "text": post.get("text", ""),
+            "text": full_text(post),
             "author_id": post.get("author_id", ""),
             "author": author.get("username", ""),
             "conversation_id": post.get("conversation_id", post.get("id", "")),
