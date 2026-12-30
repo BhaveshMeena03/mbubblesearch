@@ -1,7 +1,332 @@
 {
- "built_at": "2026-10-14T02:03:08+00:00",
- "priced_at": "2026-10-14",
+ "built_at": "2026-12-30T00:04:14+00:00",
+ "priced_at": "2026-12-30",
  "calls": [
+  {
+   "id": "x-2131140091695276341:240:BTC",
+   "source": "show",
+   "episode_id": "x-2131140091695276341",
+   "show": "Giving away $5k w/ Banks & Ansem - Presented by @polymarket",
+   "aired": "2026-12-10T21:32:47+00:00",
+   "date": "2026-12-10",
+   "speaker": "FaZe Banks",
+   "asset": "Bitcoin",
+   "symbol": "BTC",
+   "class": "crypto",
+   "listing": "BTC-USD",
+   "stance": "long",
+   "kind": "pick",
+   "target": "",
+   "quote": "it just feels like Bitcoin at 47 K. It feels like a decent spot to start, you know, accumulating a position",
+   "start_seconds": 923.32,
+   "timestamp": "15:23",
+   "link": "https://x.com/i/broadcasts/2POnpqerKYQvJR?t=923",
+   "price_then": 46876.62890625,
+   "then_at": "2026-12-11",
+   "price_last": 48067.8515625,
+   "last_at": "2026-12-30",
+   "target_check": null
+  },
+  {
+   "id": "x-2131140091695276341:429:spacex",
+   "source": "show",
+   "episode_id": "x-2131140091695276341",
+   "show": "Giving away $5k w/ Banks & Ansem - Presented by @polymarket",
+   "aired": "2026-12-10T21:32:47+00:00",
+   "date": "2026-12-10",
+   "speaker": "Ansem",
+   "asset": "SpaceX",
+   "symbol": "SPCX",
+   "class": "stock",
+   "listing": "SPCX",
+   "stance": "long",
+   "kind": "pick",
+   "target": "",
+   "quote": "I think I like space X a lot on like the long time frame",
+   "start_seconds": 1424.06,
+   "timestamp": "23:44",
+   "link": "https://x.com/i/broadcasts/2POnpqerKYQvJR?t=1424",
+   "price_then": 139.22000122070312,
+   "then_at": "2026-12-10",
+   "price_last": 154.5,
+   "last_at": "2026-12-29",
+   "target_check": null
+  },
+  {
+   "id": "x-2131140091695276341:899:PUMP",
+   "source": "show",
+   "episode_id": "x-2131140091695276341",
+   "show": "Giving away $5k w/ Banks & Ansem - Presented by @polymarket",
+   "aired": "2026-12-10T21:32:47+00:00",
+   "date": "2026-12-10",
+   "speaker": "Ansem",
+   "asset": "Pump.fun",
+   "symbol": "PUMP",
+   "class": "crypto",
+   "listing": "PUMP36507-USD",
+   "stance": "long",
+   "kind": "pick",
+   "target": "",
+   "quote": "am i bullish pump fun i am bullish pump fun",
+   "start_seconds": 2733.52,
+   "timestamp": "45:33",
+   "link": "https://x.com/i/broadcasts/2POnpqerKYQvJR?t=2733",
+   "price_then": 0.002382999984547496,
+   "then_at": "2026-12-11",
+   "price_last": 0.003410999896004796,
+   "last_at": "2026-12-30",
+   "target_check": null
+  },
+  {
+   "id": "x-2131140091695276341:2994:HYPE",
+   "source": "show",
+   "episode_id": "x-2131140091695276341",
+   "show": "Giving away $5k w/ Banks & Ansem - Presented by @polymarket",
+   "aired": "2026-12-10T21:32:47+00:00",
+   "date": "2026-12-10",
+   "speaker": "Ansem",
+   "asset": "Hyperliquid",
+   "symbol": "HYPE",
+   "class": "crypto",
+   "listing": "HYPE32196-USD",
+   "stance": "long",
+   "kind": "pick",
+   "target": "",
+   "quote": "I think hype is one of the crypto protocols that you can accumulate on an extended time frame",
+   "start_seconds": 10197.42,
+   "timestamp": "2:49:57",
+   "link": "https://x.com/i/broadcasts/2POnpqerKYQvJR?t=10197",
+   "price_then": 60.22147750854492,
+   "then_at": "2026-12-11",
+   "price_last": 64.76000213623047,
+   "last_at": "2026-12-30",
+   "target_check": null
+  },
+  {
+   "id": "x-2128608789662241248:hand:551:BTC",
+   "source": "show",
+   "episode_id": "x-2128608789662241248",
+   "show": "Giving away $5k w/ Banks & Ansem - Presented by @polymarket",
+   "aired": "2026-12-03T21:54:17+00:00",
+   "date": "2026-12-03",
+   "speaker": "FaZe Banks",
+   "asset": "Bitcoin",
+   "symbol": "BTC",
+   "class": "crypto",
+   "listing": "BTC-USD",
+   "stance": "long",
+   "kind": "holding",
+   "target": "",
+   "quote": "unironically the fucking thing i'm most down on is bitcoin my average entry in this last batch",
+   "start_seconds": 2338.08,
+   "timestamp": "38:58",
+   "link": "https://x.com/i/broadcasts/2qVRdKQyEnOadX?t=2338",
+   "price_then": 52760.890625,
+   "then_at": "2026-12-04",
+   "price_last": 48067.8515625,
+   "last_at": "2026-12-30",
+   "target_check": null
+  },
+  {
+   "id": "x-2128608789662241248:642:HYPE",
+   "source": "show",
+   "episode_id": "x-2128608789662241248",
+   "show": "Giving away $5k w/ Banks & Ansem - Presented by @polymarket",
+   "aired": "2026-12-03T21:54:17+00:00",
+   "date": "2026-12-03",
+   "speaker": "FaZe Banks",
+   "asset": "Hyperliquid",
+   "symbol": "HYPE",
+   "class": "crypto",
+   "listing": "HYPE32196-USD",
+   "stance": "long",
+   "kind": "holding",
+   "target": "",
+   "quote": "I was buying Hyperliquid at $23. I'm up a lot on that",
+   "start_seconds": 2721.1,
+   "timestamp": "45:21",
+   "link": "https://x.com/i/broadcasts/2qVRdKQyEnOadX?t=2721",
+   "price_then": 65.2997055053711,
+   "then_at": "2026-12-04",
+   "price_last": 64.76000213623047,
+   "last_at": "2026-12-30",
+   "target_check": null
+  },
+  {
+   "id": "x-2128608789662241248:687:ZEC",
+   "source": "show",
+   "episode_id": "x-2128608789662241248",
+   "show": "Giving away $5k w/ Banks & Ansem - Presented by @polymarket",
+   "aired": "2026-12-03T21:54:17+00:00",
+   "date": "2026-12-03",
+   "speaker": "Ansem",
+   "asset": "Zcash",
+   "symbol": "ZEC",
+   "class": "crypto",
+   "listing": "ZEC-USD",
+   "stance": "long",
+   "kind": "pick",
+   "target": "",
+   "quote": "i think even going into 2027 i think it's going to be something that you want to hold",
+   "start_seconds": 2940.48,
+   "timestamp": "49:00",
+   "link": "https://x.com/i/broadcasts/2qVRdKQyEnOadX?t=2940",
+   "price_then": 943.5010375976562,
+   "then_at": "2026-12-04",
+   "price_last": 864.9199829101562,
+   "last_at": "2026-12-30",
+   "target_check": null
+  },
+  {
+   "id": "x-2128608789662241248:hand:733:HYPE",
+   "source": "show",
+   "episode_id": "x-2128608789662241248",
+   "show": "Giving away $5k w/ Banks & Ansem - Presented by @polymarket",
+   "aired": "2026-12-03T21:54:17+00:00",
+   "date": "2026-12-03",
+   "speaker": "Ansem",
+   "asset": "Hyperliquid",
+   "symbol": "HYPE",
+   "class": "crypto",
+   "listing": "HYPE32196-USD",
+   "stance": "long",
+   "kind": "holding",
+   "target": "",
+   "quote": "i have some hype i have some pump",
+   "start_seconds": 3193.68,
+   "timestamp": "53:13",
+   "link": "https://x.com/i/broadcasts/2qVRdKQyEnOadX?t=3193",
+   "price_then": 65.2997055053711,
+   "then_at": "2026-12-04",
+   "price_last": 64.76000213623047,
+   "last_at": "2026-12-30",
+   "target_check": null
+  },
+  {
+   "id": "x-2128608789662241248:hand:733:PUMP",
+   "source": "show",
+   "episode_id": "x-2128608789662241248",
+   "show": "Giving away $5k w/ Banks & Ansem - Presented by @polymarket",
+   "aired": "2026-12-03T21:54:17+00:00",
+   "date": "2026-12-03",
+   "speaker": "Ansem",
+   "asset": "Pump.fun",
+   "symbol": "PUMP",
+   "class": "crypto",
+   "listing": "PUMP36507-USD",
+   "stance": "long",
+   "kind": "holding",
+   "target": "",
+   "quote": "i have some hype i have some pump",
+   "start_seconds": 3193.68,
+   "timestamp": "53:13",
+   "link": "https://x.com/i/broadcasts/2qVRdKQyEnOadX?t=3193",
+   "price_then": 0.0026030000299215317,
+   "then_at": "2026-12-04",
+   "price_last": 0.003410999896004796,
+   "last_at": "2026-12-30",
+   "target_check": null
+  },
+  {
+   "id": "x-2118457515969032365:682:PEARL",
+   "source": "show",
+   "episode_id": "x-2118457515969032365",
+   "show": "Market Bubble Episode 25 - Presented by @polymarket",
+   "aired": "2026-11-05T21:36:45+00:00",
+   "date": "2026-11-05",
+   "speaker": "Ansem",
+   "asset": "Pearl",
+   "symbol": "PEARL",
+   "class": "crypto",
+   "listing": "PEARL41876-USD",
+   "stance": "long",
+   "kind": "pick",
+   "target": "",
+   "quote": "So I do think it's one that you can kind of like buy small amounts and then tuck away because it like has a lot of upside",
+   "start_seconds": 2300.8,
+   "timestamp": "38:20",
+   "link": "https://x.com/i/broadcasts/2broodQRdWrrrX?t=2300",
+   "price_then": 1.6043410301208496,
+   "then_at": "2026-11-06",
+   "price_last": 1.3992769718170166,
+   "last_at": "2026-12-30",
+   "target_check": null
+  },
+  {
+   "id": "x-2118457515969032365:hand:2687:PUMP",
+   "source": "show",
+   "episode_id": "x-2118457515969032365",
+   "show": "Market Bubble Episode 25 - Presented by @polymarket",
+   "aired": "2026-11-05T21:36:45+00:00",
+   "date": "2026-11-05",
+   "speaker": "Ansem",
+   "asset": "Pump.fun",
+   "symbol": "PUMP",
+   "class": "crypto",
+   "listing": "PUMP36507-USD",
+   "stance": "long",
+   "kind": "pick",
+   "target": "",
+   "quote": "I think it's still really undervalued based on how much money they're making and how much they're shipping on the mobile app side",
+   "start_seconds": 10384.24,
+   "timestamp": "2:53:04",
+   "link": "https://x.com/i/broadcasts/2broodQRdWrrrX?t=10384",
+   "price_then": 0.003851999994367361,
+   "then_at": "2026-11-06",
+   "price_last": 0.003410999896004796,
+   "last_at": "2026-12-30",
+   "target_check": null
+  },
+  {
+   "id": "x-2118457515969032365:hand:2703:ZEC",
+   "source": "show",
+   "episode_id": "x-2118457515969032365",
+   "show": "Market Bubble Episode 25 - Presented by @polymarket",
+   "aired": "2026-11-05T21:36:45+00:00",
+   "date": "2026-11-05",
+   "speaker": "Ansem",
+   "asset": "Zcash",
+   "symbol": "ZEC",
+   "class": "crypto",
+   "listing": "ZEC-USD",
+   "stance": "long",
+   "kind": "pick",
+   "target": "",
+   "quote": "And I do think next year, this is going to be one of the top-performing coins",
+   "start_seconds": 10434.38,
+   "timestamp": "2:53:54",
+   "link": "https://x.com/i/broadcasts/2broodQRdWrrrX?t=10434",
+   "price_then": 1272.9508056640625,
+   "then_at": "2026-11-06",
+   "price_last": 864.9199829101562,
+   "last_at": "2026-12-30",
+   "target_check": null
+  },
+  {
+   "id": "x-2118457515969032365:2770:HYPE",
+   "source": "show",
+   "episode_id": "x-2118457515969032365",
+   "show": "Market Bubble Episode 25 - Presented by @polymarket",
+   "aired": "2026-11-05T21:36:45+00:00",
+   "date": "2026-11-05",
+   "speaker": "Ansem",
+   "asset": "Hyperliquid",
+   "symbol": "HYPE",
+   "class": "crypto",
+   "listing": "HYPE32196-USD",
+   "stance": "long",
+   "kind": "holding",
+   "target": "",
+   "quote": "Yeah, I still like Hype a lot",
+   "start_seconds": 10792.36,
+   "timestamp": "2:59:52",
+   "link": "https://x.com/i/broadcasts/2broodQRdWrrrX?t=10792",
+   "price_then": 76.64054107666016,
+   "then_at": "2026-11-06",
+   "price_last": 64.76000213623047,
+   "last_at": "2026-12-30",
+   "target_check": null
+  },
   {
    "id": "x-2108360500283335093:486:STRK",
    "source": "show",
@@ -23,8 +348,8 @@
    "link": "https://x.com/i/broadcasts/1XxygwAplMyGM?t=2187",
    "price_then": 0.0555259995162487,
    "then_at": "2026-10-09",
-   "price_last": 0.08532000333070755,
-   "last_at": "2026-10-14",
+   "price_last": 0.0588500015437603,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -48,8 +373,8 @@
    "link": "https://x.com/i/broadcasts/1XxygwAplMyGM?t=2385",
    "price_then": 0.005534000229090452,
    "then_at": "2026-10-09",
-   "price_last": 0.0051009999588131905,
-   "last_at": "2026-10-14",
+   "price_last": 0.003410999896004796,
+   "last_at": "2026-12-30",
    "target_check": {
     "level": 0.01,
     "by": null,
@@ -79,12 +404,12 @@
    "link": "https://x.com/i/broadcasts/1XxygwAplMyGM?t=2802",
    "price_then": 81676.3359375,
    "then_at": "2026-10-09",
-   "price_last": 83276.5078125,
-   "last_at": "2026-10-14",
+   "price_last": 48067.8515625,
+   "last_at": "2026-12-30",
    "target_check": {
     "level": 1500000.0,
     "by": null,
-    "high": 84249.21875,
+    "high": 84840.046875,
     "status": "open",
     "on": null
    }
@@ -110,8 +435,8 @@
    "link": "https://x.com/i/broadcasts/1XxygwAplMyGM?t=3135",
    "price_then": 84.14659118652344,
    "then_at": "2026-10-09",
-   "price_last": 82.16999816894531,
-   "last_at": "2026-10-14",
+   "price_last": 64.76000213623047,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -135,8 +460,8 @@
    "link": "https://x.com/i/broadcasts/1rGmqpnbjvnGy?t=1655",
    "price_then": 0.003854000009596348,
    "then_at": "2026-09-25",
-   "price_last": 0.0051009999588131905,
-   "last_at": "2026-10-14",
+   "price_last": 0.003410999896004796,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -160,8 +485,8 @@
    "link": "https://x.com/blknoiz06/status/2100703164152336476",
    "price_then": 1465.010009765625,
    "then_at": "2026-09-17",
-   "price_last": 1270.5899658203125,
-   "last_at": "2026-10-14",
+   "price_last": 864.9199829101562,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -185,8 +510,8 @@
    "link": "https://x.com/i/broadcasts/1aKbdEmnkDoJX?t=1624",
    "price_then": 109.80999755859375,
    "then_at": "2026-09-17",
-   "price_last": 110.5199966430664,
-   "last_at": "2026-10-13",
+   "price_last": 72.06999969482422,
+   "last_at": "2026-12-29",
    "target_check": {
     "level": 200.0,
     "by": "2027-12-31",
@@ -216,8 +541,8 @@
    "link": "https://x.com/i/broadcasts/1aKbdEmnkDoJX?t=5514",
    "price_then": 3.1563069820404053,
    "then_at": "2026-09-18",
-   "price_last": 5.126999855041504,
-   "last_at": "2026-10-14",
+   "price_last": 2.2818000316619873,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -241,8 +566,8 @@
    "link": "https://x.com/i/broadcasts/1aKbdELVLoZJX?t=840",
    "price_then": 81271.5390625,
    "then_at": "2026-09-04",
-   "price_last": 83276.5078125,
-   "last_at": "2026-10-14",
+   "price_last": 48067.8515625,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -266,8 +591,8 @@
    "link": "https://x.com/i/broadcasts/1aKbdELVLoZJX?t=840",
    "price_then": 87.52536010742188,
    "then_at": "2026-09-04",
-   "price_last": 82.16999816894531,
-   "last_at": "2026-10-14",
+   "price_last": 64.76000213623047,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -291,8 +616,8 @@
    "link": "https://x.com/i/broadcasts/1aKbdELVLoZJX?t=840",
    "price_then": 0.0043299999088048935,
    "then_at": "2026-09-04",
-   "price_last": 0.0051009999588131905,
-   "last_at": "2026-10-14",
+   "price_last": 0.003410999896004796,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -316,8 +641,8 @@
    "link": "https://x.com/i/broadcasts/1aKbdELVLoZJX?t=840",
    "price_then": 103.9779052734375,
    "then_at": "2026-09-04",
-   "price_last": 107.38999938964844,
-   "last_at": "2026-10-14",
+   "price_last": 59.34000015258789,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -341,8 +666,8 @@
    "link": "https://x.com/i/broadcasts/1aKbdELVLoZJX?t=840",
    "price_then": 951.94873046875,
    "then_at": "2026-09-04",
-   "price_last": 1270.5899658203125,
-   "last_at": "2026-10-14",
+   "price_last": 864.9199829101562,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -366,8 +691,8 @@
    "link": "https://x.com/i/broadcasts/1aKbdELVLoZJX?t=840",
    "price_then": 124.72000122070312,
    "then_at": "2026-09-03",
-   "price_last": 110.5199966430664,
-   "last_at": "2026-10-13",
+   "price_last": 72.06999969482422,
+   "last_at": "2026-12-29",
    "target_check": null
   },
   {
@@ -391,8 +716,8 @@
    "link": "https://x.com/i/broadcasts/1aKbdELVLoZJX?t=9633",
    "price_then": 87.52536010742188,
    "then_at": "2026-09-04",
-   "price_last": 82.16999816894531,
-   "last_at": "2026-10-14",
+   "price_last": 64.76000213623047,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -416,8 +741,8 @@
    "link": "https://x.com/blknoiz06/status/2095238816701243529",
    "price_then": 107.0199966430664,
    "then_at": "2026-09-02",
-   "price_last": 110.5199966430664,
-   "last_at": "2026-10-13",
+   "price_last": 72.06999969482422,
+   "last_at": "2026-12-29",
    "target_check": null
   },
   {
@@ -441,8 +766,8 @@
    "link": "https://x.com/blknoiz06/status/2093707378042470818",
    "price_then": 838.47998046875,
    "then_at": "2026-08-29",
-   "price_last": 1270.5899658203125,
-   "last_at": "2026-10-14",
+   "price_last": 864.9199829101562,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -466,8 +791,8 @@
    "link": "https://x.com/blknoiz06/status/2093110596522697054",
    "price_then": 80322.0390625,
    "then_at": "2026-08-27",
-   "price_last": 83276.5078125,
-   "last_at": "2026-10-14",
+   "price_last": 48067.8515625,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -491,8 +816,8 @@
    "link": "https://x.com/i/broadcasts/1jGXgBDzPwEKZ?t=722",
    "price_then": 84.697021484375,
    "then_at": "2026-08-28",
-   "price_last": 82.16999816894531,
-   "last_at": "2026-10-14",
+   "price_last": 64.76000213623047,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -516,8 +841,8 @@
    "link": "https://x.com/i/broadcasts/1jGXgBDzPwEKZ?t=731",
    "price_then": 80264.6484375,
    "then_at": "2026-08-28",
-   "price_last": 83276.5078125,
-   "last_at": "2026-10-14",
+   "price_last": 48067.8515625,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -541,8 +866,8 @@
    "link": "https://x.com/i/broadcasts/1jGXgBDzPwEKZ?t=738",
    "price_then": 0.004883999936282635,
    "then_at": "2026-08-28",
-   "price_last": 0.0051009999588131905,
-   "last_at": "2026-10-14",
+   "price_last": 0.003410999896004796,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -566,8 +891,8 @@
    "link": "https://x.com/i/broadcasts/1jGXgBDzPwEKZ?t=1133",
    "price_then": 0.004883999936282635,
    "then_at": "2026-08-28",
-   "price_last": 0.0051009999588131905,
-   "last_at": "2026-10-14",
+   "price_last": 0.003410999896004796,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -591,8 +916,8 @@
    "link": "https://x.com/i/broadcasts/1jGXgBDzPwEKZ?t=1228",
    "price_then": 109.20793151855469,
    "then_at": "2026-08-28",
-   "price_last": 107.38999938964844,
-   "last_at": "2026-10-14",
+   "price_last": 59.34000015258789,
+   "last_at": "2026-12-30",
    "target_check": {
     "level": 150.0,
     "by": "2026-09-30",
@@ -622,8 +947,8 @@
    "link": "https://x.com/blknoiz06/status/2090552661279985692",
    "price_then": 0.003719999920576811,
    "then_at": "2026-08-20",
-   "price_last": 0.0051009999588131905,
-   "last_at": "2026-10-14",
+   "price_last": 0.003410999896004796,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -647,8 +972,8 @@
    "link": "https://x.com/i/broadcasts/1dJrPrkLoMAKX?t=1169",
    "price_then": 568.0448608398438,
    "then_at": "2026-08-21",
-   "price_last": 1270.5899658203125,
-   "last_at": "2026-10-14",
+   "price_last": 864.9199829101562,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -672,8 +997,8 @@
    "link": "https://x.com/i/broadcasts/1dJrPrkLoMAKX?t=2496",
    "price_then": 14.557741165161133,
    "then_at": "2026-08-21",
-   "price_last": 22.92930030822754,
-   "last_at": "2026-10-14",
+   "price_last": 35.71200180053711,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -697,8 +1022,8 @@
    "link": "https://x.com/i/broadcasts/1dJrPrkLoMAKX?t=5303",
    "price_then": 0.003848999971523881,
    "then_at": "2026-08-21",
-   "price_last": 0.0051009999588131905,
-   "last_at": "2026-10-14",
+   "price_last": 0.003410999896004796,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -722,8 +1047,8 @@
    "link": "https://x.com/i/broadcasts/1dJrPrkLoMAKX?t=15399",
    "price_then": 87.63804626464844,
    "then_at": "2026-08-21",
-   "price_last": 107.38999938964844,
-   "last_at": "2026-10-14",
+   "price_last": 59.34000015258789,
+   "last_at": "2026-12-30",
    "target_check": {
     "level": 150.0,
     "by": "2026-09-30",
@@ -753,8 +1078,8 @@
    "link": "https://x.com/i/broadcasts/1dJrPrkLoMAKX?t=16031",
    "price_then": 4571.39990234375,
    "then_at": "2026-08-20",
-   "price_last": 4176.5,
-   "last_at": "2026-10-14",
+   "price_last": 3553.300048828125,
+   "last_at": "2026-12-29",
    "target_check": null
   },
   {
@@ -778,8 +1103,8 @@
    "link": "https://x.com/i/broadcasts/1dJrPrkLoMAKX?t=16031",
    "price_then": 73031.0859375,
    "then_at": "2026-08-21",
-   "price_last": 83276.5078125,
-   "last_at": "2026-10-14",
+   "price_last": 48067.8515625,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -803,8 +1128,8 @@
    "link": "https://x.com/i/broadcasts/1kJzDPPQlqyKv?t=2310",
    "price_then": 76.17520904541016,
    "then_at": "2026-08-14",
-   "price_last": 107.38999938964844,
-   "last_at": "2026-10-14",
+   "price_last": 59.34000015258789,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -828,8 +1153,8 @@
    "link": "https://x.com/i/broadcasts/1kJzDPPQlqyKv?t=11160",
    "price_then": 0.002905000001192093,
    "then_at": "2026-08-14",
-   "price_last": 0.0051009999588131905,
-   "last_at": "2026-10-14",
+   "price_last": 0.003410999896004796,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -853,8 +1178,8 @@
    "link": "https://x.com/i/broadcasts/1kJzDPPQlqyKv?t=11202",
    "price_then": 0.552918016910553,
    "then_at": "2026-08-14",
-   "price_last": 0.5374000072479248,
-   "last_at": "2026-10-14",
+   "price_last": 0.17139999568462372,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -878,8 +1203,8 @@
    "link": "https://x.com/blknoiz06/status/2086424626775871755",
    "price_then": 0.0025969999842345715,
    "then_at": "2026-08-09",
-   "price_last": 0.0051009999588131905,
-   "last_at": "2026-10-14",
+   "price_last": 0.003410999896004796,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -903,8 +1228,8 @@
    "link": "https://x.com/i/broadcasts/1vJpPPMgoPOJE?t=3275",
    "price_then": 0.0023880000226199627,
    "then_at": "2026-08-07",
-   "price_last": 0.0051009999588131905,
-   "last_at": "2026-10-14",
+   "price_last": 0.003410999896004796,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -928,8 +1253,8 @@
    "link": "https://x.com/i/broadcasts/1qKDzzgEOwEJV?t=2743",
    "price_then": 4100.10009765625,
    "then_at": "2026-07-30",
-   "price_last": 4176.5,
-   "last_at": "2026-10-14",
+   "price_last": 3553.300048828125,
+   "last_at": "2026-12-29",
    "target_check": null
   },
   {
@@ -953,8 +1278,8 @@
    "link": "https://x.com/i/broadcasts/1qKDzzgEOwEJV?t=2743",
    "price_then": 58.814998626708984,
    "then_at": "2026-07-30",
-   "price_last": 59.16999816894531,
-   "last_at": "2026-10-14",
+   "price_last": 41.28499984741211,
+   "last_at": "2026-12-29",
    "target_check": null
   },
   {
@@ -978,8 +1303,8 @@
    "link": "https://x.com/i/broadcasts/1qKDzzgEOwEJV?t=2806",
    "price_then": 1917.1417236328125,
    "then_at": "2026-07-31",
-   "price_last": 2505.85009765625,
-   "last_at": "2026-10-14",
+   "price_last": 1537.06005859375,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1003,8 +1328,8 @@
    "link": "https://x.com/i/broadcasts/1qKDzzgEOwEJV?t=4077",
    "price_then": 333.42999267578125,
    "then_at": "2026-07-30",
-   "price_last": 341.2699890136719,
-   "last_at": "2026-10-13",
+   "price_last": 343.3999938964844,
+   "last_at": "2026-12-29",
    "target_check": null
   },
   {
@@ -1028,8 +1353,8 @@
    "link": "https://x.com/blknoiz06/status/2081491455843987734",
    "price_then": 64791.12109375,
    "then_at": "2026-07-26",
-   "price_last": 83276.5078125,
-   "last_at": "2026-10-14",
+   "price_last": 48067.8515625,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1053,8 +1378,8 @@
    "link": "https://x.com/i/broadcasts/1yxBeeodPoMJN?t=10245",
    "price_then": 321.6600036621094,
    "then_at": "2026-07-23",
-   "price_last": 341.2699890136719,
-   "last_at": "2026-10-13",
+   "price_last": 343.3999938964844,
+   "last_at": "2026-12-29",
    "target_check": null
   },
   {
@@ -1078,8 +1403,8 @@
    "link": "https://x.com/i/broadcasts/1yxBeeodPoMJN?t=12712",
    "price_then": 0.1724420040845871,
    "then_at": "2026-07-24",
-   "price_last": 0.13335548341274261,
-   "last_at": "2026-10-14",
+   "price_last": 0.01573532447218895,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1103,8 +1428,8 @@
    "link": "https://x.com/blknoiz06/status/2078942029116264788",
    "price_then": 0.0018520000157877803,
    "then_at": "2026-07-19",
-   "price_last": 0.0051009999588131905,
-   "last_at": "2026-10-14",
+   "price_last": 0.003410999896004796,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1128,8 +1453,8 @@
    "link": "https://x.com/i/broadcasts/1qxvvvaNgpwxB?t=5637",
    "price_then": 75.27239227294922,
    "then_at": "2026-07-17",
-   "price_last": 107.38999938964844,
-   "last_at": "2026-10-14",
+   "price_last": 59.34000015258789,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1153,8 +1478,8 @@
    "link": "https://x.com/i/broadcasts/1dKrPPqkNdqJX?t=2838",
    "price_then": 316.2200012207031,
    "then_at": "2026-07-09",
-   "price_last": 341.2699890136719,
-   "last_at": "2026-10-13",
+   "price_last": 343.3999938964844,
+   "last_at": "2026-12-29",
    "target_check": null
   },
   {
@@ -1178,8 +1503,8 @@
    "link": "https://x.com/i/broadcasts/1dKrPPqkNdqJX?t=12991",
    "price_then": 78.04427337646484,
    "then_at": "2026-07-10",
-   "price_last": 107.38999938964844,
-   "last_at": "2026-10-14",
+   "price_last": 59.34000015258789,
+   "last_at": "2026-12-30",
    "target_check": {
     "level": 150.0,
     "by": "2026-09-30",
@@ -1209,8 +1534,8 @@
    "link": "https://x.com/i/broadcasts/1dKrPPqkNdqJX?t=13435",
    "price_then": 2.3985049724578857,
    "then_at": "2026-07-10",
-   "price_last": 3.367000102996826,
-   "last_at": "2026-10-14",
+   "price_last": 2.1989998817443848,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1234,8 +1559,8 @@
    "link": "https://x.com/i/broadcasts/1dKrPPqkNdqJX?t=13698",
    "price_then": 11.494458198547363,
    "then_at": "2026-07-10",
-   "price_last": 22.92930030822754,
-   "last_at": "2026-10-14",
+   "price_last": 35.71200180053711,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1259,8 +1584,8 @@
    "link": "https://x.com/i/broadcasts/1kKzDDrlpOXJv?t=10111",
    "price_then": 61492.06640625,
    "then_at": "2026-07-03",
-   "price_last": 83276.5078125,
-   "last_at": "2026-10-14",
+   "price_last": 48067.8515625,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1284,8 +1609,8 @@
    "link": "https://x.com/i/broadcasts/1kKzDDrlpOXJv?t=10111",
    "price_then": 13.375571250915527,
    "then_at": "2026-07-03",
-   "price_last": 22.92930030822754,
-   "last_at": "2026-10-14",
+   "price_last": 35.71200180053711,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1309,8 +1634,8 @@
    "link": "https://x.com/i/broadcasts/1kKzDDrlpOXJv?t=10111",
    "price_then": 0.16947199404239655,
    "then_at": "2026-07-03",
-   "price_last": 0.13335548341274261,
-   "last_at": "2026-10-14",
+   "price_last": 0.01573532447218895,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1334,8 +1659,8 @@
    "link": "https://x.com/i/broadcasts/1kKzDDrlpOXJv?t=10111",
    "price_then": 66.8698501586914,
    "then_at": "2026-07-03",
-   "price_last": 82.16999816894531,
-   "last_at": "2026-10-14",
+   "price_last": 64.76000213623047,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1359,8 +1684,8 @@
    "link": "https://x.com/i/broadcasts/1kKzDDrlpOXJv?t=13108",
    "price_then": 80.64398193359375,
    "then_at": "2026-07-03",
-   "price_last": 107.38999938964844,
-   "last_at": "2026-10-14",
+   "price_last": 59.34000015258789,
+   "last_at": "2026-12-30",
    "target_check": {
     "level": 600.0,
     "by": null,
@@ -1390,8 +1715,8 @@
    "link": "https://x.com/i/broadcasts/1RJjppeVyEvKw?t=398",
    "price_then": 67.57408905029297,
    "then_at": "2026-06-26",
-   "price_last": 107.38999938964844,
-   "last_at": "2026-10-14",
+   "price_last": 59.34000015258789,
+   "last_at": "2026-12-30",
    "target_check": {
     "level": 600.0,
     "by": null,
@@ -1421,8 +1746,8 @@
    "link": "https://x.com/i/broadcasts/1RJjppeVyEvKw?t=8418",
    "price_then": 414.88812255859375,
    "then_at": "2026-06-26",
-   "price_last": 1270.5899658203125,
-   "last_at": "2026-10-14",
+   "price_last": 864.9199829101562,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1446,8 +1771,8 @@
    "link": "https://x.com/i/broadcasts/1RJjppeVyEvKw?t=12819",
    "price_then": 13.69295883178711,
    "then_at": "2026-06-26",
-   "price_last": 22.92930030822754,
-   "last_at": "2026-10-14",
+   "price_last": 35.71200180053711,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1471,8 +1796,8 @@
    "link": "https://x.com/blknoiz06/status/2070178879927443886",
    "price_then": 59214.28125,
    "then_at": "2026-06-25",
-   "price_last": 83276.5078125,
-   "last_at": "2026-10-14",
+   "price_last": 48067.8515625,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1496,8 +1821,8 @@
    "link": "https://x.com/blknoiz06/status/2067732268173455440",
    "price_then": 69.44000244140625,
    "then_at": "2026-06-18",
-   "price_last": 107.38999938964844,
-   "last_at": "2026-10-14",
+   "price_last": 59.34000015258789,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1521,8 +1846,8 @@
    "link": "https://x.com/i/broadcasts/1pJkOOmyOgEJj?t=679",
    "price_then": 68.24859619140625,
    "then_at": "2026-06-19",
-   "price_last": 82.16999816894531,
-   "last_at": "2026-10-14",
+   "price_last": 64.76000213623047,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1546,8 +1871,8 @@
    "link": "https://x.com/i/broadcasts/1pJkOOmyOgEJj?t=679",
    "price_then": 239.27999877929688,
    "then_at": "2026-06-18",
-   "price_last": 200.32000732421875,
-   "last_at": "2026-10-13",
+   "price_last": 208.82000732421875,
+   "last_at": "2026-12-29",
    "target_check": null
   },
   {
@@ -1571,8 +1896,8 @@
    "link": "https://x.com/i/broadcasts/1pJkOOmyOgEJj?t=981",
    "price_then": 68.24859619140625,
    "then_at": "2026-06-19",
-   "price_last": 82.16999816894531,
-   "last_at": "2026-10-14",
+   "price_last": 64.76000213623047,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1596,8 +1921,8 @@
    "link": "https://x.com/i/broadcasts/1pJkOOmyOgEJj?t=1660",
    "price_then": 455.9239501953125,
    "then_at": "2026-06-19",
-   "price_last": 1270.5899658203125,
-   "last_at": "2026-10-14",
+   "price_last": 864.9199829101562,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1621,8 +1946,8 @@
    "link": "https://x.com/i/broadcasts/1pJkOOmyOgEJj?t=16406",
    "price_then": 368.0299987792969,
    "then_at": "2026-06-18",
-   "price_last": 353.7799987792969,
-   "last_at": "2026-10-13",
+   "price_last": 285.54998779296875,
+   "last_at": "2026-12-29",
    "target_check": null
   },
   {
@@ -1646,8 +1971,8 @@
    "link": "https://x.com/i/broadcasts/1pJkOOmyOgEJj?t=16418",
    "price_then": 133.99000549316406,
    "then_at": "2026-06-18",
-   "price_last": 102.80999755859375,
-   "last_at": "2026-10-13",
+   "price_last": 57.5,
+   "last_at": "2026-12-29",
    "target_check": null
   },
   {
@@ -1671,8 +1996,8 @@
    "link": "https://x.com/blknoiz06/status/2066521848280449285",
    "price_then": 0.7605000138282776,
    "then_at": "2026-06-15",
-   "price_last": 0.5374000072479248,
-   "last_at": "2026-10-14",
+   "price_last": 0.17139999568462372,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1696,8 +2021,8 @@
    "link": "https://x.com/blknoiz06/status/2066169428463517801",
    "price_then": 7430.85986328125,
    "then_at": "2026-06-14",
-   "price_last": 7805.4501953125,
-   "last_at": "2026-10-13",
+   "price_last": 7393.39990234375,
+   "last_at": "2026-12-29",
    "target_check": {
     "level": 8000.0,
     "by": "2026-12-31",
@@ -1727,8 +2052,8 @@
    "link": "https://x.com/blknoiz06/status/2065199062723314076",
    "price_then": 433.0,
    "then_at": "2026-06-11",
-   "price_last": 1270.5899658203125,
-   "last_at": "2026-10-14",
+   "price_last": 864.9199829101562,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1752,8 +2077,8 @@
    "link": "https://x.com/i/broadcasts/1yKAPPvoZmqxb?t=4141",
    "price_then": 58.937198638916016,
    "then_at": "2026-06-12",
-   "price_last": 82.16999816894531,
-   "last_at": "2026-10-14",
+   "price_last": 64.76000213623047,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1777,8 +2102,8 @@
    "link": "https://x.com/i/broadcasts/1yKAPPvoZmqxb?t=4145",
    "price_then": 14.610262870788574,
    "then_at": "2026-06-12",
-   "price_last": 22.92930030822754,
-   "last_at": "2026-10-14",
+   "price_last": 35.71200180053711,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1802,8 +2127,8 @@
    "link": "https://x.com/i/broadcasts/1dxYllbQZELJX?t=1297",
    "price_then": 457.33551025390625,
    "then_at": "2026-06-05",
-   "price_last": 1270.5899658203125,
-   "last_at": "2026-10-14",
+   "price_last": 864.9199829101562,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1827,8 +2152,8 @@
    "link": "https://x.com/i/broadcasts/1dxYllbQZELJX?t=1301",
    "price_then": 16.71583366394043,
    "then_at": "2026-06-05",
-   "price_last": 22.92930030822754,
-   "last_at": "2026-10-14",
+   "price_last": 35.71200180053711,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1852,8 +2177,8 @@
    "link": "https://x.com/i/broadcasts/1dxYllbQZELJX?t=1304",
    "price_then": 2.195491075515747,
    "then_at": "2026-06-05",
-   "price_last": 5.126999855041504,
-   "last_at": "2026-10-14",
+   "price_last": 2.2818000316619873,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1877,8 +2202,8 @@
    "link": "https://x.com/i/broadcasts/1OxwbldAYLDJB?t=567",
    "price_then": 77538.1171875,
    "then_at": "2026-05-22",
-   "price_last": 83276.5078125,
-   "last_at": "2026-10-14",
+   "price_last": 48067.8515625,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1902,8 +2227,8 @@
    "link": "https://x.com/i/broadcasts/1OxwbldAYLDJB?t=567",
    "price_then": 58.65486526489258,
    "then_at": "2026-05-22",
-   "price_last": 82.16999816894531,
-   "last_at": "2026-10-14",
+   "price_last": 64.76000213623047,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1927,8 +2252,8 @@
    "link": "https://x.com/i/broadcasts/1OxwbldAYLDJB?t=729",
    "price_then": 58.65486526489258,
    "then_at": "2026-05-22",
-   "price_last": 82.16999816894531,
-   "last_at": "2026-10-14",
+   "price_last": 64.76000213623047,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1952,8 +2277,8 @@
    "link": "https://x.com/i/broadcasts/1OxwbldAYLDJB?t=1023",
    "price_then": 663.962158203125,
    "then_at": "2026-05-22",
-   "price_last": 1270.5899658203125,
-   "last_at": "2026-10-14",
+   "price_last": 864.9199829101562,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -1977,8 +2302,8 @@
    "link": "https://x.com/i/broadcasts/1DGleEgbRRzJL?t=1505",
    "price_then": 242.41000366210938,
    "then_at": "2026-05-14",
-   "price_last": 200.32000732421875,
-   "last_at": "2026-10-13",
+   "price_last": 208.82000732421875,
+   "last_at": "2026-12-29",
    "target_check": null
   },
   {
@@ -2002,8 +2327,8 @@
    "link": "https://x.com/i/broadcasts/1DGleEgbRRzJL?t=5344",
    "price_then": 115.93000030517578,
    "then_at": "2026-05-14",
-   "price_last": 102.80999755859375,
-   "last_at": "2026-10-13",
+   "price_last": 57.5,
+   "last_at": "2026-12-29",
    "target_check": null
   },
   {
@@ -2027,8 +2352,8 @@
    "link": "https://x.com/i/broadcasts/1DGleEqQkYVJL?t=1329",
    "price_then": 80009.625,
    "then_at": "2026-05-08",
-   "price_last": 83276.5078125,
-   "last_at": "2026-10-14",
+   "price_last": 48067.8515625,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -2052,8 +2377,8 @@
    "link": "https://x.com/i/broadcasts/1DGleEqQkYVJL?t=1329",
    "price_then": 42.508792877197266,
    "then_at": "2026-05-08",
-   "price_last": 82.16999816894531,
-   "last_at": "2026-10-14",
+   "price_last": 64.76000213623047,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -2077,8 +2402,8 @@
    "link": "https://x.com/i/broadcasts/1DGleEqQkYVJL?t=1940",
    "price_then": 571.9104614257812,
    "then_at": "2026-05-08",
-   "price_last": 1270.5899658203125,
-   "last_at": "2026-10-14",
+   "price_last": 864.9199829101562,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -2102,8 +2427,8 @@
    "link": "https://x.com/MarketBubble/status/2050035157977944218?t=1101",
    "price_then": 76305.0546875,
    "then_at": "2026-05-01",
-   "price_last": 83276.5078125,
-   "last_at": "2026-10-14",
+   "price_last": 48067.8515625,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -2127,8 +2452,8 @@
    "link": "https://x.com/MarketBubble/status/2050035157977944218?t=1101",
    "price_then": 39.68037414550781,
    "then_at": "2026-05-01",
-   "price_last": 82.16999816894531,
-   "last_at": "2026-10-14",
+   "price_last": 64.76000213623047,
+   "last_at": "2026-12-30",
    "target_check": null
   },
   {
@@ -2152,8 +2477,8 @@
    "link": "https://x.com/MarketBubble/status/2050035157977944218?t=3319",
    "price_then": 433.010009765625,
    "then_at": "2026-04-30",
-   "price_last": 428.30999755859375,
-   "last_at": "2026-10-13",
+   "price_last": 333.1600036621094,
+   "last_at": "2026-12-29",
    "target_check": null
   },
   {
@@ -2177,8 +2502,8 @@
    "link": "https://x.com/MarketBubble/status/2050035157977944218?t=3642",
    "price_then": 213.75999450683594,
    "then_at": "2026-04-30",
-   "price_last": 200.32000732421875,
-   "last_at": "2026-10-13",
+   "price_last": 208.82000732421875,
+   "last_at": "2026-12-29",
    "target_check": null
   }
  ]

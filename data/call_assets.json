@@ -241,5 +241,11 @@
   "class": "stock",
   "yahoo": "MC.PA",
   "answers_to": "LVMH"
+ },
+ "PEARL": {
+  "name": "Pearl",
+  "class": "crypto",
+  "yahoo": "PEARL41876-USD",
+  "answers_to": "Pearl (pearlresearch.ai)"
  }
 }

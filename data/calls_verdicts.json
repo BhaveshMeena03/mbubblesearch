@@ -1696,5 +1696,332 @@
  "x-2108360500283335093:642:HYPE": {
   "keep": true,
   "quote": "i think i'm probably gonna have to go with hype i think like if i was gonna auto buy something blind for like just an x amount of time i think it would be hype"
+ },
+ "x-2112232289178722440:301:BTC": {
+  "keep": false
+ },
+ "x-2112232289178722440:302:SOL": {
+  "keep": false
+ },
+ "x-2112232289178722440:303:HYPE": {
+  "keep": false
+ },
+ "x-2112232289178722440:506:endpropix": {
+  "keep": false
+ },
+ "x-2113369914467864972:89:equities": {
+  "keep": false
+ },
+ "x-2113369914467864972:119:crypto": {
+  "keep": false
+ },
+ "x-2113369914467864972:168:cryptocurrency-positions": {
+  "keep": false
+ },
+ "x-2113369914467864972:1326:HYPE": {
+  "keep": false
+ },
+ "x-2113369914467864972:2130:SOL": {
+  "keep": false
+ },
+ "x-2113369914467864972:2253:ETH": {
+  "keep": false
+ },
+ "x-2113369914467864972:2258:SOL": {
+  "keep": false
+ },
+ "x-2113369914467864972:2329:pearl": {
+  "keep": false
+ },
+ "x-2113369914467864972:2331:ZEC": {
+  "keep": false
+ },
+ "x-2113369914467864972:2918:crypto": {
+  "keep": false
+ },
+ "x-2113369914467864972:3195:SRM": {
+  "keep": false
+ },
+ "x-2113369914467864972:3374:FRIEND": {
+  "keep": false
+ },
+ "x-2115904746355851479:123:ETH": {
+  "keep": false,
+  "why": "Said while ETH was falling, on a show where he was also trading ETH short. More likely the target of that trade than a view."
+ },
+ "x-2115904746355851479:160:cryptocurrency": {
+  "keep": false
+ },
+ "x-2115904746355851479:335:KNTQ": {
+  "keep": false
+ },
+ "x-2115904746355851479:358:HYPE": {
+  "keep": false
+ },
+ "x-2115904746355851479:476:fomo": {
+  "keep": false
+ },
+ "x-2115904746355851479:557:HYPE": {
+  "keep": false
+ },
+ "x-2115904746355851479:560:POMP": {
+  "keep": false
+ },
+ "x-2115904746355851479:1657:BTC": {
+  "keep": false
+ },
+ "x-2115904746355851479:1971:fomo": {
+  "keep": false
+ },
+ "x-2115904746355851479:2275:NKE": {
+  "keep": false
+ },
+ "x-2115904746355851479:2370:nfts": {
+  "keep": false
+ },
+ "x-2115904746355851479:2372:cryptopunks": {
+  "keep": false
+ },
+ "x-2115904746355851479:2894:ZEC": {
+  "keep": false
+ },
+ "x-2115904746355851479:3003:ETH": {
+  "keep": false
+ },
+ "x-2115904746355851479:3018:UNI": {
+  "keep": false
+ },
+ "x-2115904746355851479:3233:BTC": {
+  "keep": false
+ },
+ "x-2115904746355851479:3233:stocks": {
+  "keep": false
+ },
+ "x-2118457515969032365:19:BTC": {
+  "keep": false
+ },
+ "x-2118457515969032365:19:ETH": {
+  "keep": false
+ },
+ "x-2118457515969032365:20:SOL": {
+  "keep": false
+ },
+ "x-2118457515969032365:95:ZEC": {
+  "keep": false
+ },
+ "x-2118457515969032365:300:crypto": {
+  "keep": false
+ },
+ "x-2118457515969032365:301:crypto": {
+  "keep": false
+ },
+ "x-2118457515969032365:302:cash": {
+  "keep": false
+ },
+ "x-2118457515969032365:315:GLD": {
+  "keep": false
+ },
+ "x-2118457515969032365:315:SLV": {
+  "keep": false
+ },
+ "x-2118457515969032365:682:PEARL": {
+  "keep": true
+ },
+ "x-2118457515969032365:730:KINETIC": {
+  "keep": false
+ },
+ "x-2118457515969032365:1770:various-assets": {
+  "keep": false
+ },
+ "x-2118457515969032365:1771:gold-and-silver": {
+  "keep": false
+ },
+ "x-2118457515969032365:2770:HYPE": {
+  "keep": true
+ },
+ "x-2118457515969032365:2808:MU": {
+  "keep": false
+ },
+ "x-2118457515969032365:2922:INJ": {
+  "keep": false
+ },
+ "x-2118457515969032365:3072:MATIC": {
+  "keep": false
+ },
+ "x-2118457515969032365:3086:LTC": {
+  "keep": false
+ },
+ "x-2118457515969032365:3141:risk-assets": {
+  "keep": false
+ },
+ "x-2118457515969032365:3149:cryptocurrency-market": {
+  "keep": false
+ },
+ "x-2118457515969032365:3327:kinetic": {
+  "keep": false
+ },
+ "x-2131140091695276341:175:anthropic": {
+  "keep": false
+ },
+ "x-2131140091695276341:240:BTC": {
+  "keep": true,
+  "kind": "pick",
+  "quote": "it just feels like Bitcoin at 47 K. It feels like a decent spot to start, you know, accumulating a position."
+ },
+ "x-2131140091695276341:429:spacex": {
+  "keep": true,
+  "symbol": "SPCX",
+  "kind": "pick"
+ },
+ "x-2131140091695276341:470:BTC": {
+  "keep": false
+ },
+ "x-2131140091695276341:637:BTC": {
+  "keep": false
+ },
+ "x-2131140091695276341:703:rasmur": {
+  "keep": false
+ },
+ "x-2131140091695276341:899:PUMP": {
+  "keep": true,
+  "kind": "pick"
+ },
+ "x-2131140091695276341:1685:ZEC": {
+  "keep": false
+ },
+ "x-2131140091695276341:1756:BTC": {
+  "keep": false
+ },
+ "x-2131140091695276341:1792:perpetual-futures-genera": {
+  "keep": false
+ },
+ "x-2131140091695276341:1879:ZEKE": {
+  "keep": false
+ },
+ "x-2131140091695276341:1881:ZEKE": {
+  "keep": false
+ },
+ "x-2131140091695276341:2446:HYPE": {
+  "keep": false
+ },
+ "x-2131140091695276341:2691:ANT": {
+  "keep": false
+ },
+ "x-2131140091695276341:2722:anthropic": {
+  "keep": false
+ },
+ "x-2131140091695276341:2908:BTC": {
+  "keep": false
+ },
+ "x-2131140091695276341:2994:HYPE": {
+  "keep": true,
+  "kind": "pick",
+  "target": "",
+  "line": 2980,
+  "quote": "I think hype is one of the crypto protocols that you can accumulate on an extended time frame"
+ },
+ "x-2131140091695276341:3220:SOL": {
+  "keep": false
+ },
+ "x-2128608789662241248:370:KATE": {
+  "keep": false
+ },
+ "x-2128608789662241248:370:kate": {
+  "keep": false
+ },
+ "x-2128608789662241248:545:crypto": {
+  "keep": false
+ },
+ "x-2128608789662241248:583:BTC": {
+  "keep": false
+ },
+ "x-2128608789662241248:586:BTC": {
+  "keep": false
+ },
+ "x-2128608789662241248:598:ANT": {
+  "keep": false
+ },
+ "x-2128608789662241248:618:anthropic": {
+  "keep": false
+ },
+ "x-2128608789662241248:642:HYPE": {
+  "keep": true
+ },
+ "x-2128608789662241248:645:ZEC": {
+  "keep": false
+ },
+ "x-2128608789662241248:687:ZEC": {
+  "keep": true,
+  "line": 688,
+  "quote": "i think even going into 2027 i think it's going to be something that you want to hold"
+ },
+ "x-2128608789662241248:691:HYPE": {
+  "keep": false
+ },
+ "x-2128608789662241248:800:SPACEX": {
+  "keep": false
+ },
+ "x-2128608789662241248:811:PUMP": {
+  "keep": false
+ },
+ "x-2118457515969032365:hand:2687:PUMP": {
+  "keep": true,
+  "by_hand": true,
+  "episode_id": "x-2118457515969032365",
+  "line": 2687,
+  "speaker": "Ansem",
+  "symbol": "PUMP",
+  "stance": "long",
+  "kind": "pick",
+  "quote": "I think it's still really undervalued based on how much money they're making and how much they're shipping on the mobile app side.",
+  "target": ""
+ },
+ "x-2118457515969032365:hand:2703:ZEC": {
+  "keep": true,
+  "by_hand": true,
+  "episode_id": "x-2118457515969032365",
+  "line": 2703,
+  "speaker": "Ansem",
+  "symbol": "ZEC",
+  "stance": "long",
+  "kind": "pick",
+  "quote": "And I do think next year, this is going to be one of the top-performing coins.",
+  "target": ""
+ },
+ "x-2128608789662241248:hand:551:BTC": {
+  "keep": true,
+  "by_hand": true,
+  "episode_id": "x-2128608789662241248",
+  "line": 551,
+  "speaker": "FaZe Banks",
+  "symbol": "BTC",
+  "stance": "long",
+  "kind": "holding",
+  "quote": "unironically the fucking thing i'm most down on is bitcoin my average entry in this last batch",
+  "target": ""
+ },
+ "x-2128608789662241248:hand:733:HYPE": {
+  "keep": true,
+  "by_hand": true,
+  "episode_id": "x-2128608789662241248",
+  "line": 733,
+  "speaker": "Ansem",
+  "symbol": "HYPE",
+  "stance": "long",
+  "kind": "holding",
+  "quote": "i have some hype i have some pump",
+  "target": ""
+ },
+ "x-2128608789662241248:hand:733:PUMP": {
+  "keep": true,
+  "by_hand": true,
+  "episode_id": "x-2128608789662241248",
+  "line": 733,
+  "speaker": "Ansem",
+  "symbol": "PUMP",
+  "stance": "long",
+  "kind": "holding",
+  "quote": "i have some hype i have some pump",
+  "target": ""
  }
 }
