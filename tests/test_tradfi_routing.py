@@ -281,3 +281,66 @@ class TestAPersonBeatsAVenue:
     def test_the_broadcast_still_wins_everything(self):
         assert corpus_for("what did ansem say about davos") == "podcast"
         assert corpus_for("did banks mention saylor on the show") == "podcast"
+
+
+class TestTheFounders:
+    """Added 30 Dec 2026: asked for by first name, by handle, and next to Elon."""
+
+    @pytest.fixture(autouse=True)
+    def the_shelf(self, monkeypatch, tmp_path):
+        from app import x_bot
+        shelf = tmp_path / "tradfi_episodes.json"
+        shelf.write_text(json.dumps([{"subject": s} for s in (
+            "Jeff Yan", "Anatoly Yakovenko", "Vitalik Buterin", "Zooko Wilcox",
+            "Alon", "Brian Armstrong", "Michael Saylor", "Balaji Srinivasan",
+            "Venice")]))
+        names = x_bot._tradfi_subjects(shelf)
+        monkeypatch.setattr(x_bot, "_TRADFI_PERSON", re.compile(
+            "(?i)" + "|".join(rf"\b{re.escape(n)}\b" for n in names)))
+
+    @pytest.mark.parametrize("question", [
+        "what did jeff yan say about builders",
+        "what did toly say about quantum",
+        "what does @VitalikButerin think about l2s",
+        "when did zooko talk about shielded supply",
+        "what did alon say about the pump token",
+        "what did toly say about elon",
+        "what did saylor say on lex fridman",
+        # One Zcash panel, shelved under one of the three who were asked.
+        "what did balaji say about zcash and communism",
+        "what did the winklevoss twins say about the zcash etf",
+        # Both were on the show, and both of these name the other room.
+        "what did brian armstrong tell nikhil kamath about stablecoins",
+        "what did erik voorhees tell raoul pal about private ai",
+    ])
+    def test_they_are_found_by_the_name_people_type(self, question):
+        assert corpus_for(question) == "tradfi"
+
+    @pytest.mark.parametrize("question", [
+        "what did elon say about vitalik",
+        "what does @elonmusk think of saylor",
+        "has musk ever talked about armstrong on the moon",
+    ])
+    def test_elon_named_first_is_elon(self, question):
+        assert corpus_for(question) == "elon"
+
+    @pytest.mark.parametrize("question", [
+        "what did ansem say about toly",
+        "what did banks say about jeff yan",
+        # Erik was on the show. The Venice recording here is two of his
+        # team on Bankless, and naming the company does not leave the show.
+        "what did erik voorhees say about venice",
+        "what is venice",
+        "what did brian armstrong say about base",
+        "what did ansem and brian armstrong say about katie miller",
+    ])
+    def test_the_hosts_still_win(self, question):
+        assert corpus_for(question) == "podcast"
+
+
+def test_the_record_is_not_told_it_is_market_bubble():
+    from app.podcast import RECORD_SYSTEM_PROMPT, PodcastIndex
+    made = PodcastIndex(namespace="tradfi")
+    assert made._system_prompt == RECORD_SYSTEM_PROMPT
+    assert "Ansem" not in RECORD_SYSTEM_PROMPT and "Market Bubble" not in RECORD_SYSTEM_PROMPT
+    assert "I couldn't find that in the archive" in RECORD_SYSTEM_PROMPT

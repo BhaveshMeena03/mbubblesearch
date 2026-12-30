@@ -130,7 +130,13 @@ _EXPAND_ALSO = {"zec": ["zeke"], "zcash": ["zeke"],
                 # People type it as two words as often as one.
                 "ansem hackathon": ["anthem hack", "answer hack"],
                 "ansem hack": ["anthem hack", "answer hack"],
-                "ansemhack": ["ansem hack", "ansem hackathon"]}
+                "ansemhack": ["ansem hack", "ansem hackathon"],
+                # Asked as a verb, transcribed as a noun: "why hyperliquid
+                # buys back the token" missed Jeff Yan's whole answer.
+                "buys back": ["buyback", "buybacks"],
+                "buy back": ["buyback", "buybacks"],
+                "buying back": ["buyback", "buybacks"],
+                "bought back": ["buyback", "buybacks"]}
 
 _ALTERNATION = "|".join(
     re.escape(k) for k in sorted(_ALIASES, key=len, reverse=True))

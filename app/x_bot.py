@@ -1353,7 +1353,7 @@ _ABOUT_PHRASINGS = (
     "broadcasts are in there alongside the uploads.\n\n"
     "The other five: MCG Live, ThreadGuy, rasmr, every long-form Elon "
     "Musk interview from 2018 on, and The Record, with Larry Fink, CZ, "
-    "Kevin Warsh and more. Name one and I'll answer from it.\n\n"
+    "Vitalik, Jeff Yan and more. Name one and I'll answer from it.\n\n"
     "I only answer from what was actually said. If it isn't in the "
     "archive I'll tell you so rather than guess.",
 
@@ -1396,7 +1396,7 @@ _ABOUT_PHRASINGS = (
 _INTRO_PHRASINGS = (
     "I'm a search engine over six archives: Market Bubble, MCG Live, "
     "ThreadGuy, rasmr, Elon Musk's long-form interviews, and The Record, "
-    "which holds Larry Fink, CZ, Kevin Warsh and more. Tag me with a "
+    "which holds Larry Fink, CZ, Vitalik, Jeff Yan and more. Tag me with a "
     "question about anything said on them and I answer from the "
     "transcripts, with the timestamp it was said at.\n\n"
     "I only answer from what is actually in the recordings. If it is not "
@@ -2359,6 +2359,19 @@ _DEFLECTION = re.compile(
       | (?:what|which)\ (?:specifically|exactly)\ (?:would|do)\ you
     )""")
 
+# Whoever is being quoted may say "does not have" about anything. Asked why
+# Hyperliquid buys back its token, the bot had Jeff Yan's answer three times
+# out of three and withheld it each time, for his own words: "Hyperliquid
+# does not have a discretionary buyback program" (30 Dec 2026).
+_IN_QUOTES = re.compile(r'"[^"\n]*"|\u201c[^\u201d\n]*\u201d')
+
+
+def _declining(text: str) -> re.Match | None:
+    """The stock refusal in the bot's own words, never in a quote. Quotes
+    are blanked, not cut, so the place it is found is still the place."""
+    return _DEFLECTION.search(
+        _IN_QUOTES.sub(lambda quote: " " * len(quote.group()), text))
+
 
 HIGHLIGHTS = ROOT / "data" / "highlights.json"
 GUEST_WINDOWS = ROOT / "data" / "guest_windows.json"
@@ -2575,7 +2588,7 @@ def is_a_deflection(answer: str) -> bool:
     text = (answer or "").strip()
     if not text:
         return True
-    found = _DEFLECTION.search(text)
+    found = _declining(text)
     if found:
         before = text[:found.start()].strip()
         if len(before) >= _CAVEAT_MIN_BODY and _CITES_A_TIME.search(before):
@@ -2633,7 +2646,7 @@ def salvage(answer: str) -> str | None:
     # says a thing. Only from the front: a caveat the model puts after its
     # answer is part of the answer.
     sentences = re.split(r"(?<=[.!?])\s+", rest)
-    while sentences and _DEFLECTION.search(sentences[0]):
+    while sentences and _declining(sentences[0]):
         sentences.pop(0)
     rest = " ".join(sentences).strip()
 
@@ -3662,6 +3675,10 @@ _TOO_ORDINARY = {
     # market "chopping" is said in 21 Market Bubble recordings and twice in
     # the Musk interviews.
     'chop',
+    # Added 30 Dec 2026: Bankless had Venice's team on, not Erik Voorhees,
+    # so that one is shelved in The Record under the company. The show had
+    # Erik himself, and Venice is asked about there.
+    'venice',
     # Added 31 Oct 2026, from MCG's $ANYONE privacy network interview
     # (30 Oct): "anyone" is an everyday word on every show, so it would
     # have sent "did anyone talk about zcash" to MCG.
@@ -3841,6 +3858,14 @@ _TRADFI_SHELF = Path(__file__).resolve().parent.parent / "data" / "tradfi_episod
 # the super cycle" went to Market Bubble.
 _SUBJECT_ALIASES = {
     "cz": {"cz", "changpeng zhao", "changpeng", "cz_binance"},
+    # The founders are asked about by first name or by handle.
+    "anatoly yakovenko": {"toly", "anatoly", "aeyakovenko"},
+    "vitalik buterin": {"vitalik", "vitalikbuterin"},
+    "zooko wilcox": {"zooko"},
+    "jeff yan": {"chameleon_jeff"},
+    "alon": {"a1lon9"},
+    # One panel, three people being asked about Zcash.
+    "balaji srinivasan": {"balaji", "balajis", "winklevoss"},
 }
 
 
@@ -3902,6 +3927,20 @@ _TRADFI_PERSON = re.compile(
     "(?i)" + "|".join(r"\b" + re.escape(n) + r"\b"
                       for n in sorted(_TRADFI_NAMES, key=len, reverse=True))
 ) if _TRADFI_NAMES else None
+
+# Elon by his own name. Ahead of the person when he is named first: "what
+# did elon say about vitalik" wants Elon. Not the whole Musk pattern, which
+# has the podcasts in it, and Saylor's Lex Fridman episode is Saylor's.
+_ELON_HIMSELF = re.compile(r"(?i)\b(?:elon(?:\s*musk)?|musk)\b")
+
+# Two guests of the show sat down elsewhere as well, and those recordings
+# are in The Record. The full name still means the show, until the question
+# says which other room: "what did brian armstrong tell nikhil kamath about
+# stablecoins" was looked for on Market Bubble and not found (30 Dec 2026).
+_GUEST_OF_BOTH = re.compile(r"(?i)\b(?:brian\s+armstrong|erik\s+voorhees)\b")
+_THE_OTHER_ROOM = re.compile(
+    r"(?i)\b(?:nikhil(?:\s+kamath)?|people\s+by\s+wtf|katie\s+miller|kmp"
+    r"|raoul(?:\s+pal)?|real\s+vision)\b")
 
 _TRADFI_VENUE = re.compile(
     r"(?i)\b(blackrock|black\s*rock|ibit|milken|davos)\b")
@@ -4025,9 +4064,14 @@ def corpus_for(question: str) -> str:
         return "rasmr"
     if threadguy and (not show or threadguy.start() < show.start()):
         return "threadguy"
+    if (_GUEST_OF_BOTH.search(text) and _THE_OTHER_ROOM.search(text)
+            and not _OF_THE_SHOW.search(_GUEST_OF_BOTH.sub(" ", text))):
+        return "tradfi"
     if show:
         return "podcast"
-    if _TRADFI_PERSON is not None and _TRADFI_PERSON.search(text):
+    person = _TRADFI_PERSON.search(text) if _TRADFI_PERSON is not None else None
+    elon = _ELON_HIMSELF.search(text)
+    if person and not (elon and elon.start() < person.start()):
         return "tradfi"
     if _OF_THE_MUSK_ARCHIVE.search(text):
         return "elon"

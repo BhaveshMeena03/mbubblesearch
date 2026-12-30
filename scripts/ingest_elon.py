@@ -161,6 +161,18 @@ SOURCES = [
      "Exclusive CMG interview with Tesla CEO Elon Musk"),
     ("AQnwQHMnCrE", "The Builders with Walter Isaacson", "2026-10-20",
      "Elon Musk: The End of Work, the Death of Money, and a World Run by AI"),
+    # Added 30 Dec 2026, each on the channel that recorded it. TomorrowX has
+    # two people asking the questions, Gavin Baker and Antonio Gracias. The
+    # other two carry the show after YouTube's own title: without it "what
+    # did elon tell tim pool" found nothing, the title never says his name.
+    ("DY8clym2-jQ", "iConnections", "2026-11-19",
+     "Elon Musk on Why the Future Should Make You Glad to Be Alive | "
+     "TomorrowX Summit"),
+    ("-c2zvob2TN0", "Tablet Magazine", "2026-12-01",
+     "Elon Musk on God, AI and the Future of Humanity | God Coded, "
+     "Tablet Magazine"),
+    ("JtqP8AufO64", "Tim Pool Show", "2026-12-07",
+     "The Singularity is Here with Elon Musk | Tim Pool Show"),
 ]
 
 

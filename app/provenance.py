@@ -137,6 +137,9 @@ PUBLISHERS = frozenset({
     # Walter Isaacson's own show, and China Media Group's English channel
     # for the interview CMG recorded. Checked by channel on 6 Nov 2026.
     "The Builders with Walter Isaacson", "CGTN",
+    # The summit's own organiser, Tablet's own series and Tim Pool's own
+    # show. Checked by channel on 30 Dec 2026.
+    "iConnections", "Tablet Magazine", "Tim Pool Show",
 })
 
 

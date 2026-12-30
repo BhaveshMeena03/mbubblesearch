@@ -17,7 +17,7 @@ meaning:
 | [ThreadGuy](https://search.lexthedev.com/threadguy) | The daily market open streams and the interviews. |
 | [rasmr](https://search.lexthedev.com/rasmr) | His daily streams on X and YouTube, and his interviews. Most streams are paired with their X broadcast, so a moment opens on either at the same second. |
 | [Elon Musk](https://search.lexthedev.com/elon) | His long-form interviews, 2018 to 2026: Rogan, Lex Fridman, Dwarkesh Patel, All-In, the Economist. |
-| [The Record](https://search.lexthedev.com/finance) | Our own collection, not a show: interviews and press conferences from the people who run the money, 2014 to 2026. Fink, Dalio, Powell, Warsh, Dimon, Cathie Wood, Schwarzman, Saylor, Raoul Pal, CZ. |
+| [The Record](https://search.lexthedev.com/finance) | Our own collection, not a show: interviews and press conferences from the people who run the money and the people who built crypto, 2014 to 2026. Fink, Dalio, Powell, Warsh, Dimon, Cathie Wood, Schwarzman, Saylor, Raoul Pal, CZ, Jeff Yan, Toly, Vitalik, Zooko, Alon, Brian Armstrong, Erik Voorhees. |
 
 The front door sends one question to all six and the archive that knows
 answers, with the sentence and a link that plays the recording at that

@@ -2031,6 +2031,35 @@ def test_real_answers_are_not_mistaken_for_deflections(answer):
     assert not is_a_deflection(answer)
 
 
+# The first is what the bot wrote about Jeff Yan and then withheld, three
+# times out of three, over a phrase that was his.
+@pytest.mark.parametrize("answer", [
+    ("Jeff Yan pushed back on the criticism that Hyperliquid should time its "
+     "buybacks, saying the protocol \"does not have a discretionary buyback "
+     "program\" (35:25, 19 Feb 2026)."),
+    "Around 12:30 he said \"I don't have a position in it at all\".",
+    "Around 12:30 he said \u201cwe did not discuss it with them\u201d.",
+    "\"They did not mention us once,\" Banks said at 41:07.",
+])
+def test_a_speakers_own_words_are_not_the_bot_declining(answer):
+    from app.x_bot import is_a_deflection
+
+    assert not is_a_deflection(answer)
+
+
+@pytest.mark.parametrize("answer", [
+    # The refusal is the bot's; the quote beside it changes nothing.
+    "I don't have enough information about \"hyperliquid buybacks\", 1:31:26.",
+    "The excerpts don't contain \"buyback\" anywhere, around 1:31:26.",
+    # A quote that never closes does not hide what follows it.
+    "He said \"hello.\nThe excerpts don't mention that, around 1:31:26.",
+])
+def test_a_refusal_beside_a_quote_is_still_a_refusal(answer):
+    from app.x_bot import is_a_deflection
+
+    assert is_a_deflection(answer)
+
+
 # Every one of these is a real answer the sweep caught being withheld:
 # six hundred to a thousand characters, citing real moments, held back
 # because of the sentence it ends on. The qualifier is the honest part --

@@ -116,6 +116,12 @@ class TestQueryExpansion:
     def test_it_does_not_expand_what_is_already_mangled(self):
         assert expand("what did ansem say about salana") == []
 
+    @pytest.mark.parametrize("asked", ["buys back", "buy back", "buying back", "bought back"])
+    def test_a_buyback_asked_as_a_verb_reaches_the_noun(self, asked):
+        out = expand(f"why hyperliquid {asked} the token")
+        assert "why hyperliquid buyback the token" in out
+        assert "why hyperliquid buybacks the token" in out
+
 
 class TestRetrievalActuallyRunsTheExpansion:
     """Calling it, not grepping for it.

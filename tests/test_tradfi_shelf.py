@@ -90,3 +90,11 @@ def test_one_passing_mention_is_not_the_room_addressing_somebody():
     said = [{"t": 0.0, "text": "I spoke to Chair Powell about this last week."},
             {"t": 8.0, "text": "And the chairman and CEO of the bank agreed."}]
     assert someone_else(said, "Jamie Dimon") is None
+
+
+def test_two_chairs_named_together_are_not_being_spoken_to():
+    said = [{"t": 0.0, "text": "We're meeting with Chair Atkins and Chair Selig."},
+            {"t": 9.0, "text": "He appointed Chair Atkins and Chair Selig."}]
+    assert someone_else(said, "Brian Armstrong") is None
+    said.append({"t": 20.0, "text": "Thank you, Chair Atkins. Chair Atkins, go on."})
+    assert someone_else(said, "Brian Armstrong") == "Atkins (2 times)"

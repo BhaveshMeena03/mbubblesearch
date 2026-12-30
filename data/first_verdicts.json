@@ -2,7 +2,8 @@
  "rejected": {
   "jupiter": {
    "show:elon": "the planet",
-   "6AHw-0SLmXo": "a jewellery auction"
+   "6AHw-0SLmXo": "a jewellery auction",
+   "WeRh589I76o": "an advert"
   },
   "avalanche": {
    "c3E91-RGjQE": "an avalanche of political support"
@@ -60,6 +61,24 @@
   "leopold": {
    "UxKnMBWB77E": "cannot be made out",
    "pPn3lsVD8iA": "cannot be made out"
+  },
+  "arbitrum": {
+   "G6bHIO_PsEM": "an advert"
+  },
+  "morpho": {
+   "G6bHIO_PsEM": "an advert"
+  },
+  "eigenlayer": {
+   "G6bHIO_PsEM": "an advert"
+  },
+  "berachain": {
+   "G6bHIO_PsEM": "an advert"
+  },
+  "megaeth": {
+   "7ttIdA-wNa0": "an advert"
+  },
+  "tokenized-stocks": {
+   "7ttIdA-wNa0": "an advert"
   }
  },
  "read": {
@@ -94,14 +113,14 @@
    "rasmr": "RzLX2brI6pw@134",
    "mcg": "c8_sczVlVro@1874",
    "podcast": "PGxFNwh0TV4@959",
-   "tradfi": "JIy41cXj8lo@772"
+   "tradfi": "WeRh589I76o@13"
   },
   "zcash": {
    "ansem": "w1zFOeqaDJY@1117",
    "threadguy": "5RnTRZiTekM@1330",
    "mcg": "1goUsPTXEtQ@13760",
    "rasmr": "3b2-3Bwgctg@441",
-   "tradfi": "q15uDEi5_Jg@964",
+   "tradfi": "rNSnYIjoqOM@2183",
    "podcast": "x-2052486417154969659@966"
   },
   "pump-fun": {
@@ -109,13 +128,15 @@
    "threadguy": "u6lowwye4mo@6",
    "rasmr": "264H4f0QGKU@1184",
    "mcg": "PhcQTJyWlgs@726",
-   "podcast": "x-2057559650166559016@8381"
+   "podcast": "x-2057559650166559016@8381",
+   "tradfi": "G6bHIO_PsEM@7"
   },
   "venice": {
    "mcg": "aiQjCpG5wTI@10628",
    "threadguy": "84G-QwMas-g@398",
    "podcast": "x-2052486417154969659@2282",
-   "rasmr": "7xSP7pr1obk@14408"
+   "rasmr": "7xSP7pr1obk@14408",
+   "tradfi": "7ttIdA-wNa0@1441"
   },
   "monero": {
    "tradfi": "mC43pZkpTec@12156",
@@ -145,7 +166,8 @@
    "threadguy": "HcTbyMPG8V0@1325",
    "rasmr": "Zyhp2AN-yU4@3040",
    "mcg": "PhcQTJyWlgs@726",
-   "podcast": "x-2052486417154969659@8363"
+   "podcast": "x-2052486417154969659@8363",
+   "tradfi": "G6bHIO_PsEM@604"
   },
   "fartcoin": {
    "threadguy": "ZoutWsfaoaM@699",
@@ -159,7 +181,7 @@
    "threadguy": "6AHw-0SLmXo@454",
    "rasmr": "oxUKp1XHyUo@290",
    "mcg": "FVSdhpK8Lvs@1322",
-   "tradfi": "q15uDEi5_Jg@5468",
+   "tradfi": "WeRh589I76o@203",
    "podcast": "pzHuoZ4t6pQ@1974"
   },
   "dogwifhat": {
@@ -202,7 +224,7 @@
    "threadguy": "HcTbyMPG8V0@1343",
    "rasmr": "RzLX2brI6pw@380",
    "mcg": "c8_sczVlVro@195",
-   "tradfi": "q15uDEi5_Jg@916",
+   "tradfi": "G6bHIO_PsEM@663",
    "podcast": "x-2070244072342827487@4441"
   },
   "jito": {
@@ -217,7 +239,8 @@
    "threadguy": "HcTbyMPG8V0@2059",
    "rasmr": "FFBZbsjdieE@1544",
    "mcg": "PhcQTJyWlgs@1321",
-   "podcast": "x-2098149424623132694@4490"
+   "podcast": "x-2098149424623132694@4490",
+   "tradfi": "G6bHIO_PsEM@3071"
   },
   "meteora": {
    "ansem": "jS5KF6j4-d4@1110",
@@ -253,7 +276,7 @@
    "rasmr": "GjKC30QonH8@669",
    "mcg": "siZ8uErRtiQ@347",
    "podcast": "x-2062633295792271762@4525",
-   "tradfi": "h5TP6tAVP24@2640"
+   "tradfi": "G6bHIO_PsEM@3077"
   },
   "chainlink": {
    "ansem": "LMUKBkRVVhw@866",
@@ -283,7 +306,7 @@
    "threadguy": "HcTbyMPG8V0@671",
    "rasmr": "EBtOGfuN5lY@3410",
    "mcg": "ci0xzN_3tpQ@9110",
-   "tradfi": "q15uDEi5_Jg@3135",
+   "tradfi": "G6bHIO_PsEM@3391",
    "podcast": "x-2070244072342827487@4488"
   },
   "bittensor": {
@@ -345,7 +368,7 @@
    "ansem": "w1zFOeqaDJY@1218",
    "threadguy": "HcTbyMPG8V0@2534",
    "mcg": "Y-N0ElH4EpY@5758",
-   "tradfi": "q15uDEi5_Jg@4660",
+   "tradfi": "G6bHIO_PsEM@495",
    "podcast": "pzHuoZ4t6pQ@114",
    "rasmr": "EPc4mYNFBEU@669"
   },
@@ -366,7 +389,8 @@
    "threadguy": "NR3AfMITH8w@857",
    "mcg": "cps1bWx9SrY@7865",
    "rasmr": "qOuF2L-UcHE@211",
-   "podcast": "x-2113369914467864972@9214"
+   "podcast": "x-2113369914467864972@9214",
+   "tradfi": "rNSnYIjoqOM@2005"
   },
   "collector-crypt": {
    "threadguy": "GpRo2tOGrXQ@53",
@@ -388,7 +412,8 @@
    "podcast": "x-2057559650166559016@10211",
    "rasmr": "xG9p-aD8Wm8@366",
    "mcg": "Mwp0GbhnqLI@890",
-   "ansem": "x-2116134237971915020@1661"
+   "ansem": "x-2116134237971915020@1661",
+   "tradfi": "GqJhyuIgd1s@885"
   },
   "sandisk": {
    "threadguy": "wCEKxW669KU@7172",
@@ -482,7 +507,8 @@
    "threadguy": "UxKnMBWB77E@5522",
    "podcast": "x-2067707414028382656@15707",
    "mcg": "mGoC6fp3r4c@90",
-   "rasmr": "_SqVCaCnYhM@3882"
+   "rasmr": "_SqVCaCnYhM@3882",
+   "tradfi": "GqJhyuIgd1s@167"
   },
   "hims": {
    "threadguy": "s_mii70KyqM@1294",
@@ -534,14 +560,14 @@
    "elon": "O4wBUysNe2k@11032",
    "rasmr": "nhZtS3uT63A@2305",
    "podcast": "PGxFNwh0TV4@980",
-   "tradfi": "u5L9oGtwZAU@1414",
+   "tradfi": "G6bHIO_PsEM@4110",
    "ansem": "x-2128603626633388181@2335"
   },
   "kalshi": {
    "threadguy": "ci-RJztE3GM@155",
    "mcg": "IEthkGXrbtk@356",
    "rasmr": "nhZtS3uT63A@3107",
-   "tradfi": "u5L9oGtwZAU@1414",
+   "tradfi": "2cC9IjixIww@3704",
    "podcast": "x-2088002434253922358@10012"
   },
   "bullpen": {
@@ -566,14 +592,16 @@
    "threadguy": "DItmwHSVUjQ@87",
    "rasmr": "RzLX2brI6pw@380",
    "mcg": "PhcQTJyWlgs@1354",
-   "podcast": "x-2075316750439338088@4553"
+   "podcast": "x-2075316750439338088@4553",
+   "tradfi": "G6bHIO_PsEM@2098"
   },
   "phantom": {
    "ansem": "9DLamauYUYc@880",
    "threadguy": "6AHw-0SLmXo@4166",
    "rasmr": "CRyObEBe0J4@513",
    "mcg": "dip3t4iHj34@339",
-   "podcast": "PGxFNwh0TV4@2299"
+   "podcast": "PGxFNwh0TV4@2299",
+   "tradfi": "G6bHIO_PsEM@663"
   },
   "usepod": {
    "mcg": "TaEh6syo3GY@10695",
@@ -607,7 +635,8 @@
    "threadguy": "u6lowwye4mo@927",
    "podcast": "F4OhqZjtVkY@7312",
    "mcg": "IL0OeBGGeaY@12083",
-   "rasmr": "2bev0UDp79Y@6335"
+   "rasmr": "2bev0UDp79Y@6335",
+   "tradfi": "G6bHIO_PsEM@745"
   },
   "celestia": {
    "ansem": "OgeBT5eQQlk@1387",
@@ -648,7 +677,7 @@
    "mcg": "SoMRInhdmys@29",
    "threadguy": "mxYwTAI7ads@2398",
    "podcast": "2GfdXFiTJ-A@1793",
-   "tradfi": "Bu0xNDLNORU@3140"
+   "tradfi": "nCpeLLNxl-g@2129"
   },
   "chatgpt": {
    "ansem": "OgeBT5eQQlk@2766",
@@ -681,19 +710,20 @@
   "clarity-act": {
    "threadguy": "Cul6AYG_KlM@789",
    "mcg": "siZ8uErRtiQ@985",
-   "tradfi": "q15uDEi5_Jg@6296",
+   "tradfi": "KV_qe_YAGoQ@816",
    "podcast": "x-2052486417154969659@1055",
    "rasmr": "7xSP7pr1obk@15329"
   },
   "genius-act": {
    "threadguy": "R0JNxCIhabk@1516",
    "mcg": "56LF5PHOXms@5769",
-   "podcast": "x-2080390322110992735@8747"
+   "podcast": "x-2080390322110992735@8747",
+   "tradfi": "KV_qe_YAGoQ@70"
   },
   "quantum": {
    "threadguy": "zRoM3xmAFXk@621",
    "mcg": "sx4XO5IjYQ0@1183",
-   "tradfi": "J85O-ckNxCw@5414",
+   "tradfi": "rNSnYIjoqOM@2747",
    "podcast": "x-2052486417154969659@1769",
    "rasmr": "eNYgyvAXIeE@5021"
   },
@@ -720,7 +750,8 @@
    "threadguy": "fxj33DioeJg@2705",
    "mcg": "DoIrsWxNQTk@3202",
    "rasmr": "QvfhujsOFBw@1081",
-   "podcast": "x-2052486417154969659@3100"
+   "podcast": "x-2052486417154969659@3100",
+   "tradfi": "7ttIdA-wNa0@1372"
   },
   "moltbook": {
    "threadguy": "fxj33DioeJg@1116",
@@ -776,20 +807,22 @@
    "threadguy": "-A0rmPYG0s0@4032",
    "rasmr": "Blz4eSRaPtk@1812",
    "mcg": "PhcQTJyWlgs@588",
-   "podcast": "PGxFNwh0TV4@2484"
+   "podcast": "PGxFNwh0TV4@2484",
+   "elon": "JtqP8AufO64@1083"
   },
   "x402": {
    "mcg": "aJSUaEZEZiM@1568",
    "threadguy": "YwQEe7Yvzik@7953",
    "podcast": "x-2075316750439338088@15276",
-   "rasmr": "LyFdbgAbccY@8140"
+   "rasmr": "LyFdbgAbccY@8140",
+   "tradfi": "7ttIdA-wNa0@2809"
   },
   "prediction-markets": {
    "ansem": "OgeBT5eQQlk@2841",
    "threadguy": "db5A6C6CxZw@8423",
    "mcg": "dip3t4iHj34@2518",
    "rasmr": "3b2-3Bwgctg@996",
-   "tradfi": "q15uDEi5_Jg@4039",
+   "tradfi": "rNSnYIjoqOM@213",
    "podcast": "PGxFNwh0TV4@3812"
   },
   "world-liberty": {
@@ -834,11 +867,13 @@
    "threadguy": "nEIzHWTfci0@554",
    "rasmr": "nQFTilAyFog@1590",
    "podcast": "ryqSjwVqNko@1172",
-   "mcg": "aX1kQU5mgwM@6493"
+   "mcg": "aX1kQU5mgwM@6493",
+   "tradfi": "7ttIdA-wNa0@888"
   }
  },
  "after": {
-  "bullpen|PuhcmPK882U": 4130
+  "bullpen|PuhcmPK882U": 4130,
+  "uniswap|G6bHIO_PsEM": 360
  },
  "by": {
   "hyperliquid|KcazozbZHd0@3383": "Joe McCann",

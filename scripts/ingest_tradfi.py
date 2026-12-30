@@ -91,6 +91,9 @@ def shelf() -> list[dict]:
 
 
 _ADDRESSED = re.compile(r"\bChair(?:man|woman)?\s+([A-Z][a-z]{2,})\b")
+_TWO_CHAIRS = re.compile(
+    r"\bChair(?:man|woman)?\s+[A-Z][a-z]{2,}\s+and\s+"
+    r"Chair(?:man|woman)?\s+[A-Z][a-z]{2,}\b")
 
 
 def someone_else(segments: list[dict], subject: str) -> str | None:
@@ -104,8 +107,11 @@ def someone_else(segments: list[dict], subject: str) -> str | None:
     It can stop a recording that is fine: an interview that mentions
     "Chair Powell" in passing is still the interviewee's. That costs a
     second look and --subject-checked; the other mistake cost ten weeks.
+    Two chairs named together are being talked about, not talked to: Brian
+    Armstrong said "Chair Atkins and Chair Selig" twice.
     """
     said = " ".join(s.get("text", "") for s in segments)
+    said = _TWO_CHAIRS.sub(" ", said)
     names = collections.Counter(_ADDRESSED.findall(said))
     for name, count in names.most_common():
         if count >= 2 and name.lower() not in subject.lower():
