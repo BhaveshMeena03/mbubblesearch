@@ -218,6 +218,12 @@ def test_the_reply_quotes_him_dates_it_and_links_our_page_for_the_post(tmp_path)
     assert not show.asked
 
 
+def test_a_link_under_the_question_is_not_searched_for(tmp_path):
+    his = Posts(GOOD)
+    asyncio.run(build(tmp_path, his).compose(mention(ASK + "\n\nhttps://t.co/HyFfK9o3BW")))
+    assert his.asked and "http" not in str(his.asked)
+
+
 def test_a_question_about_the_show_never_reaches_his_posts(tmp_path):
     show, his = Recorder("show"), Posts(GOOD)
     asyncio.run(build(tmp_path, his, show).compose(

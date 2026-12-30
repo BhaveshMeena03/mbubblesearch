@@ -76,7 +76,7 @@
     <div class="box"><div class="q" id="q"></div><div class="go mono" id="go">ASK</div></div>
   </div>
   <div class="foot">
-    <div class="promises mono"><span>cited to the second</span><span>no login</span><span>free</span></div>
+    <div class="promises mono"><span id="promise">cited to the second</span><span>no login</span><span>free</span></div>
     <div class="site mono" id="site"></div>
   </div>
 <script>
@@ -114,9 +114,9 @@
       sub: "Every time Ansem or FaZe Banks said on air that he owned something, named a pick or put a number on it. Quoted word for word, priced from that night to today.",
       q: "the quote, the second he said it, the price since", go: "WATCH"},
     posts: {room: "Ansem's posts", accent: "#16c784", path: "/posts",
-      head: "What Ansem wrote, <em>not what he said</em>.",
-      sub: "His own posts on X, searchable. Every answer is quoted as he wrote it, with its date and a link to the post.",
-      q: "when did he say solana goes to six hundred"},
+      head: "Ansem tweeted it. <em>Find it.</em>",
+      sub: "Ask about any coin or any day and get his own words back, with the date and a link to the post.",
+      q: "when did he first post about zcash", promise: "quoted and dated"},
     guests: {room: "guests", accent: "#16c784", path: "/guests",
       head: "Who came on, <em>and what they said</em>.",
       sub: "The guests of Market Bubble, each on a page of their own. Quoted word for word in their own voice, every line linked to the second it was said.",
@@ -158,6 +158,7 @@
   document.getElementById("sub").textContent = p.sub;
   document.getElementById("q").textContent = p.q;
   if (p.go) document.getElementById("go").textContent = p.go;
+  if (p.promise) document.getElementById("promise").textContent = p.promise;
   document.getElementById("site").textContent = "search.lexthedev.com" + p.path;
 </script>
 </body></html>

@@ -5445,6 +5445,9 @@ class MentionBot:
         cannot judge one. This has its own: every quotation has to be in
         the posts and every date has to be one of theirs (posts.cited_post).
         """
+        # A link under the question is not part of it. Searched for with the
+        # rest, it left one post about eth where there were seven.
+        question = " ".join(re.sub(r"https?://\S+", " ", question).split())
         result, cited = await posts.answered(
             self._posts_index, question, tries=3, masked=soften,
             instruction=posts_style(self._post_limit), model=self._search_model)

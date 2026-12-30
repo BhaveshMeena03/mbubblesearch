@@ -195,7 +195,10 @@ Rules:
 1. Answer strictly from the posts. If they do not contain the answer, \
 reply with exactly "{NOT_FOUND}" and nothing else. Never say that he did \
 not write about something: you are shown a handful of posts from a \
-limited stretch of time, not everything he has written. Do not use \
+limited stretch of time, not everything he has written. For the same \
+reason never call a post his only one about something, and never say where \
+a run of his posts starts or stops unless the note after the question \
+gives it. Do not use \
 outside knowledge about {AUTHOR}, prices or events, however well known, \
 and do not guess.
 2. Cite the date. Say when he wrote each thing you use ("on 25 September \
@@ -203,7 +206,9 @@ and do not guess.
 given the addresses, and the page shows each post beside its own link.
 3. Quote him exactly. Words inside quotation marks must be his words as \
 written, with his spelling, slang and lower case. Do not tidy them. If you \
-summarise, do not use quotation marks.
+summarise, do not use quotation marks. In the posts, &amp; &lt; and \
+&gt; are only how &, < and > are stored: write the plain character and \
+never remark on it.
 4. A reply or a quote is half of an exchange and you are shown only his \
 half. Say what he wrote, and that he wrote it in a reply or above a post \
 he quoted. The words are his: never write "he quoted a post saying" in \
@@ -431,6 +436,20 @@ def dates_in(text: str) -> list[str]:
     return found
 
 
+# "That was his only December 2026 post about eth", under a right quotation,
+# with six more from that month left out.
+_THE_ONLY_ONE = re.compile(
+    r"\b(?:only|sole)\s+(?:[\w$'’-]+\s+){0,5}?(?:posts?|tweets?|mentions?|times?|one)\b"
+    r"|\bno other (?:posts?|tweets?|mentions?)\b|\bnothing else\b"
+    r"|\bnever (?:wrote|posted|tweeted|mentioned)\b", re.I)
+
+# "The newest is from 29 August 2026", with a newer one left out. Fine when
+# the search worked the order out, or as "the latest one I found".
+_AN_END = re.compile(
+    r"\b(?:the|his)\s+(?:very\s+)?(?:newest|latest|oldest|earliest|most recent)\b"
+    r"(?!\s+(?:[\w$]+\s+){0,3}I\s+(?:found|can|could))", re.I)
+
+
 def check(answer: str, hits: list[PodcastHit], question: str = "",
           masked=None) -> tuple[PodcastHit | None, str]:
     """(the post an answer rests on, "") or (None, what is wrong with it).
@@ -491,6 +510,12 @@ def check(answer: str, hits: list[PodcastHit], question: str = "",
     if told and told.number and not re.search(
             rf"(?<![\d,.])(?:{told.number:,}|{told.number})(?![\d,]*\d)", straight):
         return None, f"it does not give the count, {told.number:,}"
+    around = _QUOTED.sub(" ", straight)
+    if not (told and told.number == 1) and _THE_ONLY_ONE.search(around):
+        return None, "it calls a post his only one, and you were shown a few of his posts, not all"
+    if not (told and (told.must or told.number or told.days)) and _AN_END.search(around):
+        return None, ("it calls a post his newest or his oldest, and you were shown a few of his "
+                      "posts, not all")
     return first or next((h for d in given for h in hits if h.published_at == d), None), ""
 
 
@@ -753,15 +778,19 @@ class PostsIndex(PodcastIndex):
         return await self._these(ids[:MAX_BY_WORD])
 
     async def _these(self, ids) -> list[PodcastHit]:
-        """Posts by their number in the index, in the order asked for."""
-        if not ids:
-            return []
-        try:
-            rows = await self._fetch(list(ids))
-        except Exception as exc:                                # noqa: BLE001
-            logger.warning("could not read posts by number (%s) — going on without them",
-                           type(exc).__name__)
-            return []
+        """Posts by their number in the index, in the order asked for.
+
+        Asked twice. Without them "his last tweet about solana" is whatever
+        matched the words best: 6 September 2026 it said, with one from
+        27 December in the index."""
+        rows = {}
+        for left in (1, 0) if ids else ():
+            try:
+                rows = await self._fetch(list(ids))
+                break
+            except Exception as exc:                            # noqa: BLE001
+                logger.warning("could not read posts by number (%s), %s", type(exc).__name__,
+                               "asking again" if left else "going on without them")
         hits = [to_hit(rows[i]) for i in ids if i in rows]
         return [h for h in hits if h is not None]
 

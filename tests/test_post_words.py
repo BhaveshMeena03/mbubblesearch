@@ -12,7 +12,7 @@ import gzip
 import json
 import re
 import sys
-from datetime import UTC, datetime
+from datetime import UTC, date, datetime
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -25,7 +25,7 @@ from app import post_words, posts  # noqa: E402
 from app.config import Settings  # noqa: E402
 from app.post_words import PostWords  # noqa: E402
 from app.posts import PostsIndex  # noqa: E402
-from app.schemas import PodcastSearchResponse  # noqa: E402
+from app.schemas import PodcastHit, PodcastSearchResponse  # noqa: E402
 from app.terms import TermIndex  # noqa: E402
 
 SUBJECTS = json.loads((ROOT / "data" / "first_subjects.json").read_text())
@@ -180,6 +180,19 @@ def test_without_the_file_nothing_is_claimed():
 ])
 def test_the_days_a_question_asks_about(question, days):
     assert post_words.span(question, FIRST, LAST) == days
+
+
+def test_yesterday_is_a_day_like_any_other():
+    # "His posts do not cover yesterday", on the day after the newest one.
+    asked = "what did ansem tweet about hype yesterday?"
+    assert post_words.span(asked, FIRST, "2026-12-29", date(2026, 12, 30)) == (
+        "2026-12-29", "2026-12-29")
+    assert post_words.topic(asked, ("2026-12-29", "2026-12-29")) == "hype"
+
+
+def test_a_link_is_not_what_was_asked():
+    asked = "what did ansem tweet about eth? https://t.co/HyFfK9o3BW"
+    assert post_words.topic(asked) == "eth?"
 
 
 @pytest.mark.parametrize("question,about", [
@@ -369,6 +382,58 @@ def test_the_page_still_gives_an_answer_that_only_leaves_the_dates_out(index, mo
     result, _ = shows(index, monkeypatch, "He has been for it and against it.",
                       question="what does he think of zcash")
     assert result.answer == "He has been for it and against it." and result.hits
+
+
+@pytest.mark.parametrize("claim", [
+    "That was his only May 2025 post about zcash.", "It is the only time he mentioned it.",
+    "He wrote nothing else about it.", "There is no other post on it.", "He never posted about it again."])
+def test_a_post_is_never_called_his_only_one(index, monkeypatch, claim):
+    # The bot did on 30 December 2026: "his only December 2026 post about
+    # eth", with six more from that month.
+    result, asked = shows(index, monkeypatch, f"{RIGHT} {claim}", RIGHT)
+    assert result.answer == RIGHT and "his only one" in asked[1]
+
+
+def test_posts_are_asked_for_again_when_the_first_read_fails(index, monkeypatch):
+    # 30 December 2026: one timeout, and "his last tweet about solana" was
+    # one from September.
+    read, tries = index._fetch, []
+
+    async def flaky(ids):
+        tries.append(ids)
+        if len(tries) == 1:
+            raise TimeoutError
+        return await read(ids)
+    monkeypatch.setattr(index, "_fetch", flaky)
+    result, _ = shows(index, monkeypatch, RIGHT)
+    assert len(tries) == 2 and result.hits[0].published_at == "2025-05-24"
+
+
+def test_a_post_is_not_called_his_newest_when_nobody_asked_for_it():
+    # "The newest is from 29 August 2026", with one from 3 September left out.
+    hit = PodcastHit(episode_id="1926361508474220888", title="post", start_seconds=0.0,
+                     timestamp="", deep_link="", published_at="2025-05-24", score=1.0,
+                     text="@_tm3k zcash season")
+    posts._TOLD.set(None)
+    asked = "what did he write about zcash"
+    said = '{} is from 24 May 2025: "zcash season".'
+    assert "his newest or his oldest" in posts.check(said.format("The newest"), [hit], asked)[1]
+    assert "his newest or his oldest" in posts.check(said.format("His earliest"), [hit], asked)[1]
+    assert posts.check(said.format("The latest one I found"), [hit], asked)[1] == ""
+
+
+def test_the_order_the_search_worked_out_may_be_given(index, monkeypatch):
+    said = 'The earliest is from 24 May 2025, "@_tm3k zcash season".'
+    result, asked = shows(index, monkeypatch, said)
+    assert result.answer == said and len(asked) == 1
+
+
+def test_his_own_only_in_a_quotation_is_left_alone():
+    hit = PodcastHit(episode_id="1926361508474220888", title="post", start_seconds=0.0,
+                     timestamp="", deep_link="", published_at="2025-05-24", score=1.0,
+                     text="the only post that matters is zcash season")
+    said = 'On 24 May 2025 he wrote "the only post that matters is zcash season".'
+    assert posts.check(said, [hit], "what did he write about zcash")[1] == ""
 
 
 def test_the_model_is_told_the_count_is_right():

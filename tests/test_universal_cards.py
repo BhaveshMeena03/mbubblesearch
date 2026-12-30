@@ -48,6 +48,11 @@ def test_no_card_carries_a_number_that_can_go_stale(name):
     assert not re.search(r"\d", words), f"{name}: {words}"
 
 
+def test_the_posts_card_does_not_promise_a_second():
+    # A post has a date. There is no second in it to jump to.
+    assert 'promise: "quoted and dated"' in entries()["posts"]
+
+
 def test_no_em_dashes_in_the_copy():
     assert "—" not in TEMPLATE
 

@@ -192,7 +192,9 @@ def topic(query: str, days: tuple[str, str] | None = None) -> str:
     """What a question is about: the words every question here is made of
     taken out, and the days too when those are already looked in. The
     question as it came when nothing is left."""
-    text = _WHEN.sub(" ", query or "") if days else query or ""
+    text = re.sub(r"https?://\S+", " ", query or "")
+    if days:
+        text = _YESTERDAY.sub(" ", _WHEN.sub(" ", text))
     text = _HIS_COIN.sub("$ANSEM", text)
     kept = [w for w in text.replace("\u2019", "'").split()
             if (bare := w.lower().strip("\"'.,!?:;()").removesuffix("'s")) and bare not in _ASKING]
@@ -207,7 +209,10 @@ def _last_day(year: int, month: int) -> date:
     return date(year + month // 12, month % 12 + 1, 1) - timedelta(days=1)
 
 
-def span(query: str, first: str, last: str) -> tuple[str, str] | None:
+_YESTERDAY = re.compile(r"\byesterday\b", re.I)
+
+
+def span(query: str, first: str, last: str, today: date | None = None) -> tuple[str, str] | None:
     """The days a question asks about, inside the ones the index covers, or
     None. "On 10 October 2025", "in may 2025", "since march", "in 2025",
     "last year". Not "about the october 10 crash", which is a subject and
@@ -218,6 +223,9 @@ def span(query: str, first: str, last: str) -> tuple[str, str] | None:
     if whole and not _AHEAD.search(text):
         year = end.year - (whole.group(1).lower() == "last")
         return _inside(date(year, 1, 1), date(year, 12, 31), begin, end)
+    if _YESTERDAY.search(text) and not _WHEN.search(text):
+        day = (today or datetime.now(UTC).date()) - timedelta(days=1)
+        return _inside(day, day, begin, end)
     found: list[tuple[str, date, date]] = []
     for m in _WHEN.finditer(text):
         how = (m.group("how") or "").lower()
