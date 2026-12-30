@@ -7,6 +7,7 @@ stored. These hold the page and the engine to that.
 
 from __future__ import annotations
 
+import asyncio
 import json
 import re
 import sys
@@ -18,7 +19,7 @@ import pytest
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from app import podcast, posts  # noqa: E402
+from app import podcast, post_words, posts  # noqa: E402
 from app.config import Settings  # noqa: E402
 from app.podcast import MARKET_CALL_PREFIX, PodcastIndex  # noqa: E402
 from app.posts import PostsIndex  # noqa: E402
@@ -193,9 +194,20 @@ class Index:
     def query(self, **kwargs):
         narrowed = kwargs.get("filter")
         self.filters.append(narrowed)
-        since = (narrowed or {}).get("day", {}).get("$gte")
+        day = (narrowed or {}).get("day", {})
         return SimpleNamespace(matches=[
-            r for r in self.rows if since is None or r.metadata["day"] >= since])
+            r for r in self.rows
+            if day.get("$gte", 0) <= r.metadata["day"] <= day.get("$lte", 99999999)
+            and not r.metadata.get("bare")])
+
+    def fetch(self, ids, namespace):
+        self.read = getattr(self, "read", []) + list(ids)
+        return SimpleNamespace(vectors={f"ansem-{r.metadata['post_id']}": r for r in self.rows
+                                        if f"ansem-{r.metadata['post_id']}" in ids})
+
+
+# Posts that only name a coin are never brought up by the search by meaning.
+EVERY = {"bare": {"$ne": True}}
 
 
 OLD = [stored(1000000 + i, "2026-06-10", f"what he wrote about zcash in june, {i}", score=0.7)
@@ -213,6 +225,7 @@ def index_over(rows, monkeypatch, newest="2026-09-25"):
     index._voyage = None
     index._index = Index(rows)
     index._terms = TermIndex(Path("/nonexistent/terms.json"))
+    index._words = post_words.PostWords(Path("/nonexistent/terms.json"))
     index._shelf = None
 
     async def embedded(*args, **kwargs):
@@ -227,7 +240,7 @@ def index_over(rows, monkeypatch, newest="2026-09-25"):
 async def test_a_plain_question_searches_every_post(monkeypatch):
     index = index_over(OLD + NEW, monkeypatch)
     hits = await index.retrieve("what did he write about zcash")
-    assert len(hits) == 8 and index._index.filters == [None]
+    assert len(hits) == 8 and index._index.filters == [EVERY]
     request = index._build_request("what did he write about zcash", hits)
     assert not any("about what is recent" in b["text"]
                    for b in request["messages"][0]["content"])
@@ -239,7 +252,7 @@ async def test_this_week_is_answered_from_the_newest_posts_and_says_which_days(m
     question = "what did he write about zcash this week"
     hits = await index.retrieve(question)
     assert {h.published_at[:7] for h in hits} == {"2026-09"}
-    assert index._index.filters == [{"day": {"$gte": 20260919}}]
+    assert index._index.filters == [{**EVERY, "day": {"$gte": 20260919}}]
     request = index._build_request(question, hits)
     note = request["messages"][0]["content"][-1]["text"]
     assert note == posts.recent_note("2026-09-19", "2026-09-25")
@@ -250,7 +263,7 @@ async def test_too_little_recent_is_answered_from_everything_and_claims_nothing(
     index = index_over(OLD + NEW[:2], monkeypatch)
     question = "what did he write about zcash this week"
     hits = await index.retrieve(question)
-    assert len(hits) == 6 and index._index.filters[-1] is None
+    assert len(hits) == 6 and index._index.filters[-1] == EVERY
     request = index._build_request(question, hits)
     assert not any("about what is recent" in b["text"]
                    for b in request["messages"][0]["content"])
@@ -272,7 +285,7 @@ async def test_a_search_of_the_newest_posts_that_hangs_costs_only_the_narrowing(
     plain = index._index.query
 
     def hangs_when_narrowed(**kwargs):
-        if kwargs.get("filter"):
+        if "day" in kwargs["filter"]:
             raise TimeoutError("half-open socket")
         return plain(**kwargs)
     index._index.query = hangs_when_narrowed
@@ -297,7 +310,7 @@ async def test_a_note_left_by_a_show_archive_never_reaches_an_answer_about_posts
 async def test_an_index_with_no_coverage_file_searches_everything(monkeypatch):
     index = index_over(OLD + NEW, monkeypatch, newest=None)
     hits = await index.retrieve("what did he post this week")
-    assert len(hits) == 8 and index._index.filters == [None]
+    assert len(hits) == 8 and index._index.filters == [EVERY]
 
 
 # --- what the model is shown and told -------------------------------------------
@@ -503,14 +516,17 @@ def test_with_no_index_the_routes_say_so_and_do_not_crash():
         assert client.get("/v1/posts/archive").status_code == 503
 
 
-def test_posts_stay_out_of_the_front_door_and_out_of_the_bot():
+def test_posts_stay_out_of_the_front_door_and_the_bot_asks_only_when_asked():
     """A reply about the show sourced from a post is a different claim.
-    Somebody who wants his posts asks for his posts."""
+    Somebody who wants his posts asks for his posts: which questions those
+    are is tests/test_bot_posts.py."""
     main = (ROOT / "app" / "main.py").read_text()
     front_door = main.split("async def search_everything(")[1].split("\nasync def ")[0]
     assert "posts" not in front_door
     bot = (ROOT / "app" / "x_bot.py").read_text()
-    assert "ansem_posts" not in bot and "PostsIndex" not in bot
+    # One way in, behind the question that decides it.
+    assert bot.count("self._posts_index.search(") == 1
+    assert bot.count("await self._from_his_posts(") == 1
     assert 'surface="posts"' in main
 
 
@@ -571,8 +587,103 @@ def test_the_page_only_ever_links_to_a_post_on_x_and_escapes_what_it_shows():
     assert 'return "<p>" + esc(x.trim()) + "</p>"' in PAGE
 
 
-def test_the_page_is_unlisted_has_no_em_dashes_and_does_not_zoom_an_iphone():
-    assert '<meta name="robots" content="noindex">' in PAGE
+def test_the_page_is_launched_and_reachable():
+    """Out of hiding on 30 Dec 2026: one address, in the sitemap, and
+    linked from the pages people land on."""
+    from app import seo
+
+    assert "noindex" not in PAGE
+    assert '<link rel="canonical" href="https://search.lexthedev.com/demo/posts.html">' in PAGE
+    assert seo.canonical("posts.html") == "https://search.lexthedev.com/demo/posts.html"
+    assert "<loc>https://search.lexthedev.com/demo/posts.html</loc>" in seo.sitemap_xml()
+    for name in ("home.html", "podcast.html", "nav.js", "llms.txt"):
+        assert "/posts" in (ROOT / "demo" / name).read_text(), name
+    # A typed count goes stale the day more are loaded.
+    assert "vectors of Ansem" not in (ROOT / "demo" / "llms.txt").read_text()
+
+
+def one_of(number="1973084557789307203", text="theyre pumping Zcash <l m a o> \"now\" https://t.co/a",
+           day="2025-09-30", **kw):
+    return stored(number, day, text, **kw)
+
+
+class Fetches(Index):
+    """The index's lookup by id, counted: each one is a read we pay for."""
+
+    def __init__(self, rows):
+        super().__init__(rows)
+        self.fetched = []
+
+    def fetch(self, ids, namespace):
+        self.fetched += ids
+        return SimpleNamespace(vectors={i: r for r in self.rows for i in ids
+                                        if i == f"ansem-{r.metadata['post_id']}"})
+
+
+def test_one_post_is_read_once_and_only_by_a_real_number(monkeypatch):
+    index = index_over([one_of()], monkeypatch)
+    index._index, index._ones = Fetches([one_of()]), {}
+    first = asyncio.run(index.one("1973084557789307203"))
+    assert first.deep_link.endswith("/status/1973084557789307203")
+    assert asyncio.run(index.one("1973084557789307203")) is first
+    assert asyncio.run(index.one("999999")) is None and asyncio.run(index.one("999999")) is None
+    assert asyncio.run(index.one("../../etc")) is None
+    assert index._index.fetched == ["ansem-1973084557789307203", "ansem-999999"]
+
+
+def test_a_link_to_one_post_opens_that_post_with_its_own_preview():
+    from fastapi.testclient import TestClient
+
+    import app.main as main
+
+    class One:
+        async def one(self, post_id):
+            if post_id == "500000":
+                raise RuntimeError("index is down")
+            return posts.to_hit(one_of()) if post_id == "1973084557789307203" else None
+
+    with TestClient(main.app) as client:
+        main.app.state.posts = One()
+        page = client.get("/posts/1973084557789307203")
+        assert page.status_code == 200
+        head = page.text.split("</head>")[0]
+        assert 'og:title" content="Ansem on X, 30 September 2025"' in head
+        assert "theyre pumping Zcash &lt;l m a o&gt; &quot;now&quot;" in head
+        assert "t.co" not in head and "<l m a o>" not in head
+        assert 'og:url" content="https://search.lexthedev.com/posts/1973084557789307203"' in head
+        assert head.count("/og/post/1973084557789307203.png") == 2
+        assert 'name="robots" content="noindex"' in head and "canonical" not in head
+        shown = client.get("/v1/posts/1973084557789307203").json()
+        assert shown == {"id": "1973084557789307203", "date": "2025-09-30", "kind": "post",
+                         "text": 'theyre pumping Zcash <l m a o> "now"',
+                         "url": "https://x.com/blknoiz06/status/1973084557789307203"}
+        picture = client.get("/og/post/1973084557789307203.png")
+        assert picture.headers["content-type"] == "image/png" and len(picture.content) > 5000
+        # One that is not there goes to the search, not to an error.
+        gone = client.get("/posts/123456", follow_redirects=False)
+        assert gone.status_code == 302 and gone.headers["location"] == "/posts"
+        assert client.get("/v1/posts/123456").status_code == 404
+        assert client.get("/v1/posts/500000").status_code == 503
+        assert client.get("/og/post/123456.png", follow_redirects=False).status_code == 302
+        # X's crawler asks from a few addresses for everybody.
+        assert all(client.get("/posts/1973084557789307203").status_code == 200 for _ in range(30))
+        # And the list and the search are still themselves.
+        assert client.get("/v1/posts/archive").json()["count"] > 0
+
+
+def test_a_card_draws_any_post_he_could_write():
+    from app import og_card
+    for words in ("gm", "\U0001f602\U0001f602 $SOL \u2764\ufe0f to 600", "word " * 400, "", "a" * 300,
+                  "line one\n\nline two"):
+        assert og_card.render_post("30 September 2025", "in a reply", words)[:4] == b"\x89PNG"
+
+
+def test_the_page_opens_one_post_from_its_address():
+    assert r"/^\/posts\/(\d{5,25})\/?$/.exec(location.pathname)" in PAGE
+    assert 'fetch(API + "/v1/posts/" + id)' in PAGE
+
+
+def test_the_page_has_no_em_dashes_and_does_not_zoom_an_iphone():
     assert "—" not in PAGE
     assert "@media (max-width:760px){ #q{font-size:16px} }" in PAGE
     assert '<meta name="viewport" content="width=device-width,initial-scale=1">' in PAGE

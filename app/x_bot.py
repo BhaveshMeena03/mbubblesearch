@@ -39,7 +39,16 @@ from dataclasses import dataclass, field
 from datetime import datetime
 from pathlib import Path
 
-from app import attribution, clipmatch, clipread, episode_store, hedging, names, sources
+from app import (
+    attribution,
+    clipmatch,
+    clipread,
+    episode_store,
+    hedging,
+    names,
+    posts,
+    sources,
+)
 from app.mcg_on_x import on_x
 from app.podcast import NOT_FOUND_ANSWER, _broadcast_players
 from app.x_api import (
@@ -152,7 +161,8 @@ _ASKS_ABOUT_SELF = re.compile(
     r"|\bi\s+(?:say|said|says|think|thought|call|called|mention|mentioned"
     r"|predict|predicted|tell|told)\b"
     r"|\bmy\s+(?:take|takes|call|calls|thesis|view|views|opinion|point"
-    r"|prediction|predictions|words)\b",
+    r"|prediction|predictions|words|posts?|tweets?|timeline)\b"
+    r"|\b(?:have|had)\s+i\s+(?:ever\s+)?(?:said|called|mentioned|posted|tweeted|written)\b",
     re.I)
 _SELF = re.compile(r"\b(i|me|my|mine|myself)\b", re.I)
 
@@ -1815,6 +1825,24 @@ _OPENS_A_QUESTION = re.compile(
 # "I couldn't find a comprehensive summary of everything PoorGoat said, but
 # here are the main things" spent a third of the 280 characters before
 # reaching the answer.
+def _length_rule(limit: int) -> str:
+    """How long a reply may be, in the words the model is given."""
+    budget = max(120, int(limit * 0.72))      # leaves room for the tail
+    return (f"- Under {budget} characters. This is a hard limit, not a "
+            "target: anything longer is cut off mid-word, so a complete "
+            "short answer beats a truncated full one. Count as you write.\n"
+            "- One or two sentences. Say the single most concrete thing: "
+            "a number, a name, what somebody actually did. Then stop."
+            if limit <= 400 else
+            f"- Under {budget} characters, which is room for real detail. "
+            "Use it: quote what was actually said, give the numbers, name "
+            "the people. Do not pad to fill it either — stop when the "
+            "answer is complete.\n"
+            "- Break it into short paragraphs with a blank line between "
+            "each. One unbroken block of 800 characters is a wall on a "
+            "phone and nobody reads to the end of it.")
+
+
 def reply_style(limit: int = POST_LIMIT) -> str:
     """The answering style, sized to whatever the account can actually post.
 
@@ -1824,20 +1852,7 @@ def reply_style(limit: int = POST_LIMIT) -> str:
     comprehensive summary of everything PoorGoat said, but here are the main
     things" spent a third of the characters before reaching the answer.
     """
-    budget = max(120, int(limit * 0.72))      # leaves room for the tail
-    length = (f"- Under {budget} characters. This is a hard limit, not a "
-              "target: anything longer is cut off mid-word, so a complete "
-              "short answer beats a truncated full one. Count as you write.\n"
-              "- One or two sentences. Say the single most concrete thing: "
-              "a number, a name, what somebody actually did. Then stop."
-              if limit <= 400 else
-              f"- Under {budget} characters, which is room for real detail. "
-              "Use it: quote what was actually said, give the numbers, name "
-              "the people. Do not pad to fill it either — stop when the "
-              "answer is complete.\n"
-              "- Break it into short paragraphs with a blank line between "
-              "each. One unbroken block of 800 characters is a wall on a "
-              "phone and nobody reads to the end of it.")
+    length = _length_rule(limit)
     return f"""\
 This answer will be posted as a social media reply, not shown on a web page.
 So:
@@ -1866,6 +1881,61 @@ rules above about leading with an answer, which apply only when the \
 excerpts DO cover the question. Broad means the excerpts cover the topic \
 in many places, so pick the best one; absent means they do not cover it, \
 so say so."""
+
+
+# A quotation of his that ends without a full stop, because he did, and the
+# next sentence straight after it: `"run it to zillions" On 30 October`.
+_AFTER_A_QUOTE = re.compile(
+    r'(?<=")\s+(?=(?:On|Also|Earlier|Later|Then|By|He|His|Above|Before|After|In|That|The|A|Same)\b)')
+
+
+def _a_post_a_paragraph(text: str) -> str:
+    """An answer from his posts, one post to a paragraph.
+
+    The model puts each on a line of its own, or runs them together, and a
+    post rarely ends in the full stop _paragraphs looks for: on 30 December
+    2026 four posts from October 2025 came out as one block. A line break
+    inside a quotation is his, and stays a space.
+    """
+    joined: list[str] = []
+    for line in filter(None, (x.strip() for x in text.splitlines())):
+        if joined and _open_quote(joined[-1]):
+            joined[-1] += f" {line}"
+        else:
+            joined.append(line)
+    if len(joined) > 1 or len(text) <= 280:
+        return "\n\n".join(joined)
+    out = [""]
+    for piece in _AFTER_A_QUOTE.split(text.strip()):
+        if out[-1] and not _open_quote(out[-1]):
+            out.append(piece)
+        else:
+            out[-1] = f"{out[-1]} {piece}".strip()
+    return "\n\n".join(out)
+
+
+def posts_style(limit: int = POST_LIMIT) -> str:
+    """The same, for an answer taken from his posts. A post has a date and
+    no timestamp, and its link is added underneath."""
+    return f"""\
+This answer will be posted as a social media reply, not shown on a web page.
+So:
+{_length_rule(limit)}
+- Never ask a follow-up question and never ask the person to be more \
+specific. If the question is broad, pick the most striking posts and answer \
+with those.
+- Do not open by saying what you could not find, and do not open by \
+restating the question. Lead with the answer.
+- Quote him in double quotation marks, copied exactly as he typed it, and \
+give the full date of every post you use, like 25 September 2026.
+- Use the three or four posts that answer it best, not all of them, with an \
+empty line between one post and the next.
+- If a post has a swear word in it, quote the part of it that does not.
+- Never use an em dash. Use a comma, a full stop, a colon or brackets.
+- The link to the post is added for you.
+- No closing line that sums up where he stands overall.
+- If none of the posts is actually about what was asked, reply with \
+exactly: "{posts.NOT_FOUND}" Nothing else."""
 
 
 # Kept for callers that want the default shape.
@@ -2884,6 +2954,19 @@ def disarm(text: str, own_address: str | None = None) -> str:
         return text
     out = re.sub(r"[ \t]{2,}", " ", out)
     return re.sub(r"[ \t]+([,.;:!?])", r"\1", out).strip()
+
+
+# X takes one cashtag in a post made through its API and refuses a second:
+# "Posts created via the API are limited to a maximum of 1 cashtag per
+# post" (docs.x.com, read 30 December 2026). The refusal is a 403, which
+# reads in the log like any other and leaves the asker with silence.
+_CASHTAG = re.compile(r"(?<![\w$])\$(?=[A-Za-z][A-Za-z0-9_]{0,14}\b)")
+
+
+def one_cashtag(text: str) -> str:
+    """The same words with a dollar sign on the first ticker only."""
+    seen = iter(range(10_000))
+    return _CASHTAG.sub(lambda m: "$" if next(seen) == 0 else "", text or "")
 
 
 def format_reply(answer: str, hits: list, include_links: bool | str = False,
@@ -3955,6 +4038,89 @@ def corpus_for(question: str) -> str:
     return "podcast"
 
 
+# --- what he posted, as against what he said ------------------------------
+#
+# Ansem's own posts are a source of their own (app/posts.py), and a question
+# goes there only when it asks for what he wrote: "what did ansem tweet
+# about zcash", "ansem's posts on hype", "what has ansem said on x". Asked
+# what he SAID, the show answers, as it always has.
+_HIM = r"(?:ansem|blknoiz\d*)"
+_LATELY = (r"(?:(?:ever|first|last|once|actually|really|also|already|recently"
+           r"|just|even|originally|publicly|still|has|have|had|been|start(?:ed)?"
+           r"|begin|began|keep|kept|stop(?:ped)?)\s+){0,3}")
+_WROTE = r"(?:tweet(?:ed|s|ing)?|post(?:ed|s|ing)?|wr(?:ite|ites|ote|itten|iting))\b"
+_WHICH = (r"(?:(?:own|old|older|oldest|latest|last|first|recent|newest|most"
+          r"|best|top|x|twitter|pinned)\s+){0,3}")
+_ON_HIS_TIMELINE = (
+    r"\b(?:on\s+(?:x|twitter|(?:his|the)\s+(?:x|twitter|timeline|tl|feed))"
+    r"|in\s+(?:his|a|any|one)\s+(?:of\s+his\s+)?(?:own\s+)?(?:tweets?|posts?))\b"
+    r"(?!\s+(?:broadcasts?|spaces?|live|streams?))")
+# He is the one writing. Nothing else in the question changes that.
+_HE_WROTE = re.compile(rf"(?i)\b{_HIM}\s+{_LATELY}{_WROTE}")
+# His posts, named as a thing. "What did he say on the show about his
+# tweet" names them too, and is about the show.
+_HIS_POSTS = re.compile(
+    rf"(?i)\b{_HIM}(?:['’]?s)?\s+{_WHICH}(?:tweets?|posts?|timeline|tl|feed|twitter)\b"
+    rf"|\b(?:tweets?|posts?)\s+(?:by|from|of|where|when|that|which|in\s+which)\s+{_HIM}\b"
+    rf"|\b(?:the|that|this|a|what|which)\s+(?:tweet|post)\s+{_HIM}\b"
+    rf"|\b{_HIM}\b[^.?!\n]{{0,80}}?{_ON_HIS_TIMELINE}")
+# In a thread of his, "he" is him.
+_HE_WROTE_HERE = re.compile(
+    rf"(?i)\bhe\s+{_LATELY}{_WROTE}"
+    rf"|\bhis\s+{_WHICH}(?:tweets?|posts?|timeline|tl|feed)\b"
+    rf"|\bhe\b[^.?!\n]{{0,80}}?{_ON_HIS_TIMELINE}")
+_ON_AIR = re.compile(
+    r"(?i)\b(?:on|during|in)\s+(?:the\s+|a\s+|his\s+)?(?:show|pod(?:cast)?|stream"
+    r"|broadcast|air|market\s*bubble)\b|\bep(?:isode)?\s*\#?\s*\d"
+    r"|\b(?:last|latest|this|that)\s+(?:episode|ep|show|stream|broadcast)\b")
+_SPEAKING = re.compile(r"(?i)\b(?:say|said|saying|talk(?:ed|ing)?|mention(?:ed)?"
+                       r"|discuss(?:ed)?|explain(?:ed)?)\b")
+# Somebody else who could be the one speaking. Named ahead of him, the
+# question is about them: "what did banks say about ansem's tweet".
+_ANOTHER_SPEAKER = re.compile(
+    r"(?i)\b(?:(?:faze\s*)?banks|elon(?:\s*musk)?|musk|(?:not)?thread\s?guy"
+    r"|rasmr(?:_eth)?|(?:crypto\s?)?zach(?:la)?)\b")
+_HIS_HANDLE = re.compile(r"(?i)@blknoiz06\b")
+# Asking for something without a question in it. "ansem tweets about zec",
+# typed the way people type into a search box, is one of these.
+_WANTS_TO_SEE = re.compile(
+    rf"(?i)^\W*(?:(?:pls|please|yo|hey|can\s+you)\s+)?"
+    rf"(?:(?:show|find|get|give|pull|search|list|link|quote)\b"
+    rf"|(?:has|have|had)\s+{_HIM}\b"
+    rf"|(?:all\s+)?{_HIM}(?:['’]?s)?\s+{_WHICH}(?:tweets?|posts?)\s+(?:about|on|for|from)\b"
+    rf"|(?:all\s+)?(?:tweets?|posts?)\s+(?:by|from|of)\s+{_HIM}\b)")
+
+
+def asks_for_his_posts(question: str, mention_text: str = "") -> bool:
+    """Is this about what Ansem wrote on X, rather than what he said?
+
+    `question` is the parsed one, with handles turned into names and his
+    own "i" turned into his. `mention_text` is read only for the handles X
+    puts in front of a reply: under one of his posts, "did he tweet about
+    this before" is about him.
+    """
+    text = _OWN_HANDLE.sub(" ", question or "")
+    if not (asks_something(text) or _WANTS_TO_SEE.search(text)):
+        return False
+    said_on_air = bool(_ON_AIR.search(text) and _SPEAKING.search(text))
+    him = re.search(rf"(?i)\b{_HIM}", text)
+    if him:
+        other = _ANOTHER_SPEAKER.search(text)
+        if other and other.start() < him.start():
+            return False
+        if _HE_WROTE.search(text):
+            return True
+        return bool(_HIS_POSTS.search(text)) and not said_on_air
+    lead = _LEADING_HANDLES.match(mention_text or "")
+    if not lead or not _HIS_HANDLE.search(lead.group(0)):
+        return False
+    tagged = lead.group(0)
+    if (_THREADGUY_HANDLES.search(tagged) or _RASMR_HANDLES.search(tagged)
+            or _ANOTHER_SPEAKER.search(tagged) or routed_on_evidence(text)):
+        return False
+    return bool(_HE_WROTE_HERE.search(text)) and not said_on_air
+
+
 # What a question about this account, not the archive, sounds like. Under
 # our own posts these stay unanswered even when they name a host: "does
 # ansem get the $mbs fees" is about the token, and the archive has no
@@ -4022,6 +4188,8 @@ class MentionBot:
                  # Streamers' own archives (STREAMERS in app/main.py):
                  # slug -> {"index", "name", "x_id", "x_handle", "called"}.
                  streamers: dict | None = None,
+                 # What Ansem wrote on X (app/posts.py).
+                 posts_index=None,
                  state_path: Path = STATE_PATH) -> None:
         self._client = client
         self._index = index
@@ -4042,6 +4210,9 @@ class MentionBot:
         self._threadguy_index = threadguy_index
         # rasmr's streams and interviews. Optional like the rest.
         self._rasmr_index = rasmr_index
+        # His posts. Optional like the rest, and never a shelf for a
+        # question that did not ask for them: see asks_for_his_posts.
+        self._posts_index = posts_index
         self.cap = daily_reply_cap
         self.include_links = include_links
         self._min_question = min_question_chars
@@ -4718,7 +4889,11 @@ class MentionBot:
         if pinned:
             return pinned
 
-        if asks_for_a_joke(question):
+        # Asked for what he posted. "What was ansem's last tweet" is not a
+        # request for the latest episode, so the lookups below stand aside.
+        his_posts = self._wants_his_posts(question, mention.text)
+
+        if asks_for_a_joke(question) and not his_posts:
             found = self._next_highlight(mention.id, kind="funny")
             if found:
                 logger.info("%s asked for a joke", mention.id)
@@ -4774,7 +4949,7 @@ class MentionBot:
         #
         # The read is therefore always worth its $0.001 here: every
         # question reaching this line has nothing of its own to search.
-        if asks_whats_being_discussed(question):
+        if asks_whats_being_discussed(question) and not his_posts:
             if self._summaries is not None and self._summary_cache is None:
                 self._summary_cache = await self._summaries.list_all()
             root = await self._client.post_by_id(str(mention.conversation_id))
@@ -4822,7 +4997,7 @@ class MentionBot:
                     found["summary"], found["title"], self._summary_limit,
                     url=episode_link(found) if mode != "off" else None)
 
-        if asks_for_the_latest(question):
+        if asks_for_the_latest(question) and not his_posts:
             found = await self._latest_summary()
             if found:
                 logger.info("%s asked for the latest episode — %s",
@@ -4837,7 +5012,7 @@ class MentionBot:
         # Before summary_request, which also resolves a number: "who was
         # on ep 18" is a guest question, and the summary branch would
         # answer it with the whole episode instead.
-        guests = who_was_on_request(question)
+        guests = None if his_posts else who_was_on_request(question)
         if guests is not None:
             # The BROADCAST row, not whichever summary is longest.
             # _summary_for prefers the longest text, which is right for a
@@ -4861,7 +5036,7 @@ class MentionBot:
                         mention.id, guests)
             return _GUESTS_NOT_READ.format(number=guests)
 
-        wanted = summary_request(question)
+        wanted = None if his_posts else summary_request(question)
         if wanted is not None:
             found = await self._summary_for(wanted)
             if found:
@@ -4960,6 +5135,12 @@ class MentionBot:
         # Remembered before the answer, so a retry works even when the first
         # attempt is what went wrong.
         self.state.last_question[str(mention.author_id)] = question
+
+        # Read again rather than reused: "try again" put an earlier question
+        # in its place.
+        if self._wants_his_posts(question, mention.text):
+            reply = await self._from_his_posts(mention, question)
+            return f"{lead}\n\n{reply}" if lead and reply else reply
 
         # "that episode" means the one this account just cited in this
         # thread. Without this the follow-up is searched cold and the phrase
@@ -5253,6 +5434,64 @@ class MentionBot:
             return f"{lead}\n\n{reply}"
         return reply
 
+    def _wants_his_posts(self, question: str, mention_text: str) -> bool:
+        return (getattr(self, "_posts_index", None) is not None
+                and asks_for_his_posts(question, mention_text))
+
+    async def _from_his_posts(self, mention: Mention, question: str) -> str | None:
+        """What Ansem wrote on X about this, quoted, dated and linked.
+
+        A post has no timestamp, so the gate the show's answers go through
+        cannot judge one. This has its own: every quotation has to be in
+        the posts and every date has to be one of theirs (posts.cited_post).
+        """
+        cited, result, wrong, nothing = None, None, "", True
+        for attempt in range(3):
+            style = posts_style(self._post_limit)
+            if wrong:
+                style += (f"\n\nAn answer to this was thrown away because {wrong}. Copy every "
+                          "date and every quotation from the posts, letter for letter.")
+            result = await self._posts_index.search(
+                question, instruction=style, model=self._search_model)
+            if getattr(result, "refused", False):
+                break
+            nothing = posts.found_nothing(result.answer)
+            if not nothing:
+                cited, wrong = posts.check(result.answer, result.hits, question, masked=soften)
+                if cited:
+                    break
+            logger.info("%s: nothing to post from his posts on pass %d (%s)",
+                        mention.id, attempt + 1, "a miss" if nothing else wrong)
+            # Twice is enough to believe there is nothing. An answer that
+            # got a date or a word wrong is worth asking for again.
+            if nothing and attempt:
+                break
+        quoted = None if cited or nothing else posts.in_his_words(
+            posts.quoted_in(result.answer, result.hits, masked=soften), shown=soften)
+        if quoted:
+            answer, cited = quoted
+            result = result.model_copy(update={"answer": answer})
+        if cited is None:
+            conversation = str(mention.conversation_id or mention.id)
+            if self.state.conversation_replies.get(conversation, 0) > 0:
+                logger.info("%s: nothing in his posts, in a thread already "
+                            "answered, staying quiet", mention.id)
+                return None
+            return posts.not_found_reply()
+
+        logger.info("%s: answering from his post %s", mention.id, cited.episode_id)
+        answer = _a_post_a_paragraph(soften(plain_text(
+            strip_urls(strip_model_links(result.answer)), keep_breaks=True)))
+        site = (self._site or "search.lexthedev.com").strip().rstrip("/")
+        # Our page for the post, not the post itself. X shows a link to a
+        # post as a quote of it, and took quoting away from apps like this
+        # one in April 2026. It would also notify him on a stranger's
+        # say-so every time somebody asked.
+        lead = "His post:"
+        tail = f"\n\n{lead}\nhttps://{site}/posts/{cited.episode_id}"
+        body = _paragraphs(_fit(answer, self._post_limit - len(lead) - URL_WEIGHT - 3))
+        return _within(body, tail, self._post_limit)
+
     async def _answer(self, mention: Mention) -> bool:
         text = await self.compose(mention)
         if not text:
@@ -5302,6 +5541,7 @@ class MentionBot:
             logger.warning("%s: took a wallet address or @tag out of the "
                            "reply before posting", mention.id)
             text = safe
+        text = one_cashtag(text)
         card = would_render_a_card(text, self._site or "")
         if card:
             logger.warning("%s: %r would render a link card — posting it "
@@ -5335,7 +5575,7 @@ class MentionBot:
                 # unknown and the log could not tell one person testing
                 # it from twenty people using it.
                 asker=getattr(mention, "author_id", None),
-                answered=not is_a_miss(text),
+                answered=not (is_a_miss(text) or posts.found_nothing(text)),
                 reply=text,
                 reference=mention.id,
             )

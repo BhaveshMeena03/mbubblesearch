@@ -7,8 +7,7 @@
 <link rel="apple-touch-icon" href="/demo/icon-180.png">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0b0e11">
-<!-- Not for search engines until it has been looked over and linked. -->
-<meta name="robots" content="noindex">
+<link rel="canonical" href="https://search.lexthedev.com/demo/posts.html">
 <title>Market Bubble · what Ansem wrote</title>
 <meta name="description" content="Search Ansem's own posts on X. Every answer is taken from the posts themselves, quoted as he wrote them, dated and linked.">
 <meta property="og:title" content="What Ansem wrote, searchable">
@@ -26,17 +25,28 @@
 <style>
   :root{
     --bg:#0b0e11;--panel:#12161c;--line:#232a33;--text:#e6e8ea;
-    --muted:#8a939e;--green:#16c784;--amber:#e8c157;
+    --muted:#8a939e;--green:#16c784;--amber:#e8c157;--card:#161b23;
+    --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   body{background:var(--bg);color:var(--text);min-height:100vh;
     font:15px/1.55 var(--sans);font-feature-settings:"tnum" 1;
-    padding:28px 20px 60px}
+    padding:0 20px 60px}
   .wrap{max-width:780px;margin:0 auto}
-  .topbar{display:flex;align-items:center;justify-content:space-between;
-    gap:14px;margin-bottom:26px;flex-wrap:wrap}
-  .brand{font-weight:700;letter-spacing:.5px;font-size:14px}
-  .brand span{color:var(--green)}
+  /* The header every room has, as on the calls board. */
+  header{display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding:26px 0 18px;border-bottom:1px solid var(--line);margin-bottom:38px;
+    position:relative;z-index:80}
+  .mark{display:flex;align-items:baseline;gap:11px;text-decoration:none;color:inherit}
+  .mark b{font-family:var(--display);font-weight:400;font-size:22px}
+  .mark span{font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--green)}
+  header nav{display:flex;align-items:center;gap:20px;font-family:var(--mono);
+    font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+  header nav > a{color:var(--muted);text-decoration:none}
+  header nav > a:hover{color:var(--text)}
+  header nav > a:focus-visible,.archsw>summary:focus-visible{
+    outline:2px solid var(--green);outline-offset:3px;border-radius:2px}
   h1{font-family:var(--display);font-weight:400;font-size:46px;
     line-height:1.08;letter-spacing:-.01em;margin-bottom:12px}
   h1 em{color:var(--green);font-style:normal}
@@ -95,23 +105,26 @@
 
   @media(max-width:700px){
     h1{font-size:34px}
-    .topbar{flex-direction:column;align-items:flex-start;gap:10px}
     .said{font-size:19px}
   }
   /* 16px on a phone: iOS Safari zooms the page when a field with smaller
      text takes focus, and does not zoom back. */
   @media (max-width:760px){ #q{font-size:16px} }
 </style>
+<script src="/demo/nav.js" defer></script>
 </head>
 <body>
 <div class="wrap">
-  <div class="topbar">
-    <a class="brand" href="/home" style="text-decoration:none;color:inherit">MARKET <span>BUBBLE</span> · his posts</a>
-    <span style="display:inline-flex;gap:10px;flex-wrap:wrap">
-    <a class="btn btn-primary btn-back" href="/demo/podcast.html"><span class="arw">←</span><svg class="ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.75" stroke="currentColor" stroke-width="1.7"/><path d="M10.6 10.6 14 14" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M6 5.3l3 1.7-3 1.7z" fill="currentColor"/></svg>Search every episode</a>
-    <a class="btn btn-ghost" href="/calls">What they called</a>
+  <header>
+    <span class="brandline"><a class="home-crumb" href="/home"><span class="w">Market Bubble</span><span class="s">Search</span></a><span class="home-sep" aria-hidden="true">/</span>
+      <a class="mark" href="/posts"><b>Ansem</b><span>posts</span></a>
     </span>
-  </div>
+    <nav>
+      <a href="/marketbubble">&larr; Search</a>
+      <a href="/calls">Calls</a>
+      <span data-archives></span>
+    </nav>
+  </header>
 
   <h1>What Ansem wrote, <em>not what he said</em>.</h1>
   <p class="sub">The show is what he says out loud. This is what he posted on
@@ -124,9 +137,9 @@
     <button id="go" type="submit">Ask</button>
   </form>
   <div class="tries" id="tries">
-    <button class="chip" type="button">what did he write about zcash</button>
-    <button class="chip" type="button">when did he say solana goes to 600</button>
-    <button class="chip" type="button">what has he posted about hyperliquid</button>
+    <button class="chip" type="button">how many times has he posted about hyperliquid</button>
+    <button class="chip" type="button">when did he first post about zcash</button>
+    <button class="chip" type="button">what did he post on 10 october 2025</button>
   </div>
 
   <section class="answer" id="answer" aria-live="polite">
@@ -190,6 +203,7 @@ function show(question, html, posts){
   document.getElementById("asked").textContent = question;
   document.getElementById("said").innerHTML = html;
   document.getElementById("answer").classList.add("on");
+  document.getElementById("from").textContent = "The posts this was written from";
   document.getElementById("from").classList.toggle("on", posts.length > 0);
   document.getElementById("posts").innerHTML = posts.map(card).join("");
 }
@@ -255,9 +269,23 @@ document.getElementById("tries").addEventListener("click", function(e){
 fetch(API + "/v1/posts/archive").then(function(r){ return r.ok ? r.json() : null; })
   .then(covers).catch(function(){});
 
+/* A link in one of the bot's replies opens one post. */
+function open1(id){
+  fetch(API + "/v1/posts/" + id).then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(p){
+      // A question asked meanwhile has the page.
+      if (!p || BUSY || document.getElementById("answer").classList.contains("on")) return;
+      document.getElementById("from").textContent = "The post that was quoted";
+      document.getElementById("from").classList.add("on");
+      document.getElementById("posts").innerHTML = card(p);
+    }).catch(function(){});
+}
+
 /* A shared link can carry its question. */
 var asked = new URLSearchParams(location.search).get("q");
+var one = /^\/posts\/(\d{5,25})\/?$/.exec(location.pathname);
 if (asked) ask(asked.slice(0, 300));
+else if (one) open1(one[1]);
 </script>
 <script src="/demo/seen.js" defer></script>
 </body>

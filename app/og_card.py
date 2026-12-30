@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import hashlib
 import io
+import unicodedata
 from functools import lru_cache
 from pathlib import Path
 
@@ -304,6 +305,61 @@ def render_first(question: str, who: str, when: str, quote: str) -> bytes:
     draw.line((x, 556, x + wide, 556), fill=LINE, width=2)
     draw.text((x, 576), "every show's first mention, dated", font=foot, fill=MUTED)
     site = "search.lexthedev.com/first"
+    draw.text((x + wide - draw.textlength(site, font=foot), 576), site, font=foot, fill=MUTED)
+
+    out = io.BytesIO()
+    img.save(out, format="PNG", optimize=True)
+    return out.getvalue()
+
+
+def _drawable(text: object) -> str:
+    """One line without emoji, which neither face has and which would be
+    drawn as empty boxes."""
+    kept = "".join(" " if ord(c) > 0xFFFF or unicodedata.category(c) in ("So", "Sk", "Mn", "Cf")
+                   else c for c in str(text or ""))
+    return _one_line(kept)
+
+
+def render_post(when: str, kind: str, words: str) -> bytes:
+    """A 1200x630 PNG for one of Ansem's posts: his words, as big as they
+    fit, and the day he wrote them."""
+    when, kind, words = _drawable(when), _drawable(kind), _drawable(words)
+    img = Image.new("RGB", (W, H), BG)
+    draw = ImageDraw.Draw(img)
+
+    x, wide = 76, W - 152
+    brand = _inter(25, 800)
+    draw.text((x, 62), "MARKET", font=brand, fill=TEXT)
+    bw = draw.textlength("MARKET ", font=brand)
+    draw.text((x + bw, 62), "BUBBLE", font=brand, fill=GREEN)
+    bw += draw.textlength("BUBBLE ", font=brand)
+    draw.text((x + bw, 62), "· HIS POSTS", font=brand, fill=MUTED)
+
+    # The largest size the whole post fits at. Cut short only at the last.
+    quote = f"\u201c{words}\u201d" if words else ""
+    said, lines, pitch = _serif(72), [], 78
+    for size, rows, step in ((72, 3, 78), (56, 4, 64), (44, 5, 52), (34, 7, 42)):
+        said, pitch = _serif(size), step
+        lines = _wrap(draw, quote, said, wide - 34, rows) if quote else []
+        if not lines or not lines[-1].endswith("…"):
+            break
+    y = 140 + max(0, (300 - len(lines) * pitch) // 2)
+    if lines:
+        draw.rectangle((x, y + 8, x + 4, y + len(lines) * pitch - 4), fill=GREEN)
+    for line in lines:
+        draw.text((x + 30, y), line, font=said, fill=TEXT)
+        y += pitch
+
+    by = _inter(28, 700)
+    draw.text((x, 486), "Ansem on X", font=by, fill=GREEN)
+    bw = draw.textlength("Ansem on X  ", font=by)
+    draw.text((x + bw, 486), "·  ".join(v for v in (f"{when}  ", kind) if v.strip()).rstrip(),
+              font=_inter(28), fill=TEXT)
+
+    foot = _inter(21, 600)
+    draw.line((x, 556, x + wide, 556), fill=LINE, width=2)
+    draw.text((x, 576), "as he wrote it, with its date", font=foot, fill=MUTED)
+    site = "search.lexthedev.com/posts"
     draw.text((x + wide - draw.textlength(site, font=foot), 576), site, font=foot, fill=MUTED)
 
     out = io.BytesIO()

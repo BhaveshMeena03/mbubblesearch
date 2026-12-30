@@ -5,10 +5,11 @@ they wrote: "Ansem is starting to see it", answered "in May btw", is a
 question about his timeline, and the archives of speech have nothing to
 say about it.
 
-This is its own source and stays its own. It is not asked by the front
-door, and the bot does not answer from it: an answer about the show that
-was sourced from a post would be a different claim wearing the same
-clothes. Somebody who wants his posts asks for his posts.
+This is its own source and stays its own. The front door does not ask it,
+and the bot only does when the question is about what he posted (see
+asks_for_his_posts in app/x_bot.py): an answer about the show that was
+sourced from a post would be a different claim wearing the same clothes.
+Somebody who wants his posts asks for his posts.
 
 A post is not a transcript, and four things follow from that.
 
@@ -24,7 +25,9 @@ A post is not a transcript, and four things follow from that.
   Its own clock. "This week" is the last seven days of posts in the index,
   ending on the newest one, and the answer is told those dates. If the
   index is three weeks behind, the answer says the dates rather than
-  calling them this week.
+  calling them this week. "In October 2025" looks in that month, and
+  "first", "last" and "how many times" are read off a list of which posts
+  name what (app/post_words.py), never off the ten best matches.
 
 The search itself, the model call, the proxy handling and the spend
 counter are PodcastIndex's, inherited as they are.
@@ -38,14 +41,16 @@ import html
 import json
 import logging
 import re
+from dataclasses import dataclass
 from datetime import date, timedelta
 from pathlib import Path
 from xml.sax.saxutils import escape, quoteattr
 
-from . import podcast, recency
+from . import podcast, post_words, recency
 from .embeddings import embed_query, rerank_order
 from .podcast import MARKET_CALL_PREFIX, PodcastIndex, is_market_call
 from .schemas import PodcastHit, PodcastSearchResponse
+from .terms import path_for
 
 logger = logging.getLogger(__name__)
 
@@ -55,6 +60,8 @@ AUTHOR, HANDLE = "Ansem", "blknoiz06"
 # Written by scripts/index_ansem_posts.py: how many posts, and the first
 # and last day. Shipped, so the page can say what it covers.
 COVERAGE = Path(__file__).resolve().parent.parent / "data" / "posts_index.json"
+# Which posts name what, by number. See app/post_words.py.
+WORDS = path_for(NAMESPACE)
 
 # Posts are a sentence or two, where a transcript passage is minutes. Six
 # of them is a thin basis for an answer.
@@ -65,14 +72,19 @@ TOP_K = 10
 MIN_REACH_DAYS = 7
 # A window with fewer good matches than this is answered from everything.
 MIN_IN_WINDOW = 3
+# Posts with a rare word of the question in them that are put in front of
+# the reranker, beside the ones the search by meaning found.
+MAX_BY_WORD = 6
+# How many single posts are kept in memory once somebody has opened them.
+MAX_KEPT = 500
 
 # X hands back a cashtag for an on-chain token as "chain:address", so "$SOL
 # from $60 to $600" arrives as "solana:So1111... from $60 to $600". These
-# are the eleven addresses in his posts as of September 2026, each one
-# looked up by its exact address on DexScreener on 13 October 2026. An
-# address that is not here is left as it came: a ticker is only put back
-# when it is known, never guessed. scripts/index_ansem_posts.py prints any
-# it does not know.
+# are the addresses in his posts, each one looked up by its exact address
+# on DexScreener, in October 2026 and again on 30 December 2026. An address
+# that is not here is left as it came: a ticker is only put back when it is
+# known, never guessed. scripts/index_ansem_posts.py prints any it does not
+# know.
 CASHTAGS = {
     "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": "$ANSEM",
     "So11111111111111111111111111111111111111112": "$SOL",
@@ -83,6 +95,7 @@ CASHTAGS = {
     "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy": "$BP",
     "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL": "$MET",
     "68Nq68CrtLVpyvK5Un7UADiNczaGf39hBbj3diRsYj6D": "$NEST",
+    "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": "$MIHAO",
     "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": "$VVV",
     "0x163f8c2467924be0ae7b5347228cabf260318753": "$WLD",
 }
@@ -214,10 +227,21 @@ Keep it short: a few plain sentences, no headings, no bullet lists, no \
 em dashes.\
 """
 
-# What the search that just ran found out about "now", for the request
-# built from its results. Per task, like the one in podcast.py.
-_WINDOW: contextvars.ContextVar[tuple[str, str] | None] = (
-    contextvars.ContextVar("recent_posts", default=None))
+
+@dataclass(frozen=True)
+class Told:
+    """What a search found out about when, for the request built from its
+    results and for the check of the answer that comes back."""
+
+    note: str
+    ids: frozenset[str]             # the posts it was worked out from
+    days: tuple[str, ...] = ()      # dates an answer may give beside theirs
+    must: str = ""                  # the day an answer has to give
+    number: int = 0                 # and the count
+
+
+# Per task, like the one in podcast.py.
+_TOLD: contextvars.ContextVar[Told | None] = contextvars.ContextVar("posts_told", default=None)
 
 
 def day_number(stamp: object) -> int | None:
@@ -280,6 +304,40 @@ def as_post(hit: PodcastHit) -> dict:
             "url": hit.deep_link, "kind": _KIND_OF_TITLE.get(hit.title, "post")}
 
 
+# What a reply or a quote is called beside its date.
+SHORT_KIND = {"post": "", "reply": "in a reply", "quote": "above a post he quoted"}
+
+
+def render_page(template: str, hit: PodcastHit, site: str, shown=str) -> str:
+    """The posts page opened at one post, with that post in the preview a
+    link to it gets. The page itself fetches the post, so the words are in
+    here once, in the head. `shown` is how a swear word is written there."""
+    post = as_post(hit)
+    title = f"{AUTHOR} on X, {_spelled(post['date'])}"
+    words = " ".join(shown(post["text"]).split())
+    page, image = f"{site}/posts/{post['id']}", f"{site}/og/post/{post['id']}.png"
+    for names, value in ((("og:title", "twitter:title"), title),
+                         (("og:description", "twitter:description", "description"), words[:300]),
+                         (("og:url",), page), (("og:image", "twitter:image"), image)):
+        for name in names:
+            template = re.sub(
+                rf'(<meta (?:property|name)="{re.escape(name)}" content=")[^"]*(")',
+                lambda m, v=value: m.group(1) + html.escape(v, quote=True) + m.group(2),
+                template, count=1)
+    template = re.sub(r"<title>.*?</title>",
+                      lambda _m: f"<title>{html.escape(title)}</title>", template, count=1)
+    # His post belongs to X. This page is where a link in a reply lands,
+    # and is not for a search engine to file under our name.
+    return re.sub(r'<link rel="canonical"[^>]*>',
+                  '<meta name="robots" content="noindex">', template, count=1)
+
+
+def card_words(hit: PodcastHit, shown=str) -> tuple[str, str, str]:
+    """What the picture for one post says: the day, the kind, his words."""
+    post = as_post(hit)
+    return _spelled(post["date"]), SHORT_KIND[post["kind"]], shown(post["text"])
+
+
 def coverage() -> dict:
     """What the index holds: {"count", "first", "last", ...}, or {} when
     the file is not there, and then nothing is claimed about recency."""
@@ -309,6 +367,169 @@ def found_nothing(answer: str) -> bool:
     return opening.startswith(NOT_FOUND.rstrip(".").lower())
 
 
+def not_found_reply() -> str:
+    """The miss as a reply: what was looked in, so "not found" is not read
+    as "he never wrote about it"."""
+    found = coverage()
+    first, last = day_number(found.get("first")), day_number(found.get("last"))
+    if not first or not last:
+        return NOT_FOUND
+    return (f"{NOT_FOUND} The ones I can search run from {_spelled(found['first'])} "
+            f"to {_spelled(found['last'])}.")
+
+
+def _spelled(day: str) -> str:
+    """"2026-12-29" as "29 December 2026"."""
+    d = date.fromisoformat(day[:10])
+    return f"{d.day} {_MONTHS[d.month - 1].capitalize()} {d.year}"
+
+
+# --- checking an answer against the posts it was given ------------------------
+#
+# A transcript answer is checked by its timestamp. A post has none, but it
+# has something better: his words are text, so a quotation is either in one
+# of the posts or it is not.
+
+_QUOTED = re.compile(r'"([^"]+)"')
+_ELISION = re.compile(r"\s*(?:\[[^\]]*\]|\.{3,}|…)\s*|\s+/\s+")
+_MONTHS = ("january", "february", "march", "april", "may", "june", "july",
+           "august", "september", "october", "november", "december")
+_MONTH = "|".join(m[:3] + (f"(?:{m[3:]})?" if m[3:] else "") for m in _MONTHS)
+_DATE = re.compile(
+    rf"(?i)\b(?:(\d{{1,2}})(?:st|nd|rd|th)?\s+(?:of\s+)?({_MONTH})\.?,?\s+(20\d\d)"
+    rf"|({_MONTH})\.?\s+(\d{{1,2}})(?:st|nd|rd|th)?,?\s+(20\d\d)"
+    r"|(20\d\d)-(\d\d)-(\d\d))\b")
+
+
+def _plain(text: str) -> str:
+    """Text as it is compared: straight quotes, no links, one space, and no
+    punctuation at either end, which a sentence around a quote adds."""
+    text = re.sub(r"https?://\S+", " ", readable(text))
+    text = text.translate(str.maketrans("“”‘’", "\"\"''"))
+    return " ".join(text.split()).lower().strip(" .,!?;:'\"")
+
+
+def dates_in(text: str) -> list[str]:
+    """Every full date written in `text`, as "2026-09-25", in order."""
+    found = []
+    for m in _DATE.finditer(text or ""):
+        d1, m1, y1, m2, d2, y2, y3, m3, d3 = m.groups()
+        name = (m1 or m2 or "")[:3].lower()
+        month = int(m3) if m3 else next(
+            i for i, full in enumerate(_MONTHS, 1) if full.startswith(name))
+        try:
+            found.append(date(int(y1 or y2 or y3), month, int(d1 or d2 or d3)).isoformat())
+        except ValueError:
+            continue
+    return found
+
+
+def check(answer: str, hits: list[PodcastHit], question: str = "",
+          masked=None) -> tuple[PodcastHit | None, str]:
+    """(the post an answer rests on, "") or (None, what is wrong with it).
+
+    It holds up when every quotation in it is in one of the posts it was
+    written from, every date in it is the date of one of them, it gives at
+    least one, and it gives the one that was asked for when that was his
+    first or his last. `masked` is how the caller writes a swear word, so
+    a quotation with one starred out still counts as his.
+    """
+    straight = (answer or "").translate(str.maketrans("“”", '""'))
+    if not hits:
+        return None, "there are no posts"
+    if straight.count('"') % 2:
+        return None, "a quotation mark is not closed"
+    texts = []
+    for hit in hits:
+        forms = {_plain(hit.text)}
+        if masked:
+            forms.add(_plain(masked(hit.text)))
+        texts.append((hit, forms))
+    asked = _plain(question)
+    told = _TOLD.get()
+    if told and told.ids != {h.episode_id for h in hits}:
+        told = None
+
+    first, first_length = None, 0
+    given = dates_in(_QUOTED.sub(" ", straight))
+    for quotation in _QUOTED.findall(straight):
+        for piece in map(_plain, _ELISION.split(quotation)):
+            if len(piece) < 3 or piece in asked:
+                continue
+            holding = [h for h, forms in texts if any(piece in f for f in forms)]
+            if not holding:
+                return None, f'none of the posts says "{piece[:80]}"'
+            # The first quotation long enough to be a sentence of his, from
+            # the post whose date the answer gives when several say it. The
+            # one that was asked for by its place is it at any length: his
+            # first on Hyperliquid is the one word "hyperliquid".
+            wanted = next((h for h in holding if told and h.published_at == told.must), None)
+            if first is None or first_length < 12 <= len(piece) or (
+                    wanted and first.published_at != told.must):
+                if first is not None and told and first.published_at == told.must:
+                    continue
+                first = wanted or next(
+                    (h for h in holding if h.published_at in given), holding[0])
+                first_length = len(piece)
+
+    allowed = {h.published_at for h in hits} | set(dates_in(question)) | set(
+        told.days if told else ())
+    wrong = [d for d in given if d not in allowed]
+    if wrong:
+        return None, f"none of the posts is from {_spelled(wrong[0])}"
+    if not given:
+        return None, "it gives no full date, like 25 September 2026"
+    if told and told.must and told.must not in given:
+        return None, f"it leaves out the post from {_spelled(told.must)}, the one asked for"
+    if told and told.number and not re.search(
+            rf"(?<![\d,.])(?:{told.number:,}|{told.number})(?![\d,]*\d)", straight):
+        return None, f"it does not give the count, {told.number:,}"
+    return first or next((h for d in given for h in hits if h.published_at == d), None), ""
+
+
+def cited_post(answer: str, hits: list[PodcastHit], question: str = "",
+               masked=None) -> PodcastHit | None:
+    """The post an answer rests on, or None when it does not hold up."""
+    return check(answer, hits, question, masked)[0]
+
+
+def quoted_in(answer: str, hits: list[PodcastHit], masked=None) -> list[PodcastHit]:
+    """The posts an answer quotes word for word, whatever else it got
+    wrong, in the order it quotes them."""
+    straight = (answer or "").translate(str.maketrans("“”", '""'))
+    found: list[PodcastHit] = []
+    for quotation in _QUOTED.findall(straight):
+        piece = max(map(_plain, _ELISION.split(quotation)), key=len, default="")
+        for hit in hits if len(piece) >= 12 else ():
+            if hit not in found and (piece in _plain(hit.text) or (
+                    masked and piece in _plain(masked(hit.text)))):
+                found.append(hit)
+                break
+    return found
+
+
+def in_his_words(hits: list[PodcastHit], shown=str, take: int = 3) -> tuple[str, PodcastHit] | None:
+    """A few posts, quoted and dated with no model in between, and the one
+    to link. For an answer that chose the right posts and copied one of
+    them wrong three times over: "I couldn't find that" would be untrue."""
+    told = _TOLD.get()
+    best = hits[:take]
+    if not best:
+        return None
+    if told and told.must and told.must not in {h.published_at for h in best}:
+        return None                     # not the first, or not the last
+    lines = [f"{told.number:,} of the posts I can search name it."] if told and told.number else []
+    for hit in sorted(best, key=lambda h: (h.published_at or "", h.episode_id)):
+        words = " ".join(re.sub(r"https?://\S+|^(?:@\w+\s+)+", " ", shown(hit.text)).split())
+        if len(words) > 280:
+            words = words[:280].rsplit(" ", 1)[0] + "..."
+        kind = SHORT_KIND[_KIND_OF_TITLE.get(hit.title, "post")]
+        straight = words.replace('"', "'")
+        lines.append(f'{_spelled(hit.published_at)}{", " + kind if kind else ""}: "{straight}"')
+    must = next((h for h in best if told and h.published_at == told.must), None)
+    return "\n\n".join(lines), must or best[0]
+
+
 def recent_note(first: str, last: str) -> str:
     return (
         "This question is about what is recent. The posts above are only "
@@ -319,6 +540,47 @@ def recent_note(first: str, last: str) -> str:
         "say that his most recent posts in the index do not.")
 
 
+def days_note(first: str, last: str) -> str:
+    when = (f"on {_spelled(first)}" if first == last
+            else f"from {_spelled(first)} to {_spelled(last)}")
+    return (f"This question asks about a stretch of time. The posts above are all "
+            f"from it: he wrote every one of them {when}. They are the closest "
+            "matches in it, not everything he wrote then.")
+
+
+def named_note(asked: post_words.Named, hits: list[PodcastHit], begin: str, end: str) -> str:
+    """What the model is told when the posts were picked by where they fall
+    and not by how well they match. It is shown a handful, and without this
+    it calls the oldest of any handful his first."""
+    about = f" that mention {asked.subject}" if asked.subject else ""
+    count = f"{asked.total:,} post{'' if asked.total == 1 else 's'}"
+    covers = f"The index runs from {_spelled(begin)} to {_spelled(end)}"
+    if asked.wants == "count":
+        return (f"This question asks how many. {count} of his in this index mention "
+                f"{asked.subject}, the oldest from {_spelled(asked.first)} and the newest from "
+                f"{_spelled(asked.last)}. Say \"{asked.total:,}\" and those two dates, and quote "
+                f"one or two of the posts above, which are the oldest and the newest of them. "
+                f"{covers}, so it is a count of those days and not of everything he ever posted.")
+    day = _spelled(min(h.published_at or "" for h in hits) if asked.wants == "first"
+                   else max(h.published_at or "" for h in hits))
+    if asked.wants == "first":
+        return (f"This question asks for the first. The posts above are the oldest in this "
+                f"index{about}, and the oldest of all is from {day}. Open with that one: give "
+                f"its date and quote it, then at most two of the others. {covers}, so call it the "
+                "earliest one you can search and not the first he ever wrote.")
+    return (f"This question asks for the latest. The posts above are the newest in this "
+            f"index{about}, and the newest of all is from {day}. Open with that one: give its "
+            f"date and quote it, then at most two of the others. {covers}.")
+
+
+def not_an_order_note() -> str:
+    return ("The posts above are the ten that match this question best, not every post he "
+            "wrote about it, so none of them can be called his first, his earliest or his "
+            "latest. If the question asks for one of those, give the one above that fits, "
+            "with its date, and write \"the earliest one I found\" or \"the latest one I "
+            "found\".")
+
+
 class PostsIndex(PodcastIndex):
     """The posts of one account, answered from like an archive."""
 
@@ -327,6 +589,8 @@ class PostsIndex(PodcastIndex):
     def __init__(self, ledger=None):
         super().__init__(ledger=ledger, namespace=NAMESPACE)
         self._system_prompt = POSTS_SYSTEM_PROMPT
+        self._ones: dict[str, PodcastHit | None] = {}
+        self._words = post_words.PostWords(WORDS)
 
     async def retrieve(self, query: str, top_k: int | None = None,
                        episode_id: str | None = None) -> list[PodcastHit]:
@@ -335,32 +599,59 @@ class PostsIndex(PodcastIndex):
         return await self._retrieve(query, top_k or TOP_K)
 
     async def _retrieve(self, query: str, top_k: int) -> list[PodcastHit]:
-        _WINDOW.set(None)
+        _TOLD.set(None)
         # The show archives leave their own note about recency in the same
         # task. Nothing of theirs belongs on an answer about posts.
         podcast._ABOUT_NOW.set(None)
         podcast._BY_SUBJECT.set(None)
+        covers = coverage()
+        begin, end = covers.get("first"), covers.get("last")
+        dated = day_number(begin) is not None and day_number(end) is not None
+        days = post_words.span(query, begin, end) if dated else None
+
+        named = self._words.asked(query, days) if dated else None
+        if named:
+            hits = await self._these(named.ids)
+            if hits:
+                day = (hits[0] if named.wants == "first" else hits[-1]).published_at or ""
+                _TOLD.set(Told(
+                    named_note(named, hits, begin, end), frozenset(h.episode_id for h in hits),
+                    (begin, end, named.first, named.last),
+                    "" if named.wants == "count" else day,
+                    named.total if named.wants == "count" else 0))
+                return hits[::-1] if named.wants == "last" else hits
+
+        # Every post here is his, so his name and "tweeted" say nothing.
+        about = post_words.topic(query, days)
         vector = await embed_query(
-            self._voyage, query, model=self._settings.voyage_model,
+            self._voyage, about, model=self._settings.voyage_model,
             dimension=self._settings.embedding_dimension)
         fetch_k = (max(self._settings.rerank_candidates, top_k)
                    if self._settings.rerank_model else top_k)
         floor = self._settings.retrieval_min_score
 
-        async def ask(since: int | None):
-            kwargs = {"vector": vector, "top_k": fetch_k,
+        async def ask(since: int | None = None, until: int | None = None):
+            # A post that only names a coin ("$ANSEM", a picture) counts
+            # when posts are counted and is no answer to anything else.
+            narrow = {"bare": {"$ne": True}}
+            within = {k: v for k, v in (("$gte", since), ("$lte", until)) if v is not None}
+            if within:
+                narrow["day"] = within
+            kwargs = {"vector": vector, "top_k": fetch_k, "filter": narrow,
                       "namespace": self._namespace, "include_metadata": True}
-            if since is not None:
-                kwargs["filter"] = {"day": {"$gte": since}}
             found = await asyncio.wait_for(
                 asyncio.to_thread(lambda: self.index.query(**kwargs)),
                 timeout=self._settings.pinecone_read_timeout_seconds)
+            # "What was he posting in May 2025" is close to nothing he
+            # wrote in May 2025, so days are not also held to the floor.
             hits = [to_hit(m) for m in (getattr(found, "matches", []) or [])
-                    if m.score >= floor]
+                    if until is not None or m.score >= floor]
             return [h for h in hits if h is not None]
 
-        hits, reach = [], window(query, coverage().get("last"))
-        if reach:
+        hits, reach = [], None if days else window(query, end)
+        if days:
+            hits = await ask(day_number(days[0]), day_number(days[1]))
+        elif reach:
             try:
                 hits = await ask(reach[0])
             except Exception as exc:                            # noqa: BLE001
@@ -372,19 +663,66 @@ class PostsIndex(PodcastIndex):
                 # Too little recent to answer from. Everything is searched
                 # and nothing is said about recency.
                 hits, reach = [], None
-        if not reach:
-            hits = await ask(None)
+        if not days and not reach:
+            hits = await ask()
+        inside = days or (reach[1:] if reach else None)
+        hits += await self._with_its_words(about, {h.episode_id for h in hits}, inside)
 
         if self._settings.rerank_model and len(hits) > top_k:
             order = await rerank_order(
-                self._voyage, query, [h.text for h in hits],
+                self._voyage, about, [h.text for h in hits],
                 top_k=top_k, model=self._settings.rerank_model)
             if order is not None:
                 hits = [hits[i] for i in order]
         hits = hits[:top_k]
-        if reach and hits:
-            _WINDOW.set((reach[1], reach[2]))
+        if hits:
+            note = (days_note(*days) if days else recent_note(*inside) if inside
+                    else not_an_order_note() if post_words.wants_an_end(query) else "")
+            if note:
+                _TOLD.set(Told(note, frozenset(h.episode_id for h in hits), tuple(inside or ())))
         return hits
+
+    async def _with_its_words(self, about: str, have: set[str],
+                              days: tuple[str, str] | None) -> list[PodcastHit]:
+        """Posts holding a rare word of the question that the search by
+        meaning did not bring back. Only ever added, and nothing on any
+        failure, as in PodcastIndex._add_exact_matches."""
+        ids = [i for i in self._terms.lookup(about, limit=MAX_BY_WORD * 3)
+               if i.removeprefix("ansem-") not in have
+               and (not days or days[0] <= post_words.day_of(i) <= days[1])]
+        return await self._these(ids[:MAX_BY_WORD])
+
+    async def _these(self, ids) -> list[PodcastHit]:
+        """Posts by their number in the index, in the order asked for."""
+        if not ids:
+            return []
+        try:
+            rows = await self._fetch(list(ids))
+        except Exception as exc:                                # noqa: BLE001
+            logger.warning("could not read posts by number (%s) — going on without them",
+                           type(exc).__name__)
+            return []
+        hits = [to_hit(rows[i]) for i in ids if i in rows]
+        return [h for h in hits if h is not None]
+
+    async def _fetch(self, ids: list[str]) -> dict:
+        found = await asyncio.wait_for(
+            asyncio.to_thread(lambda: self.index.fetch(ids=ids, namespace=self._namespace)),
+            timeout=self._settings.pinecone_read_timeout_seconds)
+        return getattr(found, "vectors", None) or {}
+
+    async def one(self, post_id: str) -> PodcastHit | None:
+        """One post by its number, or None when it is not in the index or
+        is not one we show. Kept once read: a link in a reply is opened by
+        everybody who sees the reply."""
+        if not address(post_id):
+            return None
+        if post_id not in self._ones:
+            row = (await self._fetch([f"ansem-{post_id}"])).get(f"ansem-{post_id}")
+            if len(self._ones) >= MAX_KEPT:
+                self._ones.pop(next(iter(self._ones)))
+            self._ones[post_id] = to_hit(row) if row is not None else None
+        return self._ones[post_id]
 
     @staticmethod
     def _format(hits: list[PodcastHit], **_unused) -> str:
@@ -404,20 +742,19 @@ class PostsIndex(PodcastIndex):
                        instruction: str | None = None,
                        model: str | None = None) -> dict:
         request = super()._build_request(query, hits, instruction, model=model)
-        recent = _WINDOW.get()
-        # Only when these very posts are the recent ones: every one of
-        # them has to fall inside the dates the note is about to state.
-        if recent and hits and all(
-                recent[0] <= (h.published_at or "") <= recent[1] for h in hits):
-            request["messages"][0]["content"].append(
-                {"type": "text", "text": recent_note(*recent)})
+        told = _TOLD.get()
+        # Only when it was worked out from these very posts.
+        if told and hits and told.ids == {h.episode_id for h in hits}:
+            request["messages"][0]["content"].append({"type": "text", "text": told.note})
         return request
 
     async def search(self, query: str, top_k: int | None = None,
                      instruction: str | None = None,
                      model: str | None = None) -> PodcastSearchResponse:
         result = await super().search(query, top_k, instruction, model=model)
-        answer = result.answer
+        # The posts are escaped before the model reads them, and it copies
+        # what it reads: "$ANT &amp; $SPCX", in quotation marks.
+        answer = html.unescape(result.answer or "")
         if answer.startswith(MARKET_CALL_PREFIX):
             rest = answer[len(MARKET_CALL_PREFIX):]
             # The engine's decline talks about "the show", and this is not

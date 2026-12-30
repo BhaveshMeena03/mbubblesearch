@@ -123,6 +123,9 @@ COPY data/early_charts.json ./data/early_charts.json
 # posts themselves are in the index; without this file the posts page
 # is not started at all and /v1/posts/search answers 503.
 COPY data/posts_index.json ./data/posts_index.json
+# Which of them name a coin or a rare word, by number. Without it "first",
+# "latest" and "how many" are answered from the ten best matches.
+COPY data/terms_ansem_posts.json.gz ./data/terms_ansem_posts.json.gz
 # Who said it first: each show's earliest recording that names a subject.
 # Without it /first answers 503 and the front door asks one archive.
 COPY data/first_said.json ./data/first_said.json

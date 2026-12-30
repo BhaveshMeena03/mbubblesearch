@@ -333,6 +333,9 @@ async def _run_x_bot(app: FastAPI, settings) -> None:
         # shelf for anybody else's question: see streamer_for.
         streamers={who: {**STREAMERS[who], "index": index}
                    for who, index in getattr(app.state, "streamers", {}).items()},
+        # What Ansem wrote on X. Asked only when the question is about what
+        # he posted: see asks_for_his_posts.
+        posts_index=getattr(app.state, "posts", None),
         daily_reply_cap=settings.x_bot_daily_reply_cap,
         per_thread_cap=settings.x_bot_per_thread_cap,
         include_links=settings.x_bot_include_links,
@@ -521,7 +524,7 @@ async def lifespan(app: FastAPI):
 
     # What Ansem wrote on X, as a source of its own. Built only when the
     # index has been filled, which the coverage file is the record of.
-    # Not given to the front door or to the bot: see app/posts.py.
+    # The bot is given it, the front door is not: see app/posts.py.
     try:
         app.state.posts = (PostsIndex(ledger=app.state.usage)
                            if posts_page.coverage().get("count") else None)
@@ -1753,11 +1756,11 @@ _OTHER_HOSTS = frozenset({"concierge.lexthedev.com", "support.lexthedev.com",
 @app.middleware("http")
 async def one_address(request: Request, call_next):
     path = request.url.path
-    if (path.startswith(("/episodes", "/first"))
+    if (path.startswith(("/episodes", "/first", "/posts"))
             and request.method in ("GET", "HEAD")
             and (request.headers.get("host") or "").split(":")[0].lower() in _OTHER_HOSTS):
         # Only a path a page could have. Anything else is a 404 here.
-        if re.fullmatch(r"/(?:episodes|first)(?:/[\w-]{1,40})?/?", path):
+        if re.fullmatch(r"/(?:episodes|first|posts)(?:/[\w-]{1,40})?/?", path):
             return RedirectResponse(url=f"{seo.SITE}{path}", status_code=301)
     return await call_next(request)
 
@@ -3769,8 +3772,9 @@ def _elon_payload(question: str, result) -> dict:
 # --- his posts -----------------------------------------------------------------
 #
 # Search over what Ansem wrote on X. A source of its own with a page of its
-# own: the front door does not ask it and the bot does not answer from it,
-# because "he said it on the show" and "he posted it" are different claims.
+# own: the front door does not ask it, and the bot only when it is asked
+# what he posted, because "he said it on the show" and "he posted it" are
+# different claims.
 
 def _posts_coverage() -> dict:
     found = posts_page.coverage()
@@ -3829,6 +3833,78 @@ def _posts_payload(question: str, result) -> dict:
     return {"question": question, "answer": result.answer,
             "posts": [posts_page.as_post(hit) for hit in (result.hits or [])],
             "coverage": _posts_coverage()}
+
+
+def _starred(text: str) -> str:
+    """A swear word as this account writes one, on a card or in a preview.
+    The page itself shows his post as he wrote it."""
+    from app.x_bot import soften
+    return soften(text)
+
+
+# Looser than a search's: no model runs, a post is read once and kept, and
+# X's own crawler asks for the page and its picture from a few addresses
+# for everybody. At a search's twelve a minute it would be turned away and
+# the link would carry no picture.
+_post_reads = RateLimiter(rpm=240, burst=80)
+
+
+async def _one_post(request: Request, post_id: str):
+    """One of his posts by its number, or None. A failed lookup is a 503:
+    "not there" and "could not look" are different answers."""
+    index = getattr(request.app.state, "posts", None)
+    if index is None or not re.fullmatch(r"\d{5,25}", post_id):
+        return None
+    try:
+        return await index.one(post_id)
+    except Exception as exc:                                    # noqa: BLE001
+        logger.warning("could not read one post: %s", type(exc).__name__)
+        raise HTTPException(status_code=503, detail="Try again in a minute.") from exc
+
+
+@app.get("/v1/posts/{post_id}", dependencies=[Depends(_post_reads)])
+async def one_post(post_id: str, request: Request) -> dict:
+    """One post, as the page shows it."""
+    hit = await _one_post(request, post_id)
+    if hit is None:
+        raise HTTPException(status_code=404, detail="No post by that number here.")
+    return posts_page.as_post(hit)
+
+
+@app.api_route("/posts/{post_id}", methods=["GET", "HEAD"], include_in_schema=False,
+               dependencies=[Depends(_post_reads)])
+async def one_post_page(post_id: str, request: Request):
+    """Where the bot sends somebody for a post it quoted."""
+    hit = await _one_post(request, post_id)
+    if hit is None:
+        return RedirectResponse(url="/posts", status_code=302)
+    template = (_ROOT / "demo" / "posts.html").read_text(encoding="utf-8")
+    return HTMLResponse(posts_page.render_page(template, hit, seo.SITE, _starred),
+                        headers={"Cache-Control": "no-cache"})
+
+
+_POST_CARDS: dict[str, bytes] = {}
+
+
+@app.get("/og/post/{post_id}.png", include_in_schema=False,
+         dependencies=[Depends(_post_reads)])
+async def post_card(post_id: str, request: Request):
+    """The picture a link to one post gets: his words and the day."""
+    hit = await _one_post(request, post_id)
+    if hit is None:
+        return RedirectResponse("/demo/og-posts.png", status_code=302)
+    if post_id not in _POST_CARDS:
+        try:
+            png = await asyncio.to_thread(og_card.render_post,
+                                          *posts_page.card_words(hit, _starred))
+        except Exception:                                       # noqa: BLE001
+            logger.exception("post card render failed")
+            return RedirectResponse("/demo/og-posts.png", status_code=302)
+        if len(_POST_CARDS) >= 100:
+            _POST_CARDS.pop(next(iter(_POST_CARDS)))
+        _POST_CARDS[post_id] = png
+    return Response(_POST_CARDS[post_id], media_type="image/png",
+                    headers={"Cache-Control": "public, max-age=86400"})
 
 
 @app.get("/v1/finance/archive", dependencies=[Depends(public_rate_limit)])

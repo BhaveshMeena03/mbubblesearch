@@ -79,8 +79,10 @@ def post_text(parts: list[str]) -> str:
 async def compose(text: str, author: str | None) -> str | None:
     os.environ.update(production_settings())
     from app import main as live
+    from app import posts
     from app.config import get_settings
     from app.podcast import PodcastIndex, streamer_prompt
+    from app.posts import PostsIndex
     from app.summaries import SummaryStore
     from app.x_api import Mention
     from app.x_bot import MentionBot, load_guest_windows
@@ -126,11 +128,16 @@ async def compose(text: str, author: str | None) -> str | None:
                 follow(live._shelf_of(lambda who=who: live._streamer_episodes(who)))
             streamers[who] = {**spec, "index": index}
 
+    try:
+        his_posts = PostsIndex() if posts.coverage().get("count") else None
+    except Exception:                                           # noqa: BLE001
+        his_posts = None
+
     bot = MentionBot(
         NoX(settings.x_bot_user_id), rooms["podcast"],
         elon_index=rooms["elon"], tradfi_index=rooms["tradfi"], mcg_index=rooms["mcg"],
         threadguy_index=rooms["threadguy"], rasmr_index=rooms["rasmr"],
-        streamers=streamers,
+        streamers=streamers, posts_index=his_posts,
         daily_reply_cap=settings.x_bot_daily_reply_cap,
         per_thread_cap=settings.x_bot_per_thread_cap,
         include_links=settings.x_bot_include_links,

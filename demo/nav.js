@@ -29,6 +29,7 @@
 
   var TOOLS = [
     { href: "/calls",            name: "Calls board" },
+    { href: "/posts",            name: "Ansem's posts" },
     { href: "/early",            name: "Who was early" },
     { href: "/first",            name: "Who said it first" },
     { href: "/demo/assets.html", name: "Market Bubble tokens" },

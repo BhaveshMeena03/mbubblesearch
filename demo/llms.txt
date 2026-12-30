@@ -44,10 +44,11 @@ never be sourced from another.
 
 Total: {{recordings|1,499}} recordings, {{hours|2,202}} hours.
 
-Also indexed: 2,853 vectors of Ansem's own posts, and asset indexes of
-every token, stock and index the shows discussed, ranked by how deeply
-each was covered and linked to the moment it came up. MCG, ThreadGuy and
-Market Bubble have one each.
+Also indexed: Ansem's own posts on X, kept apart from what he said on the
+show, and asset indexes of every token, stock and index the shows
+discussed, ranked by how deeply each was covered and linked to the moment
+it came up. MCG, ThreadGuy and Market Bubble have one each. How many posts
+and between which days: GET /v1/posts/archive
 
 ## Inference
 
@@ -113,6 +114,7 @@ names and tickers survive.
 - https://search.lexthedev.com/mcg/assets : every asset MCG discussed
 - https://search.lexthedev.com/demo/assets.html : every asset Market Bubble discussed
 - https://search.lexthedev.com/calls : calls Ansem and FaZe Banks made on air, and Ansem in his posts, quoted, linked to the moment and priced since
+- https://search.lexthedev.com/posts : what Ansem wrote on X, searchable, quoted as he typed it with the date and a link to each post
 - https://search.lexthedev.com/first : who talked about a coin, a stock or an idea first, across all six archives, with a page for each one: every show's first mention, dated, quoted, linked to the second and priced since
 - https://search.lexthedev.com/early : every Solana token named on the four crypto shows, which show said it first, the price when it did and what it did after, priced with the Coingecko API
 
@@ -126,6 +128,7 @@ All POST, JSON body {"query": "..."}, no key required.
 - https://search.lexthedev.com/v1/finance/search
 - https://search.lexthedev.com/v1/threadguy/search
 - https://search.lexthedev.com/v1/rasmr/search
+- https://search.lexthedev.com/v1/posts/search : what Ansem wrote on X
 - https://search.lexthedev.com/v1/search : asks all six at once, answers
   from the best match, and returns every archive's score
 
@@ -150,6 +153,7 @@ Service health, GET: /x-bot/status and /v1/stats
 ## Distribution
 
 @mbubbleSearch on X answers questions in public, under other people's
-posts, citing the archive with a timestamp. Ansem has reposted it
+posts, citing the archive with a timestamp. Asked what Ansem posted, it
+quotes the post and gives its date. Ansem has reposted it
 unprompted and has replied to it directly. Every reply is checked against
 the transcript, and the speaker confirmed on camera, before it goes out.
