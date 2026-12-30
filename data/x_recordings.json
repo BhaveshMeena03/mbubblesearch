@@ -1,5 +1,5 @@
 {
- "newest": "2137808806403084415",
+ "newest": "2138164085313441810",
  "posts": {
   "2052486417465627019": {
    "account": "blknoiz06",
@@ -765,6 +765,12 @@
   "2137808806403084415": {
    "account": "blknoiz06",
    "at": "2026-12-29",
+   "what": "leave",
+   "why": "a clip, placed by place_x_clips.py"
+  },
+  "2138164085313441810": {
+   "account": "blknoiz06",
+   "at": "2026-12-30",
    "what": "leave",
    "why": "a clip, placed by place_x_clips.py"
   }
