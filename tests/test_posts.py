@@ -478,7 +478,7 @@ class Stub:
     def __init__(self, answer="On 10 June 2026 he wrote ...", rows=OLD):
         self.asked, self.answer, self.rows = [], answer, rows
 
-    async def search(self, query, top_k=None):
+    async def search(self, query, top_k=None, instruction=None, model=None):
         self.asked.append(query)
         return PodcastSearchResponse(
             answer=self.answer, hits=[posts.to_hit(r) for r in self.rows], model="m")
@@ -525,7 +525,7 @@ def test_posts_stay_out_of_the_front_door_and_the_bot_asks_only_when_asked():
     assert "posts" not in front_door
     bot = (ROOT / "app" / "x_bot.py").read_text()
     # One way in, behind the question that decides it.
-    assert bot.count("self._posts_index.search(") == 1
+    assert bot.count("posts.answered(") == 1
     assert bot.count("await self._from_his_posts(") == 1
     assert 'surface="posts"' in main
 

@@ -92,6 +92,19 @@ def test_a_post_names_a_subject_the_way_he_types_it(slug, text, named):
     assert bool(post_words.in_a_post(subject).search(text)) is named
 
 
+@pytest.mark.parametrize("text,little", [
+    ("good morning bulls $ANSEM 🐂 https://t.co/anrsYDimqd", True),
+    ("@phantom $ANSEM https://t.co/UeAhdmMIm6", True),
+    ("hyperliquid https://t.co/HyFfK9o3BW", True),
+    ("theyre pumping Zcash l m a o https://t.co/TQZzPuooue", False),
+    ("zcash +45% daily wow", False),
+    ("just add $ANSEM as like 2% of your portfolio", False),
+])
+def test_a_post_that_only_waves_at_a_coin_is_told_from_one_about_it(text, little):
+    from scripts.index_ansem_posts import says_little
+    assert says_little({"text": text}) is little
+
+
 def test_no_subject_matches_a_post_about_nothing():
     for subject in SUBJECTS:
         assert not post_words.in_a_post(subject).search("good morning everybody"), subject["slug"]
@@ -173,6 +186,8 @@ def test_the_days_a_question_asks_about(question, days):
     ("what did ansem write about elon on his timeline?", "elon"),
     ("what does ansem think about $ansem", "$ansem"),
     ("is ansem bullish on SOL?", "bullish SOL?"),
+    ("what did he write about ansem coin", "$ANSEM"),
+    ("what has ansem posted about his own token", "$ANSEM"),
     ("what did ansem post", "what did ansem post"),
 ])
 def test_a_question_is_searched_by_what_it_is_about(question, about):
@@ -313,3 +328,48 @@ def test_what_was_escaped_for_the_model_is_not_escaped_for_a_reader(index, monke
                                      hits=[], model="m")
     monkeypatch.setattr(posts.PodcastIndex, "search", answered)
     assert asyncio.run(index.search("q")).answer == 'He listed "$ANT & $SPCX", under "< 2.8x p/e".'
+
+
+# --- the check, for the page and the bot alike ----------------------------------------
+
+def shows(index, monkeypatch, *answers, question="when did he first post about zcash"):
+    """What the page is given when the model writes each of `answers` in turn."""
+    asked, left = [], list(answers)
+
+    async def answered(self, query, top_k=None, instruction=None, model=None):
+        asked.append(instruction)
+        hits = await self.retrieve(query)
+        return PodcastSearchResponse(answer=left.pop(0) if len(left) > 1 else left[0],
+                                     hits=hits, model="m")
+    monkeypatch.setattr(posts.PodcastIndex, "search", answered)
+    return asyncio.run(posts.for_the_page(index, question, None)), asked
+
+
+RIGHT = 'On 24 May 2025 he wrote "@_tm3k zcash season" in a reply.'
+
+
+def test_the_page_never_shows_a_date_that_is_not_the_posts(index, monkeypatch):
+    # The live page did, on 30 December 2026, right above the post itself.
+    result, asked = shows(index, monkeypatch, RIGHT.replace("24 May", "25 May"), RIGHT)
+    assert result.answer == RIGHT and len(asked) == 2
+    assert asked[0] is None and "none of the posts is from 25 May 2025" in asked[1]
+
+
+def test_the_page_quotes_the_post_itself_when_the_model_cannot(index, monkeypatch):
+    result, _ = shows(index, monkeypatch, RIGHT.replace("24 May", "25 May"))
+    assert result.answer == '24 May 2025: "zcash season"' and result.hits
+
+
+def test_a_quotation_he_never_wrote_is_a_miss_on_the_page(index, monkeypatch):
+    result, _ = shows(index, monkeypatch, 'On 24 May 2025 he wrote "sell all of your zcash now".')
+    assert result.answer == posts.NOT_FOUND and result.hits == []
+
+
+def test_the_page_still_gives_an_answer_that_only_leaves_the_dates_out(index, monkeypatch):
+    result, _ = shows(index, monkeypatch, "He has been for it and against it.",
+                      question="what does he think of zcash")
+    assert result.answer == "He has been for it and against it." and result.hits
+
+
+def test_the_model_is_told_the_count_is_right():
+    assert "never answer with a count of the posts you were shown" in posts.POSTS_SYSTEM_PROMPT

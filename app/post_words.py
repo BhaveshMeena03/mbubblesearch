@@ -183,11 +183,17 @@ _ASKING = frozenset("""
     """.split())
 
 
+# His coin by any other name. Without the $ it goes the way of his own name.
+_HIS_COIN = re.compile(
+    r"(?<!\w)(?:\$?ansem(?:'?s)?|his)\s+(?:own\s+)?(?:coin|token|memecoin)\b", re.I)
+
+
 def topic(query: str, days: tuple[str, str] | None = None) -> str:
     """What a question is about: the words every question here is made of
     taken out, and the days too when those are already looked in. The
     question as it came when nothing is left."""
     text = _WHEN.sub(" ", query or "") if days else query or ""
+    text = _HIS_COIN.sub("$ANSEM", text)
     kept = [w for w in text.replace("\u2019", "'").split()
             if (bare := w.lower().strip("\"'.,!?:;()").removesuffix("'s")) and bare not in _ASKING]
     return " ".join(kept) or query

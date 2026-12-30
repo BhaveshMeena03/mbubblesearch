@@ -3814,7 +3814,7 @@ async def posts_search(
         return _posts_payload(body.query, cached)
 
     try:
-        result = await index.search(body.query, top_k=body.top_k)
+        result = await posts_page.for_the_page(index, body.query, body.top_k, _starred)
     except anthropic.RateLimitError as exc:
         raise HTTPException(status_code=429,
                             detail="Rate limited; retry shortly.") from exc

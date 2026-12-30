@@ -5445,32 +5445,9 @@ class MentionBot:
         cannot judge one. This has its own: every quotation has to be in
         the posts and every date has to be one of theirs (posts.cited_post).
         """
-        cited, result, wrong, nothing = None, None, "", True
-        for attempt in range(3):
-            style = posts_style(self._post_limit)
-            if wrong:
-                style += (f"\n\nAn answer to this was thrown away because {wrong}. Copy every "
-                          "date and every quotation from the posts, letter for letter.")
-            result = await self._posts_index.search(
-                question, instruction=style, model=self._search_model)
-            if getattr(result, "refused", False):
-                break
-            nothing = posts.found_nothing(result.answer)
-            if not nothing:
-                cited, wrong = posts.check(result.answer, result.hits, question, masked=soften)
-                if cited:
-                    break
-            logger.info("%s: nothing to post from his posts on pass %d (%s)",
-                        mention.id, attempt + 1, "a miss" if nothing else wrong)
-            # Twice is enough to believe there is nothing. An answer that
-            # got a date or a word wrong is worth asking for again.
-            if nothing and attempt:
-                break
-        quoted = None if cited or nothing else posts.in_his_words(
-            posts.quoted_in(result.answer, result.hits, masked=soften), shown=soften)
-        if quoted:
-            answer, cited = quoted
-            result = result.model_copy(update={"answer": answer})
+        result, cited = await posts.answered(
+            self._posts_index, question, tries=3, masked=soften,
+            instruction=posts_style(self._post_limit), model=self._search_model)
         if cited is None:
             conversation = str(mention.conversation_id or mention.id)
             if self.state.conversation_replies.get(conversation, 0) > 0:

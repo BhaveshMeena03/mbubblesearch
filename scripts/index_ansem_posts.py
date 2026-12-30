@@ -87,6 +87,15 @@ def names_a_subject(post: dict, names: list[re.Pattern]) -> bool:
     return any(rx.search(text) for rx in names)
 
 
+def says_little(post: dict) -> bool:
+    """Fewer than four words of his own once the handles, the links and the
+    tickers are gone. "good morning bulls $ANSEM" is the nearest post there
+    is to a question about $ANSEM and answers nothing about it: ten like it
+    were all the model was shown on 30 December 2026."""
+    text = re.sub(r"https?://\S+|@\w+|\$\w+", " ", posts_page.readable(post.get("text")))
+    return len(re.findall(r"[^\W_][\w'%.+-]*", text)) < 4
+
+
 def write_words(rows: list[dict], subjects: list[dict]) -> None:
     """The word file, from the posts that are in the index."""
     body = json.dumps(post_words.build(rows, subjects, STOP), separators=(",", ":"))
@@ -117,7 +126,7 @@ async def main() -> int:
             and (worth_indexing(p) or names_a_subject(p, names))]
     there = set() if args.all else loaded()
     # Settled on what X stores, before the text is made readable below.
-    bare = {str(p["id"]) for p in keep if not worth_indexing(p)}
+    bare = {str(p["id"]) for p in keep if not worth_indexing(p) or says_little(p)}
     new = [p for p in keep if str(p["id"]) not in there]
     dates = sorted(p["created_at"][:10] for p in keep)
     print(f"  {len(posts)} posts on disk, {len(keep)} worth indexing")
