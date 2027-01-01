@@ -4,8 +4,8 @@
    "symbol": "BTC",
    "name": "Bitcoin",
    "asset_class": "crypto",
-   "mentions": 1785,
-   "analysis": 1023,
+   "mentions": 1789,
+   "analysis": 1027,
    "moments": [
     {
      "episode_id": "-8z0M77EVZg",
@@ -11618,6 +11618,42 @@
      "note": "Speaker discusses odds of a rate hike affecting bitcoin and notes that a 25 basis point fed rate increase is being priced in."
     },
     {
+     "episode_id": "fdtt0ObuiBs",
+     "episode_title": "We Interviewed a 9th Grade DropOut Trader...",
+     "start_seconds": 75.0,
+     "timestamp": "1:15",
+     "deep_link": "https://www.youtube.com/watch?v=fdtt0ObuiBs&t=75s",
+     "kind": "analysis",
+     "note": "Speaker mentioned the market breached down to 60K and discussed Bitcoin's 900-day post-cycle bottom pattern."
+    },
+    {
+     "episode_id": "fdtt0ObuiBs",
+     "episode_title": "We Interviewed a 9th Grade DropOut Trader...",
+     "start_seconds": 324.0,
+     "timestamp": "5:24",
+     "deep_link": "https://www.youtube.com/watch?v=fdtt0ObuiBs&t=324s",
+     "kind": "analysis",
+     "note": "Speaker expresses bullish outlook, expecting Bitcoin to reclaim $80,000 by end of 2027 after finding a market floor by end of Q1; discusses Bitcoin's normal correction pattern 900 days post-halving."
+    },
+    {
+     "episode_id": "fdtt0ObuiBs",
+     "episode_title": "We Interviewed a 9th Grade DropOut Trader...",
+     "start_seconds": 606.0,
+     "timestamp": "10:06",
+     "deep_link": "https://www.youtube.com/watch?v=fdtt0ObuiBs&t=606s",
+     "kind": "analysis",
+     "note": "Speaker discusses Bitcoin's performance from crash lows around 15,000-16,000 to 126,000, and projects it could reach 200,000 by end of 2029/early 2030, or 100,000-250,000 under a debasement trade scenario."
+    },
+    {
+     "episode_id": "fdtt0ObuiBs",
+     "episode_title": "We Interviewed a 9th Grade DropOut Trader...",
+     "start_seconds": 793.0,
+     "timestamp": "13:13",
+     "deep_link": "https://www.youtube.com/watch?v=fdtt0ObuiBs&t=793s",
+     "kind": "analysis",
+     "note": "Discussed price scenario moving from 40,000 to 200,000 area, calculated as approximately 400% return, with speaker noting Bitcoin returns would likely outpace Nvidia."
+    },
+    {
      "episode_id": "fqQGU_E0fXw",
      "episode_title": "Railgun: Hold assets and interact with DeFi privately, no bridge needed.",
      "start_seconds": 558.0,
@@ -16073,7 +16109,7 @@
      "note": "Speaker mentions companies using treasuries to buy Bitcoin."
     }
    ],
-   "episode_count": 433,
+   "episode_count": 434,
    "single_reference": false
   },
   {
@@ -72182,8 +72218,8 @@
    "symbol": "NVDA",
    "name": "Nvidia",
    "asset_class": "stock",
-   "mentions": 339,
-   "analysis": 127,
+   "mentions": 341,
+   "analysis": 129,
    "moments": [
     {
      "episode_id": "-NmeR-pjLN8",
@@ -74121,6 +74157,24 @@
      "note": "NVIDIA down approximately 35% since September 22nd; described as performing even worse than other AI-related stocks."
     },
     {
+     "episode_id": "fdtt0ObuiBs",
+     "episode_title": "We Interviewed a 9th Grade DropOut Trader...",
+     "start_seconds": 776.0,
+     "timestamp": "12:56",
+     "deep_link": "https://www.youtube.com/watch?v=fdtt0ObuiBs&t=776s",
+     "kind": "analysis",
+     "note": "Speaker uses Nvidia as an example stock, noting it was trading between 118 and 1140 in recent weeks."
+    },
+    {
+     "episode_id": "fdtt0ObuiBs",
+     "episode_title": "We Interviewed a 9th Grade DropOut Trader...",
+     "start_seconds": 787.0,
+     "timestamp": "13:07",
+     "deep_link": "https://www.youtube.com/watch?v=fdtt0ObuiBs&t=787s",
+     "kind": "analysis",
+     "note": "Discussed a 4X return scenario bringing Nvidia to around 500 area, calculated as approximately 300% return from current level."
+    },
+    {
      "episode_id": "fqQGU_E0fXw",
      "episode_title": "Railgun: Hold assets and interact with DeFi privately, no bridge needed.",
      "start_seconds": 2919.0,
@@ -75237,7 +75291,7 @@
      "note": "Speaker used Nvidia as an example of a tokenized stock that users could hold in their wallet through the FIRE protocol."
     }
    ],
-   "episode_count": 157,
+   "episode_count": 158,
    "single_reference": false
   },
   {
@@ -87060,6 +87114,1367 @@
    "single_reference": false
   },
   {
+   "symbol": "SPX",
+   "name": "S&P 500",
+   "asset_class": "index",
+   "mentions": 150,
+   "analysis": 75,
+   "moments": [
+    {
+     "episode_id": "03VnXSHNLkE",
+     "episode_title": "\ud83d\udd34 LIVE: Extreme Fear on CT While TradFi Accumulates Aggressively",
+     "start_seconds": 8523.0,
+     "timestamp": "2:22:03",
+     "deep_link": "https://www.youtube.com/watch?v=03VnXSHNLkE&t=8523s",
+     "kind": "mention",
+     "note": "S&P 500 mentioned as partnering with Hyperliquid."
+    },
+    {
+     "episode_id": "0cdFekQht5w",
+     "episode_title": "\ud83d\udd34 LIVE: Collector Crypt Pokemon Market Review, Solana securing onchain Defi | Macro + Watchlists",
+     "start_seconds": 1989.0,
+     "timestamp": "33:09",
+     "deep_link": "https://www.youtube.com/watch?v=0cdFekQht5w&t=1989s",
+     "kind": "mention",
+     "note": "Speaker mentions S&P looks the same as NASDAQ in terms of chart pattern."
+    },
+    {
+     "episode_id": "0l62_W3syXA",
+     "episode_title": "\ud83d\udd34LIVE: NEW X Finance features good for crypto? YC Stablecoin usage, Kraken IPO coming, RWA's",
+     "start_seconds": 12736.0,
+     "timestamp": "3:32:16",
+     "deep_link": "https://www.youtube.com/watch?v=0l62_W3syXA&t=12736s",
+     "kind": "analysis",
+     "note": "Speaker mentions S&P hitting new all-time highs at $7,000 today despite economic conditions."
+    },
+    {
+     "episode_id": "2NK_MBlFvtM",
+     "episode_title": "\ud83d\udd34 LIVE: So Early It Hurts | A Simple Strategy for Surviving a Sideways Crypto Market",
+     "start_seconds": 239.0,
+     "timestamp": "3:59",
+     "deep_link": "https://www.youtube.com/watch?v=2NK_MBlFvtM&t=239s",
+     "kind": "mention",
+     "note": "Speaker mentioned looking at the S&P 500 chart earlier but did not analyze it further."
+    },
+    {
+     "episode_id": "2iEtEeKqna4",
+     "episode_title": "Pantheon: Building the Success Primitive for Tokens & Creator Indices | MCG Podcast",
+     "start_seconds": 768.0,
+     "timestamp": "12:48",
+     "deep_link": "https://www.youtube.com/watch?v=2iEtEeKqna4&t=768s",
+     "kind": "mention",
+     "note": "S&P 500 is mentioned as a historical example of an index vehicle that solved the problem of too many stock options by providing broad sector exposure through a single investment."
+    },
+    {
+     "episode_id": "39yapJedrns",
+     "episode_title": "FUTARCHY MARKETS WORK, UPDATING YOUR WATCHLIST, MARKETS w/@Blowfishbot, @EmpulserTech",
+     "start_seconds": 2023.0,
+     "timestamp": "33:43",
+     "deep_link": "https://www.youtube.com/watch?v=39yapJedrns&t=2023s",
+     "kind": "mention",
+     "note": "S&P 500 mentioned as holding its range similarly to NASDAQ during political unrest."
+    },
+    {
+     "episode_id": "5GIhPFF8hDg",
+     "episode_title": "\ud83d\udd34 LIVE on MCG: w/@EitherwayAI, @Wayland_Six, @litcoin_AI, @orgo",
+     "start_seconds": 12642.0,
+     "timestamp": "3:30:42",
+     "deep_link": "https://www.youtube.com/watch?v=5GIhPFF8hDg&t=12642s",
+     "kind": "mention",
+     "note": "S&P noted at all-time highs."
+    },
+    {
+     "episode_id": "5VcBHsRUVjY",
+     "episode_title": "SOAR: V2 In 4-6 Weeks, More Web2 Funds, Mobile App Super Refined, Heavy Focus On Product | MCG Show",
+     "start_seconds": 1397.0,
+     "timestamp": "23:17",
+     "deep_link": "https://www.youtube.com/watch?v=5VcBHsRUVjY&t=1397s",
+     "kind": "mention",
+     "note": "S&P is mentioned as having signed on with a platform; also referenced later as a trading instrument on decentralized platforms."
+    },
+    {
+     "episode_id": "6s2rJfz01jQ",
+     "episode_title": "\ud83d\udd34  LIVE: The First Pullback is Here. Time to Sell or Look For Entries? | Market Updates + Alpha",
+     "start_seconds": 6150.0,
+     "timestamp": "1:42:30",
+     "deep_link": "https://www.youtube.com/watch?v=6s2rJfz01jQ&t=6150s",
+     "kind": "mention",
+     "note": "Mentioned as a recipient of inflows and as a point of comparison for capital rotation into crypto."
+    },
+    {
+     "episode_id": "72w2Cicy0YU",
+     "episode_title": "100M committed to the Ranger Finance Raise?! ft. Ranger Finance and Perena",
+     "start_seconds": 2758.0,
+     "timestamp": "45:58",
+     "deep_link": "https://www.youtube.com/watch?v=72w2Cicy0YU&t=2758s",
+     "kind": "analysis",
+     "note": "At all-time highs again; just made a new all-time high."
+    },
+    {
+     "episode_id": "9ndpZl__cyk",
+     "episode_title": "\ud83d\udd34 LIVE: Cyberattacks Hit Banks & Governments | Stocks Extend Rally | ETH Leads (Presented by @fomo)",
+     "start_seconds": 253.0,
+     "timestamp": "4:13",
+     "deep_link": "https://www.youtube.com/watch?v=9ndpZl__cyk&t=253s",
+     "kind": "analysis",
+     "note": "Mentioned as typically moving in the same direction as Bitcoin on daily basis, used as indicator of equity market direction."
+    },
+    {
+     "episode_id": "9ndpZl__cyk",
+     "episode_title": "\ud83d\udd34 LIVE: Cyberattacks Hit Banks & Governments | Stocks Extend Rally | ETH Leads (Presented by @fomo)",
+     "start_seconds": 444.0,
+     "timestamp": "7:24",
+     "deep_link": "https://www.youtube.com/watch?v=9ndpZl__cyk&t=444s",
+     "kind": "analysis",
+     "note": "Speaker mentions seeing how the S&P is shifting in its market structure as part of market analysis."
+    },
+    {
+     "episode_id": "9ndpZl__cyk",
+     "episode_title": "\ud83d\udd34 LIVE: Cyberattacks Hit Banks & Governments | Stocks Extend Rally | ETH Leads (Presented by @fomo)",
+     "start_seconds": 1830.0,
+     "timestamp": "30:30",
+     "deep_link": "https://www.youtube.com/watch?v=9ndpZl__cyk&t=1830s",
+     "kind": "analysis",
+     "note": "Discussed as showing strong recovery with V-shaped pattern; speaker notes historical pattern of S&P bottoms forming V-shapes since COVID with examples of rapid recoveries."
+    },
+    {
+     "episode_id": "9ndpZl__cyk",
+     "episode_title": "\ud83d\udd34 LIVE: Cyberattacks Hit Banks & Governments | Stocks Extend Rally | ETH Leads (Presented by @fomo)",
+     "start_seconds": 2031.0,
+     "timestamp": "33:51",
+     "deep_link": "https://www.youtube.com/watch?v=9ndpZl__cyk&t=2031s",
+     "kind": "analysis",
+     "note": "Speaker presents technical analysis on S&P 500, discussing weekly order block support levels, pullback patterns from crashes, logarithmic scale perspective, and current resistance zone as a critical decision point for V-shape recovery or further decline."
+    },
+    {
+     "episode_id": "9ndpZl__cyk",
+     "episode_title": "\ud83d\udd34 LIVE: Cyberattacks Hit Banks & Governments | Stocks Extend Rally | ETH Leads (Presented by @fomo)",
+     "start_seconds": 9709.0,
+     "timestamp": "2:41:49",
+     "deep_link": "https://www.youtube.com/watch?v=9ndpZl__cyk&t=9709s",
+     "kind": "analysis",
+     "note": "S&P front-ran weekly support level and now pushing towards major area of resistance."
+    },
+    {
+     "episode_id": "9ndpZl__cyk",
+     "episode_title": "\ud83d\udd34 LIVE: Cyberattacks Hit Banks & Governments | Stocks Extend Rally | ETH Leads (Presented by @fomo)",
+     "start_seconds": 9956.0,
+     "timestamp": "2:45:56",
+     "deep_link": "https://www.youtube.com/watch?v=9ndpZl__cyk&t=9956s",
+     "kind": "analysis",
+     "note": "Speaker discusses S&P above 7500 as a bullish breakout signal and analyzes historical price action and resistance levels on the S&P chart."
+    },
+    {
+     "episode_id": "B2cg6LWD60g",
+     "episode_title": "\ud83d\udd34 LIVE: BTC Erases Rally | $870M+ Longs Liquidated | Time to Exit?",
+     "start_seconds": 1369.0,
+     "timestamp": "22:49",
+     "deep_link": "https://www.youtube.com/watch?v=B2cg6LWD60g&t=1369s",
+     "kind": "analysis",
+     "note": "Speaker states they've been waiting for S&P to get to a certain level and says it looks fantastic; mentions potential to go long above 2,700 level as a support/pivot level."
+    },
+    {
+     "episode_id": "BBPaLILjEjk",
+     "episode_title": "The bottom is near and the road to ATH's is clear ft. @useKled and @pumponephone",
+     "start_seconds": 8556.0,
+     "timestamp": "2:22:36",
+     "deep_link": "https://www.youtube.com/watch?v=BBPaLILjEjk&t=8556s",
+     "kind": "analysis",
+     "note": "Speaker requests to check SPX performance and has been on record being bearish on the S&P."
+    },
+    {
+     "episode_id": "BBPaLILjEjk",
+     "episode_title": "The bottom is near and the road to ATH's is clear ft. @useKled and @pumponephone",
+     "start_seconds": 8973.0,
+     "timestamp": "2:29:33",
+     "deep_link": "https://www.youtube.com/watch?v=BBPaLILjEjk&t=8973s",
+     "kind": "analysis",
+     "note": "S&P 500 discussed in context of potential bounce off support levels and potential 20-30% drawdown from current levels."
+    },
+    {
+     "episode_id": "BBPaLILjEjk",
+     "episode_title": "The bottom is near and the road to ATH's is clear ft. @useKled and @pumponephone",
+     "start_seconds": 9024.0,
+     "timestamp": "2:30:24",
+     "deep_link": "https://www.youtube.com/watch?v=BBPaLILjEjk&t=9024s",
+     "kind": "mention",
+     "note": "Referenced in context of equities being down."
+    },
+    {
+     "episode_id": "B_oZEneT4zI",
+     "episode_title": "\ud83d\udd34 LIVE NOW: DeFi Exploit, Onchain Cooked, Doom Loop Accelerates | Market Updates + Live Trading",
+     "start_seconds": 1733.0,
+     "timestamp": "28:53",
+     "deep_link": "https://www.youtube.com/watch?v=B_oZEneT4zI&t=1733s",
+     "kind": "analysis",
+     "note": "S&P 500 erased $830 billion as US markets opened following Trump's Iran war speech; speaker notes it is tanking due to geopolitical tensions."
+    },
+    {
+     "episode_id": "DBiioj5imnU",
+     "episode_title": "\ud83d\udd34 LIVE NOW: Nothing ever happens! The straight opened? | Market Updates + Onchain Alpha!",
+     "start_seconds": 32.0,
+     "timestamp": "0:32",
+     "deep_link": "https://www.youtube.com/watch?v=DBiioj5imnU&t=32s",
+     "kind": "mention",
+     "note": "Speaker mentions that Pokemon cards have historically outperformed the S&P 500."
+    },
+    {
+     "episode_id": "DCxwABH6umU",
+     "episode_title": "\ud83d\udd34 LIVE: Crypto + Robinhood Chain Bottom In? | Elysium Launch Incoming | Exact 90-Day Plan",
+     "start_seconds": 10960.0,
+     "timestamp": "3:02:40",
+     "deep_link": "https://www.youtube.com/watch?v=DCxwABH6umU&t=10960s",
+     "kind": "mention",
+     "note": "Speaker poses question about whether S&P 500 will continue negative 3-5% daily moves or trade sideways."
+    },
+    {
+     "episode_id": "DCxwABH6umU",
+     "episode_title": "\ud83d\udd34 LIVE: Crypto + Robinhood Chain Bottom In? | Elysium Launch Incoming | Exact 90-Day Plan",
+     "start_seconds": 11098.0,
+     "timestamp": "3:04:58",
+     "deep_link": "https://www.youtube.com/watch?v=DCxwABH6umU&t=11098s",
+     "kind": "analysis",
+     "note": "Speaker discusses S&P resting in support area with chart analysis showing it previously created powerful moves from similar levels and could potentially move higher."
+    },
+    {
+     "episode_id": "Dis5mUDEf1g",
+     "episode_title": "XSTOCKS: Tokenized Stocks, Acquired By Kraken, 24/7 Trading, DeFi Composability | MCG Show",
+     "start_seconds": 1361.0,
+     "timestamp": "22:41",
+     "deep_link": "https://www.youtube.com/watch?v=Dis5mUDEf1g&t=1361s",
+     "kind": "mention",
+     "note": "S&P 500 mentioned as an index available for tokenization."
+    },
+    {
+     "episode_id": "Dnq3syaZgUc",
+     "episode_title": "\ud83d\udd34 LIVE: The Inverse Santa Rally | BTC Capitulating, Extreme Fear, Stocks Dump (Presented by @fomo)",
+     "start_seconds": 2701.0,
+     "timestamp": "45:01",
+     "deep_link": "https://www.youtube.com/watch?v=Dnq3syaZgUc&t=2701s",
+     "kind": "analysis",
+     "note": "Speaker describes S&P 500 as looking bearish, cited as a headwind for Bitcoin."
+    },
+    {
+     "episode_id": "Dnq3syaZgUc",
+     "episode_title": "\ud83d\udd34 LIVE: The Inverse Santa Rally | BTC Capitulating, Extreme Fear, Stocks Dump (Presented by @fomo)",
+     "start_seconds": 3504.0,
+     "timestamp": "58:24",
+     "deep_link": "https://www.youtube.com/watch?v=Dnq3syaZgUc&t=3504s",
+     "kind": "mention",
+     "note": "Speaker compared Bitcoin's price action to the S&P 500, noting similar setup patterns of a move up into bearish resistance followed by a move down."
+    },
+    {
+     "episode_id": "Dnq3syaZgUc",
+     "episode_title": "\ud83d\udd34 LIVE: The Inverse Santa Rally | BTC Capitulating, Extreme Fear, Stocks Dump (Presented by @fomo)",
+     "start_seconds": 7142.0,
+     "timestamp": "1:59:02",
+     "deep_link": "https://www.youtube.com/watch?v=Dnq3syaZgUc&t=7142s",
+     "kind": "analysis",
+     "note": "Speaker identified S&P 500 as bearish, noting bad technical signals in equities."
+    },
+    {
+     "episode_id": "Dtn6JSSLEqk",
+     "episode_title": "EDEL: $1B DeFi Lending, 40k Users & Bubblemaps FUD Answered | MCG Show",
+     "start_seconds": 1751.0,
+     "timestamp": "29:11",
+     "deep_link": "https://www.youtube.com/watch?v=Dtn6JSSLEqk&t=1751s",
+     "kind": "mention",
+     "note": "Speaker mentions the S&P 500 alongside other major indices as being at all-time highs."
+    },
+    {
+     "episode_id": "E-pa9DJQCj8",
+     "episode_title": "SANTA RALLY HAS BEGUN, HISTORIC YEAR INCOMING? w/@fairdotclub, @Radrdotfun on @MCGlive X @AssetDash",
+     "start_seconds": 894.0,
+     "timestamp": "14:54",
+     "deep_link": "https://www.youtube.com/watch?v=E-pa9DJQCj8&t=894s",
+     "kind": "analysis",
+     "note": "S&P 500 is up 16% in 2025 performance."
+    },
+    {
+     "episode_id": "E8oJkgVmoQA",
+     "episode_title": "\ud83d\udd34LIVE: Pitching w/MonkeFoundry, MonkeDAO Demo Day, ICM w/Realms",
+     "start_seconds": 7921.0,
+     "timestamp": "2:12:01",
+     "deep_link": "https://www.youtube.com/watch?v=E8oJkgVmoQA&t=7921s",
+     "kind": "mention",
+     "note": "Speaker mentions being able to get additional yield on S&P 500 through the platform."
+    },
+    {
+     "episode_id": "ElhoMK0uH4M",
+     "episode_title": "\ud83d\udd34 LIVE: Bearish Headlines Strike Again | More Chop or Bottom Signal?",
+     "start_seconds": 1671.0,
+     "timestamp": "27:51",
+     "deep_link": "https://www.youtube.com/watch?v=ElhoMK0uH4M&t=1671s",
+     "kind": "mention",
+     "note": "Speaker mentions S&P as reference for underlying stock prices."
+    },
+    {
+     "episode_id": "ElhoMK0uH4M",
+     "episode_title": "\ud83d\udd34 LIVE: Bearish Headlines Strike Again | More Chop or Bottom Signal?",
+     "start_seconds": 4404.0,
+     "timestamp": "1:13:24",
+     "deep_link": "https://www.youtube.com/watch?v=ElhoMK0uH4M&t=4404s",
+     "kind": "mention",
+     "note": "Speaker noted that some historical metrics were skewed towards SPX being ranked as the number one token."
+    },
+    {
+     "episode_id": "Exn7UYBQlS0",
+     "episode_title": "\ud83d\udd34 LIVE: Here We Go Again | Another Day, Another Cyberattack | Jensen Returns? + What to Watch Next",
+     "start_seconds": 4733.0,
+     "timestamp": "1:18:53",
+     "deep_link": "https://www.youtube.com/watch?v=Exn7UYBQlS0&t=4733s",
+     "kind": "mention",
+     "note": "Speaker suggests looking at SPX as part of their market check routine."
+    },
+    {
+     "episode_id": "Exn7UYBQlS0",
+     "episode_title": "\ud83d\udd34 LIVE: Here We Go Again | Another Day, Another Cyberattack | Jensen Returns? + What to Watch Next",
+     "start_seconds": 5313.0,
+     "timestamp": "1:28:33",
+     "deep_link": "https://www.youtube.com/watch?v=Exn7UYBQlS0&t=5313s",
+     "kind": "analysis",
+     "note": "Speaker discusses daily close as 'very very key' and examines liquidity swipes; mentions potential recovery above 73.50 as 'a huge sign to go long on the S&P.'"
+    },
+    {
+     "episode_id": "Exn7UYBQlS0",
+     "episode_title": "\ud83d\udd34 LIVE: Here We Go Again | Another Day, Another Cyberattack | Jensen Returns? + What to Watch Next",
+     "start_seconds": 7897.0,
+     "timestamp": "2:11:37",
+     "deep_link": "https://www.youtube.com/watch?v=Exn7UYBQlS0&t=7897s",
+     "kind": "mention",
+     "note": "Speaker compares the S&P to other assets being analyzed, noting it is in similar technical condition."
+    },
+    {
+     "episode_id": "FJkrRgAnHDU",
+     "episode_title": "\ud83d\udd34 LIVE: How to Spot 5-10x Crypto Setups Before They Run | Full Strategy Breakdown",
+     "start_seconds": 1715.0,
+     "timestamp": "28:35",
+     "deep_link": "https://www.youtube.com/watch?v=FJkrRgAnHDU&t=1715s",
+     "kind": "analysis",
+     "note": "Speaker shorted the S&P 500 and expects markets will be pumped closer to midterms."
+    },
+    {
+     "episode_id": "GbX3shqR_M4",
+     "episode_title": "\ud83d\udd34 LIVE: New peptide meta. Debt Crisis? OIL exploding higher | Market Updates + Onchain Alpha",
+     "start_seconds": 403.0,
+     "timestamp": "6:43",
+     "deep_link": "https://www.youtube.com/watch?v=GbX3shqR_M4&t=403s",
+     "kind": "analysis",
+     "note": "Trader notes the S&P 500 is at all-time highs while US debt is 36 trillion, arguing the market is pricing in a best-case scenario it hasn't earned yet, and that every major top in history looked like a healthy bull market right before declining."
+    },
+    {
+     "episode_id": "GfmLVRxjpfg",
+     "episode_title": "ITS NEVER BEEN MORE OVER? w/@radrdotfun, @grandex_trade, @solomon_labs X @orogoldapp",
+     "start_seconds": 8527.0,
+     "timestamp": "2:22:07",
+     "deep_link": "https://www.youtube.com/watch?v=GfmLVRxjpfg&t=8527s",
+     "kind": "mention",
+     "note": "Down on the day and recovering."
+    },
+    {
+     "episode_id": "HpUlB1tVeCI",
+     "episode_title": "\ud83d\udd34 LIVE: Did Meteora Just Do What Believe Couldn't? | Live Market Updates + Onchain Positioning",
+     "start_seconds": 7472.0,
+     "timestamp": "2:04:32",
+     "deep_link": "https://www.youtube.com/watch?v=HpUlB1tVeCI&t=7472s",
+     "kind": "analysis",
+     "note": "S&P 500 is rolling over with five consecutive bearish weekly candles shown on weekly timeframe."
+    },
+    {
+     "episode_id": "I1cE6fTIDHg",
+     "episode_title": "\ud83d\udd34 LIVE: Memescope Monday,  MetaDAO, Bedrock | Live Market Updates + Onchain Setups",
+     "start_seconds": 901.0,
+     "timestamp": "15:01",
+     "deep_link": "https://www.youtube.com/watch?v=I1cE6fTIDHg&t=901s",
+     "kind": "mention",
+     "note": "Speaker mentioned S&P 500 as one of the indexes being tokenized."
+    },
+    {
+     "episode_id": "IL0OeBGGeaY",
+     "episode_title": "\ud83d\udd34 LIVE: Equities Top While Crypto Bottoms? | THE $SPCX EFFECT | Market Update + Founder Interviews",
+     "start_seconds": 4676.0,
+     "timestamp": "1:17:56",
+     "deep_link": "https://www.youtube.com/watch?v=IL0OeBGGeaY&t=4676s",
+     "kind": "mention",
+     "note": "Speaker mentions the S&P as a hypothetical example of a traditional market index that could be traded on-chain with yield generation."
+    },
+    {
+     "episode_id": "JFV93ziQqns",
+     "episode_title": "\ud83d\udd34 LIVE: Markets Cooked | More Rate Hikes Coming | Robinhood Listing Frontran (Presented by @fomo)",
+     "start_seconds": 491.0,
+     "timestamp": "8:11",
+     "deep_link": "https://www.youtube.com/watch?v=JFV93ziQqns&t=491s",
+     "kind": "analysis",
+     "note": "Speaker mentions getting a short on the S&P."
+    },
+    {
+     "episode_id": "JlFABCLweBc",
+     "episode_title": "NYSE A16Z PUSH TO CRYPTO, TRADERS WINNING WITH @MeteoraAG DLMM w/@MeteoraEco @KittyKunt_ @vesper792",
+     "start_seconds": 11338.0,
+     "timestamp": "3:08:58",
+     "deep_link": "https://www.youtube.com/watch?v=JlFABCLweBc&t=11338s",
+     "kind": "mention",
+     "note": "Fund has outperformed the S&P index 8x in the first six months."
+    },
+    {
+     "episode_id": "LEsJi2yT0aQ",
+     "episode_title": "\ud83d\udd34 LIVE: December Rally Watch | Warren Buffett\u2019s Passing & Market Outlook (Presented by@fomo )",
+     "start_seconds": 639.0,
+     "timestamp": "10:39",
+     "deep_link": "https://www.youtube.com/watch?v=LEsJi2yT0aQ&t=639s",
+     "kind": "analysis",
+     "note": "S&P 500 including dividends returned 46,000% between 1965 and 2025, compared to Berkshire Hathaway's 6.1 million percent."
+    },
+    {
+     "episode_id": "LEsJi2yT0aQ",
+     "episode_title": "\ud83d\udd34 LIVE: December Rally Watch | Warren Buffett\u2019s Passing & Market Outlook (Presented by@fomo )",
+     "start_seconds": 7618.0,
+     "timestamp": "2:06:58",
+     "deep_link": "https://www.youtube.com/watch?v=LEsJi2yT0aQ&t=7618s",
+     "kind": "mention",
+     "note": "Mentioned as one of the indices they generally track."
+    },
+    {
+     "episode_id": "LNC5N-W785g",
+     "episode_title": "\ud83d\udd34 LIVE: Pullbacks in a Bull Market | 3 Rules to Stay Profitable",
+     "start_seconds": 2206.0,
+     "timestamp": "36:46",
+     "deep_link": "https://www.youtube.com/watch?v=LNC5N-W785g&t=2206s",
+     "kind": "mention",
+     "note": "Referenced as an example of a product available on tokenized asset platforms, asking whether to trade it on Lighter versus other platforms."
+    },
+    {
+     "episode_id": "LavI0vk9ftk",
+     "episode_title": "SpaceX IPO on SunriseDeFi",
+     "start_seconds": 1252.0,
+     "timestamp": "20:52",
+     "deep_link": "https://www.youtube.com/watch?v=LavI0vk9ftk&t=1252s",
+     "kind": "mention",
+     "note": "Used as a comparison point to the Nifty 50 index in India."
+    },
+    {
+     "episode_id": "M2-5GVE4nnw",
+     "episode_title": "Orogold: Dubai Gold Maxi Brings Real Bullion Yield On-Chain with Meteora TVL Growth | MCG Show",
+     "start_seconds": 812.0,
+     "timestamp": "13:32",
+     "deep_link": "https://www.youtube.com/watch?v=M2-5GVE4nnw&t=812s",
+     "kind": "mention",
+     "note": "Speaker mentions that gold has outperformed the S&P 500 over the past 40 years, but people hold the S&P 500 more because it pays dividends that can be compounded."
+    },
+    {
+     "episode_id": "NrNXqHUKOiA",
+     "episode_title": "\ud83d\udd34 LIVE: Bitcoin surges as Equities & AI Stocks Rally | Elysium Szn Continues | Presented by @fomo",
+     "start_seconds": 7679.0,
+     "timestamp": "2:07:59",
+     "deep_link": "https://www.youtube.com/watch?v=NrNXqHUKOiA&t=7679s",
+     "kind": "analysis",
+     "note": "S&P reached close to recession territory and is now bouncing hard."
+    },
+    {
+     "episode_id": "O4A8vFhlU2Q",
+     "episode_title": "\ud83d\udd34 LIVE: Saylor Selling | Onchain Cooking | Bear Market Update + Trader Radio",
+     "start_seconds": 924.0,
+     "timestamp": "15:24",
+     "deep_link": "https://www.youtube.com/watch?v=O4A8vFhlU2Q&t=924s",
+     "kind": "analysis",
+     "note": "An ETH mainnet coin from a previous cycle that Murad endorsed as a cult coin, causing its market cap to jump from 15 million to over 100 million and eventually to low billions."
+    },
+    {
+     "episode_id": "O4A8vFhlU2Q",
+     "episode_title": "\ud83d\udd34 LIVE: Saylor Selling | Onchain Cooking | Bear Market Update + Trader Radio",
+     "start_seconds": 2005.0,
+     "timestamp": "33:25",
+     "deep_link": "https://www.youtube.com/watch?v=O4A8vFhlU2Q&t=2005s",
+     "kind": "analysis",
+     "note": "S&P 500 up 1.5% on the day, described as looking phenomenal and pushing all-time highs."
+    },
+    {
+     "episode_id": "P7o1Tx4vEgw",
+     "episode_title": "\ud83d\udd34 LIVE: AI & Chip Rally Lifts Stocks & Bitcoin | Relief Rally or Bottom? (Presented by @fomo)",
+     "start_seconds": 6878.0,
+     "timestamp": "1:54:38",
+     "deep_link": "https://www.youtube.com/watch?v=P7o1Tx4vEgw&t=6878s",
+     "kind": "mention",
+     "note": "Mentioned as being paired with an unnamed asset as a meme reference."
+    },
+    {
+     "episode_id": "P7o1Tx4vEgw",
+     "episode_title": "\ud83d\udd34 LIVE: AI & Chip Rally Lifts Stocks & Bitcoin | Relief Rally or Bottom? (Presented by @fomo)",
+     "start_seconds": 10748.0,
+     "timestamp": "2:59:08",
+     "deep_link": "https://www.youtube.com/watch?v=P7o1Tx4vEgw&t=10748s",
+     "kind": "mention",
+     "note": "Speaker mentions the S&P is only down about 10% from the highs and speculates whether it might drop another 10%."
+    },
+    {
+     "episode_id": "Pa9XdON4O3g",
+     "episode_title": "Your complete guide to mastering DLMM with w/ @crimexbt & @Heavymetalcook6",
+     "start_seconds": 1953.0,
+     "timestamp": "32:33",
+     "deep_link": "https://www.youtube.com/watch?v=Pa9XdON4O3g&t=1953s",
+     "kind": "mention",
+     "note": "Mentioned as a traditional finance index alongside NASDAQ and Dow Jones regarding potential partnerships with crypto."
+    },
+    {
+     "episode_id": "Pzbesphbje4",
+     "episode_title": "\ud83d\udd34 LIVE: Historic SpaceX IPO Craze | Market Updates + Founder Interviews",
+     "start_seconds": 2873.0,
+     "timestamp": "47:53",
+     "deep_link": "https://www.youtube.com/watch?v=Pzbesphbje4&t=2873s",
+     "kind": "analysis",
+     "note": "Official SpaceX token launched on Backpack and bridged to Solana by Sunrise; has 200k in liquidity generating 2.37% in fees; speaker plans to trade the on-chain token once volume increases and notes a $25,000 USDC bounty for providing DLMM liquidity through June 26."
+    },
+    {
+     "episode_id": "QSRP-rTwfYE",
+     "episode_title": "\ud83d\udd34 LIVE: Calm Before the Storm | Onchain Weekly Recap",
+     "start_seconds": 9406.0,
+     "timestamp": "2:36:46",
+     "deep_link": "https://www.youtube.com/watch?v=QSRP-rTwfYE&t=9406s",
+     "kind": "mention",
+     "note": "S&P down 1.3% during this discussion."
+    },
+    {
+     "episode_id": "RufYrYmMVwU",
+     "episode_title": "\ud83d\udd34 LIVE: Onchain Market Bottom Forming | Q4 Rally Setup + How to Maximize Returns",
+     "start_seconds": 666.0,
+     "timestamp": "11:06",
+     "deep_link": "https://www.youtube.com/watch?v=RufYrYmMVwU&t=666s",
+     "kind": "analysis",
+     "note": "Speaker mentions shorting the S&P 500 on Monday and states the position is now in profit due to the CPI print."
+    },
+    {
+     "episode_id": "RufYrYmMVwU",
+     "episode_title": "\ud83d\udd34 LIVE: Onchain Market Bottom Forming | Q4 Rally Setup + How to Maximize Returns",
+     "start_seconds": 933.0,
+     "timestamp": "15:33",
+     "deep_link": "https://www.youtube.com/watch?v=RufYrYmMVwU&t=933s",
+     "kind": "mention",
+     "note": "S&P 500 is also pulling back along with the broader market."
+    },
+    {
+     "episode_id": "SG2w2KpuKuk",
+     "episode_title": "BIT10: Top 10 Crypto Index Funds, Beats S&P500-$BTC Past 5Y, Crypto Exposure In 30 Sec | MCG Show",
+     "start_seconds": 204.0,
+     "timestamp": "3:24",
+     "deep_link": "https://www.youtube.com/watch?v=SG2w2KpuKuk&t=204s",
+     "kind": "mention",
+     "note": "Speaker references the S&P being up 18% to contrast with a pension fund's 6-7% return."
+    },
+    {
+     "episode_id": "SG2w2KpuKuk",
+     "episode_title": "BIT10: Top 10 Crypto Index Funds, Beats S&P500-$BTC Past 5Y, Crypto Exposure In 30 Sec | MCG Show",
+     "start_seconds": 963.0,
+     "timestamp": "16:03",
+     "deep_link": "https://www.youtube.com/watch?v=SG2w2KpuKuk&t=963s",
+     "kind": "analysis",
+     "note": "Speaker mentions S&P is down 5-6% due to Iran situation and discusses buying the dip in index funds."
+    },
+    {
+     "episode_id": "SG2w2KpuKuk",
+     "episode_title": "BIT10: Top 10 Crypto Index Funds, Beats S&P500-$BTC Past 5Y, Crypto Exposure In 30 Sec | MCG Show",
+     "start_seconds": 1620.0,
+     "timestamp": "27:00",
+     "deep_link": "https://www.youtube.com/watch?v=SG2w2KpuKuk&t=1620s",
+     "kind": "mention",
+     "note": "Mentioned as an investment option with expected 10% annual returns over 10 years."
+    },
+    {
+     "episode_id": "TntccDIc4r8",
+     "episode_title": "How to Find the Next Big Crypto Opportunities on Elysium Before 2027 | @that1618guy on MCG",
+     "start_seconds": 1093.0,
+     "timestamp": "18:13",
+     "deep_link": "https://www.youtube.com/watch?v=TntccDIc4r8&t=1093s",
+     "kind": "mention",
+     "note": "VIX is discussed as the volatility measure of the S&P 500."
+    },
+    {
+     "episode_id": "VgNa1gilw74",
+     "episode_title": "\ud83d\udd34 LIVE: Is Crypto Worth Trading? | Onchain Reality Check",
+     "start_seconds": 501.0,
+     "timestamp": "8:21",
+     "deep_link": "https://www.youtube.com/watch?v=VgNa1gilw74&t=501s",
+     "kind": "analysis",
+     "note": "S&P 500 discussed as outperforming crypto from April to present, with comparison to October performance; speaker also mentioned catching a long and discussing order blocks on the S&P."
+    },
+    {
+     "episode_id": "VgNa1gilw74",
+     "episode_title": "\ud83d\udd34 LIVE: Is Crypto Worth Trading? | Onchain Reality Check",
+     "start_seconds": 945.0,
+     "timestamp": "15:45",
+     "deep_link": "https://www.youtube.com/watch?v=VgNa1gilw74&t=945s",
+     "kind": "mention",
+     "note": "Speaker mentions trading S&P as one of the indices they plan to trade."
+    },
+    {
+     "episode_id": "VgNa1gilw74",
+     "episode_title": "\ud83d\udd34 LIVE: Is Crypto Worth Trading? | Onchain Reality Check",
+     "start_seconds": 3768.0,
+     "timestamp": "1:02:48",
+     "deep_link": "https://www.youtube.com/watch?v=VgNa1gilw74&t=3768s",
+     "kind": "mention",
+     "note": "Speaker notes that S&P 500 and NASDAQ are bouncing while Bitcoin is attempting a bounce."
+    },
+    {
+     "episode_id": "VgNa1gilw74",
+     "episode_title": "\ud83d\udd34 LIVE: Is Crypto Worth Trading? | Onchain Reality Check",
+     "start_seconds": 6100.0,
+     "timestamp": "1:41:40",
+     "deep_link": "https://www.youtube.com/watch?v=VgNa1gilw74&t=6100s",
+     "kind": "mention",
+     "note": "Speakers reference the S&P as a comparison point for Nvidia's technical pattern."
+    },
+    {
+     "episode_id": "WBB3vdHLF2Q",
+     "episode_title": "\ud83d\udd34 LIVE: S&P New ATH | Uniswap Launchpad Coming | Market Update + Interview",
+     "start_seconds": 199.0,
+     "timestamp": "3:19",
+     "deep_link": "https://www.youtube.com/watch?v=WBB3vdHLF2Q&t=199s",
+     "kind": "mention",
+     "note": "S&P hitting new all-time highs."
+    },
+    {
+     "episode_id": "WBB3vdHLF2Q",
+     "episode_title": "\ud83d\udd34 LIVE: S&P New ATH | Uniswap Launchpad Coming | Market Update + Interview",
+     "start_seconds": 629.0,
+     "timestamp": "10:29",
+     "deep_link": "https://www.youtube.com/watch?v=WBB3vdHLF2Q&t=629s",
+     "kind": "analysis",
+     "note": "S&P described as reaching all-time highs, climbing a wall of worry since March bottom, with recent gap up over past week despite geopolitical news."
+    },
+    {
+     "episode_id": "Xf3MBXMtfD0",
+     "episode_title": "\ud83d\udd34 LIVE: Bottom is in | Opportunities everywhere | Market Update + Interviews",
+     "start_seconds": 12978.0,
+     "timestamp": "3:36:18",
+     "deep_link": "https://www.youtube.com/watch?v=Xf3MBXMtfD0&t=12978s",
+     "kind": "mention",
+     "note": "Referenced as bouncing back to all-time highs and described as not stopping."
+    },
+    {
+     "episode_id": "YxXBgD90fYg",
+     "episode_title": "Long: Memecoins Paired With Real Stocks on Robinhood Chain",
+     "start_seconds": 366.0,
+     "timestamp": "6:06",
+     "deep_link": "https://www.youtube.com/watch?v=YxXBgD90fYg&t=366s",
+     "kind": "mention",
+     "note": "S&P 500 is mentioned as an outperformer versus crypto majors."
+    },
+    {
+     "episode_id": "ZHGRCslUV3E",
+     "episode_title": "\ud83d\udd34 LIVE: BASE ECO on fire while markets are melting!  | Live Market Updates + Onchain Positioning",
+     "start_seconds": 868.0,
+     "timestamp": "14:28",
+     "deep_link": "https://www.youtube.com/watch?v=ZHGRCslUV3E&t=868s",
+     "kind": "mention",
+     "note": "S&P is green on the day."
+    },
+    {
+     "episode_id": "ZQZB06XHl6Q",
+     "episode_title": "Wall3: The strategy layer for agentic finance",
+     "start_seconds": 349.0,
+     "timestamp": "5:49",
+     "deep_link": "https://www.youtube.com/watch?v=ZQZB06XHl6Q&t=349s",
+     "kind": "mention",
+     "note": "Speaker recommends passive ETF trackers that track the S&P 500 as better than active wealth management, noting they outperform the market when it rises and underperform when it falls."
+    },
+    {
+     "episode_id": "ZoSF_Z3Bai4",
+     "episode_title": "\ud83d\udd34 LIVE: Local Top or Next Leg Up? Lock In or Leave? | MCG Trader Radio + Market Updates",
+     "start_seconds": 215.0,
+     "timestamp": "3:35",
+     "deep_link": "https://www.youtube.com/watch?v=ZoSF_Z3Bai4&t=215s",
+     "kind": "analysis",
+     "note": "Hitting new all-time highs as discussed on weekly timeframe."
+    },
+    {
+     "episode_id": "ZoSF_Z3Bai4",
+     "episode_title": "\ud83d\udd34 LIVE: Local Top or Next Leg Up? Lock In or Leave? | MCG Trader Radio + Market Updates",
+     "start_seconds": 4564.0,
+     "timestamp": "1:16:04",
+     "deep_link": "https://www.youtube.com/watch?v=ZoSF_Z3Bai4&t=4564s",
+     "kind": "mention",
+     "note": "Mentioned as reaching an all-time high at fresh all-time levels during the broadcast."
+    },
+    {
+     "episode_id": "_8vSxBK6kO8",
+     "episode_title": "\ud83d\udd34 LIVE: Meme Stocks PUMPING | STONK New ATH | Market Update + Interviews",
+     "start_seconds": 6754.0,
+     "timestamp": "1:52:34",
+     "deep_link": "https://www.youtube.com/watch?v=_8vSxBK6kO8&t=6754s",
+     "kind": "analysis",
+     "note": "Discussed as being paired with utility tokens and as a reference point for crypto-backed tokenized assets; speaker theorizes traditional finance could use crypto speculation to drive stock market prices higher."
+    },
+    {
+     "episode_id": "_mLaSJLAPJs",
+     "episode_title": "\ud83d\udd34 LIVE: Crypto is Crashing | Here\u2019s Exactly What to Do Right Now",
+     "start_seconds": 401.0,
+     "timestamp": "6:41",
+     "deep_link": "https://www.youtube.com/watch?v=_mLaSJLAPJs&t=401s",
+     "kind": "analysis",
+     "note": "U.S. stocks discussed as surging with $700 billion added to the market already that week; later discussed as rolling over and potentially falling."
+    },
+    {
+     "episode_id": "a3pd6S_aNXk",
+     "episode_title": "\ud83d\udd34 LIVE: Cloudflare CEO vs Crypto | FOMC Day | Was $41K the Bitcoin Bottom? (Presented by @fomo)",
+     "start_seconds": 1514.0,
+     "timestamp": "25:14",
+     "deep_link": "https://www.youtube.com/watch?v=a3pd6S_aNXk&t=1514s",
+     "kind": "analysis",
+     "note": "Speaker shows S&P 500 daily chart and states a downward move on the S&P would hurt Bitcoin significantly, noting bearish posturing on the index."
+    },
+    {
+     "episode_id": "a3pd6S_aNXk",
+     "episode_title": "\ud83d\udd34 LIVE: Cloudflare CEO vs Crypto | FOMC Day | Was $41K the Bitcoin Bottom? (Presented by @fomo)",
+     "start_seconds": 11852.0,
+     "timestamp": "3:17:32",
+     "deep_link": "https://www.youtube.com/watch?v=a3pd6S_aNXk&t=11852s",
+     "kind": "analysis",
+     "note": "Speaker states S&P looks weak and expects it to fall into support zones; predicts Bitcoin will likely decline if S&P falls, though potentially less severely."
+    },
+    {
+     "episode_id": "aLKRCXg5cmQ",
+     "episode_title": "\ud83d\udd34 LIVE: Is Michael Saylor Cooked? | Analyzing Traders on Fomo, Silver Trade ( Presented by @fomo )",
+     "start_seconds": 5253.0,
+     "timestamp": "1:27:33",
+     "deep_link": "https://www.youtube.com/watch?v=aLKRCXg5cmQ&t=5253s",
+     "kind": "analysis",
+     "note": "Speaker has a macro view on S&P 500; discusses several stocks losing key levels and notes the S&P doesn't look well, appears bearish."
+    },
+    {
+     "episode_id": "aLKRCXg5cmQ",
+     "episode_title": "\ud83d\udd34 LIVE: Is Michael Saylor Cooked? | Analyzing Traders on Fomo, Silver Trade ( Presented by @fomo )",
+     "start_seconds": 8418.0,
+     "timestamp": "2:20:18",
+     "deep_link": "https://www.youtube.com/watch?v=aLKRCXg5cmQ&t=8418s",
+     "kind": "analysis",
+     "note": "Speaker discusses S&P 500 equities pulling back to key support levels and predicts a bullish breakout by Q2 2027 moving to new highs."
+    },
+    {
+     "episode_id": "aLKRCXg5cmQ",
+     "episode_title": "\ud83d\udd34 LIVE: Is Michael Saylor Cooked? | Analyzing Traders on Fomo, Silver Trade ( Presented by @fomo )",
+     "start_seconds": 8909.0,
+     "timestamp": "2:28:29",
+     "deep_link": "https://www.youtube.com/watch?v=aLKRCXg5cmQ&t=8909s",
+     "kind": "analysis",
+     "note": "Speaker discusses being short the S&P, noting they closed a short position at 7,200 and are looking to reenter a short trade; later places a 10X leverage short order targeting 6,750."
+    },
+    {
+     "episode_id": "aLKRCXg5cmQ",
+     "episode_title": "\ud83d\udd34 LIVE: Is Michael Saylor Cooked? | Analyzing Traders on Fomo, Silver Trade ( Presented by @fomo )",
+     "start_seconds": 9391.0,
+     "timestamp": "2:36:31",
+     "deep_link": "https://www.youtube.com/watch?v=aLKRCXg5cmQ&t=9391s",
+     "kind": "analysis",
+     "note": "Speaker discusses bearish daily structure on S&P 500, expecting price to move lower to below 6,700 zone due to macro headwinds including rate hikes, cyber attacks, and banking sector pressure."
+    },
+    {
+     "episode_id": "aLKRCXg5cmQ",
+     "episode_title": "\ud83d\udd34 LIVE: Is Michael Saylor Cooked? | Analyzing Traders on Fomo, Silver Trade ( Presented by @fomo )",
+     "start_seconds": 10305.0,
+     "timestamp": "2:51:45",
+     "deep_link": "https://www.youtube.com/watch?v=aLKRCXg5cmQ&t=10305s",
+     "kind": "mention",
+     "note": "Speaker mentions they are going to short the S&P 500 with 50x leverage."
+    },
+    {
+     "episode_id": "aLKRCXg5cmQ",
+     "episode_title": "\ud83d\udd34 LIVE: Is Michael Saylor Cooked? | Analyzing Traders on Fomo, Silver Trade ( Presented by @fomo )",
+     "start_seconds": 10631.0,
+     "timestamp": "2:57:11",
+     "deep_link": "https://www.youtube.com/watch?v=aLKRCXg5cmQ&t=10631s",
+     "kind": "analysis",
+     "note": "Trader opened a short position on S&P 500 with a limit order at current price, stop loss above fair value gap, and take profit target at 6700."
+    },
+    {
+     "episode_id": "aLKRCXg5cmQ",
+     "episode_title": "\ud83d\udd34 LIVE: Is Michael Saylor Cooked? | Analyzing Traders on Fomo, Silver Trade ( Presented by @fomo )",
+     "start_seconds": 11622.0,
+     "timestamp": "3:13:42",
+     "deep_link": "https://www.youtube.com/watch?v=aLKRCXg5cmQ&t=11622s",
+     "kind": "analysis",
+     "note": "Speaker expresses concern about multiple traders shorting the S&P on FOMO platform; notes top short position is up 70% on the trade, speaker was also short around the same time but exited early and regrets not holding."
+    },
+    {
+     "episode_id": "agrjdlopmgQ",
+     "episode_title": "\ud83d\udd34 Live Now: EasyA Investor Demo Day, rise of tokenization",
+     "start_seconds": 10826.0,
+     "timestamp": "3:00:26",
+     "deep_link": "https://www.youtube.com/watch?v=agrjdlopmgQ&t=10826s",
+     "kind": "mention",
+     "note": "S&P 500 exhibiting similar downward movement as the NASDAQ."
+    },
+    {
+     "episode_id": "biGatOs9xhQ",
+     "episode_title": "\ud83d\udd34 LIVE: Coinbase CEO: \"Speculation Over\" | Will Satoshi Move Coins? | Base Szn? (Presented by fomo)",
+     "start_seconds": 6596.0,
+     "timestamp": "1:49:56",
+     "deep_link": "https://www.youtube.com/watch?v=biGatOs9xhQ&t=6596s",
+     "kind": "analysis",
+     "note": "S&P 500 discussed as making new lows for a long time, now showing trend shift on daily and 12-hour timeframes with potential for V-shaped recovery or rejection below 6700."
+    },
+    {
+     "episode_id": "c-dQtmlJZxw",
+     "episode_title": "\ud83d\udd34 LIVE: The 2027 Outlook | Anthropic IPO Fallout + Cyberattacks Slam Europe",
+     "start_seconds": 6942.0,
+     "timestamp": "1:55:42",
+     "deep_link": "https://www.youtube.com/watch?v=c-dQtmlJZxw&t=6942s",
+     "kind": "mention",
+     "note": "Mentioned when checking charts as getting close to the low of the day."
+    },
+    {
+     "episode_id": "c6yysVT-tOg",
+     "episode_title": "\ud83d\udd34 LIVE: Will Robinhood Selloff Continue? | Market Update + Founder Interview",
+     "start_seconds": 12009.0,
+     "timestamp": "3:20:09",
+     "deep_link": "https://www.youtube.com/watch?v=c6yysVT-tOg&t=12009s",
+     "kind": "analysis",
+     "note": "Referenced as part of broader equity market dynamics that could temporarily impact crypto if it starts going down."
+    },
+    {
+     "episode_id": "cNq_7YVmrLI",
+     "episode_title": "CITRINI RESEARCH 2028 WARNING, MARKETS SEARCHING FOR A BOTTOM w/@edendotgame, @omnipair",
+     "start_seconds": 1392.0,
+     "timestamp": "23:12",
+     "deep_link": "https://www.youtube.com/watch?v=cNq_7YVmrLI&t=1392s",
+     "kind": "analysis",
+     "note": "Article discusses a hypothetical scenario where S&P 500 has drawn down 38% from October 2026 highs by June 2028, with market selling off 2% on an unemployment surprise."
+    },
+    {
+     "episode_id": "cNq_7YVmrLI",
+     "episode_title": "CITRINI RESEARCH 2028 WARNING, MARKETS SEARCHING FOR A BOTTOM w/@edendotgame, @omnipair",
+     "start_seconds": 11768.0,
+     "timestamp": "3:16:08",
+     "deep_link": "https://www.youtube.com/watch?v=cNq_7YVmrLI&t=11768s",
+     "kind": "analysis",
+     "note": "Discussed in context of a hypothetical 38% drawdown scenario over 30 months in an AI displacement bear case."
+    },
+    {
+     "episode_id": "eRJMVXqeC6Q",
+     "episode_title": "\ud83d\udd34 LIVE: The Singularity Is Here | AI Fears Crash Bitcoin + Stocks | Is It Over? (Presented by fomo)",
+     "start_seconds": 5099.0,
+     "timestamp": "1:24:59",
+     "deep_link": "https://www.youtube.com/watch?v=eRJMVXqeC6Q&t=5099s",
+     "kind": "analysis",
+     "note": "Speaker mentions a closed short position on the S&P that was in profit, and later references indices being slaughtered with underside retests of their averages."
+    },
+    {
+     "episode_id": "eRJMVXqeC6Q",
+     "episode_title": "\ud83d\udd34 LIVE: The Singularity Is Here | AI Fears Crash Bitcoin + Stocks | Is It Over? (Presented by fomo)",
+     "start_seconds": 5928.0,
+     "timestamp": "1:38:48",
+     "deep_link": "https://www.youtube.com/watch?v=eRJMVXqeC6Q&t=5928s",
+     "kind": "analysis",
+     "note": "Speaker mentions shorts on S&P 500 (SMPs) are printing; does not specify exact direction or price action."
+    },
+    {
+     "episode_id": "eZhCU490_Pg",
+     "episode_title": "$SYN: Flood Capital's new lifestyle",
+     "start_seconds": 2455.0,
+     "timestamp": "40:55",
+     "deep_link": "https://www.youtube.com/watch?v=eZhCU490_Pg&t=2455s",
+     "kind": "analysis",
+     "note": "Open interest on S&P 500 contracts shown at 18K on Hypercall platform, representing a 10x growth in open interest overnight from approximately 1,500 dollars."
+    },
+    {
+     "episode_id": "eppSJVpaZog",
+     "episode_title": "what to do next? Ft/ $MOBY @mobyagent @assetdash w/ @mattdorta and Trader radio w/ @TraderMercury",
+     "start_seconds": 7163.0,
+     "timestamp": "1:59:23",
+     "deep_link": "https://www.youtube.com/watch?v=eppSJVpaZog&t=7163s",
+     "kind": "analysis",
+     "note": "Extended discussion of S&P 500 trend analysis, including 14-year uptrend, 200-day moving average support levels, recent breakdown from 2-year trend, and assessment of bearish technical setup at all-time highs."
+    },
+    {
+     "episode_id": "fDRafP9v0Zw",
+     "episode_title": "\ud83d\udd34 LIVE: Market Research w/ Blockworks x MCG | Live Market Updates + Onchain Positioning",
+     "start_seconds": 4274.0,
+     "timestamp": "1:11:14",
+     "deep_link": "https://www.youtube.com/watch?v=fDRafP9v0Zw&t=4274s",
+     "kind": "analysis",
+     "note": "Discussed as having strong product-market fit with investor protections; companies in it are mechanistically bid through indices."
+    },
+    {
+     "episode_id": "fHrSMN0VKHw",
+     "episode_title": "\ud83d\udd34 LIVE: Markets Are Dead\u2026 Time for GTA6? | Market Update",
+     "start_seconds": 8704.0,
+     "timestamp": "2:25:04",
+     "deep_link": "https://www.youtube.com/watch?v=fHrSMN0VKHw&t=8704s",
+     "kind": "analysis",
+     "note": "S&P 500 daily close analyzed; speaker discusses chart structure, liquidity sweeps, and indicates a potential long setup with invalidation at 7286."
+    },
+    {
+     "episode_id": "fTT9R0_vqAY",
+     "episode_title": "\ud83d\udd34 LIVE: Is the Market Bottom In? | Anthropic\u2019s $1.5T Debut | Cyberattacks Intensify",
+     "start_seconds": 993.0,
+     "timestamp": "16:33",
+     "deep_link": "https://www.youtube.com/watch?v=fTT9R0_vqAY&t=993s",
+     "kind": "analysis",
+     "note": "Speaker checks how S&P is doing, notes they lost the level, discusses potential bounce and resistance."
+    },
+    {
+     "episode_id": "fdtt0ObuiBs",
+     "episode_title": "We Interviewed a 9th Grade DropOut Trader...",
+     "start_seconds": 372.0,
+     "timestamp": "6:12",
+     "deep_link": "https://www.youtube.com/watch?v=fdtt0ObuiBs&t=372s",
+     "kind": "analysis",
+     "note": "Speaker projects S&P 500 could reach 8,000 by end of Q1 2028; expects bullish return in longer-term outlook."
+    },
+    {
+     "episode_id": "fdtt0ObuiBs",
+     "episode_title": "We Interviewed a 9th Grade DropOut Trader...",
+     "start_seconds": 520.0,
+     "timestamp": "8:40",
+     "deep_link": "https://www.youtube.com/watch?v=fdtt0ObuiBs&t=520s",
+     "kind": "analysis",
+     "note": "Speaker discusses typical 10-20% corrections in the S&P 500 and projects it could reach 9,000-10,000 in a couple of years under a debasement scenario."
+    },
+    {
+     "episode_id": "ghvNG9plQRc",
+     "episode_title": "\ud83d\udd34 LIVE: Bitcoin Bottom or Falling Knife? The Road Ahead After Quantum Scare (Presented by @fomo)",
+     "start_seconds": 10506.0,
+     "timestamp": "2:55:06",
+     "deep_link": "https://www.youtube.com/watch?v=ghvNG9plQRc&t=10506s",
+     "kind": "mention",
+     "note": "Mentioned as an index available for trading."
+    },
+    {
+     "episode_id": "ghvNG9plQRc",
+     "episode_title": "\ud83d\udd34 LIVE: Bitcoin Bottom or Falling Knife? The Road Ahead After Quantum Scare (Presented by @fomo)",
+     "start_seconds": 11200.0,
+     "timestamp": "3:06:40",
+     "deep_link": "https://www.youtube.com/watch?v=ghvNG9plQRc&t=11200s",
+     "kind": "analysis",
+     "note": "Speaker mentions trading shorts on the S&P and describes the technical setup as looking bearish and weak, with profitable short trades executed on a move down."
+    },
+    {
+     "episode_id": "ghvNG9plQRc",
+     "episode_title": "\ud83d\udd34 LIVE: Bitcoin Bottom or Falling Knife? The Road Ahead After Quantum Scare (Presented by @fomo)",
+     "start_seconds": 11242.0,
+     "timestamp": "3:07:22",
+     "deep_link": "https://www.youtube.com/watch?v=ghvNG9plQRc&t=11242s",
+     "kind": "analysis",
+     "note": "Speaker shows weekly chart of S&P, identifies historical V-reversals in 2020, 2023, 2025, and March 2026, states ultimate target is below 6,700 as point to look for longs."
+    },
+    {
+     "episode_id": "hdP0OzGzatY",
+     "episode_title": "\ud83d\udd34 LIVE: Crypto Sell Off Continues | Bull Market Cancelled?",
+     "start_seconds": 1190.0,
+     "timestamp": "19:50",
+     "deep_link": "https://www.youtube.com/watch?v=hdP0OzGzatY&t=1190s",
+     "kind": "mention",
+     "note": "Speaker mentions catching an SPX long as one of the trades they have executed."
+    },
+    {
+     "episode_id": "hdP0OzGzatY",
+     "episode_title": "\ud83d\udd34 LIVE: Crypto Sell Off Continues | Bull Market Cancelled?",
+     "start_seconds": 2118.0,
+     "timestamp": "35:18",
+     "deep_link": "https://www.youtube.com/watch?v=hdP0OzGzatY&t=2118s",
+     "kind": "analysis",
+     "note": "Speaker charts the S&P daily range and identifies a bounce area as a trade idea, noting they could potentially see a sweep down."
+    },
+    {
+     "episode_id": "iE95_Wr3ThQ",
+     "episode_title": "\ud83d\udd34 LIVE: Market Bouncing | Start of a Bigger Move?",
+     "start_seconds": 5170.0,
+     "timestamp": "1:26:10",
+     "deep_link": "https://www.youtube.com/watch?v=iE95_Wr3ThQ&t=5170s",
+     "kind": "mention",
+     "note": "Mentioned as an example of a token holder that could gain credits and participate in reward pools on the platform."
+    },
+    {
+     "episode_id": "lE8izwY7wSA",
+     "episode_title": "\ud83d\udd34 LIVE: Did AI Labs Tell Staff to Exit Crypto? | State of Bitcoin & AI Stocks (Presented by @fomo)",
+     "start_seconds": 8807.0,
+     "timestamp": "2:26:47",
+     "deep_link": "https://www.youtube.com/watch?v=lE8izwY7wSA&t=8807s",
+     "kind": "mention",
+     "note": "S&P 500 mentioned as rolling over alongside Nasdaq and Dow Jones, inching towards recession territory."
+    },
+    {
+     "episode_id": "n8w_k4atbMM",
+     "episode_title": "\ud83d\udd34 LIVE: Undervalued projects, Printr sale goes live, massive Week Onchain | Alpha + Market Updates",
+     "start_seconds": 9211.0,
+     "timestamp": "2:33:31",
+     "deep_link": "https://www.youtube.com/watch?v=n8w_k4atbMM&t=9211s",
+     "kind": "mention",
+     "note": "Available for purchase through Avachi's neo banking app integration with XStocks at 0% fees."
+    },
+    {
+     "episode_id": "n8w_k4atbMM",
+     "episode_title": "\ud83d\udd34 LIVE: Undervalued projects, Printr sale goes live, massive Week Onchain | Alpha + Market Updates",
+     "start_seconds": 11155.0,
+     "timestamp": "3:05:55",
+     "deep_link": "https://www.youtube.com/watch?v=n8w_k4atbMM&t=11155s",
+     "kind": "mention",
+     "note": "S&P at all-time highs."
+    },
+    {
+     "episode_id": "oyJMOrxUlLI",
+     "episode_title": "\ud83d\udd34 LIVE: Anthropic Below IPO Price | NVDA Dumping | Ansem Hacked? | Is the AI Trade Over?",
+     "start_seconds": 8785.0,
+     "timestamp": "2:26:25",
+     "deep_link": "https://www.youtube.com/watch?v=oyJMOrxUlLI&t=8785s",
+     "kind": "analysis",
+     "note": "S&P 500 down 8.6% for the week, still up 0.9% year to date; pulled into correction territory as the AI chip complex broke down."
+    },
+    {
+     "episode_id": "qClnt4bjQ8g",
+     "episode_title": "TARIFFS BANNED, MARKET OUTLOOK, HUNTING GEMS w/@jonesrida @leftcurvedao",
+     "start_seconds": 1465.0,
+     "timestamp": "24:25",
+     "deep_link": "https://www.youtube.com/watch?v=qClnt4bjQ8g&t=1465s",
+     "kind": "mention",
+     "note": "S&P 500 is mentioned as being up 17% over the last 12 months, in comparison to the S&P TSX composite index."
+    },
+    {
+     "episode_id": "qClnt4bjQ8g",
+     "episode_title": "TARIFFS BANNED, MARKET OUTLOOK, HUNTING GEMS w/@jonesrida @leftcurvedao",
+     "start_seconds": 1619.0,
+     "timestamp": "26:59",
+     "deep_link": "https://www.youtube.com/watch?v=qClnt4bjQ8g&t=1619s",
+     "kind": "analysis",
+     "note": "Up half a percent on the day, ranging around all-time highs."
+    },
+    {
+     "episode_id": "qClnt4bjQ8g",
+     "episode_title": "TARIFFS BANNED, MARKET OUTLOOK, HUNTING GEMS w/@jonesrida @leftcurvedao",
+     "start_seconds": 9551.0,
+     "timestamp": "2:39:11",
+     "deep_link": "https://www.youtube.com/watch?v=qClnt4bjQ8g&t=9551s",
+     "kind": "mention",
+     "note": "Speaker mentions having S&P and Canadian index stuff as non-crypto assets, managed through automated robo investing."
+    },
+    {
+     "episode_id": "qHavUGBG56A",
+     "episode_title": "\ud83d\udd34 LIVE: Black Monday Overblown? | Staying Bullish | Market Update",
+     "start_seconds": 295.0,
+     "timestamp": "4:55",
+     "deep_link": "https://www.youtube.com/watch?v=qHavUGBG56A&t=295s",
+     "kind": "analysis",
+     "note": "Discussed in context of Black Monday predictions, with the Kobinski letter tweet noting calls for S&P to hit 8,000 as a new all-time high."
+    },
+    {
+     "episode_id": "qHavUGBG56A",
+     "episode_title": "\ud83d\udd34 LIVE: Black Monday Overblown? | Staying Bullish | Market Update",
+     "start_seconds": 383.0,
+     "timestamp": "6:23",
+     "deep_link": "https://www.youtube.com/watch?v=qHavUGBG56A&t=383s",
+     "kind": "analysis",
+     "note": "Speaker mentions they were supposed to long the S&P and describes chart patterns with breakout and retest on daily timeframe."
+    },
+    {
+     "episode_id": "r1_K_EuTlEg",
+     "episode_title": "METALS DOWN, CRYPTO UP? BOTTOM IN?",
+     "start_seconds": 2543.0,
+     "timestamp": "42:23",
+     "deep_link": "https://www.youtube.com/watch?v=r1_K_EuTlEg&t=2543s",
+     "kind": "mention",
+     "note": "Named in passing as a traditional retail-friendly asset that tends to top out at round headline numbers."
+    },
+    {
+     "episode_id": "rLNCBcSArEA",
+     "episode_title": "Markets are going risk off w/- $STABLE - $AmberVibe - $META",
+     "start_seconds": 1607.0,
+     "timestamp": "26:47",
+     "deep_link": "https://www.youtube.com/watch?v=rLNCBcSArEA&t=1607s",
+     "kind": "mention",
+     "note": "Mentioned as one of the indices that has been ranging for 130 days alongside Dow Jones and NASDAQ."
+    },
+    {
+     "episode_id": "rYJsvdnsnRo",
+     "episode_title": "We found better tokens to trade. w/@orogoldapp, @avodotso on @MCGLive X @AssetDash",
+     "start_seconds": 5410.0,
+     "timestamp": "1:30:10",
+     "deep_link": "https://www.youtube.com/watch?v=rYJsvdnsnRo&t=5410s",
+     "kind": "mention",
+     "note": "Magnificent 7 index showed significant progress compared to the S&P 500."
+    },
+    {
+     "episode_id": "rjFVr6torTA",
+     "episode_title": "\ud83d\udd34 LIVE: Are The Trenches Back? | Market Updates + Onchain Alpha",
+     "start_seconds": 2574.0,
+     "timestamp": "42:54",
+     "deep_link": "https://www.youtube.com/watch?v=rjFVr6torTA&t=2574s",
+     "kind": "mention",
+     "note": "Mentioned as the underlying for Backpack's tokenized stock product."
+    },
+    {
+     "episode_id": "rx7TYxJk0Zo",
+     "episode_title": "BTC back, clarity act, Trenches heating up again! w/@miao_xAI, @zirodelta, @getFoundry on @MCGlive",
+     "start_seconds": 1778.0,
+     "timestamp": "29:38",
+     "deep_link": "https://www.youtube.com/watch?v=rx7TYxJk0Zo&t=1778s",
+     "kind": "mention",
+     "note": "Speaker notes S&P is at all-time highs."
+    },
+    {
+     "episode_id": "sQxgTxk1fbg",
+     "episode_title": "MET DHABI LIVE from @Solana Breakpoint w/@MeteoraAG on @MCGlive X @AssetDash",
+     "start_seconds": 12051.0,
+     "timestamp": "3:20:51",
+     "deep_link": "https://www.youtube.com/watch?v=sQxgTxk1fbg&t=12051s",
+     "kind": "mention",
+     "note": "Mentioned as a reference for what LPs were previously able to do, now tokenized on Solana."
+    },
+    {
+     "episode_id": "sWzSLq3Dq0w",
+     "episode_title": "S&P500 goes 24/7 using crypto rails! The institutions are flooding in!",
+     "start_seconds": 2046.0,
+     "timestamp": "34:06",
+     "deep_link": "https://www.youtube.com/watch?v=sWzSLq3Dq0w&t=2046s",
+     "kind": "analysis",
+     "note": "S&P 500 perpetual contract launched on Hyperliquid in partnership with Trade XYZ and S&P Dow Jones Indices; now available 24/7, 365 days; achieved nearly 100 million in volume and 50 million in open interest in first 24 hours."
+    },
+    {
+     "episode_id": "sWzSLq3Dq0w",
+     "episode_title": "S&P500 goes 24/7 using crypto rails! The institutions are flooding in!",
+     "start_seconds": 6087.0,
+     "timestamp": "1:41:27",
+     "deep_link": "https://www.youtube.com/watch?v=sWzSLq3Dq0w&t=6087s",
+     "kind": "mention",
+     "note": "Mentioned as a tradeable asset on Trojan platform."
+    },
+    {
+     "episode_id": "siZ8uErRtiQ",
+     "episode_title": "Bob The reBuilt: Reveals Top 3 ICM Picks, Watchlist, Accounts to Follow + More!",
+     "start_seconds": 1871.0,
+     "timestamp": "31:11",
+     "deep_link": "https://www.youtube.com/watch?v=siZ8uErRtiQ&t=1871s",
+     "kind": "mention",
+     "note": "Referenced as a comparison point showing that about 80-90% of net profit of S&P 500 companies is spent on buybacks and dividends."
+    },
+    {
+     "episode_id": "tB1LPiwE5Xc",
+     "episode_title": "\ud83d\udd34 LIVE: RWA's exploding and TCG's leading the race while on chain PE gains traction",
+     "start_seconds": 1437.0,
+     "timestamp": "23:57",
+     "deep_link": "https://www.youtube.com/watch?v=tB1LPiwE5Xc&t=1437s",
+     "kind": "mention",
+     "note": "Speaker noted S&P 500 is at all-time highs."
+    },
+    {
+     "episode_id": "uzYSnEOqvt4",
+     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
+     "start_seconds": 763.0,
+     "timestamp": "12:43",
+     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=763s",
+     "kind": "analysis",
+     "note": "Similar to Nasdaq in a free fall scenario; down approximately one percent on the day."
+    },
+    {
+     "episode_id": "uzYSnEOqvt4",
+     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
+     "start_seconds": 2348.0,
+     "timestamp": "39:08",
+     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=2348s",
+     "kind": "analysis",
+     "note": "Speaker forecasts S&P 500 to reach up to 8,000 by quarter one end of 2028."
+    },
+    {
+     "episode_id": "uzYSnEOqvt4",
+     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
+     "start_seconds": 2601.0,
+     "timestamp": "43:21",
+     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=2601s",
+     "kind": "analysis",
+     "note": "Speaker compares current market dynamics to 2018, noting SPX went up all year while Bitcoin went down all year, with a big correction at year-end; also mentions potential 10-20% correction as typical in bull markets and discusses S&P index positions."
+    },
+    {
+     "episode_id": "uzYSnEOqvt4",
+     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
+     "start_seconds": 3019.0,
+     "timestamp": "50:19",
+     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=3019s",
+     "kind": "analysis",
+     "note": "Speaker states they primarily trade options on the SPX and discusses long positions in it as part of their trading strategy."
+    },
+    {
+     "episode_id": "uzYSnEOqvt4",
+     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
+     "start_seconds": 3178.0,
+     "timestamp": "52:58",
+     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=3178s",
+     "kind": "analysis",
+     "note": "Compared to Bitcoin in terms of investment returns; speakers noted Bitcoin's gains significantly exceed those achievable on the S&P 500."
+    },
+    {
+     "episode_id": "uzYSnEOqvt4",
+     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
+     "start_seconds": 3604.0,
+     "timestamp": "1:00:04",
+     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=3604s",
+     "kind": "analysis",
+     "note": "Speaker suggests the S&P 500 could potentially reach 9,000 to 10,000 within a couple of years if the Federal Reserve runs monetary policy hot."
+    },
+    {
+     "episode_id": "uzYSnEOqvt4",
+     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
+     "start_seconds": 4746.0,
+     "timestamp": "1:19:06",
+     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=4746s",
+     "kind": "analysis",
+     "note": "Discussed as a trading instrument using VS 3D for tracking broker dealer positions and options data; also mentioned being watched on a specific day for gamma exposure analysis."
+    },
+    {
+     "episode_id": "uzYSnEOqvt4",
+     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
+     "start_seconds": 5064.0,
+     "timestamp": "1:24:24",
+     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=5064s",
+     "kind": "analysis",
+     "note": "Speaker mentioned monitoring SPX internals like the tick and AD line as important market metrics, alongside options market Greeks and dealer positioning."
+    },
+    {
+     "episode_id": "uzYSnEOqvt4",
+     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
+     "start_seconds": 5437.0,
+     "timestamp": "1:30:37",
+     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=5437s",
+     "kind": "analysis",
+     "note": "Speaker mentions guest was looking for bottoms across the board in Q1 for both crypto and stocks including the S&P and markets in general; also discusses liquidity cycles relative to the S&P."
+    },
+    {
+     "episode_id": "uzYSnEOqvt4",
+     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
+     "start_seconds": 5575.0,
+     "timestamp": "1:32:55",
+     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=5575s",
+     "kind": "mention",
+     "note": "Mentioned as an index that experiences dips and deep discounts in recession territory."
+    },
+    {
+     "episode_id": "uzYSnEOqvt4",
+     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
+     "start_seconds": 7481.0,
+     "timestamp": "2:04:41",
+     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=7481s",
+     "kind": "mention",
+     "note": "Referenced as 'the s&p' in context of liquidity sweeps and Q1 outlook."
+    },
+    {
+     "episode_id": "vBRvDqOdKwQ",
+     "episode_title": "\ud83d\udd34 LIVE: There Is No Ceiling | Market Update + Interviews",
+     "start_seconds": 11797.0,
+     "timestamp": "3:16:37",
+     "deep_link": "https://www.youtube.com/watch?v=vBRvDqOdKwQ&t=11797s",
+     "kind": "mention",
+     "note": "S&P 6900 mentioned as a target level for the stock market."
+    },
+    {
+     "episode_id": "vgXFm_eqY8M",
+     "episode_title": "HyperDex($HYDX) | Best Rates Across Hyperliquid, Ondo & Lighter + Live Swap Demo",
+     "start_seconds": 369.0,
+     "timestamp": "6:09",
+     "deep_link": "https://www.youtube.com/watch?v=vgXFm_eqY8M&t=369s",
+     "kind": "mention",
+     "note": "Jack mentioned S&P 500 as an example of a perp product offered across different platforms."
+    },
+    {
+     "episode_id": "vqOeJKpQ61E",
+     "episode_title": "A Conversation with Sonder: Trading the Crypto Trenches",
+     "start_seconds": 592.0,
+     "timestamp": "9:52",
+     "deep_link": "https://www.youtube.com/watch?v=vqOeJKpQ61E&t=592s",
+     "kind": "mention",
+     "note": "Speaker mentions S&P 500 continues to make new all-time highs."
+    },
+    {
+     "episode_id": "wJVIpoVLTsk",
+     "episode_title": "\ud83d\udd34 LIVE: Is This The Perfect Time To Be In Crypto? | Founder Interviews + Market Updates",
+     "start_seconds": 11722.0,
+     "timestamp": "3:15:22",
+     "deep_link": "https://www.youtube.com/watch?v=wJVIpoVLTsk&t=11722s",
+     "kind": "analysis",
+     "note": "Mentioned as down 2% along with the Q's and Dow Jones; stocks noted as still at all-time highs but recently declining."
+    },
+    {
+     "episode_id": "wOhwEX3hpPg",
+     "episode_title": "Dominion: Tokenized Silver, Raising $500K, Flywheel With 8-10% Yield Paid In Silver | MCG Show",
+     "start_seconds": 1639.0,
+     "timestamp": "27:19",
+     "deep_link": "https://www.youtube.com/watch?v=wOhwEX3hpPg&t=1639s",
+     "kind": "mention",
+     "note": "S&P index mentioned as up 14% over the last 12 months in comparison to TSX performance."
+    },
+    {
+     "episode_id": "xbQIfWj3OQs",
+     "episode_title": "\ud83d\udd34 LIVE: Markets Melting as Tariffs Return | AI Bubble Popped? | 2027 Outlook",
+     "start_seconds": 10958.0,
+     "timestamp": "3:02:38",
+     "deep_link": "https://www.youtube.com/watch?v=xbQIfWj3OQs&t=10958s",
+     "kind": "analysis",
+     "note": "Mentioned as experiencing massive liquidations across the board on the trading day."
+    },
+    {
+     "episode_id": "yENUHq-o9zQ",
+     "episode_title": "\ud83d\udd34 LIVE: Jensen Huang RETURNS! | NVIDIA +35%, Crypto Rallies | Are We Back?",
+     "start_seconds": 647.0,
+     "timestamp": "10:47",
+     "deep_link": "https://www.youtube.com/watch?v=yENUHq-o9zQ&t=647s",
+     "kind": "analysis",
+     "note": "Mentioned as being negatively affected if NVIDIA stock declines, since NVIDIA largely affects the S&P."
+    },
+    {
+     "episode_id": "yENUHq-o9zQ",
+     "episode_title": "\ud83d\udd34 LIVE: Jensen Huang RETURNS! | NVIDIA +35%, Crypto Rallies | Are We Back?",
+     "start_seconds": 5484.0,
+     "timestamp": "1:31:24",
+     "deep_link": "https://www.youtube.com/watch?v=yENUHq-o9zQ&t=5484s",
+     "kind": "analysis",
+     "note": "Speaker analyzes SPX chart showing bearish breaker rejection and multiple breaks of structure to the downside; red box resistance being respected."
+    },
+    {
+     "episode_id": "yENUHq-o9zQ",
+     "episode_title": "\ud83d\udd34 LIVE: Jensen Huang RETURNS! | NVIDIA +35%, Crypto Rallies | Are We Back?",
+     "start_seconds": 5864.0,
+     "timestamp": "1:37:44",
+     "deep_link": "https://www.youtube.com/watch?v=yENUHq-o9zQ&t=5864s",
+     "kind": "mention",
+     "note": "Mentioned as part of market analysis where everything is respecting the downtrend."
+    },
+    {
+     "episode_id": "yVwbbTHmtTY",
+     "episode_title": "AXIS $MAXIS : Custom ETFs, Commodities, Crypto, Stocks, $500K Monad Accelerator | MCG Show",
+     "start_seconds": 1005.0,
+     "timestamp": "16:45",
+     "deep_link": "https://www.youtube.com/watch?v=yVwbbTHmtTY&t=1005s",
+     "kind": "mention",
+     "note": "SPX was included in the Murad Index vault strategy."
+    },
+    {
+     "episode_id": "zJvQqEpSVXQ",
+     "episode_title": "why privacy matters ft @loyal_hq, AI agents ft @Xyberinc and gamifying liquidity with @racer_dot_fun",
+     "start_seconds": 1625.0,
+     "timestamp": "27:05",
+     "deep_link": "https://www.youtube.com/watch?v=zJvQqEpSVXQ&t=1625s",
+     "kind": "mention",
+     "note": "S&P is hovering right around all-time highs."
+    },
+    {
+     "episode_id": "zTEsQqVVsZk",
+     "episode_title": "\ud83d\udd34 LIVE: Bear Market Ending? | RH Szn Continues | Market Update + Interviews",
+     "start_seconds": 7310.0,
+     "timestamp": "2:01:50",
+     "deep_link": "https://www.youtube.com/watch?v=zTEsQqVVsZk&t=7310s",
+     "kind": "mention",
+     "note": "Referenced as a traditional stock investment that rewards patience over time."
+    },
+    {
+     "episode_id": "zTEsQqVVsZk",
+     "episode_title": "\ud83d\udd34 LIVE: Bear Market Ending? | RH Szn Continues | Market Update + Interviews",
+     "start_seconds": 8582.0,
+     "timestamp": "2:23:02",
+     "deep_link": "https://www.youtube.com/watch?v=zTEsQqVVsZk&t=8582s",
+     "kind": "mention",
+     "note": "Speaker mentioned that the S&P 500 has been performing well as a reference point for stock market returns."
+    }
+   ],
+   "episode_count": 95,
+   "single_reference": false
+  },
+  {
    "symbol": "UMBRA",
    "name": "Umbra",
    "asset_class": "crypto",
@@ -88085,1349 +89500,6 @@
     }
    ],
    "episode_count": 65,
-   "single_reference": false
-  },
-  {
-   "symbol": "SPX",
-   "name": "S&P 500",
-   "asset_class": "index",
-   "mentions": 148,
-   "analysis": 73,
-   "moments": [
-    {
-     "episode_id": "03VnXSHNLkE",
-     "episode_title": "\ud83d\udd34 LIVE: Extreme Fear on CT While TradFi Accumulates Aggressively",
-     "start_seconds": 8523.0,
-     "timestamp": "2:22:03",
-     "deep_link": "https://www.youtube.com/watch?v=03VnXSHNLkE&t=8523s",
-     "kind": "mention",
-     "note": "S&P 500 mentioned as partnering with Hyperliquid."
-    },
-    {
-     "episode_id": "0cdFekQht5w",
-     "episode_title": "\ud83d\udd34 LIVE: Collector Crypt Pokemon Market Review, Solana securing onchain Defi | Macro + Watchlists",
-     "start_seconds": 1989.0,
-     "timestamp": "33:09",
-     "deep_link": "https://www.youtube.com/watch?v=0cdFekQht5w&t=1989s",
-     "kind": "mention",
-     "note": "Speaker mentions S&P looks the same as NASDAQ in terms of chart pattern."
-    },
-    {
-     "episode_id": "0l62_W3syXA",
-     "episode_title": "\ud83d\udd34LIVE: NEW X Finance features good for crypto? YC Stablecoin usage, Kraken IPO coming, RWA's",
-     "start_seconds": 12736.0,
-     "timestamp": "3:32:16",
-     "deep_link": "https://www.youtube.com/watch?v=0l62_W3syXA&t=12736s",
-     "kind": "analysis",
-     "note": "Speaker mentions S&P hitting new all-time highs at $7,000 today despite economic conditions."
-    },
-    {
-     "episode_id": "2NK_MBlFvtM",
-     "episode_title": "\ud83d\udd34 LIVE: So Early It Hurts | A Simple Strategy for Surviving a Sideways Crypto Market",
-     "start_seconds": 239.0,
-     "timestamp": "3:59",
-     "deep_link": "https://www.youtube.com/watch?v=2NK_MBlFvtM&t=239s",
-     "kind": "mention",
-     "note": "Speaker mentioned looking at the S&P 500 chart earlier but did not analyze it further."
-    },
-    {
-     "episode_id": "2iEtEeKqna4",
-     "episode_title": "Pantheon: Building the Success Primitive for Tokens & Creator Indices | MCG Podcast",
-     "start_seconds": 768.0,
-     "timestamp": "12:48",
-     "deep_link": "https://www.youtube.com/watch?v=2iEtEeKqna4&t=768s",
-     "kind": "mention",
-     "note": "S&P 500 is mentioned as a historical example of an index vehicle that solved the problem of too many stock options by providing broad sector exposure through a single investment."
-    },
-    {
-     "episode_id": "39yapJedrns",
-     "episode_title": "FUTARCHY MARKETS WORK, UPDATING YOUR WATCHLIST, MARKETS w/@Blowfishbot, @EmpulserTech",
-     "start_seconds": 2023.0,
-     "timestamp": "33:43",
-     "deep_link": "https://www.youtube.com/watch?v=39yapJedrns&t=2023s",
-     "kind": "mention",
-     "note": "S&P 500 mentioned as holding its range similarly to NASDAQ during political unrest."
-    },
-    {
-     "episode_id": "5GIhPFF8hDg",
-     "episode_title": "\ud83d\udd34 LIVE on MCG: w/@EitherwayAI, @Wayland_Six, @litcoin_AI, @orgo",
-     "start_seconds": 12642.0,
-     "timestamp": "3:30:42",
-     "deep_link": "https://www.youtube.com/watch?v=5GIhPFF8hDg&t=12642s",
-     "kind": "mention",
-     "note": "S&P noted at all-time highs."
-    },
-    {
-     "episode_id": "5VcBHsRUVjY",
-     "episode_title": "SOAR: V2 In 4-6 Weeks, More Web2 Funds, Mobile App Super Refined, Heavy Focus On Product | MCG Show",
-     "start_seconds": 1397.0,
-     "timestamp": "23:17",
-     "deep_link": "https://www.youtube.com/watch?v=5VcBHsRUVjY&t=1397s",
-     "kind": "mention",
-     "note": "S&P is mentioned as having signed on with a platform; also referenced later as a trading instrument on decentralized platforms."
-    },
-    {
-     "episode_id": "6s2rJfz01jQ",
-     "episode_title": "\ud83d\udd34  LIVE: The First Pullback is Here. Time to Sell or Look For Entries? | Market Updates + Alpha",
-     "start_seconds": 6150.0,
-     "timestamp": "1:42:30",
-     "deep_link": "https://www.youtube.com/watch?v=6s2rJfz01jQ&t=6150s",
-     "kind": "mention",
-     "note": "Mentioned as a recipient of inflows and as a point of comparison for capital rotation into crypto."
-    },
-    {
-     "episode_id": "72w2Cicy0YU",
-     "episode_title": "100M committed to the Ranger Finance Raise?! ft. Ranger Finance and Perena",
-     "start_seconds": 2758.0,
-     "timestamp": "45:58",
-     "deep_link": "https://www.youtube.com/watch?v=72w2Cicy0YU&t=2758s",
-     "kind": "analysis",
-     "note": "At all-time highs again; just made a new all-time high."
-    },
-    {
-     "episode_id": "9ndpZl__cyk",
-     "episode_title": "\ud83d\udd34 LIVE: Cyberattacks Hit Banks & Governments | Stocks Extend Rally | ETH Leads (Presented by @fomo)",
-     "start_seconds": 253.0,
-     "timestamp": "4:13",
-     "deep_link": "https://www.youtube.com/watch?v=9ndpZl__cyk&t=253s",
-     "kind": "analysis",
-     "note": "Mentioned as typically moving in the same direction as Bitcoin on daily basis, used as indicator of equity market direction."
-    },
-    {
-     "episode_id": "9ndpZl__cyk",
-     "episode_title": "\ud83d\udd34 LIVE: Cyberattacks Hit Banks & Governments | Stocks Extend Rally | ETH Leads (Presented by @fomo)",
-     "start_seconds": 444.0,
-     "timestamp": "7:24",
-     "deep_link": "https://www.youtube.com/watch?v=9ndpZl__cyk&t=444s",
-     "kind": "analysis",
-     "note": "Speaker mentions seeing how the S&P is shifting in its market structure as part of market analysis."
-    },
-    {
-     "episode_id": "9ndpZl__cyk",
-     "episode_title": "\ud83d\udd34 LIVE: Cyberattacks Hit Banks & Governments | Stocks Extend Rally | ETH Leads (Presented by @fomo)",
-     "start_seconds": 1830.0,
-     "timestamp": "30:30",
-     "deep_link": "https://www.youtube.com/watch?v=9ndpZl__cyk&t=1830s",
-     "kind": "analysis",
-     "note": "Discussed as showing strong recovery with V-shaped pattern; speaker notes historical pattern of S&P bottoms forming V-shapes since COVID with examples of rapid recoveries."
-    },
-    {
-     "episode_id": "9ndpZl__cyk",
-     "episode_title": "\ud83d\udd34 LIVE: Cyberattacks Hit Banks & Governments | Stocks Extend Rally | ETH Leads (Presented by @fomo)",
-     "start_seconds": 2031.0,
-     "timestamp": "33:51",
-     "deep_link": "https://www.youtube.com/watch?v=9ndpZl__cyk&t=2031s",
-     "kind": "analysis",
-     "note": "Speaker presents technical analysis on S&P 500, discussing weekly order block support levels, pullback patterns from crashes, logarithmic scale perspective, and current resistance zone as a critical decision point for V-shape recovery or further decline."
-    },
-    {
-     "episode_id": "9ndpZl__cyk",
-     "episode_title": "\ud83d\udd34 LIVE: Cyberattacks Hit Banks & Governments | Stocks Extend Rally | ETH Leads (Presented by @fomo)",
-     "start_seconds": 9709.0,
-     "timestamp": "2:41:49",
-     "deep_link": "https://www.youtube.com/watch?v=9ndpZl__cyk&t=9709s",
-     "kind": "analysis",
-     "note": "S&P front-ran weekly support level and now pushing towards major area of resistance."
-    },
-    {
-     "episode_id": "9ndpZl__cyk",
-     "episode_title": "\ud83d\udd34 LIVE: Cyberattacks Hit Banks & Governments | Stocks Extend Rally | ETH Leads (Presented by @fomo)",
-     "start_seconds": 9956.0,
-     "timestamp": "2:45:56",
-     "deep_link": "https://www.youtube.com/watch?v=9ndpZl__cyk&t=9956s",
-     "kind": "analysis",
-     "note": "Speaker discusses S&P above 7500 as a bullish breakout signal and analyzes historical price action and resistance levels on the S&P chart."
-    },
-    {
-     "episode_id": "B2cg6LWD60g",
-     "episode_title": "\ud83d\udd34 LIVE: BTC Erases Rally | $870M+ Longs Liquidated | Time to Exit?",
-     "start_seconds": 1369.0,
-     "timestamp": "22:49",
-     "deep_link": "https://www.youtube.com/watch?v=B2cg6LWD60g&t=1369s",
-     "kind": "analysis",
-     "note": "Speaker states they've been waiting for S&P to get to a certain level and says it looks fantastic; mentions potential to go long above 2,700 level as a support/pivot level."
-    },
-    {
-     "episode_id": "BBPaLILjEjk",
-     "episode_title": "The bottom is near and the road to ATH's is clear ft. @useKled and @pumponephone",
-     "start_seconds": 8556.0,
-     "timestamp": "2:22:36",
-     "deep_link": "https://www.youtube.com/watch?v=BBPaLILjEjk&t=8556s",
-     "kind": "analysis",
-     "note": "Speaker requests to check SPX performance and has been on record being bearish on the S&P."
-    },
-    {
-     "episode_id": "BBPaLILjEjk",
-     "episode_title": "The bottom is near and the road to ATH's is clear ft. @useKled and @pumponephone",
-     "start_seconds": 8973.0,
-     "timestamp": "2:29:33",
-     "deep_link": "https://www.youtube.com/watch?v=BBPaLILjEjk&t=8973s",
-     "kind": "analysis",
-     "note": "S&P 500 discussed in context of potential bounce off support levels and potential 20-30% drawdown from current levels."
-    },
-    {
-     "episode_id": "BBPaLILjEjk",
-     "episode_title": "The bottom is near and the road to ATH's is clear ft. @useKled and @pumponephone",
-     "start_seconds": 9024.0,
-     "timestamp": "2:30:24",
-     "deep_link": "https://www.youtube.com/watch?v=BBPaLILjEjk&t=9024s",
-     "kind": "mention",
-     "note": "Referenced in context of equities being down."
-    },
-    {
-     "episode_id": "B_oZEneT4zI",
-     "episode_title": "\ud83d\udd34 LIVE NOW: DeFi Exploit, Onchain Cooked, Doom Loop Accelerates | Market Updates + Live Trading",
-     "start_seconds": 1733.0,
-     "timestamp": "28:53",
-     "deep_link": "https://www.youtube.com/watch?v=B_oZEneT4zI&t=1733s",
-     "kind": "analysis",
-     "note": "S&P 500 erased $830 billion as US markets opened following Trump's Iran war speech; speaker notes it is tanking due to geopolitical tensions."
-    },
-    {
-     "episode_id": "DBiioj5imnU",
-     "episode_title": "\ud83d\udd34 LIVE NOW: Nothing ever happens! The straight opened? | Market Updates + Onchain Alpha!",
-     "start_seconds": 32.0,
-     "timestamp": "0:32",
-     "deep_link": "https://www.youtube.com/watch?v=DBiioj5imnU&t=32s",
-     "kind": "mention",
-     "note": "Speaker mentions that Pokemon cards have historically outperformed the S&P 500."
-    },
-    {
-     "episode_id": "DCxwABH6umU",
-     "episode_title": "\ud83d\udd34 LIVE: Crypto + Robinhood Chain Bottom In? | Elysium Launch Incoming | Exact 90-Day Plan",
-     "start_seconds": 10960.0,
-     "timestamp": "3:02:40",
-     "deep_link": "https://www.youtube.com/watch?v=DCxwABH6umU&t=10960s",
-     "kind": "mention",
-     "note": "Speaker poses question about whether S&P 500 will continue negative 3-5% daily moves or trade sideways."
-    },
-    {
-     "episode_id": "DCxwABH6umU",
-     "episode_title": "\ud83d\udd34 LIVE: Crypto + Robinhood Chain Bottom In? | Elysium Launch Incoming | Exact 90-Day Plan",
-     "start_seconds": 11098.0,
-     "timestamp": "3:04:58",
-     "deep_link": "https://www.youtube.com/watch?v=DCxwABH6umU&t=11098s",
-     "kind": "analysis",
-     "note": "Speaker discusses S&P resting in support area with chart analysis showing it previously created powerful moves from similar levels and could potentially move higher."
-    },
-    {
-     "episode_id": "Dis5mUDEf1g",
-     "episode_title": "XSTOCKS: Tokenized Stocks, Acquired By Kraken, 24/7 Trading, DeFi Composability | MCG Show",
-     "start_seconds": 1361.0,
-     "timestamp": "22:41",
-     "deep_link": "https://www.youtube.com/watch?v=Dis5mUDEf1g&t=1361s",
-     "kind": "mention",
-     "note": "S&P 500 mentioned as an index available for tokenization."
-    },
-    {
-     "episode_id": "Dnq3syaZgUc",
-     "episode_title": "\ud83d\udd34 LIVE: The Inverse Santa Rally | BTC Capitulating, Extreme Fear, Stocks Dump (Presented by @fomo)",
-     "start_seconds": 2701.0,
-     "timestamp": "45:01",
-     "deep_link": "https://www.youtube.com/watch?v=Dnq3syaZgUc&t=2701s",
-     "kind": "analysis",
-     "note": "Speaker describes S&P 500 as looking bearish, cited as a headwind for Bitcoin."
-    },
-    {
-     "episode_id": "Dnq3syaZgUc",
-     "episode_title": "\ud83d\udd34 LIVE: The Inverse Santa Rally | BTC Capitulating, Extreme Fear, Stocks Dump (Presented by @fomo)",
-     "start_seconds": 3504.0,
-     "timestamp": "58:24",
-     "deep_link": "https://www.youtube.com/watch?v=Dnq3syaZgUc&t=3504s",
-     "kind": "mention",
-     "note": "Speaker compared Bitcoin's price action to the S&P 500, noting similar setup patterns of a move up into bearish resistance followed by a move down."
-    },
-    {
-     "episode_id": "Dnq3syaZgUc",
-     "episode_title": "\ud83d\udd34 LIVE: The Inverse Santa Rally | BTC Capitulating, Extreme Fear, Stocks Dump (Presented by @fomo)",
-     "start_seconds": 7142.0,
-     "timestamp": "1:59:02",
-     "deep_link": "https://www.youtube.com/watch?v=Dnq3syaZgUc&t=7142s",
-     "kind": "analysis",
-     "note": "Speaker identified S&P 500 as bearish, noting bad technical signals in equities."
-    },
-    {
-     "episode_id": "Dtn6JSSLEqk",
-     "episode_title": "EDEL: $1B DeFi Lending, 40k Users & Bubblemaps FUD Answered | MCG Show",
-     "start_seconds": 1751.0,
-     "timestamp": "29:11",
-     "deep_link": "https://www.youtube.com/watch?v=Dtn6JSSLEqk&t=1751s",
-     "kind": "mention",
-     "note": "Speaker mentions the S&P 500 alongside other major indices as being at all-time highs."
-    },
-    {
-     "episode_id": "E-pa9DJQCj8",
-     "episode_title": "SANTA RALLY HAS BEGUN, HISTORIC YEAR INCOMING? w/@fairdotclub, @Radrdotfun on @MCGlive X @AssetDash",
-     "start_seconds": 894.0,
-     "timestamp": "14:54",
-     "deep_link": "https://www.youtube.com/watch?v=E-pa9DJQCj8&t=894s",
-     "kind": "analysis",
-     "note": "S&P 500 is up 16% in 2025 performance."
-    },
-    {
-     "episode_id": "E8oJkgVmoQA",
-     "episode_title": "\ud83d\udd34LIVE: Pitching w/MonkeFoundry, MonkeDAO Demo Day, ICM w/Realms",
-     "start_seconds": 7921.0,
-     "timestamp": "2:12:01",
-     "deep_link": "https://www.youtube.com/watch?v=E8oJkgVmoQA&t=7921s",
-     "kind": "mention",
-     "note": "Speaker mentions being able to get additional yield on S&P 500 through the platform."
-    },
-    {
-     "episode_id": "ElhoMK0uH4M",
-     "episode_title": "\ud83d\udd34 LIVE: Bearish Headlines Strike Again | More Chop or Bottom Signal?",
-     "start_seconds": 1671.0,
-     "timestamp": "27:51",
-     "deep_link": "https://www.youtube.com/watch?v=ElhoMK0uH4M&t=1671s",
-     "kind": "mention",
-     "note": "Speaker mentions S&P as reference for underlying stock prices."
-    },
-    {
-     "episode_id": "ElhoMK0uH4M",
-     "episode_title": "\ud83d\udd34 LIVE: Bearish Headlines Strike Again | More Chop or Bottom Signal?",
-     "start_seconds": 4404.0,
-     "timestamp": "1:13:24",
-     "deep_link": "https://www.youtube.com/watch?v=ElhoMK0uH4M&t=4404s",
-     "kind": "mention",
-     "note": "Speaker noted that some historical metrics were skewed towards SPX being ranked as the number one token."
-    },
-    {
-     "episode_id": "Exn7UYBQlS0",
-     "episode_title": "\ud83d\udd34 LIVE: Here We Go Again | Another Day, Another Cyberattack | Jensen Returns? + What to Watch Next",
-     "start_seconds": 4733.0,
-     "timestamp": "1:18:53",
-     "deep_link": "https://www.youtube.com/watch?v=Exn7UYBQlS0&t=4733s",
-     "kind": "mention",
-     "note": "Speaker suggests looking at SPX as part of their market check routine."
-    },
-    {
-     "episode_id": "Exn7UYBQlS0",
-     "episode_title": "\ud83d\udd34 LIVE: Here We Go Again | Another Day, Another Cyberattack | Jensen Returns? + What to Watch Next",
-     "start_seconds": 5313.0,
-     "timestamp": "1:28:33",
-     "deep_link": "https://www.youtube.com/watch?v=Exn7UYBQlS0&t=5313s",
-     "kind": "analysis",
-     "note": "Speaker discusses daily close as 'very very key' and examines liquidity swipes; mentions potential recovery above 73.50 as 'a huge sign to go long on the S&P.'"
-    },
-    {
-     "episode_id": "Exn7UYBQlS0",
-     "episode_title": "\ud83d\udd34 LIVE: Here We Go Again | Another Day, Another Cyberattack | Jensen Returns? + What to Watch Next",
-     "start_seconds": 7897.0,
-     "timestamp": "2:11:37",
-     "deep_link": "https://www.youtube.com/watch?v=Exn7UYBQlS0&t=7897s",
-     "kind": "mention",
-     "note": "Speaker compares the S&P to other assets being analyzed, noting it is in similar technical condition."
-    },
-    {
-     "episode_id": "FJkrRgAnHDU",
-     "episode_title": "\ud83d\udd34 LIVE: How to Spot 5-10x Crypto Setups Before They Run | Full Strategy Breakdown",
-     "start_seconds": 1715.0,
-     "timestamp": "28:35",
-     "deep_link": "https://www.youtube.com/watch?v=FJkrRgAnHDU&t=1715s",
-     "kind": "analysis",
-     "note": "Speaker shorted the S&P 500 and expects markets will be pumped closer to midterms."
-    },
-    {
-     "episode_id": "GbX3shqR_M4",
-     "episode_title": "\ud83d\udd34 LIVE: New peptide meta. Debt Crisis? OIL exploding higher | Market Updates + Onchain Alpha",
-     "start_seconds": 403.0,
-     "timestamp": "6:43",
-     "deep_link": "https://www.youtube.com/watch?v=GbX3shqR_M4&t=403s",
-     "kind": "analysis",
-     "note": "Trader notes the S&P 500 is at all-time highs while US debt is 36 trillion, arguing the market is pricing in a best-case scenario it hasn't earned yet, and that every major top in history looked like a healthy bull market right before declining."
-    },
-    {
-     "episode_id": "GfmLVRxjpfg",
-     "episode_title": "ITS NEVER BEEN MORE OVER? w/@radrdotfun, @grandex_trade, @solomon_labs X @orogoldapp",
-     "start_seconds": 8527.0,
-     "timestamp": "2:22:07",
-     "deep_link": "https://www.youtube.com/watch?v=GfmLVRxjpfg&t=8527s",
-     "kind": "mention",
-     "note": "Down on the day and recovering."
-    },
-    {
-     "episode_id": "HpUlB1tVeCI",
-     "episode_title": "\ud83d\udd34 LIVE: Did Meteora Just Do What Believe Couldn't? | Live Market Updates + Onchain Positioning",
-     "start_seconds": 7472.0,
-     "timestamp": "2:04:32",
-     "deep_link": "https://www.youtube.com/watch?v=HpUlB1tVeCI&t=7472s",
-     "kind": "analysis",
-     "note": "S&P 500 is rolling over with five consecutive bearish weekly candles shown on weekly timeframe."
-    },
-    {
-     "episode_id": "I1cE6fTIDHg",
-     "episode_title": "\ud83d\udd34 LIVE: Memescope Monday,  MetaDAO, Bedrock | Live Market Updates + Onchain Setups",
-     "start_seconds": 901.0,
-     "timestamp": "15:01",
-     "deep_link": "https://www.youtube.com/watch?v=I1cE6fTIDHg&t=901s",
-     "kind": "mention",
-     "note": "Speaker mentioned S&P 500 as one of the indexes being tokenized."
-    },
-    {
-     "episode_id": "IL0OeBGGeaY",
-     "episode_title": "\ud83d\udd34 LIVE: Equities Top While Crypto Bottoms? | THE $SPCX EFFECT | Market Update + Founder Interviews",
-     "start_seconds": 4676.0,
-     "timestamp": "1:17:56",
-     "deep_link": "https://www.youtube.com/watch?v=IL0OeBGGeaY&t=4676s",
-     "kind": "mention",
-     "note": "Speaker mentions the S&P as a hypothetical example of a traditional market index that could be traded on-chain with yield generation."
-    },
-    {
-     "episode_id": "JFV93ziQqns",
-     "episode_title": "\ud83d\udd34 LIVE: Markets Cooked | More Rate Hikes Coming | Robinhood Listing Frontran (Presented by @fomo)",
-     "start_seconds": 491.0,
-     "timestamp": "8:11",
-     "deep_link": "https://www.youtube.com/watch?v=JFV93ziQqns&t=491s",
-     "kind": "analysis",
-     "note": "Speaker mentions getting a short on the S&P."
-    },
-    {
-     "episode_id": "JlFABCLweBc",
-     "episode_title": "NYSE A16Z PUSH TO CRYPTO, TRADERS WINNING WITH @MeteoraAG DLMM w/@MeteoraEco @KittyKunt_ @vesper792",
-     "start_seconds": 11338.0,
-     "timestamp": "3:08:58",
-     "deep_link": "https://www.youtube.com/watch?v=JlFABCLweBc&t=11338s",
-     "kind": "mention",
-     "note": "Fund has outperformed the S&P index 8x in the first six months."
-    },
-    {
-     "episode_id": "LEsJi2yT0aQ",
-     "episode_title": "\ud83d\udd34 LIVE: December Rally Watch | Warren Buffett\u2019s Passing & Market Outlook (Presented by@fomo )",
-     "start_seconds": 639.0,
-     "timestamp": "10:39",
-     "deep_link": "https://www.youtube.com/watch?v=LEsJi2yT0aQ&t=639s",
-     "kind": "analysis",
-     "note": "S&P 500 including dividends returned 46,000% between 1965 and 2025, compared to Berkshire Hathaway's 6.1 million percent."
-    },
-    {
-     "episode_id": "LEsJi2yT0aQ",
-     "episode_title": "\ud83d\udd34 LIVE: December Rally Watch | Warren Buffett\u2019s Passing & Market Outlook (Presented by@fomo )",
-     "start_seconds": 7618.0,
-     "timestamp": "2:06:58",
-     "deep_link": "https://www.youtube.com/watch?v=LEsJi2yT0aQ&t=7618s",
-     "kind": "mention",
-     "note": "Mentioned as one of the indices they generally track."
-    },
-    {
-     "episode_id": "LNC5N-W785g",
-     "episode_title": "\ud83d\udd34 LIVE: Pullbacks in a Bull Market | 3 Rules to Stay Profitable",
-     "start_seconds": 2206.0,
-     "timestamp": "36:46",
-     "deep_link": "https://www.youtube.com/watch?v=LNC5N-W785g&t=2206s",
-     "kind": "mention",
-     "note": "Referenced as an example of a product available on tokenized asset platforms, asking whether to trade it on Lighter versus other platforms."
-    },
-    {
-     "episode_id": "LavI0vk9ftk",
-     "episode_title": "SpaceX IPO on SunriseDeFi",
-     "start_seconds": 1252.0,
-     "timestamp": "20:52",
-     "deep_link": "https://www.youtube.com/watch?v=LavI0vk9ftk&t=1252s",
-     "kind": "mention",
-     "note": "Used as a comparison point to the Nifty 50 index in India."
-    },
-    {
-     "episode_id": "M2-5GVE4nnw",
-     "episode_title": "Orogold: Dubai Gold Maxi Brings Real Bullion Yield On-Chain with Meteora TVL Growth | MCG Show",
-     "start_seconds": 812.0,
-     "timestamp": "13:32",
-     "deep_link": "https://www.youtube.com/watch?v=M2-5GVE4nnw&t=812s",
-     "kind": "mention",
-     "note": "Speaker mentions that gold has outperformed the S&P 500 over the past 40 years, but people hold the S&P 500 more because it pays dividends that can be compounded."
-    },
-    {
-     "episode_id": "NrNXqHUKOiA",
-     "episode_title": "\ud83d\udd34 LIVE: Bitcoin surges as Equities & AI Stocks Rally | Elysium Szn Continues | Presented by @fomo",
-     "start_seconds": 7679.0,
-     "timestamp": "2:07:59",
-     "deep_link": "https://www.youtube.com/watch?v=NrNXqHUKOiA&t=7679s",
-     "kind": "analysis",
-     "note": "S&P reached close to recession territory and is now bouncing hard."
-    },
-    {
-     "episode_id": "O4A8vFhlU2Q",
-     "episode_title": "\ud83d\udd34 LIVE: Saylor Selling | Onchain Cooking | Bear Market Update + Trader Radio",
-     "start_seconds": 924.0,
-     "timestamp": "15:24",
-     "deep_link": "https://www.youtube.com/watch?v=O4A8vFhlU2Q&t=924s",
-     "kind": "analysis",
-     "note": "An ETH mainnet coin from a previous cycle that Murad endorsed as a cult coin, causing its market cap to jump from 15 million to over 100 million and eventually to low billions."
-    },
-    {
-     "episode_id": "O4A8vFhlU2Q",
-     "episode_title": "\ud83d\udd34 LIVE: Saylor Selling | Onchain Cooking | Bear Market Update + Trader Radio",
-     "start_seconds": 2005.0,
-     "timestamp": "33:25",
-     "deep_link": "https://www.youtube.com/watch?v=O4A8vFhlU2Q&t=2005s",
-     "kind": "analysis",
-     "note": "S&P 500 up 1.5% on the day, described as looking phenomenal and pushing all-time highs."
-    },
-    {
-     "episode_id": "P7o1Tx4vEgw",
-     "episode_title": "\ud83d\udd34 LIVE: AI & Chip Rally Lifts Stocks & Bitcoin | Relief Rally or Bottom? (Presented by @fomo)",
-     "start_seconds": 6878.0,
-     "timestamp": "1:54:38",
-     "deep_link": "https://www.youtube.com/watch?v=P7o1Tx4vEgw&t=6878s",
-     "kind": "mention",
-     "note": "Mentioned as being paired with an unnamed asset as a meme reference."
-    },
-    {
-     "episode_id": "P7o1Tx4vEgw",
-     "episode_title": "\ud83d\udd34 LIVE: AI & Chip Rally Lifts Stocks & Bitcoin | Relief Rally or Bottom? (Presented by @fomo)",
-     "start_seconds": 10748.0,
-     "timestamp": "2:59:08",
-     "deep_link": "https://www.youtube.com/watch?v=P7o1Tx4vEgw&t=10748s",
-     "kind": "mention",
-     "note": "Speaker mentions the S&P is only down about 10% from the highs and speculates whether it might drop another 10%."
-    },
-    {
-     "episode_id": "Pa9XdON4O3g",
-     "episode_title": "Your complete guide to mastering DLMM with w/ @crimexbt & @Heavymetalcook6",
-     "start_seconds": 1953.0,
-     "timestamp": "32:33",
-     "deep_link": "https://www.youtube.com/watch?v=Pa9XdON4O3g&t=1953s",
-     "kind": "mention",
-     "note": "Mentioned as a traditional finance index alongside NASDAQ and Dow Jones regarding potential partnerships with crypto."
-    },
-    {
-     "episode_id": "Pzbesphbje4",
-     "episode_title": "\ud83d\udd34 LIVE: Historic SpaceX IPO Craze | Market Updates + Founder Interviews",
-     "start_seconds": 2873.0,
-     "timestamp": "47:53",
-     "deep_link": "https://www.youtube.com/watch?v=Pzbesphbje4&t=2873s",
-     "kind": "analysis",
-     "note": "Official SpaceX token launched on Backpack and bridged to Solana by Sunrise; has 200k in liquidity generating 2.37% in fees; speaker plans to trade the on-chain token once volume increases and notes a $25,000 USDC bounty for providing DLMM liquidity through June 26."
-    },
-    {
-     "episode_id": "QSRP-rTwfYE",
-     "episode_title": "\ud83d\udd34 LIVE: Calm Before the Storm | Onchain Weekly Recap",
-     "start_seconds": 9406.0,
-     "timestamp": "2:36:46",
-     "deep_link": "https://www.youtube.com/watch?v=QSRP-rTwfYE&t=9406s",
-     "kind": "mention",
-     "note": "S&P down 1.3% during this discussion."
-    },
-    {
-     "episode_id": "RufYrYmMVwU",
-     "episode_title": "\ud83d\udd34 LIVE: Onchain Market Bottom Forming | Q4 Rally Setup + How to Maximize Returns",
-     "start_seconds": 666.0,
-     "timestamp": "11:06",
-     "deep_link": "https://www.youtube.com/watch?v=RufYrYmMVwU&t=666s",
-     "kind": "analysis",
-     "note": "Speaker mentions shorting the S&P 500 on Monday and states the position is now in profit due to the CPI print."
-    },
-    {
-     "episode_id": "RufYrYmMVwU",
-     "episode_title": "\ud83d\udd34 LIVE: Onchain Market Bottom Forming | Q4 Rally Setup + How to Maximize Returns",
-     "start_seconds": 933.0,
-     "timestamp": "15:33",
-     "deep_link": "https://www.youtube.com/watch?v=RufYrYmMVwU&t=933s",
-     "kind": "mention",
-     "note": "S&P 500 is also pulling back along with the broader market."
-    },
-    {
-     "episode_id": "SG2w2KpuKuk",
-     "episode_title": "BIT10: Top 10 Crypto Index Funds, Beats S&P500-$BTC Past 5Y, Crypto Exposure In 30 Sec | MCG Show",
-     "start_seconds": 204.0,
-     "timestamp": "3:24",
-     "deep_link": "https://www.youtube.com/watch?v=SG2w2KpuKuk&t=204s",
-     "kind": "mention",
-     "note": "Speaker references the S&P being up 18% to contrast with a pension fund's 6-7% return."
-    },
-    {
-     "episode_id": "SG2w2KpuKuk",
-     "episode_title": "BIT10: Top 10 Crypto Index Funds, Beats S&P500-$BTC Past 5Y, Crypto Exposure In 30 Sec | MCG Show",
-     "start_seconds": 963.0,
-     "timestamp": "16:03",
-     "deep_link": "https://www.youtube.com/watch?v=SG2w2KpuKuk&t=963s",
-     "kind": "analysis",
-     "note": "Speaker mentions S&P is down 5-6% due to Iran situation and discusses buying the dip in index funds."
-    },
-    {
-     "episode_id": "SG2w2KpuKuk",
-     "episode_title": "BIT10: Top 10 Crypto Index Funds, Beats S&P500-$BTC Past 5Y, Crypto Exposure In 30 Sec | MCG Show",
-     "start_seconds": 1620.0,
-     "timestamp": "27:00",
-     "deep_link": "https://www.youtube.com/watch?v=SG2w2KpuKuk&t=1620s",
-     "kind": "mention",
-     "note": "Mentioned as an investment option with expected 10% annual returns over 10 years."
-    },
-    {
-     "episode_id": "TntccDIc4r8",
-     "episode_title": "How to Find the Next Big Crypto Opportunities on Elysium Before 2027 | @that1618guy on MCG",
-     "start_seconds": 1093.0,
-     "timestamp": "18:13",
-     "deep_link": "https://www.youtube.com/watch?v=TntccDIc4r8&t=1093s",
-     "kind": "mention",
-     "note": "VIX is discussed as the volatility measure of the S&P 500."
-    },
-    {
-     "episode_id": "VgNa1gilw74",
-     "episode_title": "\ud83d\udd34 LIVE: Is Crypto Worth Trading? | Onchain Reality Check",
-     "start_seconds": 501.0,
-     "timestamp": "8:21",
-     "deep_link": "https://www.youtube.com/watch?v=VgNa1gilw74&t=501s",
-     "kind": "analysis",
-     "note": "S&P 500 discussed as outperforming crypto from April to present, with comparison to October performance; speaker also mentioned catching a long and discussing order blocks on the S&P."
-    },
-    {
-     "episode_id": "VgNa1gilw74",
-     "episode_title": "\ud83d\udd34 LIVE: Is Crypto Worth Trading? | Onchain Reality Check",
-     "start_seconds": 945.0,
-     "timestamp": "15:45",
-     "deep_link": "https://www.youtube.com/watch?v=VgNa1gilw74&t=945s",
-     "kind": "mention",
-     "note": "Speaker mentions trading S&P as one of the indices they plan to trade."
-    },
-    {
-     "episode_id": "VgNa1gilw74",
-     "episode_title": "\ud83d\udd34 LIVE: Is Crypto Worth Trading? | Onchain Reality Check",
-     "start_seconds": 3768.0,
-     "timestamp": "1:02:48",
-     "deep_link": "https://www.youtube.com/watch?v=VgNa1gilw74&t=3768s",
-     "kind": "mention",
-     "note": "Speaker notes that S&P 500 and NASDAQ are bouncing while Bitcoin is attempting a bounce."
-    },
-    {
-     "episode_id": "VgNa1gilw74",
-     "episode_title": "\ud83d\udd34 LIVE: Is Crypto Worth Trading? | Onchain Reality Check",
-     "start_seconds": 6100.0,
-     "timestamp": "1:41:40",
-     "deep_link": "https://www.youtube.com/watch?v=VgNa1gilw74&t=6100s",
-     "kind": "mention",
-     "note": "Speakers reference the S&P as a comparison point for Nvidia's technical pattern."
-    },
-    {
-     "episode_id": "WBB3vdHLF2Q",
-     "episode_title": "\ud83d\udd34 LIVE: S&P New ATH | Uniswap Launchpad Coming | Market Update + Interview",
-     "start_seconds": 199.0,
-     "timestamp": "3:19",
-     "deep_link": "https://www.youtube.com/watch?v=WBB3vdHLF2Q&t=199s",
-     "kind": "mention",
-     "note": "S&P hitting new all-time highs."
-    },
-    {
-     "episode_id": "WBB3vdHLF2Q",
-     "episode_title": "\ud83d\udd34 LIVE: S&P New ATH | Uniswap Launchpad Coming | Market Update + Interview",
-     "start_seconds": 629.0,
-     "timestamp": "10:29",
-     "deep_link": "https://www.youtube.com/watch?v=WBB3vdHLF2Q&t=629s",
-     "kind": "analysis",
-     "note": "S&P described as reaching all-time highs, climbing a wall of worry since March bottom, with recent gap up over past week despite geopolitical news."
-    },
-    {
-     "episode_id": "Xf3MBXMtfD0",
-     "episode_title": "\ud83d\udd34 LIVE: Bottom is in | Opportunities everywhere | Market Update + Interviews",
-     "start_seconds": 12978.0,
-     "timestamp": "3:36:18",
-     "deep_link": "https://www.youtube.com/watch?v=Xf3MBXMtfD0&t=12978s",
-     "kind": "mention",
-     "note": "Referenced as bouncing back to all-time highs and described as not stopping."
-    },
-    {
-     "episode_id": "YxXBgD90fYg",
-     "episode_title": "Long: Memecoins Paired With Real Stocks on Robinhood Chain",
-     "start_seconds": 366.0,
-     "timestamp": "6:06",
-     "deep_link": "https://www.youtube.com/watch?v=YxXBgD90fYg&t=366s",
-     "kind": "mention",
-     "note": "S&P 500 is mentioned as an outperformer versus crypto majors."
-    },
-    {
-     "episode_id": "ZHGRCslUV3E",
-     "episode_title": "\ud83d\udd34 LIVE: BASE ECO on fire while markets are melting!  | Live Market Updates + Onchain Positioning",
-     "start_seconds": 868.0,
-     "timestamp": "14:28",
-     "deep_link": "https://www.youtube.com/watch?v=ZHGRCslUV3E&t=868s",
-     "kind": "mention",
-     "note": "S&P is green on the day."
-    },
-    {
-     "episode_id": "ZQZB06XHl6Q",
-     "episode_title": "Wall3: The strategy layer for agentic finance",
-     "start_seconds": 349.0,
-     "timestamp": "5:49",
-     "deep_link": "https://www.youtube.com/watch?v=ZQZB06XHl6Q&t=349s",
-     "kind": "mention",
-     "note": "Speaker recommends passive ETF trackers that track the S&P 500 as better than active wealth management, noting they outperform the market when it rises and underperform when it falls."
-    },
-    {
-     "episode_id": "ZoSF_Z3Bai4",
-     "episode_title": "\ud83d\udd34 LIVE: Local Top or Next Leg Up? Lock In or Leave? | MCG Trader Radio + Market Updates",
-     "start_seconds": 215.0,
-     "timestamp": "3:35",
-     "deep_link": "https://www.youtube.com/watch?v=ZoSF_Z3Bai4&t=215s",
-     "kind": "analysis",
-     "note": "Hitting new all-time highs as discussed on weekly timeframe."
-    },
-    {
-     "episode_id": "ZoSF_Z3Bai4",
-     "episode_title": "\ud83d\udd34 LIVE: Local Top or Next Leg Up? Lock In or Leave? | MCG Trader Radio + Market Updates",
-     "start_seconds": 4564.0,
-     "timestamp": "1:16:04",
-     "deep_link": "https://www.youtube.com/watch?v=ZoSF_Z3Bai4&t=4564s",
-     "kind": "mention",
-     "note": "Mentioned as reaching an all-time high at fresh all-time levels during the broadcast."
-    },
-    {
-     "episode_id": "_8vSxBK6kO8",
-     "episode_title": "\ud83d\udd34 LIVE: Meme Stocks PUMPING | STONK New ATH | Market Update + Interviews",
-     "start_seconds": 6754.0,
-     "timestamp": "1:52:34",
-     "deep_link": "https://www.youtube.com/watch?v=_8vSxBK6kO8&t=6754s",
-     "kind": "analysis",
-     "note": "Discussed as being paired with utility tokens and as a reference point for crypto-backed tokenized assets; speaker theorizes traditional finance could use crypto speculation to drive stock market prices higher."
-    },
-    {
-     "episode_id": "_mLaSJLAPJs",
-     "episode_title": "\ud83d\udd34 LIVE: Crypto is Crashing | Here\u2019s Exactly What to Do Right Now",
-     "start_seconds": 401.0,
-     "timestamp": "6:41",
-     "deep_link": "https://www.youtube.com/watch?v=_mLaSJLAPJs&t=401s",
-     "kind": "analysis",
-     "note": "U.S. stocks discussed as surging with $700 billion added to the market already that week; later discussed as rolling over and potentially falling."
-    },
-    {
-     "episode_id": "a3pd6S_aNXk",
-     "episode_title": "\ud83d\udd34 LIVE: Cloudflare CEO vs Crypto | FOMC Day | Was $41K the Bitcoin Bottom? (Presented by @fomo)",
-     "start_seconds": 1514.0,
-     "timestamp": "25:14",
-     "deep_link": "https://www.youtube.com/watch?v=a3pd6S_aNXk&t=1514s",
-     "kind": "analysis",
-     "note": "Speaker shows S&P 500 daily chart and states a downward move on the S&P would hurt Bitcoin significantly, noting bearish posturing on the index."
-    },
-    {
-     "episode_id": "a3pd6S_aNXk",
-     "episode_title": "\ud83d\udd34 LIVE: Cloudflare CEO vs Crypto | FOMC Day | Was $41K the Bitcoin Bottom? (Presented by @fomo)",
-     "start_seconds": 11852.0,
-     "timestamp": "3:17:32",
-     "deep_link": "https://www.youtube.com/watch?v=a3pd6S_aNXk&t=11852s",
-     "kind": "analysis",
-     "note": "Speaker states S&P looks weak and expects it to fall into support zones; predicts Bitcoin will likely decline if S&P falls, though potentially less severely."
-    },
-    {
-     "episode_id": "aLKRCXg5cmQ",
-     "episode_title": "\ud83d\udd34 LIVE: Is Michael Saylor Cooked? | Analyzing Traders on Fomo, Silver Trade ( Presented by @fomo )",
-     "start_seconds": 5253.0,
-     "timestamp": "1:27:33",
-     "deep_link": "https://www.youtube.com/watch?v=aLKRCXg5cmQ&t=5253s",
-     "kind": "analysis",
-     "note": "Speaker has a macro view on S&P 500; discusses several stocks losing key levels and notes the S&P doesn't look well, appears bearish."
-    },
-    {
-     "episode_id": "aLKRCXg5cmQ",
-     "episode_title": "\ud83d\udd34 LIVE: Is Michael Saylor Cooked? | Analyzing Traders on Fomo, Silver Trade ( Presented by @fomo )",
-     "start_seconds": 8418.0,
-     "timestamp": "2:20:18",
-     "deep_link": "https://www.youtube.com/watch?v=aLKRCXg5cmQ&t=8418s",
-     "kind": "analysis",
-     "note": "Speaker discusses S&P 500 equities pulling back to key support levels and predicts a bullish breakout by Q2 2027 moving to new highs."
-    },
-    {
-     "episode_id": "aLKRCXg5cmQ",
-     "episode_title": "\ud83d\udd34 LIVE: Is Michael Saylor Cooked? | Analyzing Traders on Fomo, Silver Trade ( Presented by @fomo )",
-     "start_seconds": 8909.0,
-     "timestamp": "2:28:29",
-     "deep_link": "https://www.youtube.com/watch?v=aLKRCXg5cmQ&t=8909s",
-     "kind": "analysis",
-     "note": "Speaker discusses being short the S&P, noting they closed a short position at 7,200 and are looking to reenter a short trade; later places a 10X leverage short order targeting 6,750."
-    },
-    {
-     "episode_id": "aLKRCXg5cmQ",
-     "episode_title": "\ud83d\udd34 LIVE: Is Michael Saylor Cooked? | Analyzing Traders on Fomo, Silver Trade ( Presented by @fomo )",
-     "start_seconds": 9391.0,
-     "timestamp": "2:36:31",
-     "deep_link": "https://www.youtube.com/watch?v=aLKRCXg5cmQ&t=9391s",
-     "kind": "analysis",
-     "note": "Speaker discusses bearish daily structure on S&P 500, expecting price to move lower to below 6,700 zone due to macro headwinds including rate hikes, cyber attacks, and banking sector pressure."
-    },
-    {
-     "episode_id": "aLKRCXg5cmQ",
-     "episode_title": "\ud83d\udd34 LIVE: Is Michael Saylor Cooked? | Analyzing Traders on Fomo, Silver Trade ( Presented by @fomo )",
-     "start_seconds": 10305.0,
-     "timestamp": "2:51:45",
-     "deep_link": "https://www.youtube.com/watch?v=aLKRCXg5cmQ&t=10305s",
-     "kind": "mention",
-     "note": "Speaker mentions they are going to short the S&P 500 with 50x leverage."
-    },
-    {
-     "episode_id": "aLKRCXg5cmQ",
-     "episode_title": "\ud83d\udd34 LIVE: Is Michael Saylor Cooked? | Analyzing Traders on Fomo, Silver Trade ( Presented by @fomo )",
-     "start_seconds": 10631.0,
-     "timestamp": "2:57:11",
-     "deep_link": "https://www.youtube.com/watch?v=aLKRCXg5cmQ&t=10631s",
-     "kind": "analysis",
-     "note": "Trader opened a short position on S&P 500 with a limit order at current price, stop loss above fair value gap, and take profit target at 6700."
-    },
-    {
-     "episode_id": "aLKRCXg5cmQ",
-     "episode_title": "\ud83d\udd34 LIVE: Is Michael Saylor Cooked? | Analyzing Traders on Fomo, Silver Trade ( Presented by @fomo )",
-     "start_seconds": 11622.0,
-     "timestamp": "3:13:42",
-     "deep_link": "https://www.youtube.com/watch?v=aLKRCXg5cmQ&t=11622s",
-     "kind": "analysis",
-     "note": "Speaker expresses concern about multiple traders shorting the S&P on FOMO platform; notes top short position is up 70% on the trade, speaker was also short around the same time but exited early and regrets not holding."
-    },
-    {
-     "episode_id": "agrjdlopmgQ",
-     "episode_title": "\ud83d\udd34 Live Now: EasyA Investor Demo Day, rise of tokenization",
-     "start_seconds": 10826.0,
-     "timestamp": "3:00:26",
-     "deep_link": "https://www.youtube.com/watch?v=agrjdlopmgQ&t=10826s",
-     "kind": "mention",
-     "note": "S&P 500 exhibiting similar downward movement as the NASDAQ."
-    },
-    {
-     "episode_id": "biGatOs9xhQ",
-     "episode_title": "\ud83d\udd34 LIVE: Coinbase CEO: \"Speculation Over\" | Will Satoshi Move Coins? | Base Szn? (Presented by fomo)",
-     "start_seconds": 6596.0,
-     "timestamp": "1:49:56",
-     "deep_link": "https://www.youtube.com/watch?v=biGatOs9xhQ&t=6596s",
-     "kind": "analysis",
-     "note": "S&P 500 discussed as making new lows for a long time, now showing trend shift on daily and 12-hour timeframes with potential for V-shaped recovery or rejection below 6700."
-    },
-    {
-     "episode_id": "c-dQtmlJZxw",
-     "episode_title": "\ud83d\udd34 LIVE: The 2027 Outlook | Anthropic IPO Fallout + Cyberattacks Slam Europe",
-     "start_seconds": 6942.0,
-     "timestamp": "1:55:42",
-     "deep_link": "https://www.youtube.com/watch?v=c-dQtmlJZxw&t=6942s",
-     "kind": "mention",
-     "note": "Mentioned when checking charts as getting close to the low of the day."
-    },
-    {
-     "episode_id": "c6yysVT-tOg",
-     "episode_title": "\ud83d\udd34 LIVE: Will Robinhood Selloff Continue? | Market Update + Founder Interview",
-     "start_seconds": 12009.0,
-     "timestamp": "3:20:09",
-     "deep_link": "https://www.youtube.com/watch?v=c6yysVT-tOg&t=12009s",
-     "kind": "analysis",
-     "note": "Referenced as part of broader equity market dynamics that could temporarily impact crypto if it starts going down."
-    },
-    {
-     "episode_id": "cNq_7YVmrLI",
-     "episode_title": "CITRINI RESEARCH 2028 WARNING, MARKETS SEARCHING FOR A BOTTOM w/@edendotgame, @omnipair",
-     "start_seconds": 1392.0,
-     "timestamp": "23:12",
-     "deep_link": "https://www.youtube.com/watch?v=cNq_7YVmrLI&t=1392s",
-     "kind": "analysis",
-     "note": "Article discusses a hypothetical scenario where S&P 500 has drawn down 38% from October 2026 highs by June 2028, with market selling off 2% on an unemployment surprise."
-    },
-    {
-     "episode_id": "cNq_7YVmrLI",
-     "episode_title": "CITRINI RESEARCH 2028 WARNING, MARKETS SEARCHING FOR A BOTTOM w/@edendotgame, @omnipair",
-     "start_seconds": 11768.0,
-     "timestamp": "3:16:08",
-     "deep_link": "https://www.youtube.com/watch?v=cNq_7YVmrLI&t=11768s",
-     "kind": "analysis",
-     "note": "Discussed in context of a hypothetical 38% drawdown scenario over 30 months in an AI displacement bear case."
-    },
-    {
-     "episode_id": "eRJMVXqeC6Q",
-     "episode_title": "\ud83d\udd34 LIVE: The Singularity Is Here | AI Fears Crash Bitcoin + Stocks | Is It Over? (Presented by fomo)",
-     "start_seconds": 5099.0,
-     "timestamp": "1:24:59",
-     "deep_link": "https://www.youtube.com/watch?v=eRJMVXqeC6Q&t=5099s",
-     "kind": "analysis",
-     "note": "Speaker mentions a closed short position on the S&P that was in profit, and later references indices being slaughtered with underside retests of their averages."
-    },
-    {
-     "episode_id": "eRJMVXqeC6Q",
-     "episode_title": "\ud83d\udd34 LIVE: The Singularity Is Here | AI Fears Crash Bitcoin + Stocks | Is It Over? (Presented by fomo)",
-     "start_seconds": 5928.0,
-     "timestamp": "1:38:48",
-     "deep_link": "https://www.youtube.com/watch?v=eRJMVXqeC6Q&t=5928s",
-     "kind": "analysis",
-     "note": "Speaker mentions shorts on S&P 500 (SMPs) are printing; does not specify exact direction or price action."
-    },
-    {
-     "episode_id": "eZhCU490_Pg",
-     "episode_title": "$SYN: Flood Capital's new lifestyle",
-     "start_seconds": 2455.0,
-     "timestamp": "40:55",
-     "deep_link": "https://www.youtube.com/watch?v=eZhCU490_Pg&t=2455s",
-     "kind": "analysis",
-     "note": "Open interest on S&P 500 contracts shown at 18K on Hypercall platform, representing a 10x growth in open interest overnight from approximately 1,500 dollars."
-    },
-    {
-     "episode_id": "eppSJVpaZog",
-     "episode_title": "what to do next? Ft/ $MOBY @mobyagent @assetdash w/ @mattdorta and Trader radio w/ @TraderMercury",
-     "start_seconds": 7163.0,
-     "timestamp": "1:59:23",
-     "deep_link": "https://www.youtube.com/watch?v=eppSJVpaZog&t=7163s",
-     "kind": "analysis",
-     "note": "Extended discussion of S&P 500 trend analysis, including 14-year uptrend, 200-day moving average support levels, recent breakdown from 2-year trend, and assessment of bearish technical setup at all-time highs."
-    },
-    {
-     "episode_id": "fDRafP9v0Zw",
-     "episode_title": "\ud83d\udd34 LIVE: Market Research w/ Blockworks x MCG | Live Market Updates + Onchain Positioning",
-     "start_seconds": 4274.0,
-     "timestamp": "1:11:14",
-     "deep_link": "https://www.youtube.com/watch?v=fDRafP9v0Zw&t=4274s",
-     "kind": "analysis",
-     "note": "Discussed as having strong product-market fit with investor protections; companies in it are mechanistically bid through indices."
-    },
-    {
-     "episode_id": "fHrSMN0VKHw",
-     "episode_title": "\ud83d\udd34 LIVE: Markets Are Dead\u2026 Time for GTA6? | Market Update",
-     "start_seconds": 8704.0,
-     "timestamp": "2:25:04",
-     "deep_link": "https://www.youtube.com/watch?v=fHrSMN0VKHw&t=8704s",
-     "kind": "analysis",
-     "note": "S&P 500 daily close analyzed; speaker discusses chart structure, liquidity sweeps, and indicates a potential long setup with invalidation at 7286."
-    },
-    {
-     "episode_id": "fTT9R0_vqAY",
-     "episode_title": "\ud83d\udd34 LIVE: Is the Market Bottom In? | Anthropic\u2019s $1.5T Debut | Cyberattacks Intensify",
-     "start_seconds": 993.0,
-     "timestamp": "16:33",
-     "deep_link": "https://www.youtube.com/watch?v=fTT9R0_vqAY&t=993s",
-     "kind": "analysis",
-     "note": "Speaker checks how S&P is doing, notes they lost the level, discusses potential bounce and resistance."
-    },
-    {
-     "episode_id": "ghvNG9plQRc",
-     "episode_title": "\ud83d\udd34 LIVE: Bitcoin Bottom or Falling Knife? The Road Ahead After Quantum Scare (Presented by @fomo)",
-     "start_seconds": 10506.0,
-     "timestamp": "2:55:06",
-     "deep_link": "https://www.youtube.com/watch?v=ghvNG9plQRc&t=10506s",
-     "kind": "mention",
-     "note": "Mentioned as an index available for trading."
-    },
-    {
-     "episode_id": "ghvNG9plQRc",
-     "episode_title": "\ud83d\udd34 LIVE: Bitcoin Bottom or Falling Knife? The Road Ahead After Quantum Scare (Presented by @fomo)",
-     "start_seconds": 11200.0,
-     "timestamp": "3:06:40",
-     "deep_link": "https://www.youtube.com/watch?v=ghvNG9plQRc&t=11200s",
-     "kind": "analysis",
-     "note": "Speaker mentions trading shorts on the S&P and describes the technical setup as looking bearish and weak, with profitable short trades executed on a move down."
-    },
-    {
-     "episode_id": "ghvNG9plQRc",
-     "episode_title": "\ud83d\udd34 LIVE: Bitcoin Bottom or Falling Knife? The Road Ahead After Quantum Scare (Presented by @fomo)",
-     "start_seconds": 11242.0,
-     "timestamp": "3:07:22",
-     "deep_link": "https://www.youtube.com/watch?v=ghvNG9plQRc&t=11242s",
-     "kind": "analysis",
-     "note": "Speaker shows weekly chart of S&P, identifies historical V-reversals in 2020, 2023, 2025, and March 2026, states ultimate target is below 6,700 as point to look for longs."
-    },
-    {
-     "episode_id": "hdP0OzGzatY",
-     "episode_title": "\ud83d\udd34 LIVE: Crypto Sell Off Continues | Bull Market Cancelled?",
-     "start_seconds": 1190.0,
-     "timestamp": "19:50",
-     "deep_link": "https://www.youtube.com/watch?v=hdP0OzGzatY&t=1190s",
-     "kind": "mention",
-     "note": "Speaker mentions catching an SPX long as one of the trades they have executed."
-    },
-    {
-     "episode_id": "hdP0OzGzatY",
-     "episode_title": "\ud83d\udd34 LIVE: Crypto Sell Off Continues | Bull Market Cancelled?",
-     "start_seconds": 2118.0,
-     "timestamp": "35:18",
-     "deep_link": "https://www.youtube.com/watch?v=hdP0OzGzatY&t=2118s",
-     "kind": "analysis",
-     "note": "Speaker charts the S&P daily range and identifies a bounce area as a trade idea, noting they could potentially see a sweep down."
-    },
-    {
-     "episode_id": "iE95_Wr3ThQ",
-     "episode_title": "\ud83d\udd34 LIVE: Market Bouncing | Start of a Bigger Move?",
-     "start_seconds": 5170.0,
-     "timestamp": "1:26:10",
-     "deep_link": "https://www.youtube.com/watch?v=iE95_Wr3ThQ&t=5170s",
-     "kind": "mention",
-     "note": "Mentioned as an example of a token holder that could gain credits and participate in reward pools on the platform."
-    },
-    {
-     "episode_id": "lE8izwY7wSA",
-     "episode_title": "\ud83d\udd34 LIVE: Did AI Labs Tell Staff to Exit Crypto? | State of Bitcoin & AI Stocks (Presented by @fomo)",
-     "start_seconds": 8807.0,
-     "timestamp": "2:26:47",
-     "deep_link": "https://www.youtube.com/watch?v=lE8izwY7wSA&t=8807s",
-     "kind": "mention",
-     "note": "S&P 500 mentioned as rolling over alongside Nasdaq and Dow Jones, inching towards recession territory."
-    },
-    {
-     "episode_id": "n8w_k4atbMM",
-     "episode_title": "\ud83d\udd34 LIVE: Undervalued projects, Printr sale goes live, massive Week Onchain | Alpha + Market Updates",
-     "start_seconds": 9211.0,
-     "timestamp": "2:33:31",
-     "deep_link": "https://www.youtube.com/watch?v=n8w_k4atbMM&t=9211s",
-     "kind": "mention",
-     "note": "Available for purchase through Avachi's neo banking app integration with XStocks at 0% fees."
-    },
-    {
-     "episode_id": "n8w_k4atbMM",
-     "episode_title": "\ud83d\udd34 LIVE: Undervalued projects, Printr sale goes live, massive Week Onchain | Alpha + Market Updates",
-     "start_seconds": 11155.0,
-     "timestamp": "3:05:55",
-     "deep_link": "https://www.youtube.com/watch?v=n8w_k4atbMM&t=11155s",
-     "kind": "mention",
-     "note": "S&P at all-time highs."
-    },
-    {
-     "episode_id": "oyJMOrxUlLI",
-     "episode_title": "\ud83d\udd34 LIVE: Anthropic Below IPO Price | NVDA Dumping | Ansem Hacked? | Is the AI Trade Over?",
-     "start_seconds": 8785.0,
-     "timestamp": "2:26:25",
-     "deep_link": "https://www.youtube.com/watch?v=oyJMOrxUlLI&t=8785s",
-     "kind": "analysis",
-     "note": "S&P 500 down 8.6% for the week, still up 0.9% year to date; pulled into correction territory as the AI chip complex broke down."
-    },
-    {
-     "episode_id": "qClnt4bjQ8g",
-     "episode_title": "TARIFFS BANNED, MARKET OUTLOOK, HUNTING GEMS w/@jonesrida @leftcurvedao",
-     "start_seconds": 1465.0,
-     "timestamp": "24:25",
-     "deep_link": "https://www.youtube.com/watch?v=qClnt4bjQ8g&t=1465s",
-     "kind": "mention",
-     "note": "S&P 500 is mentioned as being up 17% over the last 12 months, in comparison to the S&P TSX composite index."
-    },
-    {
-     "episode_id": "qClnt4bjQ8g",
-     "episode_title": "TARIFFS BANNED, MARKET OUTLOOK, HUNTING GEMS w/@jonesrida @leftcurvedao",
-     "start_seconds": 1619.0,
-     "timestamp": "26:59",
-     "deep_link": "https://www.youtube.com/watch?v=qClnt4bjQ8g&t=1619s",
-     "kind": "analysis",
-     "note": "Up half a percent on the day, ranging around all-time highs."
-    },
-    {
-     "episode_id": "qClnt4bjQ8g",
-     "episode_title": "TARIFFS BANNED, MARKET OUTLOOK, HUNTING GEMS w/@jonesrida @leftcurvedao",
-     "start_seconds": 9551.0,
-     "timestamp": "2:39:11",
-     "deep_link": "https://www.youtube.com/watch?v=qClnt4bjQ8g&t=9551s",
-     "kind": "mention",
-     "note": "Speaker mentions having S&P and Canadian index stuff as non-crypto assets, managed through automated robo investing."
-    },
-    {
-     "episode_id": "qHavUGBG56A",
-     "episode_title": "\ud83d\udd34 LIVE: Black Monday Overblown? | Staying Bullish | Market Update",
-     "start_seconds": 295.0,
-     "timestamp": "4:55",
-     "deep_link": "https://www.youtube.com/watch?v=qHavUGBG56A&t=295s",
-     "kind": "analysis",
-     "note": "Discussed in context of Black Monday predictions, with the Kobinski letter tweet noting calls for S&P to hit 8,000 as a new all-time high."
-    },
-    {
-     "episode_id": "qHavUGBG56A",
-     "episode_title": "\ud83d\udd34 LIVE: Black Monday Overblown? | Staying Bullish | Market Update",
-     "start_seconds": 383.0,
-     "timestamp": "6:23",
-     "deep_link": "https://www.youtube.com/watch?v=qHavUGBG56A&t=383s",
-     "kind": "analysis",
-     "note": "Speaker mentions they were supposed to long the S&P and describes chart patterns with breakout and retest on daily timeframe."
-    },
-    {
-     "episode_id": "r1_K_EuTlEg",
-     "episode_title": "METALS DOWN, CRYPTO UP? BOTTOM IN?",
-     "start_seconds": 2543.0,
-     "timestamp": "42:23",
-     "deep_link": "https://www.youtube.com/watch?v=r1_K_EuTlEg&t=2543s",
-     "kind": "mention",
-     "note": "Named in passing as a traditional retail-friendly asset that tends to top out at round headline numbers."
-    },
-    {
-     "episode_id": "rLNCBcSArEA",
-     "episode_title": "Markets are going risk off w/- $STABLE - $AmberVibe - $META",
-     "start_seconds": 1607.0,
-     "timestamp": "26:47",
-     "deep_link": "https://www.youtube.com/watch?v=rLNCBcSArEA&t=1607s",
-     "kind": "mention",
-     "note": "Mentioned as one of the indices that has been ranging for 130 days alongside Dow Jones and NASDAQ."
-    },
-    {
-     "episode_id": "rYJsvdnsnRo",
-     "episode_title": "We found better tokens to trade. w/@orogoldapp, @avodotso on @MCGLive X @AssetDash",
-     "start_seconds": 5410.0,
-     "timestamp": "1:30:10",
-     "deep_link": "https://www.youtube.com/watch?v=rYJsvdnsnRo&t=5410s",
-     "kind": "mention",
-     "note": "Magnificent 7 index showed significant progress compared to the S&P 500."
-    },
-    {
-     "episode_id": "rjFVr6torTA",
-     "episode_title": "\ud83d\udd34 LIVE: Are The Trenches Back? | Market Updates + Onchain Alpha",
-     "start_seconds": 2574.0,
-     "timestamp": "42:54",
-     "deep_link": "https://www.youtube.com/watch?v=rjFVr6torTA&t=2574s",
-     "kind": "mention",
-     "note": "Mentioned as the underlying for Backpack's tokenized stock product."
-    },
-    {
-     "episode_id": "rx7TYxJk0Zo",
-     "episode_title": "BTC back, clarity act, Trenches heating up again! w/@miao_xAI, @zirodelta, @getFoundry on @MCGlive",
-     "start_seconds": 1778.0,
-     "timestamp": "29:38",
-     "deep_link": "https://www.youtube.com/watch?v=rx7TYxJk0Zo&t=1778s",
-     "kind": "mention",
-     "note": "Speaker notes S&P is at all-time highs."
-    },
-    {
-     "episode_id": "sQxgTxk1fbg",
-     "episode_title": "MET DHABI LIVE from @Solana Breakpoint w/@MeteoraAG on @MCGlive X @AssetDash",
-     "start_seconds": 12051.0,
-     "timestamp": "3:20:51",
-     "deep_link": "https://www.youtube.com/watch?v=sQxgTxk1fbg&t=12051s",
-     "kind": "mention",
-     "note": "Mentioned as a reference for what LPs were previously able to do, now tokenized on Solana."
-    },
-    {
-     "episode_id": "sWzSLq3Dq0w",
-     "episode_title": "S&P500 goes 24/7 using crypto rails! The institutions are flooding in!",
-     "start_seconds": 2046.0,
-     "timestamp": "34:06",
-     "deep_link": "https://www.youtube.com/watch?v=sWzSLq3Dq0w&t=2046s",
-     "kind": "analysis",
-     "note": "S&P 500 perpetual contract launched on Hyperliquid in partnership with Trade XYZ and S&P Dow Jones Indices; now available 24/7, 365 days; achieved nearly 100 million in volume and 50 million in open interest in first 24 hours."
-    },
-    {
-     "episode_id": "sWzSLq3Dq0w",
-     "episode_title": "S&P500 goes 24/7 using crypto rails! The institutions are flooding in!",
-     "start_seconds": 6087.0,
-     "timestamp": "1:41:27",
-     "deep_link": "https://www.youtube.com/watch?v=sWzSLq3Dq0w&t=6087s",
-     "kind": "mention",
-     "note": "Mentioned as a tradeable asset on Trojan platform."
-    },
-    {
-     "episode_id": "siZ8uErRtiQ",
-     "episode_title": "Bob The reBuilt: Reveals Top 3 ICM Picks, Watchlist, Accounts to Follow + More!",
-     "start_seconds": 1871.0,
-     "timestamp": "31:11",
-     "deep_link": "https://www.youtube.com/watch?v=siZ8uErRtiQ&t=1871s",
-     "kind": "mention",
-     "note": "Referenced as a comparison point showing that about 80-90% of net profit of S&P 500 companies is spent on buybacks and dividends."
-    },
-    {
-     "episode_id": "tB1LPiwE5Xc",
-     "episode_title": "\ud83d\udd34 LIVE: RWA's exploding and TCG's leading the race while on chain PE gains traction",
-     "start_seconds": 1437.0,
-     "timestamp": "23:57",
-     "deep_link": "https://www.youtube.com/watch?v=tB1LPiwE5Xc&t=1437s",
-     "kind": "mention",
-     "note": "Speaker noted S&P 500 is at all-time highs."
-    },
-    {
-     "episode_id": "uzYSnEOqvt4",
-     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
-     "start_seconds": 763.0,
-     "timestamp": "12:43",
-     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=763s",
-     "kind": "analysis",
-     "note": "Similar to Nasdaq in a free fall scenario; down approximately one percent on the day."
-    },
-    {
-     "episode_id": "uzYSnEOqvt4",
-     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
-     "start_seconds": 2348.0,
-     "timestamp": "39:08",
-     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=2348s",
-     "kind": "analysis",
-     "note": "Speaker forecasts S&P 500 to reach up to 8,000 by quarter one end of 2028."
-    },
-    {
-     "episode_id": "uzYSnEOqvt4",
-     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
-     "start_seconds": 2601.0,
-     "timestamp": "43:21",
-     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=2601s",
-     "kind": "analysis",
-     "note": "Speaker compares current market dynamics to 2018, noting SPX went up all year while Bitcoin went down all year, with a big correction at year-end; also mentions potential 10-20% correction as typical in bull markets and discusses S&P index positions."
-    },
-    {
-     "episode_id": "uzYSnEOqvt4",
-     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
-     "start_seconds": 3019.0,
-     "timestamp": "50:19",
-     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=3019s",
-     "kind": "analysis",
-     "note": "Speaker states they primarily trade options on the SPX and discusses long positions in it as part of their trading strategy."
-    },
-    {
-     "episode_id": "uzYSnEOqvt4",
-     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
-     "start_seconds": 3178.0,
-     "timestamp": "52:58",
-     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=3178s",
-     "kind": "analysis",
-     "note": "Compared to Bitcoin in terms of investment returns; speakers noted Bitcoin's gains significantly exceed those achievable on the S&P 500."
-    },
-    {
-     "episode_id": "uzYSnEOqvt4",
-     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
-     "start_seconds": 3604.0,
-     "timestamp": "1:00:04",
-     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=3604s",
-     "kind": "analysis",
-     "note": "Speaker suggests the S&P 500 could potentially reach 9,000 to 10,000 within a couple of years if the Federal Reserve runs monetary policy hot."
-    },
-    {
-     "episode_id": "uzYSnEOqvt4",
-     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
-     "start_seconds": 4746.0,
-     "timestamp": "1:19:06",
-     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=4746s",
-     "kind": "analysis",
-     "note": "Discussed as a trading instrument using VS 3D for tracking broker dealer positions and options data; also mentioned being watched on a specific day for gamma exposure analysis."
-    },
-    {
-     "episode_id": "uzYSnEOqvt4",
-     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
-     "start_seconds": 5064.0,
-     "timestamp": "1:24:24",
-     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=5064s",
-     "kind": "analysis",
-     "note": "Speaker mentioned monitoring SPX internals like the tick and AD line as important market metrics, alongside options market Greeks and dealer positioning."
-    },
-    {
-     "episode_id": "uzYSnEOqvt4",
-     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
-     "start_seconds": 5437.0,
-     "timestamp": "1:30:37",
-     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=5437s",
-     "kind": "analysis",
-     "note": "Speaker mentions guest was looking for bottoms across the board in Q1 for both crypto and stocks including the S&P and markets in general; also discusses liquidity cycles relative to the S&P."
-    },
-    {
-     "episode_id": "uzYSnEOqvt4",
-     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
-     "start_seconds": 5575.0,
-     "timestamp": "1:32:55",
-     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=5575s",
-     "kind": "mention",
-     "note": "Mentioned as an index that experiences dips and deep discounts in recession territory."
-    },
-    {
-     "episode_id": "uzYSnEOqvt4",
-     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
-     "start_seconds": 7481.0,
-     "timestamp": "2:04:41",
-     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=7481s",
-     "kind": "mention",
-     "note": "Referenced as 'the s&p' in context of liquidity sweeps and Q1 outlook."
-    },
-    {
-     "episode_id": "vBRvDqOdKwQ",
-     "episode_title": "\ud83d\udd34 LIVE: There Is No Ceiling | Market Update + Interviews",
-     "start_seconds": 11797.0,
-     "timestamp": "3:16:37",
-     "deep_link": "https://www.youtube.com/watch?v=vBRvDqOdKwQ&t=11797s",
-     "kind": "mention",
-     "note": "S&P 6900 mentioned as a target level for the stock market."
-    },
-    {
-     "episode_id": "vgXFm_eqY8M",
-     "episode_title": "HyperDex($HYDX) | Best Rates Across Hyperliquid, Ondo & Lighter + Live Swap Demo",
-     "start_seconds": 369.0,
-     "timestamp": "6:09",
-     "deep_link": "https://www.youtube.com/watch?v=vgXFm_eqY8M&t=369s",
-     "kind": "mention",
-     "note": "Jack mentioned S&P 500 as an example of a perp product offered across different platforms."
-    },
-    {
-     "episode_id": "vqOeJKpQ61E",
-     "episode_title": "A Conversation with Sonder: Trading the Crypto Trenches",
-     "start_seconds": 592.0,
-     "timestamp": "9:52",
-     "deep_link": "https://www.youtube.com/watch?v=vqOeJKpQ61E&t=592s",
-     "kind": "mention",
-     "note": "Speaker mentions S&P 500 continues to make new all-time highs."
-    },
-    {
-     "episode_id": "wJVIpoVLTsk",
-     "episode_title": "\ud83d\udd34 LIVE: Is This The Perfect Time To Be In Crypto? | Founder Interviews + Market Updates",
-     "start_seconds": 11722.0,
-     "timestamp": "3:15:22",
-     "deep_link": "https://www.youtube.com/watch?v=wJVIpoVLTsk&t=11722s",
-     "kind": "analysis",
-     "note": "Mentioned as down 2% along with the Q's and Dow Jones; stocks noted as still at all-time highs but recently declining."
-    },
-    {
-     "episode_id": "wOhwEX3hpPg",
-     "episode_title": "Dominion: Tokenized Silver, Raising $500K, Flywheel With 8-10% Yield Paid In Silver | MCG Show",
-     "start_seconds": 1639.0,
-     "timestamp": "27:19",
-     "deep_link": "https://www.youtube.com/watch?v=wOhwEX3hpPg&t=1639s",
-     "kind": "mention",
-     "note": "S&P index mentioned as up 14% over the last 12 months in comparison to TSX performance."
-    },
-    {
-     "episode_id": "xbQIfWj3OQs",
-     "episode_title": "\ud83d\udd34 LIVE: Markets Melting as Tariffs Return | AI Bubble Popped? | 2027 Outlook",
-     "start_seconds": 10958.0,
-     "timestamp": "3:02:38",
-     "deep_link": "https://www.youtube.com/watch?v=xbQIfWj3OQs&t=10958s",
-     "kind": "analysis",
-     "note": "Mentioned as experiencing massive liquidations across the board on the trading day."
-    },
-    {
-     "episode_id": "yENUHq-o9zQ",
-     "episode_title": "\ud83d\udd34 LIVE: Jensen Huang RETURNS! | NVIDIA +35%, Crypto Rallies | Are We Back?",
-     "start_seconds": 647.0,
-     "timestamp": "10:47",
-     "deep_link": "https://www.youtube.com/watch?v=yENUHq-o9zQ&t=647s",
-     "kind": "analysis",
-     "note": "Mentioned as being negatively affected if NVIDIA stock declines, since NVIDIA largely affects the S&P."
-    },
-    {
-     "episode_id": "yENUHq-o9zQ",
-     "episode_title": "\ud83d\udd34 LIVE: Jensen Huang RETURNS! | NVIDIA +35%, Crypto Rallies | Are We Back?",
-     "start_seconds": 5484.0,
-     "timestamp": "1:31:24",
-     "deep_link": "https://www.youtube.com/watch?v=yENUHq-o9zQ&t=5484s",
-     "kind": "analysis",
-     "note": "Speaker analyzes SPX chart showing bearish breaker rejection and multiple breaks of structure to the downside; red box resistance being respected."
-    },
-    {
-     "episode_id": "yENUHq-o9zQ",
-     "episode_title": "\ud83d\udd34 LIVE: Jensen Huang RETURNS! | NVIDIA +35%, Crypto Rallies | Are We Back?",
-     "start_seconds": 5864.0,
-     "timestamp": "1:37:44",
-     "deep_link": "https://www.youtube.com/watch?v=yENUHq-o9zQ&t=5864s",
-     "kind": "mention",
-     "note": "Mentioned as part of market analysis where everything is respecting the downtrend."
-    },
-    {
-     "episode_id": "yVwbbTHmtTY",
-     "episode_title": "AXIS $MAXIS : Custom ETFs, Commodities, Crypto, Stocks, $500K Monad Accelerator | MCG Show",
-     "start_seconds": 1005.0,
-     "timestamp": "16:45",
-     "deep_link": "https://www.youtube.com/watch?v=yVwbbTHmtTY&t=1005s",
-     "kind": "mention",
-     "note": "SPX was included in the Murad Index vault strategy."
-    },
-    {
-     "episode_id": "zJvQqEpSVXQ",
-     "episode_title": "why privacy matters ft @loyal_hq, AI agents ft @Xyberinc and gamifying liquidity with @racer_dot_fun",
-     "start_seconds": 1625.0,
-     "timestamp": "27:05",
-     "deep_link": "https://www.youtube.com/watch?v=zJvQqEpSVXQ&t=1625s",
-     "kind": "mention",
-     "note": "S&P is hovering right around all-time highs."
-    },
-    {
-     "episode_id": "zTEsQqVVsZk",
-     "episode_title": "\ud83d\udd34 LIVE: Bear Market Ending? | RH Szn Continues | Market Update + Interviews",
-     "start_seconds": 7310.0,
-     "timestamp": "2:01:50",
-     "deep_link": "https://www.youtube.com/watch?v=zTEsQqVVsZk&t=7310s",
-     "kind": "mention",
-     "note": "Referenced as a traditional stock investment that rewards patience over time."
-    },
-    {
-     "episode_id": "zTEsQqVVsZk",
-     "episode_title": "\ud83d\udd34 LIVE: Bear Market Ending? | RH Szn Continues | Market Update + Interviews",
-     "start_seconds": 8582.0,
-     "timestamp": "2:23:02",
-     "deep_link": "https://www.youtube.com/watch?v=zTEsQqVVsZk&t=8582s",
-     "kind": "mention",
-     "note": "Speaker mentioned that the S&P 500 has been performing well as a reference point for stock market returns."
-    }
-   ],
-   "episode_count": 94,
    "single_reference": false
   },
   {
@@ -123583,7 +123655,7 @@
    "symbol": "BNB",
    "name": "Binance",
    "asset_class": "crypto",
-   "mentions": 127,
+   "mentions": 128,
    "analysis": 28,
    "moments": [
     {
@@ -124379,6 +124451,15 @@
      "note": "BNB is mentioned as one of the new chains that Virtuals is integrating."
     },
     {
+     "episode_id": "fdtt0ObuiBs",
+     "episode_title": "We Interviewed a 9th Grade DropOut Trader...",
+     "start_seconds": 208.0,
+     "timestamp": "3:28",
+     "deep_link": "https://www.youtube.com/watch?v=fdtt0ObuiBs&t=208s",
+     "kind": "mention",
+     "note": "Speaker referenced the BNB cycle in 2020-2022 as a period where meme coins were significant."
+    },
+    {
      "episode_id": "ghvNG9plQRc",
      "episode_title": "\ud83d\udd34 LIVE: Bitcoin Bottom or Falling Knife? The Road Ahead After Quantum Scare (Presented by @fomo)",
      "start_seconds": 9871.0,
@@ -124730,7 +124811,7 @@
      "note": "Mentioned in discussion about 'Binance crime' and a price movement from 40 million to 800 million."
     }
    ],
-   "episode_count": 92,
+   "episode_count": 93,
    "single_reference": false
   },
   {
@@ -132927,6 +133008,359 @@
    "single_reference": false
   },
   {
+   "symbol": "GLD",
+   "name": "Gold",
+   "asset_class": "commodity",
+   "mentions": 38,
+   "analysis": 23,
+   "moments": [
+    {
+     "episode_id": "1ATI-85sxuw",
+     "episode_title": "SWARMS: $700M Agent Giant, 100% MoM Growth, Plan to 10x the Real-World Economy + More! | MCG Show",
+     "start_seconds": 4228.0,
+     "timestamp": "1:10:28",
+     "deep_link": "https://www.youtube.com/watch?v=1ATI-85sxuw&t=4228s",
+     "kind": "analysis",
+     "note": "Guest states they are an investor in gold and that gold is doing really well; they express they love gold a lot."
+    },
+    {
+     "episode_id": "39yapJedrns",
+     "episode_title": "FUTARCHY MARKETS WORK, UPDATING YOUR WATCHLIST, MARKETS w/@Blowfishbot, @EmpulserTech",
+     "start_seconds": 1517.0,
+     "timestamp": "25:17",
+     "deep_link": "https://www.youtube.com/watch?v=39yapJedrns&t=1517s",
+     "kind": "mention",
+     "note": "Mentioned as a safe haven asset that people are fleeing to amid geopolitical uncertainty."
+    },
+    {
+     "episode_id": "39yapJedrns",
+     "episode_title": "FUTARCHY MARKETS WORK, UPDATING YOUR WATCHLIST, MARKETS w/@Blowfishbot, @EmpulserTech",
+     "start_seconds": 2037.0,
+     "timestamp": "33:57",
+     "deep_link": "https://www.youtube.com/watch?v=39yapJedrns&t=2037s",
+     "kind": "analysis",
+     "note": "Gold bounced significantly, rising from $4,400 an ounce to $5,000 an ounce, showing flight-to-safety amid market uncertainty."
+    },
+    {
+     "episode_id": "72w2Cicy0YU",
+     "episode_title": "100M committed to the Ranger Finance Raise?! ft. Ranger Finance and Perena",
+     "start_seconds": 2788.0,
+     "timestamp": "46:28",
+     "deep_link": "https://www.youtube.com/watch?v=72w2Cicy0YU&t=2788s",
+     "kind": "analysis",
+     "note": "Guest Oro discussed earning 3 to 4% yield on top of gold appreciation and mentioned gold following a pattern of runs up and sideways movements; continues to all-time highs."
+    },
+    {
+     "episode_id": "Dis5mUDEf1g",
+     "episode_title": "XSTOCKS: Tokenized Stocks, Acquired By Kraken, 24/7 Trading, DeFi Composability | MCG Show",
+     "start_seconds": 1329.0,
+     "timestamp": "22:09",
+     "deep_link": "https://www.youtube.com/watch?v=Dis5mUDEf1g&t=1329s",
+     "kind": "mention",
+     "note": "Gold ETFs mentioned as part of tokenized US listed securities available on Kraken and DeFi."
+    },
+    {
+     "episode_id": "I1cE6fTIDHg",
+     "episode_title": "\ud83d\udd34 LIVE: Memescope Monday,  MetaDAO, Bedrock | Live Market Updates + Onchain Setups",
+     "start_seconds": 877.0,
+     "timestamp": "14:37",
+     "deep_link": "https://www.youtube.com/watch?v=I1cE6fTIDHg&t=877s",
+     "kind": "mention",
+     "note": "Speaker mentioned tokenizing gold ETFs as part of their product offerings on Kraken."
+    },
+    {
+     "episode_id": "J5GensXkx68",
+     "episode_title": "\ud83d\udd34 LIVE: Is Trump the 2026 KOL of the Year? Covering Market News + Onchain Plays! w/@0xmaiat",
+     "start_seconds": 1942.0,
+     "timestamp": "32:22",
+     "deep_link": "https://www.youtube.com/watch?v=J5GensXkx68&t=1942s",
+     "kind": "analysis",
+     "note": "Gold discussed in context of extreme volatility alongside oil and silver, and noted as one of Hyperliquid's top commodities now being traded."
+    },
+    {
+     "episode_id": "LW68UF8qOFc",
+     "episode_title": "\ud83d\udd34 LIVE: AI Quantum Fears Send Bitcoin to New Lows | Stocks Diverge (Present by @fomo)",
+     "start_seconds": 374.0,
+     "timestamp": "6:14",
+     "deep_link": "https://www.youtube.com/watch?v=LW68UF8qOFc&t=374s",
+     "kind": "analysis",
+     "note": "Speaker took a long position on gold as a hedge against digital assets, citing a 50-day SMA at 4K, expecting a bounce and test of that level, with a trailing stop loss set at 3730 and a price target at 4K based on moving averages and central bank/retail buying demand."
+    },
+    {
+     "episode_id": "NAZzbIlnR9o",
+     "episode_title": "Sunrise: Every Asset, Tradable on Solana.",
+     "start_seconds": 1061.0,
+     "timestamp": "17:41",
+     "deep_link": "https://www.youtube.com/watch?v=NAZzbIlnR9o&t=1061s",
+     "kind": "mention",
+     "note": "Gold was listed by Hyperliquid as a commodity asset on-chain during a market run-up."
+    },
+    {
+     "episode_id": "PAM_n05tu5o",
+     "episode_title": "TRADER RADIO: UPDATING WATCHLISTS, OIL, TRUMP COIN AND @EASYA_APP w/@kwok_phil and @dom_kwok",
+     "start_seconds": 6053.0,
+     "timestamp": "1:40:53",
+     "deep_link": "https://www.youtube.com/watch?v=PAM_n05tu5o&t=6053s",
+     "kind": "mention",
+     "note": "Gold ETF; IBIT options surpassed GLD in open interest."
+    },
+    {
+     "episode_id": "Pa9XdON4O3g",
+     "episode_title": "Your complete guide to mastering DLMM with w/ @crimexbt & @Heavymetalcook6",
+     "start_seconds": 2381.0,
+     "timestamp": "39:41",
+     "deep_link": "https://www.youtube.com/watch?v=Pa9XdON4O3g&t=2381s",
+     "kind": "mention",
+     "note": "Gold and silver mentioned as tumbling in the current market environment."
+    },
+    {
+     "episode_id": "TntccDIc4r8",
+     "episode_title": "How to Find the Next Big Crypto Opportunities on Elysium Before 2027 | @that1618guy on MCG",
+     "start_seconds": 862.0,
+     "timestamp": "14:22",
+     "deep_link": "https://www.youtube.com/watch?v=TntccDIc4r8&t=862s",
+     "kind": "mention",
+     "note": "Mentioned as a commodity the speaker is monitoring that has sold off in unison with other assets."
+    },
+    {
+     "episode_id": "VgNa1gilw74",
+     "episode_title": "\ud83d\udd34 LIVE: Is Crypto Worth Trading? | Onchain Reality Check",
+     "start_seconds": 8260.0,
+     "timestamp": "2:17:40",
+     "deep_link": "https://www.youtube.com/watch?v=VgNa1gilw74&t=8260s",
+     "kind": "analysis",
+     "note": "Speaker discusses imagining longing gold when it was going crazy after October 2010 as an alternative to crypto."
+    },
+    {
+     "episode_id": "XB71vFeU2zA",
+     "episode_title": "\ud83d\udd34 LIVE: Largest Crypto Hack Ever | Binance Loses $6B | Is Crypto Cooked?",
+     "start_seconds": 4798.0,
+     "timestamp": "1:19:58",
+     "deep_link": "https://www.youtube.com/watch?v=XB71vFeU2zA&t=4798s",
+     "kind": "analysis",
+     "note": "Token has approximately $2 million market cap with 30% circulating supply; majority held in Goldstein Treasury smart contract with 55% of total supply; protocol includes GLD pool within treasury alongside USDG pool."
+    },
+    {
+     "episode_id": "_8vSxBK6kO8",
+     "episode_title": "\ud83d\udd34 LIVE: Meme Stocks PUMPING | STONK New ATH | Market Update + Interviews",
+     "start_seconds": 1830.0,
+     "timestamp": "30:30",
+     "deep_link": "https://www.youtube.com/watch?v=_8vSxBK6kO8&t=1830s",
+     "kind": "analysis",
+     "note": "Token paired with Shiffy token launch on LongXYZ; discussed as narrative parallel between gold in games and real-world gold trading."
+    },
+    {
+     "episode_id": "_8vSxBK6kO8",
+     "episode_title": "\ud83d\udd34 LIVE: Meme Stocks PUMPING | STONK New ATH | Market Update + Interviews",
+     "start_seconds": 2296.0,
+     "timestamp": "38:16",
+     "deep_link": "https://www.youtube.com/watch?v=_8vSxBK6kO8&t=2296s",
+     "kind": "analysis",
+     "note": "Gold token is paired with Shiffy tokens as part of the reward mechanism."
+    },
+    {
+     "episode_id": "_8vSxBK6kO8",
+     "episode_title": "\ud83d\udd34 LIVE: Meme Stocks PUMPING | STONK New ATH | Market Update + Interviews",
+     "start_seconds": 2653.0,
+     "timestamp": "44:13",
+     "deep_link": "https://www.youtube.com/watch?v=_8vSxBK6kO8&t=2653s",
+     "kind": "mention",
+     "note": "Referenced hypothetically as comparison; speaker notes that an 80% decline in gold would indicate serious global economic problems."
+    },
+    {
+     "episode_id": "_q0QOAezN5k",
+     "episode_title": "REMORA ($STEP) : Up To 60% APY On Stocks & Metal, RWA Yield, Privacy Pools, Huge Pipeline | MCG Show",
+     "start_seconds": 273.0,
+     "timestamp": "4:33",
+     "deep_link": "https://www.youtube.com/watch?v=_q0QOAezN5k&t=273s",
+     "kind": "mention",
+     "note": "Gold is listed as one of the metals recently launched on Remora."
+    },
+    {
+     "episode_id": "a3pd6S_aNXk",
+     "episode_title": "\ud83d\udd34 LIVE: Cloudflare CEO vs Crypto | FOMC Day | Was $41K the Bitcoin Bottom? (Presented by @fomo)",
+     "start_seconds": 5351.0,
+     "timestamp": "1:29:11",
+     "deep_link": "https://www.youtube.com/watch?v=a3pd6S_aNXk&t=5351s",
+     "kind": "analysis",
+     "note": "Speaker states that in the age of AI, gold actually does kind of decent and mentions GLD pairing is good."
+    },
+    {
+     "episode_id": "b43yjzjvw-c",
+     "episode_title": "\ud83d\udd34\ufe0f\ufe0f\ufe0f\ufe0f\ufe0f\ufe0f LIVE: Bitcoin Snaps Losing Streak | Crypto Post Quantum Push (Presented by @fomo)",
+     "start_seconds": 253.0,
+     "timestamp": "4:13",
+     "deep_link": "https://www.youtube.com/watch?v=b43yjzjvw-c&t=253s",
+     "kind": "mention",
+     "note": "Speaker mentions having a gold trade going into FUD around Cloudflare hacking and quantum resistance concerns."
+    },
+    {
+     "episode_id": "cHos0BsSoFM",
+     "episode_title": "\ud83d\udd34 LIVE: S&P New ATH, BTC Stuck at $86K | Crypto Uptober Canceled?",
+     "start_seconds": 5308.0,
+     "timestamp": "1:28:28",
+     "deep_link": "https://www.youtube.com/watch?v=cHos0BsSoFM&t=5308s",
+     "kind": "analysis",
+     "note": "Speaker discussed their core thesis that a token (Arum) would become the largest on-chain holder of GLD, with calculations on what market cap would be needed to hold $4,500 GLD in the liquidity pool."
+    },
+    {
+     "episode_id": "ct401gJf-as",
+     "episode_title": "\ud83d\udd34 LIVE: Hood summit day | Revenue coins dominating | Interviews + Positioning",
+     "start_seconds": 8204.0,
+     "timestamp": "2:16:44",
+     "deep_link": "https://www.youtube.com/watch?v=ct401gJf-as&t=8204s",
+     "kind": "mention",
+     "note": "GLD is paired with the dragon in AUR's lore and one agent accumulated 47 GLD, which is trading at $400."
+    },
+    {
+     "episode_id": "f-iNHUzso_0",
+     "episode_title": "We Watched Mosh V1 Go Live | $BUN, Agentic Market Making, and Taking Back the Trenches",
+     "start_seconds": 1997.0,
+     "timestamp": "33:17",
+     "deep_link": "https://www.youtube.com/watch?v=f-iNHUzso_0&t=1997s",
+     "kind": "mention",
+     "note": "Gold was noted as performing decently in the age of AI and paired with Aurum."
+    },
+    {
+     "episode_id": "fdtt0ObuiBs",
+     "episode_title": "We Interviewed a 9th Grade DropOut Trader...",
+     "start_seconds": 628.0,
+     "timestamp": "10:28",
+     "deep_link": "https://www.youtube.com/watch?v=fdtt0ObuiBs&t=628s",
+     "kind": "analysis",
+     "note": "Speaker notes gold performed 2-3x gains and describes it as the largest commodity in the world."
+    },
+    {
+     "episode_id": "hdP0OzGzatY",
+     "episode_title": "\ud83d\udd34 LIVE: Crypto Sell Off Continues | Bull Market Cancelled?",
+     "start_seconds": 3010.0,
+     "timestamp": "50:10",
+     "deep_link": "https://www.youtube.com/watch?v=hdP0OzGzatY&t=3010s",
+     "kind": "analysis",
+     "note": "Speaker checked the gold chart and noted that gold is not really holding areas that were previously expected to act as support."
+    },
+    {
+     "episode_id": "lvJUv0oOi-4",
+     "episode_title": "How Two Multi-Million Dollar Fomo Whales Trade the Market | Simple Farmer and AverageJoesCrypto",
+     "start_seconds": 2625.0,
+     "timestamp": "43:45",
+     "deep_link": "https://www.youtube.com/watch?v=lvJUv0oOi-4&t=2625s",
+     "kind": "mention",
+     "note": "Gold is down 35%."
+    },
+    {
+     "episode_id": "oyJMOrxUlLI",
+     "episode_title": "\ud83d\udd34 LIVE: Anthropic Below IPO Price | NVDA Dumping | Ansem Hacked? | Is the AI Trade Over?",
+     "start_seconds": 8798.0,
+     "timestamp": "2:26:38",
+     "deep_link": "https://www.youtube.com/watch?v=oyJMOrxUlLI&t=8798s",
+     "kind": "analysis",
+     "note": "Gold down 9% for the week."
+    },
+    {
+     "episode_id": "q7hcCdzTTiI",
+     "episode_title": "\ud83d\udd34 LIVE: Bitcoin Holds Above $83K | Uptober Incoming? | Market Update + Interviews",
+     "start_seconds": 14076.0,
+     "timestamp": "3:54:36",
+     "deep_link": "https://www.youtube.com/watch?v=q7hcCdzTTiI&t=14076s",
+     "kind": "analysis",
+     "note": "Speaker discussed a token that would own all of GLD and be paired with gold, with the dragon becoming the largest holder."
+    },
+    {
+     "episode_id": "qClnt4bjQ8g",
+     "episode_title": "TARIFFS BANNED, MARKET OUTLOOK, HUNTING GEMS w/@jonesrida @leftcurvedao",
+     "start_seconds": 1636.0,
+     "timestamp": "27:16",
+     "deep_link": "https://www.youtube.com/watch?v=qClnt4bjQ8g&t=1636s",
+     "kind": "analysis",
+     "note": "Up 1.3% on the day with significant bounce; discussed as a safe-haven asset in response to tariff news and market uncertainty."
+    },
+    {
+     "episode_id": "qClnt4bjQ8g",
+     "episode_title": "TARIFFS BANNED, MARKET OUTLOOK, HUNTING GEMS w/@jonesrida @leftcurvedao",
+     "start_seconds": 9638.0,
+     "timestamp": "2:40:38",
+     "deep_link": "https://www.youtube.com/watch?v=qClnt4bjQ8g&t=9638s",
+     "kind": "mention",
+     "note": "Speaker suggests money from real estate has flown into things like gold and equities."
+    },
+    {
+     "episode_id": "tB1LPiwE5Xc",
+     "episode_title": "\ud83d\udd34 LIVE: RWA's exploding and TCG's leading the race while on chain PE gains traction",
+     "start_seconds": 1443.0,
+     "timestamp": "24:03",
+     "deep_link": "https://www.youtube.com/watch?v=tB1LPiwE5Xc&t=1443s",
+     "kind": "analysis",
+     "note": "Speaker discussed gold and silver as having interesting reset and flush, recommending positioning more in gold when equities take a downturn, and mentioned publicly calling silver since 2020 with over 300% gains."
+    },
+    {
+     "episode_id": "tnIAXkATiVc",
+     "episode_title": "\ud83d\udd34 LIVE: NVDA Dump | Cyber Security Stocks | Are Onchain Volumes Rising? (Presented by @fomo)",
+     "start_seconds": 1595.0,
+     "timestamp": "26:35",
+     "deep_link": "https://www.youtube.com/watch?v=tnIAXkATiVc&t=1595s",
+     "kind": "analysis",
+     "note": "Speaker notes Aurum is paired with GLD and that GLD is pretty decent, with $13,000 in GLD available to accumulate agents and trade."
+    },
+    {
+     "episode_id": "uzYSnEOqvt4",
+     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
+     "start_seconds": 3183.0,
+     "timestamp": "53:03",
+     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=3183s",
+     "kind": "analysis",
+     "note": "Discussed as a comparable asset to Bitcoin; speakers noted gold returned 2-3x and is down 30-40% in the current cycle, with gold being the largest commodity in the world."
+    },
+    {
+     "episode_id": "uzYSnEOqvt4",
+     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
+     "start_seconds": 5342.0,
+     "timestamp": "1:29:02",
+     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=5342s",
+     "kind": "analysis",
+     "note": "Speaker mentions gold functions differently than bitcoin and Nvidia, requiring different indicators to validate thesis."
+    },
+    {
+     "episode_id": "xbQIfWj3OQs",
+     "episode_title": "\ud83d\udd34 LIVE: Markets Melting as Tariffs Return | AI Bubble Popped? | 2027 Outlook",
+     "start_seconds": 1498.0,
+     "timestamp": "24:58",
+     "deep_link": "https://www.youtube.com/watch?v=xbQIfWj3OQs&t=1498s",
+     "kind": "analysis",
+     "note": "Analyzed on chart as a safe-haven asset that underperformed similarly to silver; speakers noted it looked just as bad as the silver chart."
+    },
+    {
+     "episode_id": "yENUHq-o9zQ",
+     "episode_title": "\ud83d\udd34 LIVE: Jensen Huang RETURNS! | NVIDIA +35%, Crypto Rallies | Are We Back?",
+     "start_seconds": 5728.0,
+     "timestamp": "1:35:28",
+     "deep_link": "https://www.youtube.com/watch?v=yENUHq-o9zQ&t=5728s",
+     "kind": "analysis",
+     "note": "Speaker states gold does not look well but expects it may come into an area for a bounce; received initial bounce but lacks follow-through."
+    },
+    {
+     "episode_id": "yU06x8bYRGI",
+     "episode_title": "Umbra Privacy on MCG | BuiLding own privacy layer with NIMBUS?",
+     "start_seconds": 168.0,
+     "timestamp": "2:48",
+     "deep_link": "https://www.youtube.com/watch?v=yU06x8bYRGI&t=168s",
+     "kind": "mention",
+     "note": "Gold is offered as one of the assets available on the Umbra V2 platform alongside stocks, tokens, and meme coins."
+    },
+    {
+     "episode_id": "zJvQqEpSVXQ",
+     "episode_title": "why privacy matters ft @loyal_hq, AI agents ft @Xyberinc and gamifying liquidity with @racer_dot_fun",
+     "start_seconds": 1617.0,
+     "timestamp": "26:57",
+     "deep_link": "https://www.youtube.com/watch?v=zJvQqEpSVXQ&t=1617s",
+     "kind": "analysis",
+     "note": "Gold is pushing up to all-time highs; speakers discuss calling a top on gold previously and believe the current move may be a parabolic retest rather than a continuation to new all-time highs."
+    }
+   ],
+   "episode_count": 33,
+   "single_reference": false
+  },
+  {
    "symbol": "CRED",
    "name": "Credible",
    "asset_class": "crypto",
@@ -134610,350 +135044,6 @@
     }
    ],
    "episode_count": 34,
-   "single_reference": false
-  },
-  {
-   "symbol": "GLD",
-   "name": "Gold",
-   "asset_class": "commodity",
-   "mentions": 37,
-   "analysis": 22,
-   "moments": [
-    {
-     "episode_id": "1ATI-85sxuw",
-     "episode_title": "SWARMS: $700M Agent Giant, 100% MoM Growth, Plan to 10x the Real-World Economy + More! | MCG Show",
-     "start_seconds": 4228.0,
-     "timestamp": "1:10:28",
-     "deep_link": "https://www.youtube.com/watch?v=1ATI-85sxuw&t=4228s",
-     "kind": "analysis",
-     "note": "Guest states they are an investor in gold and that gold is doing really well; they express they love gold a lot."
-    },
-    {
-     "episode_id": "39yapJedrns",
-     "episode_title": "FUTARCHY MARKETS WORK, UPDATING YOUR WATCHLIST, MARKETS w/@Blowfishbot, @EmpulserTech",
-     "start_seconds": 1517.0,
-     "timestamp": "25:17",
-     "deep_link": "https://www.youtube.com/watch?v=39yapJedrns&t=1517s",
-     "kind": "mention",
-     "note": "Mentioned as a safe haven asset that people are fleeing to amid geopolitical uncertainty."
-    },
-    {
-     "episode_id": "39yapJedrns",
-     "episode_title": "FUTARCHY MARKETS WORK, UPDATING YOUR WATCHLIST, MARKETS w/@Blowfishbot, @EmpulserTech",
-     "start_seconds": 2037.0,
-     "timestamp": "33:57",
-     "deep_link": "https://www.youtube.com/watch?v=39yapJedrns&t=2037s",
-     "kind": "analysis",
-     "note": "Gold bounced significantly, rising from $4,400 an ounce to $5,000 an ounce, showing flight-to-safety amid market uncertainty."
-    },
-    {
-     "episode_id": "72w2Cicy0YU",
-     "episode_title": "100M committed to the Ranger Finance Raise?! ft. Ranger Finance and Perena",
-     "start_seconds": 2788.0,
-     "timestamp": "46:28",
-     "deep_link": "https://www.youtube.com/watch?v=72w2Cicy0YU&t=2788s",
-     "kind": "analysis",
-     "note": "Guest Oro discussed earning 3 to 4% yield on top of gold appreciation and mentioned gold following a pattern of runs up and sideways movements; continues to all-time highs."
-    },
-    {
-     "episode_id": "Dis5mUDEf1g",
-     "episode_title": "XSTOCKS: Tokenized Stocks, Acquired By Kraken, 24/7 Trading, DeFi Composability | MCG Show",
-     "start_seconds": 1329.0,
-     "timestamp": "22:09",
-     "deep_link": "https://www.youtube.com/watch?v=Dis5mUDEf1g&t=1329s",
-     "kind": "mention",
-     "note": "Gold ETFs mentioned as part of tokenized US listed securities available on Kraken and DeFi."
-    },
-    {
-     "episode_id": "I1cE6fTIDHg",
-     "episode_title": "\ud83d\udd34 LIVE: Memescope Monday,  MetaDAO, Bedrock | Live Market Updates + Onchain Setups",
-     "start_seconds": 877.0,
-     "timestamp": "14:37",
-     "deep_link": "https://www.youtube.com/watch?v=I1cE6fTIDHg&t=877s",
-     "kind": "mention",
-     "note": "Speaker mentioned tokenizing gold ETFs as part of their product offerings on Kraken."
-    },
-    {
-     "episode_id": "J5GensXkx68",
-     "episode_title": "\ud83d\udd34 LIVE: Is Trump the 2026 KOL of the Year? Covering Market News + Onchain Plays! w/@0xmaiat",
-     "start_seconds": 1942.0,
-     "timestamp": "32:22",
-     "deep_link": "https://www.youtube.com/watch?v=J5GensXkx68&t=1942s",
-     "kind": "analysis",
-     "note": "Gold discussed in context of extreme volatility alongside oil and silver, and noted as one of Hyperliquid's top commodities now being traded."
-    },
-    {
-     "episode_id": "LW68UF8qOFc",
-     "episode_title": "\ud83d\udd34 LIVE: AI Quantum Fears Send Bitcoin to New Lows | Stocks Diverge (Present by @fomo)",
-     "start_seconds": 374.0,
-     "timestamp": "6:14",
-     "deep_link": "https://www.youtube.com/watch?v=LW68UF8qOFc&t=374s",
-     "kind": "analysis",
-     "note": "Speaker took a long position on gold as a hedge against digital assets, citing a 50-day SMA at 4K, expecting a bounce and test of that level, with a trailing stop loss set at 3730 and a price target at 4K based on moving averages and central bank/retail buying demand."
-    },
-    {
-     "episode_id": "NAZzbIlnR9o",
-     "episode_title": "Sunrise: Every Asset, Tradable on Solana.",
-     "start_seconds": 1061.0,
-     "timestamp": "17:41",
-     "deep_link": "https://www.youtube.com/watch?v=NAZzbIlnR9o&t=1061s",
-     "kind": "mention",
-     "note": "Gold was listed by Hyperliquid as a commodity asset on-chain during a market run-up."
-    },
-    {
-     "episode_id": "PAM_n05tu5o",
-     "episode_title": "TRADER RADIO: UPDATING WATCHLISTS, OIL, TRUMP COIN AND @EASYA_APP w/@kwok_phil and @dom_kwok",
-     "start_seconds": 6053.0,
-     "timestamp": "1:40:53",
-     "deep_link": "https://www.youtube.com/watch?v=PAM_n05tu5o&t=6053s",
-     "kind": "mention",
-     "note": "Gold ETF; IBIT options surpassed GLD in open interest."
-    },
-    {
-     "episode_id": "Pa9XdON4O3g",
-     "episode_title": "Your complete guide to mastering DLMM with w/ @crimexbt & @Heavymetalcook6",
-     "start_seconds": 2381.0,
-     "timestamp": "39:41",
-     "deep_link": "https://www.youtube.com/watch?v=Pa9XdON4O3g&t=2381s",
-     "kind": "mention",
-     "note": "Gold and silver mentioned as tumbling in the current market environment."
-    },
-    {
-     "episode_id": "TntccDIc4r8",
-     "episode_title": "How to Find the Next Big Crypto Opportunities on Elysium Before 2027 | @that1618guy on MCG",
-     "start_seconds": 862.0,
-     "timestamp": "14:22",
-     "deep_link": "https://www.youtube.com/watch?v=TntccDIc4r8&t=862s",
-     "kind": "mention",
-     "note": "Mentioned as a commodity the speaker is monitoring that has sold off in unison with other assets."
-    },
-    {
-     "episode_id": "VgNa1gilw74",
-     "episode_title": "\ud83d\udd34 LIVE: Is Crypto Worth Trading? | Onchain Reality Check",
-     "start_seconds": 8260.0,
-     "timestamp": "2:17:40",
-     "deep_link": "https://www.youtube.com/watch?v=VgNa1gilw74&t=8260s",
-     "kind": "analysis",
-     "note": "Speaker discusses imagining longing gold when it was going crazy after October 2010 as an alternative to crypto."
-    },
-    {
-     "episode_id": "XB71vFeU2zA",
-     "episode_title": "\ud83d\udd34 LIVE: Largest Crypto Hack Ever | Binance Loses $6B | Is Crypto Cooked?",
-     "start_seconds": 4798.0,
-     "timestamp": "1:19:58",
-     "deep_link": "https://www.youtube.com/watch?v=XB71vFeU2zA&t=4798s",
-     "kind": "analysis",
-     "note": "Token has approximately $2 million market cap with 30% circulating supply; majority held in Goldstein Treasury smart contract with 55% of total supply; protocol includes GLD pool within treasury alongside USDG pool."
-    },
-    {
-     "episode_id": "_8vSxBK6kO8",
-     "episode_title": "\ud83d\udd34 LIVE: Meme Stocks PUMPING | STONK New ATH | Market Update + Interviews",
-     "start_seconds": 1830.0,
-     "timestamp": "30:30",
-     "deep_link": "https://www.youtube.com/watch?v=_8vSxBK6kO8&t=1830s",
-     "kind": "analysis",
-     "note": "Token paired with Shiffy token launch on LongXYZ; discussed as narrative parallel between gold in games and real-world gold trading."
-    },
-    {
-     "episode_id": "_8vSxBK6kO8",
-     "episode_title": "\ud83d\udd34 LIVE: Meme Stocks PUMPING | STONK New ATH | Market Update + Interviews",
-     "start_seconds": 2296.0,
-     "timestamp": "38:16",
-     "deep_link": "https://www.youtube.com/watch?v=_8vSxBK6kO8&t=2296s",
-     "kind": "analysis",
-     "note": "Gold token is paired with Shiffy tokens as part of the reward mechanism."
-    },
-    {
-     "episode_id": "_8vSxBK6kO8",
-     "episode_title": "\ud83d\udd34 LIVE: Meme Stocks PUMPING | STONK New ATH | Market Update + Interviews",
-     "start_seconds": 2653.0,
-     "timestamp": "44:13",
-     "deep_link": "https://www.youtube.com/watch?v=_8vSxBK6kO8&t=2653s",
-     "kind": "mention",
-     "note": "Referenced hypothetically as comparison; speaker notes that an 80% decline in gold would indicate serious global economic problems."
-    },
-    {
-     "episode_id": "_q0QOAezN5k",
-     "episode_title": "REMORA ($STEP) : Up To 60% APY On Stocks & Metal, RWA Yield, Privacy Pools, Huge Pipeline | MCG Show",
-     "start_seconds": 273.0,
-     "timestamp": "4:33",
-     "deep_link": "https://www.youtube.com/watch?v=_q0QOAezN5k&t=273s",
-     "kind": "mention",
-     "note": "Gold is listed as one of the metals recently launched on Remora."
-    },
-    {
-     "episode_id": "a3pd6S_aNXk",
-     "episode_title": "\ud83d\udd34 LIVE: Cloudflare CEO vs Crypto | FOMC Day | Was $41K the Bitcoin Bottom? (Presented by @fomo)",
-     "start_seconds": 5351.0,
-     "timestamp": "1:29:11",
-     "deep_link": "https://www.youtube.com/watch?v=a3pd6S_aNXk&t=5351s",
-     "kind": "analysis",
-     "note": "Speaker states that in the age of AI, gold actually does kind of decent and mentions GLD pairing is good."
-    },
-    {
-     "episode_id": "b43yjzjvw-c",
-     "episode_title": "\ud83d\udd34\ufe0f\ufe0f\ufe0f\ufe0f\ufe0f\ufe0f LIVE: Bitcoin Snaps Losing Streak | Crypto Post Quantum Push (Presented by @fomo)",
-     "start_seconds": 253.0,
-     "timestamp": "4:13",
-     "deep_link": "https://www.youtube.com/watch?v=b43yjzjvw-c&t=253s",
-     "kind": "mention",
-     "note": "Speaker mentions having a gold trade going into FUD around Cloudflare hacking and quantum resistance concerns."
-    },
-    {
-     "episode_id": "cHos0BsSoFM",
-     "episode_title": "\ud83d\udd34 LIVE: S&P New ATH, BTC Stuck at $86K | Crypto Uptober Canceled?",
-     "start_seconds": 5308.0,
-     "timestamp": "1:28:28",
-     "deep_link": "https://www.youtube.com/watch?v=cHos0BsSoFM&t=5308s",
-     "kind": "analysis",
-     "note": "Speaker discussed their core thesis that a token (Arum) would become the largest on-chain holder of GLD, with calculations on what market cap would be needed to hold $4,500 GLD in the liquidity pool."
-    },
-    {
-     "episode_id": "ct401gJf-as",
-     "episode_title": "\ud83d\udd34 LIVE: Hood summit day | Revenue coins dominating | Interviews + Positioning",
-     "start_seconds": 8204.0,
-     "timestamp": "2:16:44",
-     "deep_link": "https://www.youtube.com/watch?v=ct401gJf-as&t=8204s",
-     "kind": "mention",
-     "note": "GLD is paired with the dragon in AUR's lore and one agent accumulated 47 GLD, which is trading at $400."
-    },
-    {
-     "episode_id": "f-iNHUzso_0",
-     "episode_title": "We Watched Mosh V1 Go Live | $BUN, Agentic Market Making, and Taking Back the Trenches",
-     "start_seconds": 1997.0,
-     "timestamp": "33:17",
-     "deep_link": "https://www.youtube.com/watch?v=f-iNHUzso_0&t=1997s",
-     "kind": "mention",
-     "note": "Gold was noted as performing decently in the age of AI and paired with Aurum."
-    },
-    {
-     "episode_id": "hdP0OzGzatY",
-     "episode_title": "\ud83d\udd34 LIVE: Crypto Sell Off Continues | Bull Market Cancelled?",
-     "start_seconds": 3010.0,
-     "timestamp": "50:10",
-     "deep_link": "https://www.youtube.com/watch?v=hdP0OzGzatY&t=3010s",
-     "kind": "analysis",
-     "note": "Speaker checked the gold chart and noted that gold is not really holding areas that were previously expected to act as support."
-    },
-    {
-     "episode_id": "lvJUv0oOi-4",
-     "episode_title": "How Two Multi-Million Dollar Fomo Whales Trade the Market | Simple Farmer and AverageJoesCrypto",
-     "start_seconds": 2625.0,
-     "timestamp": "43:45",
-     "deep_link": "https://www.youtube.com/watch?v=lvJUv0oOi-4&t=2625s",
-     "kind": "mention",
-     "note": "Gold is down 35%."
-    },
-    {
-     "episode_id": "oyJMOrxUlLI",
-     "episode_title": "\ud83d\udd34 LIVE: Anthropic Below IPO Price | NVDA Dumping | Ansem Hacked? | Is the AI Trade Over?",
-     "start_seconds": 8798.0,
-     "timestamp": "2:26:38",
-     "deep_link": "https://www.youtube.com/watch?v=oyJMOrxUlLI&t=8798s",
-     "kind": "analysis",
-     "note": "Gold down 9% for the week."
-    },
-    {
-     "episode_id": "q7hcCdzTTiI",
-     "episode_title": "\ud83d\udd34 LIVE: Bitcoin Holds Above $83K | Uptober Incoming? | Market Update + Interviews",
-     "start_seconds": 14076.0,
-     "timestamp": "3:54:36",
-     "deep_link": "https://www.youtube.com/watch?v=q7hcCdzTTiI&t=14076s",
-     "kind": "analysis",
-     "note": "Speaker discussed a token that would own all of GLD and be paired with gold, with the dragon becoming the largest holder."
-    },
-    {
-     "episode_id": "qClnt4bjQ8g",
-     "episode_title": "TARIFFS BANNED, MARKET OUTLOOK, HUNTING GEMS w/@jonesrida @leftcurvedao",
-     "start_seconds": 1636.0,
-     "timestamp": "27:16",
-     "deep_link": "https://www.youtube.com/watch?v=qClnt4bjQ8g&t=1636s",
-     "kind": "analysis",
-     "note": "Up 1.3% on the day with significant bounce; discussed as a safe-haven asset in response to tariff news and market uncertainty."
-    },
-    {
-     "episode_id": "qClnt4bjQ8g",
-     "episode_title": "TARIFFS BANNED, MARKET OUTLOOK, HUNTING GEMS w/@jonesrida @leftcurvedao",
-     "start_seconds": 9638.0,
-     "timestamp": "2:40:38",
-     "deep_link": "https://www.youtube.com/watch?v=qClnt4bjQ8g&t=9638s",
-     "kind": "mention",
-     "note": "Speaker suggests money from real estate has flown into things like gold and equities."
-    },
-    {
-     "episode_id": "tB1LPiwE5Xc",
-     "episode_title": "\ud83d\udd34 LIVE: RWA's exploding and TCG's leading the race while on chain PE gains traction",
-     "start_seconds": 1443.0,
-     "timestamp": "24:03",
-     "deep_link": "https://www.youtube.com/watch?v=tB1LPiwE5Xc&t=1443s",
-     "kind": "analysis",
-     "note": "Speaker discussed gold and silver as having interesting reset and flush, recommending positioning more in gold when equities take a downturn, and mentioned publicly calling silver since 2020 with over 300% gains."
-    },
-    {
-     "episode_id": "tnIAXkATiVc",
-     "episode_title": "\ud83d\udd34 LIVE: NVDA Dump | Cyber Security Stocks | Are Onchain Volumes Rising? (Presented by @fomo)",
-     "start_seconds": 1595.0,
-     "timestamp": "26:35",
-     "deep_link": "https://www.youtube.com/watch?v=tnIAXkATiVc&t=1595s",
-     "kind": "analysis",
-     "note": "Speaker notes Aurum is paired with GLD and that GLD is pretty decent, with $13,000 in GLD available to accumulate agents and trade."
-    },
-    {
-     "episode_id": "uzYSnEOqvt4",
-     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
-     "start_seconds": 3183.0,
-     "timestamp": "53:03",
-     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=3183s",
-     "kind": "analysis",
-     "note": "Discussed as a comparable asset to Bitcoin; speakers noted gold returned 2-3x and is down 30-40% in the current cycle, with gold being the largest commodity in the world."
-    },
-    {
-     "episode_id": "uzYSnEOqvt4",
-     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
-     "start_seconds": 5342.0,
-     "timestamp": "1:29:02",
-     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=5342s",
-     "kind": "analysis",
-     "note": "Speaker mentions gold functions differently than bitcoin and Nvidia, requiring different indicators to validate thesis."
-    },
-    {
-     "episode_id": "xbQIfWj3OQs",
-     "episode_title": "\ud83d\udd34 LIVE: Markets Melting as Tariffs Return | AI Bubble Popped? | 2027 Outlook",
-     "start_seconds": 1498.0,
-     "timestamp": "24:58",
-     "deep_link": "https://www.youtube.com/watch?v=xbQIfWj3OQs&t=1498s",
-     "kind": "analysis",
-     "note": "Analyzed on chart as a safe-haven asset that underperformed similarly to silver; speakers noted it looked just as bad as the silver chart."
-    },
-    {
-     "episode_id": "yENUHq-o9zQ",
-     "episode_title": "\ud83d\udd34 LIVE: Jensen Huang RETURNS! | NVIDIA +35%, Crypto Rallies | Are We Back?",
-     "start_seconds": 5728.0,
-     "timestamp": "1:35:28",
-     "deep_link": "https://www.youtube.com/watch?v=yENUHq-o9zQ&t=5728s",
-     "kind": "analysis",
-     "note": "Speaker states gold does not look well but expects it may come into an area for a bounce; received initial bounce but lacks follow-through."
-    },
-    {
-     "episode_id": "yU06x8bYRGI",
-     "episode_title": "Umbra Privacy on MCG | BuiLding own privacy layer with NIMBUS?",
-     "start_seconds": 168.0,
-     "timestamp": "2:48",
-     "deep_link": "https://www.youtube.com/watch?v=yU06x8bYRGI&t=168s",
-     "kind": "mention",
-     "note": "Gold is offered as one of the assets available on the Umbra V2 platform alongside stocks, tokens, and meme coins."
-    },
-    {
-     "episode_id": "zJvQqEpSVXQ",
-     "episode_title": "why privacy matters ft @loyal_hq, AI agents ft @Xyberinc and gamifying liquidity with @racer_dot_fun",
-     "start_seconds": 1617.0,
-     "timestamp": "26:57",
-     "deep_link": "https://www.youtube.com/watch?v=zJvQqEpSVXQ&t=1617s",
-     "kind": "analysis",
-     "note": "Gold is pushing up to all-time highs; speakers discuss calling a top on gold previously and believe the current move may be a parabolic retest rather than a continuation to new all-time highs."
-    }
-   ],
-   "episode_count": 32,
    "single_reference": false
   },
   {
@@ -237586,10 +237676,10 @@
    "single_reference": true
   }
  ],
- "total_hits": 23300,
+ "total_hits": 23310,
  "dropped_low_confidence": 2712,
- "dropped_not_an_asset": 2564,
- "episodes_processed": 750,
+ "dropped_not_an_asset": 2565,
+ "episodes_processed": 751,
  "episode_ids": [
   "-6Sccmoz7RQ",
   "-8z0M77EVZg",
@@ -238110,6 +238200,7 @@
   "fHrSMN0VKHw",
   "fIHOdgQ9xvc",
   "fTT9R0_vqAY",
+  "fdtt0ObuiBs",
   "fqQGU_E0fXw",
   "g53-nw_F_68",
   "g9Q9lk3ga8I",
