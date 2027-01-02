@@ -4,8 +4,8 @@
    "symbol": "BTC",
    "name": "Bitcoin",
    "asset_class": "crypto",
-   "mentions": 1789,
-   "analysis": 1027,
+   "mentions": 1790,
+   "analysis": 1028,
    "moments": [
     {
      "episode_id": "-8z0M77EVZg",
@@ -12347,6 +12347,15 @@
      "note": "Bitcoin is mentioned as an example of a cryptonative asset that provides self-sovereignty and the ability to self-custody."
     },
     {
+     "episode_id": "hqkgQKIHE0c",
+     "episode_title": "Why $HYPE Won't Die (Even in a Bear Market)",
+     "start_seconds": 335.0,
+     "timestamp": "5:35",
+     "deep_link": "https://www.youtube.com/watch?v=hqkgQKIHE0c&t=335s",
+     "kind": "analysis",
+     "note": "Compared to Hyperliquid in relative strength charts; characterized as having underperformed recently due to AI speculation but noted as at deep value with potential for interesting price action."
+    },
+    {
      "episode_id": "iALVMVW4dok",
      "episode_title": "Meteora DLMM Masterclass: From Zero To Hero In DLMM Featuring CrimeXBT & Heavymetalcook | MCG Show",
      "start_seconds": 1704.0,
@@ -16109,7 +16118,7 @@
      "note": "Speaker mentions companies using treasuries to buy Bitcoin."
     }
    ],
-   "episode_count": 434,
+   "episode_count": 435,
    "single_reference": false
   },
   {
@@ -52822,8 +52831,8 @@
    "symbol": "HYPE",
    "name": "Hyperliquid",
    "asset_class": "crypto",
-   "mentions": 549,
-   "analysis": 348,
+   "mentions": 551,
+   "analysis": 350,
    "moments": [
     {
      "episode_id": "-iilkByxBa8",
@@ -56741,6 +56750,24 @@
      "note": "Described as infrastructure that has stocks, crypto, and everything; positioned as the ultimate infrastructure backend for the Elysium ecosystem."
     },
     {
+     "episode_id": "hqkgQKIHE0c",
+     "episode_title": "Why $HYPE Won't Die (Even in a Bear Market)",
+     "start_seconds": 3.0,
+     "timestamp": "0:03",
+     "deep_link": "https://www.youtube.com/watch?v=hqkgQKIHE0c&t=3s",
+     "kind": "analysis",
+     "note": "Revenue of $33.6 million in a bear market; discussed as a market leader down 34-38 percent from highs with strong fundamentals and growing market share; traders valued it down 112 days ago at similar price levels but with substantially improved development."
+    },
+    {
+     "episode_id": "hqkgQKIHE0c",
+     "episode_title": "Why $HYPE Won't Die (Even in a Bear Market)",
+     "start_seconds": 297.0,
+     "timestamp": "4:57",
+     "deep_link": "https://www.youtube.com/watch?v=hqkgQKIHE0c&t=297s",
+     "kind": "analysis",
+     "note": "Discussed as having valuation at 15.5x revenues with potential convergence to 12-10x, growing revenues, and over 50% of revenues coming from RWAs rather than crypto, showing strong relative strength versus Bitcoin and outperforming lighter."
+    },
+    {
      "episode_id": "iE95_Wr3ThQ",
      "episode_title": "\ud83d\udd34 LIVE: Market Bouncing | Start of a Bigger Move?",
      "start_seconds": 2430.0,
@@ -57767,14 +57794,14 @@
      "note": "A vault platform where trading activity is tracked and displayed; the speaker launched a vault on Sunday/Monday with 20x leverage, generating significant P&L over the first few days."
     }
    ],
-   "episode_count": 230,
+   "episode_count": 231,
    "single_reference": false
   },
   {
    "symbol": "PUMP",
    "name": "Pump.fun",
    "asset_class": "other",
-   "mentions": 426,
+   "mentions": 427,
    "analysis": 257,
    "moments": [
     {
@@ -60694,6 +60721,15 @@
      "note": "Discussed as a dominant launch pad platform with strong moat; speakers compare it against competitors like Stonk and Float, noting its network effects and market dominance."
     },
     {
+     "episode_id": "hqkgQKIHE0c",
+     "episode_title": "Why $HYPE Won't Die (Even in a Bear Market)",
+     "start_seconds": 261.0,
+     "timestamp": "4:21",
+     "deep_link": "https://www.youtube.com/watch?v=hqkgQKIHE0c&t=261s",
+     "kind": "mention",
+     "note": "Mentioned in valuation comparison; trades at 1.4x revenue in scatter plot analysis."
+    },
+    {
      "episode_id": "i1kV-7EHGjY",
      "episode_title": "$PIXELAI : Vibe-Coding Pioneer, Fully AI-Coded Poker Game, Streamer-Friendly | MCG Show",
      "start_seconds": 850.0,
@@ -61612,7 +61648,7 @@
      "note": "Speaker stated they launched Pump Coin three to four months ago on their Riverboat platform."
     }
    ],
-   "episode_count": 232,
+   "episode_count": 233,
    "single_reference": false
   },
   {
@@ -108837,7 +108873,7 @@
    "symbol": "USDT",
    "name": "Tether",
    "asset_class": "crypto",
-   "mentions": 142,
+   "mentions": 143,
    "analysis": 44,
    "moments": [
     {
@@ -109876,6 +109912,15 @@
      "note": "Discussed sending stablecoins on Solana with no fees or gas; mentioned sending 10,000 USDT and pegging to US dollar."
     },
     {
+     "episode_id": "hqkgQKIHE0c",
+     "episode_title": "Why $HYPE Won't Die (Even in a Bear Market)",
+     "start_seconds": 480.0,
+     "timestamp": "8:00",
+     "deep_link": "https://www.youtube.com/watch?v=hqkgQKIHE0c&t=480s",
+     "kind": "mention",
+     "note": "Referenced in comparison chart analysis where Hyperliquid is shown performing well against it."
+    },
+    {
      "episode_id": "lE8izwY7wSA",
      "episode_title": "\ud83d\udd34 LIVE: Did AI Labs Tell Staff to Exit Crypto? | State of Bitcoin & AI Stocks (Presented by @fomo)",
      "start_seconds": 7866.0,
@@ -110119,7 +110164,7 @@
      "note": "Mentioned briefly in reference to 'Tether FUD the other day' but not analyzed."
     }
    ],
-   "episode_count": 103,
+   "episode_count": 104,
    "single_reference": false
   },
   {
@@ -115869,6 +115914,440 @@
    "single_reference": false
   },
   {
+   "symbol": "DRV",
+   "name": "Derive",
+   "asset_class": "crypto",
+   "mentions": 47,
+   "analysis": 37,
+   "moments": [
+    {
+     "episode_id": "2NK_MBlFvtM",
+     "episode_title": "\ud83d\udd34 LIVE: So Early It Hurts | A Simple Strategy for Surviving a Sideways Crypto Market",
+     "start_seconds": 6619.0,
+     "timestamp": "1:50:19",
+     "deep_link": "https://www.youtube.com/watch?v=2NK_MBlFvtM&t=6619s",
+     "kind": "analysis",
+     "note": "Speaker discusses Derive doing options trading and 'crushing it as well', noting they are selective on asset listing due to liquidity concerns."
+    },
+    {
+     "episode_id": "97ZNTDM8pRo",
+     "episode_title": "MARKET BOUNCE, $JUNO SPOTLIGHT, WILL ZERO HUMAN COMPANIES OUTWORK US? w/@tomosman, @junoagent",
+     "start_seconds": 5119.0,
+     "timestamp": "1:25:19",
+     "deep_link": "https://www.youtube.com/watch?v=97ZNTDM8pRo&t=5119s",
+     "kind": "analysis",
+     "note": "DRV token discussed with metrics showing steady rise since 2022-2024, hitting all-time highs in 2026, with notional volume at 60 million over the last day; speaker notes metrics are good and valuation around 50-54M, and expresses caution given limited historical traction of onchain options."
+    },
+    {
+     "episode_id": "97ZNTDM8pRo",
+     "episode_title": "MARKET BOUNCE, $JUNO SPOTLIGHT, WILL ZERO HUMAN COMPANIES OUTWORK US? w/@tomosman, @junoagent",
+     "start_seconds": 10525.0,
+     "timestamp": "2:55:25",
+     "deep_link": "https://www.youtube.com/watch?v=97ZNTDM8pRo&t=10525s",
+     "kind": "analysis",
+     "note": "DRV chart was pulled up to show it growing again in value and receiving recent interest."
+    },
+    {
+     "episode_id": "9ndpZl__cyk",
+     "episode_title": "\ud83d\udd34 LIVE: Cyberattacks Hit Banks & Governments | Stocks Extend Rally | ETH Leads (Presented by @fomo)",
+     "start_seconds": 9310.0,
+     "timestamp": "2:35:10",
+     "deep_link": "https://www.youtube.com/watch?v=9ndpZl__cyk&t=9310s",
+     "kind": "analysis",
+     "note": "Speaker discusses DRV as the primary exposure vehicle to on-chain options trading; expresses concern about its price-to-earnings ratio and suggests waiting for a buyback increase or price decrease, but believes the vertical will continue to grow and eventually re-rate higher."
+    },
+    {
+     "episode_id": "BBPaLILjEjk",
+     "episode_title": "The bottom is near and the road to ATH's is clear ft. @useKled and @pumponephone",
+     "start_seconds": 10181.0,
+     "timestamp": "2:49:41",
+     "deep_link": "https://www.youtube.com/watch?v=BBPaLILjEjk&t=10181s",
+     "kind": "analysis",
+     "note": "Token analyzed with revenue-to-market-cap ratio compared to Hyperliquid; up approximately 200-300%; described as trading at 100 million FDV with base case of 200-500 million FDV; performing 25% buybacks with single equity structure."
+    },
+    {
+     "episode_id": "CLdi8F5YXUY",
+     "episode_title": "\ud83d\udd34 LIVE: Market risk from STRC depeg? Hot GameFi tokens | Live Market Updates + Onchain Positioning",
+     "start_seconds": 865.0,
+     "timestamp": "14:25",
+     "deep_link": "https://www.youtube.com/watch?v=CLdi8F5YXUY&t=865s",
+     "kind": "mention",
+     "note": "Mentioned in passing as looking pretty good in the context of market dips."
+    },
+    {
+     "episode_id": "Ck1DT4ivFl8",
+     "episode_title": "\ud83d\udd34 LIVE: Top Picks w/@FloodCapital, More IPO's on Solana,  Intro to Internet Rounds!",
+     "start_seconds": 1367.0,
+     "timestamp": "22:47",
+     "deep_link": "https://www.youtube.com/watch?v=Ck1DT4ivFl8&t=1367s",
+     "kind": "analysis",
+     "note": "Derive token discussed for comparison with Hyperliquid; noted to trade only around 200k daily volume compared to Hyperliquid's 100 million to 1 billion dollars daily, described as uninvestable for traders of size."
+    },
+    {
+     "episode_id": "GbX3shqR_M4",
+     "episode_title": "\ud83d\udd34 LIVE: New peptide meta. Debt Crisis? OIL exploding higher | Market Updates + Onchain Alpha",
+     "start_seconds": 11878.0,
+     "timestamp": "3:17:58",
+     "deep_link": "https://www.youtube.com/watch?v=GbX3shqR_M4&t=11878s",
+     "kind": "mention",
+     "note": "Token built on the Base blockchain; described as 'very very interesting' with the project coming on for an update."
+    },
+    {
+     "episode_id": "JFV93ziQqns",
+     "episode_title": "\ud83d\udd34 LIVE: Markets Cooked | More Rate Hikes Coming | Robinhood Listing Frontran (Presented by @fomo)",
+     "start_seconds": 8465.0,
+     "timestamp": "2:21:05",
+     "deep_link": "https://www.youtube.com/watch?v=JFV93ziQqns&t=8465s",
+     "kind": "analysis",
+     "note": "Speaker argues DRV's price-to-earnings ratio doesn't justify current valuation but expects phenomenal growth to continue; identifies it as the number one crypto options venue and predicts options demand will grow as RWAs emerge on-chain."
+    },
+    {
+     "episode_id": "NrNXqHUKOiA",
+     "episode_title": "\ud83d\udd34 LIVE: Bitcoin surges as Equities & AI Stocks Rally | Elysium Szn Continues | Presented by @fomo",
+     "start_seconds": 8704.0,
+     "timestamp": "2:25:04",
+     "deep_link": "https://www.youtube.com/watch?v=NrNXqHUKOiA&t=8704s",
+     "kind": "analysis",
+     "note": "Described as an options protocol whose success is a direct outcome of RWA proliferation; positioned as the vehicle of choice for traditional traders in tokenized equities and on-chain markets."
+    },
+    {
+     "episode_id": "NrNXqHUKOiA",
+     "episode_title": "\ud83d\udd34 LIVE: Bitcoin surges as Equities & AI Stocks Rally | Elysium Szn Continues | Presented by @fomo",
+     "start_seconds": 8766.0,
+     "timestamp": "2:26:06",
+     "deep_link": "https://www.youtube.com/watch?v=NrNXqHUKOiA&t=8766s",
+     "kind": "analysis",
+     "note": "Speaker discusses DRV reflecting RWA growth, noting it has value accrual to token and is the main tradable asset for options exposure, though price-to-earnings are spread; compares its chart pattern to Lido."
+    },
+    {
+     "episode_id": "NrNXqHUKOiA",
+     "episode_title": "\ud83d\udd34 LIVE: Bitcoin surges as Equities & AI Stocks Rally | Elysium Szn Continues | Presented by @fomo",
+     "start_seconds": 9103.0,
+     "timestamp": "2:31:43",
+     "deep_link": "https://www.youtube.com/watch?v=NrNXqHUKOiA&t=9103s",
+     "kind": "analysis",
+     "note": "Described as the definitive leader in options trading with premium valuation relative to earnings; speaker discusses it as a growth play benefiting from tokenization and RWAs adoption, noting its monthly options premium volume as one of the biggest on-chain success stories."
+    },
+    {
+     "episode_id": "NrNXqHUKOiA",
+     "episode_title": "\ud83d\udd34 LIVE: Bitcoin surges as Equities & AI Stocks Rally | Elysium Szn Continues | Presented by @fomo",
+     "start_seconds": 9400.0,
+     "timestamp": "2:36:40",
+     "deep_link": "https://www.youtube.com/watch?v=NrNXqHUKOiA&t=9400s",
+     "kind": "analysis",
+     "note": "Discussed as a potential play for the next cycle; speakers evaluate token price premiums, growth potential, and exposure to RWAs (real-world assets), noting it could be a beneficiary of RWA growth."
+    },
+    {
+     "episode_id": "PAM_n05tu5o",
+     "episode_title": "TRADER RADIO: UPDATING WATCHLISTS, OIL, TRUMP COIN AND @EASYA_APP w/@kwok_phil and @dom_kwok",
+     "start_seconds": 5956.0,
+     "timestamp": "1:39:16",
+     "deep_link": "https://www.youtube.com/watch?v=PAM_n05tu5o&t=5956s",
+     "kind": "analysis",
+     "note": "Onchain options protocol with 700 million plus notional in the last 30 days, compared to Hyperliquid as a potential candidate to capture asymmetric upside; features gasless clearance on its own opt L2, portfolio margin, cross-margin functionality."
+    },
+    {
+     "episode_id": "PAM_n05tu5o",
+     "episode_title": "TRADER RADIO: UPDATING WATCHLISTS, OIL, TRUMP COIN AND @EASYA_APP w/@kwok_phil and @dom_kwok",
+     "start_seconds": 6337.0,
+     "timestamp": "1:45:37",
+     "deep_link": "https://www.youtube.com/watch?v=PAM_n05tu5o&t=6337s",
+     "kind": "analysis",
+     "note": "Discussed as having compelling metrics showing steady uptrend since July 2022 with higher highs and higher lows; a trader called it early and there is a full thesis and breakdown with metrics playing out; market cap approximately 72 million on CMC with about 50% circulating supply."
+    },
+    {
+     "episode_id": "PAM_n05tu5o",
+     "episode_title": "TRADER RADIO: UPDATING WATCHLISTS, OIL, TRUMP COIN AND @EASYA_APP w/@kwok_phil and @dom_kwok",
+     "start_seconds": 6612.0,
+     "timestamp": "1:50:12",
+     "deep_link": "https://www.youtube.com/watch?v=PAM_n05tu5o&t=6612s",
+     "kind": "analysis",
+     "note": "Discussed chart technicals; breaking out of downtrend, key resistance level not breached since January/early February launch, 786 fibonacci retest entry point identified."
+    },
+    {
+     "episode_id": "Pa9XdON4O3g",
+     "episode_title": "Your complete guide to mastering DLMM with w/ @crimexbt & @Heavymetalcook6",
+     "start_seconds": 10471.0,
+     "timestamp": "2:54:31",
+     "deep_link": "https://www.youtube.com/watch?v=Pa9XdON4O3g&t=10471s",
+     "kind": "analysis",
+     "note": "Speaker described DRV as still strong with a really nice chart on weekly timeframe, following the broader hype cycle."
+    },
+    {
+     "episode_id": "Pa9XdON4O3g",
+     "episode_title": "Your complete guide to mastering DLMM with w/ @crimexbt & @Heavymetalcook6",
+     "start_seconds": 10506.0,
+     "timestamp": "2:55:06",
+     "deep_link": "https://www.youtube.com/watch?v=Pa9XdON4O3g&t=10506s",
+     "kind": "mention",
+     "note": "Speaker mentioned DRV in passing when discussing volume and price action."
+    },
+    {
+     "episode_id": "RtFGR4MoJ7A",
+     "episode_title": "\ud83d\udd34 LIVE: PUMP burns airdrop supply?  HYPE over HOOD? | Live Market Updates + Onchain Positioning",
+     "start_seconds": 9493.0,
+     "timestamp": "2:38:13",
+     "deep_link": "https://www.youtube.com/watch?v=RtFGR4MoJ7A&t=9493s",
+     "kind": "analysis",
+     "note": "Speaker discusses Derive token with 88.9 million market cap, 35% of revenues flowing back to token via buybacks, tier discounts based on holdings, OTC attention, and 60% reduction in DRV staking emissions."
+    },
+    {
+     "episode_id": "TaEh6syo3GY",
+     "episode_title": "\ud83d\udd34 LIVE: BASE SZN CONTINUES | $70 trillion U.S. stock market  moving onchain| Live Market Updates",
+     "start_seconds": 996.0,
+     "timestamp": "16:36",
+     "deep_link": "https://www.youtube.com/watch?v=TaEh6syo3GY&t=996s",
+     "kind": "analysis",
+     "note": "Speaker describes Derive as an options platform on Base, noting it's recently listed on Coinbase roadmap and comparing it as a beta to Hyperliquid, with the chart described as up only."
+    },
+    {
+     "episode_id": "_Duv4CxaoI4",
+     "episode_title": "Mancer's Books | Back Traders Instead of Memecoins (Robinhood Chain)",
+     "start_seconds": 2004.0,
+     "timestamp": "33:24",
+     "deep_link": "https://www.youtube.com/watch?v=_Duv4CxaoI4&t=2004s",
+     "kind": "analysis",
+     "note": "Speakers mention Derive as an options protocol that is crushing it, and later discuss it as being very selective on asset listings and doing extremely well."
+    },
+    {
+     "episode_id": "__DYw4iUAQ0",
+     "episode_title": "\ud83d\udd34 LIVE: Don\u2019t Panic Sell the Quantum Scare | Do This Instead",
+     "start_seconds": 1093.0,
+     "timestamp": "18:13",
+     "deep_link": "https://www.youtube.com/watch?v=__DYw4iUAQ0&t=1093s",
+     "kind": "analysis",
+     "note": "Speakers discussed DRV being mentioned in a Centrini article about crypto holdings; one speaker noted it was called DRV 'literally at the lows' and discussed it appearing on leaderboards."
+    },
+    {
+     "episode_id": "__DYw4iUAQ0",
+     "episode_title": "\ud83d\udd34 LIVE: Don\u2019t Panic Sell the Quantum Scare | Do This Instead",
+     "start_seconds": 10638.0,
+     "timestamp": "2:57:18",
+     "deep_link": "https://www.youtube.com/watch?v=__DYw4iUAQ0&t=10638s",
+     "kind": "mention",
+     "note": "Mentioned as one of Centrini's main crypto tokens in their basket."
+    },
+    {
+     "episode_id": "bckrJLRN_l0",
+     "episode_title": "\ud83d\udd34 LIVE: Crypto Pulling Back...Buy the Dip? | Market Update + Interviews",
+     "start_seconds": 11168.0,
+     "timestamp": "3:06:08",
+     "deep_link": "https://www.youtube.com/watch?v=bckrJLRN_l0&t=11168s",
+     "kind": "analysis",
+     "note": "Speaker described DRV as a leading options platform with upticking revenue, citing it as evidence of the revenue meta trading thesis."
+    },
+    {
+     "episode_id": "bckrJLRN_l0",
+     "episode_title": "\ud83d\udd34 LIVE: Crypto Pulling Back...Buy the Dip? | Market Update + Interviews",
+     "start_seconds": 11221.0,
+     "timestamp": "3:07:01",
+     "deep_link": "https://www.youtube.com/watch?v=bckrJLRN_l0&t=11221s",
+     "kind": "mention",
+     "note": "Speaker mentions DRV as one of several tokens offering liquid trading opportunities similar to Backpack."
+    },
+    {
+     "episode_id": "c6xFYSGZ0Fo",
+     "episode_title": "\ud83d\udd34 LIVE: Has Onchain Summer Begun? | Market Update + Founder Interviews",
+     "start_seconds": 11498.0,
+     "timestamp": "3:11:38",
+     "deep_link": "https://www.youtube.com/watch?v=c6xFYSGZ0Fo&t=11498s",
+     "kind": "analysis",
+     "note": "DRV is described as a sleeper play, rising from $80 million four days ago to $125 million today; it crossed $30 billion notional volume for their options platform and is the leading institutional choice for options."
+    },
+    {
+     "episode_id": "eZhCU490_Pg",
+     "episode_title": "$SYN: Flood Capital's new lifestyle",
+     "start_seconds": 979.0,
+     "timestamp": "16:19",
+     "deep_link": "https://www.youtube.com/watch?v=eZhCU490_Pg&t=979s",
+     "kind": "analysis",
+     "note": "The speaker compares Derive's token performance and daily trading volume (around 200k per day) unfavorably to Hyperliquid's 100 million to 1 billion dollars per day, arguing Derive's token is uninvestable for size traders."
+    },
+    {
+     "episode_id": "f0DCCUEChfg",
+     "episode_title": "Derive: Options On-chain for Pro Traders",
+     "start_seconds": 2562.0,
+     "timestamp": "42:42",
+     "deep_link": "https://www.youtube.com/watch?v=f0DCCUEChfg&t=2562s",
+     "kind": "analysis",
+     "note": "DRV is described as the governance token of Derive; token holders own all intellectual property through Derive's foundation; stakers earn inflationary rewards (100,000 DRV paid weekly); protocol conducts weekly buybacks (allocation increased from 25% to 35% in recent governance proposal); best fee tiers reserved for DRV/stDRV holders."
+    },
+    {
+     "episode_id": "f0DCCUEChfg",
+     "episode_title": "Derive: Options On-chain for Pro Traders",
+     "start_seconds": 2904.0,
+     "timestamp": "48:24",
+     "deep_link": "https://www.youtube.com/watch?v=f0DCCUEChfg&t=2904s",
+     "kind": "analysis",
+     "note": "Market makers are incentivized with DRV tokens and get alignment benefits through tiered token incentives based on their participation."
+    },
+    {
+     "episode_id": "gTl0GwRHeAU",
+     "episode_title": "\ud83d\udd34 LIVE: Bears Are Cooked | $600M BTC Shorts Liquidated | Market Update + Interviews",
+     "start_seconds": 12128.0,
+     "timestamp": "3:22:08",
+     "deep_link": "https://www.youtube.com/watch?v=gTl0GwRHeAU&t=12128s",
+     "kind": "mention",
+     "note": "Speaker mentioned they called out DRV and noted it was ripping."
+    },
+    {
+     "episode_id": "gbKVGLAGcU8",
+     "episode_title": "\ud83d\udfe2 LIVE: Onchain Crypto Market Turning Bullish | How To Maximize Your Gains",
+     "start_seconds": 10457.0,
+     "timestamp": "2:54:17",
+     "deep_link": "https://www.youtube.com/watch?v=gbKVGLAGcU8&t=10457s",
+     "kind": "mention",
+     "note": "Speaker states DRV looks good."
+    },
+    {
+     "episode_id": "guQoLtbkoqI",
+     "episode_title": "\ud83d\udd34 LIVE: Crypto Racing to ZERO! | The MechFi revolution | Market Update + Watchlist",
+     "start_seconds": 8950.0,
+     "timestamp": "2:29:10",
+     "deep_link": "https://www.youtube.com/watch?v=guQoLtbkoqI&t=8950s",
+     "kind": "analysis",
+     "note": "Options platform with volume ramping up meaningfully; 35% of revenue goes back to token; described as leading options platform onchain and down from all-time highs."
+    },
+    {
+     "episode_id": "hqkgQKIHE0c",
+     "episode_title": "Why $HYPE Won't Die (Even in a Bear Market)",
+     "start_seconds": 663.0,
+     "timestamp": "11:03",
+     "deep_link": "https://www.youtube.com/watch?v=hqkgQKIHE0c&t=663s",
+     "kind": "analysis",
+     "note": "Speaker notes DRV has stretched price-to-earnings metrics with 25% revenue buyback, discusses growing options market driven by increasing sophistication among crypto traders and potential acceleration from RWA proliferation."
+    },
+    {
+     "episode_id": "lE8izwY7wSA",
+     "episode_title": "\ud83d\udd34 LIVE: Did AI Labs Tell Staff to Exit Crypto? | State of Bitcoin & AI Stocks (Presented by @fomo)",
+     "start_seconds": 7933.0,
+     "timestamp": "2:12:13",
+     "deep_link": "https://www.youtube.com/watch?v=lE8izwY7wSA&t=7933s",
+     "kind": "mention",
+     "note": "Mentioned alongside Backpack and Lighter as competing perps platforms; has not received FTC clearance for US trading."
+    },
+    {
+     "episode_id": "lE8izwY7wSA",
+     "episode_title": "\ud83d\udd34 LIVE: Did AI Labs Tell Staff to Exit Crypto? | State of Bitcoin & AI Stocks (Presented by @fomo)",
+     "start_seconds": 8073.0,
+     "timestamp": "2:14:33",
+     "deep_link": "https://www.youtube.com/watch?v=lE8izwY7wSA&t=8073s",
+     "kind": "analysis",
+     "note": "Speaker discusses DRV's price-to-earnings as stretched despite only buying back 25% of revenues, notes options growing tremendously with RWA proliferation, and suggests building strong ideas around DRV despite valuation concerns."
+    },
+    {
+     "episode_id": "lE8izwY7wSA",
+     "episode_title": "\ud83d\udd34 LIVE: Did AI Labs Tell Staff to Exit Crypto? | State of Bitcoin & AI Stocks (Presented by @fomo)",
+     "start_seconds": 8387.0,
+     "timestamp": "2:19:47",
+     "deep_link": "https://www.youtube.com/watch?v=lE8izwY7wSA&t=8387s",
+     "kind": "analysis",
+     "note": "Discussed as having uncorrelated revenues and growth to crypto but correlated price action; noted as resilient against crypto market downturns."
+    },
+    {
+     "episode_id": "oqhVVvYHbpM",
+     "episode_title": "\ud83d\udd34 LIVE: Neobanks Are Back | Pumpcade Pumping | Time to Lock In? Market Updates",
+     "start_seconds": 713.0,
+     "timestamp": "11:53",
+     "deep_link": "https://www.youtube.com/watch?v=oqhVVvYHbpM&t=713s",
+     "kind": "analysis",
+     "note": "Options platform on Base blockchain doing strong volume with 35% buybacks; all IP owned by token holders."
+    },
+    {
+     "episode_id": "oyJMOrxUlLI",
+     "episode_title": "\ud83d\udd34 LIVE: Anthropic Below IPO Price | NVDA Dumping | Ansem Hacked? | Is the AI Trade Over?",
+     "start_seconds": 6453.0,
+     "timestamp": "1:47:33",
+     "deep_link": "https://www.youtube.com/watch?v=oyJMOrxUlLI&t=6453s",
+     "kind": "analysis",
+     "note": "The speaker states they like DRV a lot, mentions it's related to options trading, and suggests options could potentially become stronger with tokenized equities adoption."
+    },
+    {
+     "episode_id": "oyJMOrxUlLI",
+     "episode_title": "\ud83d\udd34 LIVE: Anthropic Below IPO Price | NVDA Dumping | Ansem Hacked? | Is the AI Trade Over?",
+     "start_seconds": 6982.0,
+     "timestamp": "1:56:22",
+     "deep_link": "https://www.youtube.com/watch?v=oyJMOrxUlLI&t=6982s",
+     "kind": "analysis",
+     "note": "An options trading platform at 300 million market cap competing with the biggest options platforms; speaker sees it as attractive even at current price, with potential downside to 150 million market cap where it becomes 'nearly undeniable', and notes good economics and community voting."
+    },
+    {
+     "episode_id": "oyJMOrxUlLI",
+     "episode_title": "\ud83d\udd34 LIVE: Anthropic Below IPO Price | NVDA Dumping | Ansem Hacked? | Is the AI Trade Over?",
+     "start_seconds": 7214.0,
+     "timestamp": "2:00:14",
+     "deep_link": "https://www.youtube.com/watch?v=oyJMOrxUlLI&t=7214s",
+     "kind": "analysis",
+     "note": "DRV is described as an on-chain options trading platform; speakers discussed its high price-to-earnings ratio, revenue growth, trading performance, and current valuation relative to Mori."
+    },
+    {
+     "episode_id": "qkYKDed4Apk",
+     "episode_title": "\ud83d\udd34 LIVE: $CASHCAT Robinhood Listing | Uniswap Launchpad | Market Update + Interviews",
+     "start_seconds": 2142.0,
+     "timestamp": "35:42",
+     "deep_link": "https://www.youtube.com/watch?v=qkYKDed4Apk&t=2142s",
+     "kind": "analysis",
+     "note": "Discussed as a DeFi derivatives platform seeking to scale liquidity and trading volume, with current volume at 2-3% of Deribit's and aspirations to expand beyond crypto options."
+    },
+    {
+     "episode_id": "qkYKDed4Apk",
+     "episode_title": "\ud83d\udd34 LIVE: $CASHCAT Robinhood Listing | Uniswap Launchpad | Market Update + Interviews",
+     "start_seconds": 2815.0,
+     "timestamp": "46:55",
+     "deep_link": "https://www.youtube.com/watch?v=qkYKDed4Apk&t=2815s",
+     "kind": "analysis",
+     "note": "Governance token of Derive protocol; stakeholders can earn inflationary rewards and access fee tier benefits; 35% of protocol fees go to weekly buybacks; recently increased from 25% to 35% buyback allocation."
+    },
+    {
+     "episode_id": "tB1LPiwE5Xc",
+     "episode_title": "\ud83d\udd34 LIVE: RWA's exploding and TCG's leading the race while on chain PE gains traction",
+     "start_seconds": 10103.0,
+     "timestamp": "2:48:23",
+     "deep_link": "https://www.youtube.com/watch?v=tB1LPiwE5Xc&t=10103s",
+     "kind": "mention",
+     "note": "Cited as an example of a pure crypto company where token holders own the IP."
+    },
+    {
+     "episode_id": "uzYSnEOqvt4",
+     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
+     "start_seconds": 4454.0,
+     "timestamp": "1:14:14",
+     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=4454s",
+     "kind": "analysis",
+     "note": "Speaker states they will hold DRV, describes the team as great and innovative, and plans to hold through Q1."
+    },
+    {
+     "episode_id": "uzYSnEOqvt4",
+     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
+     "start_seconds": 6602.0,
+     "timestamp": "1:50:02",
+     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=6602s",
+     "kind": "mention",
+     "note": "Mentioned as 'very interesting' in context of options proliferation narrative for 2027."
+    },
+    {
+     "episode_id": "xbQIfWj3OQs",
+     "episode_title": "\ud83d\udd34 LIVE: Markets Melting as Tariffs Return | AI Bubble Popped? | 2027 Outlook",
+     "start_seconds": 1243.0,
+     "timestamp": "20:43",
+     "deep_link": "https://www.youtube.com/watch?v=xbQIfWj3OQs&t=1243s",
+     "kind": "analysis",
+     "note": "Described as the only exposure to the leading options platform; just enabled RWA trading, which is considered a significant unlock."
+    },
+    {
+     "episode_id": "xbQIfWj3OQs",
+     "episode_title": "\ud83d\udd34 LIVE: Markets Melting as Tariffs Return | AI Bubble Popped? | 2027 Outlook",
+     "start_seconds": 1366.0,
+     "timestamp": "22:46",
+     "deep_link": "https://www.youtube.com/watch?v=xbQIfWj3OQs&t=1366s",
+     "kind": "analysis",
+     "note": "Discussed as an RWA-related options trading platform with $355 million market cap; speakers analyzed its chart performance, compared its valuation to Leiter (which has $580-600M cap), and predicted increased volume as RWAs proliferate and traders shift from perpetuals to options."
+    }
+   ],
+   "episode_count": 30,
+   "single_reference": false
+  },
+  {
    "symbol": "RADAR",
    "name": "Radar",
    "asset_class": "crypto",
@@ -117602,431 +118081,6 @@
     }
    ],
    "episode_count": 32,
-   "single_reference": false
-  },
-  {
-   "symbol": "DRV",
-   "name": "Derive",
-   "asset_class": "crypto",
-   "mentions": 46,
-   "analysis": 36,
-   "moments": [
-    {
-     "episode_id": "2NK_MBlFvtM",
-     "episode_title": "\ud83d\udd34 LIVE: So Early It Hurts | A Simple Strategy for Surviving a Sideways Crypto Market",
-     "start_seconds": 6619.0,
-     "timestamp": "1:50:19",
-     "deep_link": "https://www.youtube.com/watch?v=2NK_MBlFvtM&t=6619s",
-     "kind": "analysis",
-     "note": "Speaker discusses Derive doing options trading and 'crushing it as well', noting they are selective on asset listing due to liquidity concerns."
-    },
-    {
-     "episode_id": "97ZNTDM8pRo",
-     "episode_title": "MARKET BOUNCE, $JUNO SPOTLIGHT, WILL ZERO HUMAN COMPANIES OUTWORK US? w/@tomosman, @junoagent",
-     "start_seconds": 5119.0,
-     "timestamp": "1:25:19",
-     "deep_link": "https://www.youtube.com/watch?v=97ZNTDM8pRo&t=5119s",
-     "kind": "analysis",
-     "note": "DRV token discussed with metrics showing steady rise since 2022-2024, hitting all-time highs in 2026, with notional volume at 60 million over the last day; speaker notes metrics are good and valuation around 50-54M, and expresses caution given limited historical traction of onchain options."
-    },
-    {
-     "episode_id": "97ZNTDM8pRo",
-     "episode_title": "MARKET BOUNCE, $JUNO SPOTLIGHT, WILL ZERO HUMAN COMPANIES OUTWORK US? w/@tomosman, @junoagent",
-     "start_seconds": 10525.0,
-     "timestamp": "2:55:25",
-     "deep_link": "https://www.youtube.com/watch?v=97ZNTDM8pRo&t=10525s",
-     "kind": "analysis",
-     "note": "DRV chart was pulled up to show it growing again in value and receiving recent interest."
-    },
-    {
-     "episode_id": "9ndpZl__cyk",
-     "episode_title": "\ud83d\udd34 LIVE: Cyberattacks Hit Banks & Governments | Stocks Extend Rally | ETH Leads (Presented by @fomo)",
-     "start_seconds": 9310.0,
-     "timestamp": "2:35:10",
-     "deep_link": "https://www.youtube.com/watch?v=9ndpZl__cyk&t=9310s",
-     "kind": "analysis",
-     "note": "Speaker discusses DRV as the primary exposure vehicle to on-chain options trading; expresses concern about its price-to-earnings ratio and suggests waiting for a buyback increase or price decrease, but believes the vertical will continue to grow and eventually re-rate higher."
-    },
-    {
-     "episode_id": "BBPaLILjEjk",
-     "episode_title": "The bottom is near and the road to ATH's is clear ft. @useKled and @pumponephone",
-     "start_seconds": 10181.0,
-     "timestamp": "2:49:41",
-     "deep_link": "https://www.youtube.com/watch?v=BBPaLILjEjk&t=10181s",
-     "kind": "analysis",
-     "note": "Token analyzed with revenue-to-market-cap ratio compared to Hyperliquid; up approximately 200-300%; described as trading at 100 million FDV with base case of 200-500 million FDV; performing 25% buybacks with single equity structure."
-    },
-    {
-     "episode_id": "CLdi8F5YXUY",
-     "episode_title": "\ud83d\udd34 LIVE: Market risk from STRC depeg? Hot GameFi tokens | Live Market Updates + Onchain Positioning",
-     "start_seconds": 865.0,
-     "timestamp": "14:25",
-     "deep_link": "https://www.youtube.com/watch?v=CLdi8F5YXUY&t=865s",
-     "kind": "mention",
-     "note": "Mentioned in passing as looking pretty good in the context of market dips."
-    },
-    {
-     "episode_id": "Ck1DT4ivFl8",
-     "episode_title": "\ud83d\udd34 LIVE: Top Picks w/@FloodCapital, More IPO's on Solana,  Intro to Internet Rounds!",
-     "start_seconds": 1367.0,
-     "timestamp": "22:47",
-     "deep_link": "https://www.youtube.com/watch?v=Ck1DT4ivFl8&t=1367s",
-     "kind": "analysis",
-     "note": "Derive token discussed for comparison with Hyperliquid; noted to trade only around 200k daily volume compared to Hyperliquid's 100 million to 1 billion dollars daily, described as uninvestable for traders of size."
-    },
-    {
-     "episode_id": "GbX3shqR_M4",
-     "episode_title": "\ud83d\udd34 LIVE: New peptide meta. Debt Crisis? OIL exploding higher | Market Updates + Onchain Alpha",
-     "start_seconds": 11878.0,
-     "timestamp": "3:17:58",
-     "deep_link": "https://www.youtube.com/watch?v=GbX3shqR_M4&t=11878s",
-     "kind": "mention",
-     "note": "Token built on the Base blockchain; described as 'very very interesting' with the project coming on for an update."
-    },
-    {
-     "episode_id": "JFV93ziQqns",
-     "episode_title": "\ud83d\udd34 LIVE: Markets Cooked | More Rate Hikes Coming | Robinhood Listing Frontran (Presented by @fomo)",
-     "start_seconds": 8465.0,
-     "timestamp": "2:21:05",
-     "deep_link": "https://www.youtube.com/watch?v=JFV93ziQqns&t=8465s",
-     "kind": "analysis",
-     "note": "Speaker argues DRV's price-to-earnings ratio doesn't justify current valuation but expects phenomenal growth to continue; identifies it as the number one crypto options venue and predicts options demand will grow as RWAs emerge on-chain."
-    },
-    {
-     "episode_id": "NrNXqHUKOiA",
-     "episode_title": "\ud83d\udd34 LIVE: Bitcoin surges as Equities & AI Stocks Rally | Elysium Szn Continues | Presented by @fomo",
-     "start_seconds": 8704.0,
-     "timestamp": "2:25:04",
-     "deep_link": "https://www.youtube.com/watch?v=NrNXqHUKOiA&t=8704s",
-     "kind": "analysis",
-     "note": "Described as an options protocol whose success is a direct outcome of RWA proliferation; positioned as the vehicle of choice for traditional traders in tokenized equities and on-chain markets."
-    },
-    {
-     "episode_id": "NrNXqHUKOiA",
-     "episode_title": "\ud83d\udd34 LIVE: Bitcoin surges as Equities & AI Stocks Rally | Elysium Szn Continues | Presented by @fomo",
-     "start_seconds": 8766.0,
-     "timestamp": "2:26:06",
-     "deep_link": "https://www.youtube.com/watch?v=NrNXqHUKOiA&t=8766s",
-     "kind": "analysis",
-     "note": "Speaker discusses DRV reflecting RWA growth, noting it has value accrual to token and is the main tradable asset for options exposure, though price-to-earnings are spread; compares its chart pattern to Lido."
-    },
-    {
-     "episode_id": "NrNXqHUKOiA",
-     "episode_title": "\ud83d\udd34 LIVE: Bitcoin surges as Equities & AI Stocks Rally | Elysium Szn Continues | Presented by @fomo",
-     "start_seconds": 9103.0,
-     "timestamp": "2:31:43",
-     "deep_link": "https://www.youtube.com/watch?v=NrNXqHUKOiA&t=9103s",
-     "kind": "analysis",
-     "note": "Described as the definitive leader in options trading with premium valuation relative to earnings; speaker discusses it as a growth play benefiting from tokenization and RWAs adoption, noting its monthly options premium volume as one of the biggest on-chain success stories."
-    },
-    {
-     "episode_id": "NrNXqHUKOiA",
-     "episode_title": "\ud83d\udd34 LIVE: Bitcoin surges as Equities & AI Stocks Rally | Elysium Szn Continues | Presented by @fomo",
-     "start_seconds": 9400.0,
-     "timestamp": "2:36:40",
-     "deep_link": "https://www.youtube.com/watch?v=NrNXqHUKOiA&t=9400s",
-     "kind": "analysis",
-     "note": "Discussed as a potential play for the next cycle; speakers evaluate token price premiums, growth potential, and exposure to RWAs (real-world assets), noting it could be a beneficiary of RWA growth."
-    },
-    {
-     "episode_id": "PAM_n05tu5o",
-     "episode_title": "TRADER RADIO: UPDATING WATCHLISTS, OIL, TRUMP COIN AND @EASYA_APP w/@kwok_phil and @dom_kwok",
-     "start_seconds": 5956.0,
-     "timestamp": "1:39:16",
-     "deep_link": "https://www.youtube.com/watch?v=PAM_n05tu5o&t=5956s",
-     "kind": "analysis",
-     "note": "Onchain options protocol with 700 million plus notional in the last 30 days, compared to Hyperliquid as a potential candidate to capture asymmetric upside; features gasless clearance on its own opt L2, portfolio margin, cross-margin functionality."
-    },
-    {
-     "episode_id": "PAM_n05tu5o",
-     "episode_title": "TRADER RADIO: UPDATING WATCHLISTS, OIL, TRUMP COIN AND @EASYA_APP w/@kwok_phil and @dom_kwok",
-     "start_seconds": 6337.0,
-     "timestamp": "1:45:37",
-     "deep_link": "https://www.youtube.com/watch?v=PAM_n05tu5o&t=6337s",
-     "kind": "analysis",
-     "note": "Discussed as having compelling metrics showing steady uptrend since July 2022 with higher highs and higher lows; a trader called it early and there is a full thesis and breakdown with metrics playing out; market cap approximately 72 million on CMC with about 50% circulating supply."
-    },
-    {
-     "episode_id": "PAM_n05tu5o",
-     "episode_title": "TRADER RADIO: UPDATING WATCHLISTS, OIL, TRUMP COIN AND @EASYA_APP w/@kwok_phil and @dom_kwok",
-     "start_seconds": 6612.0,
-     "timestamp": "1:50:12",
-     "deep_link": "https://www.youtube.com/watch?v=PAM_n05tu5o&t=6612s",
-     "kind": "analysis",
-     "note": "Discussed chart technicals; breaking out of downtrend, key resistance level not breached since January/early February launch, 786 fibonacci retest entry point identified."
-    },
-    {
-     "episode_id": "Pa9XdON4O3g",
-     "episode_title": "Your complete guide to mastering DLMM with w/ @crimexbt & @Heavymetalcook6",
-     "start_seconds": 10471.0,
-     "timestamp": "2:54:31",
-     "deep_link": "https://www.youtube.com/watch?v=Pa9XdON4O3g&t=10471s",
-     "kind": "analysis",
-     "note": "Speaker described DRV as still strong with a really nice chart on weekly timeframe, following the broader hype cycle."
-    },
-    {
-     "episode_id": "Pa9XdON4O3g",
-     "episode_title": "Your complete guide to mastering DLMM with w/ @crimexbt & @Heavymetalcook6",
-     "start_seconds": 10506.0,
-     "timestamp": "2:55:06",
-     "deep_link": "https://www.youtube.com/watch?v=Pa9XdON4O3g&t=10506s",
-     "kind": "mention",
-     "note": "Speaker mentioned DRV in passing when discussing volume and price action."
-    },
-    {
-     "episode_id": "RtFGR4MoJ7A",
-     "episode_title": "\ud83d\udd34 LIVE: PUMP burns airdrop supply?  HYPE over HOOD? | Live Market Updates + Onchain Positioning",
-     "start_seconds": 9493.0,
-     "timestamp": "2:38:13",
-     "deep_link": "https://www.youtube.com/watch?v=RtFGR4MoJ7A&t=9493s",
-     "kind": "analysis",
-     "note": "Speaker discusses Derive token with 88.9 million market cap, 35% of revenues flowing back to token via buybacks, tier discounts based on holdings, OTC attention, and 60% reduction in DRV staking emissions."
-    },
-    {
-     "episode_id": "TaEh6syo3GY",
-     "episode_title": "\ud83d\udd34 LIVE: BASE SZN CONTINUES | $70 trillion U.S. stock market  moving onchain| Live Market Updates",
-     "start_seconds": 996.0,
-     "timestamp": "16:36",
-     "deep_link": "https://www.youtube.com/watch?v=TaEh6syo3GY&t=996s",
-     "kind": "analysis",
-     "note": "Speaker describes Derive as an options platform on Base, noting it's recently listed on Coinbase roadmap and comparing it as a beta to Hyperliquid, with the chart described as up only."
-    },
-    {
-     "episode_id": "_Duv4CxaoI4",
-     "episode_title": "Mancer's Books | Back Traders Instead of Memecoins (Robinhood Chain)",
-     "start_seconds": 2004.0,
-     "timestamp": "33:24",
-     "deep_link": "https://www.youtube.com/watch?v=_Duv4CxaoI4&t=2004s",
-     "kind": "analysis",
-     "note": "Speakers mention Derive as an options protocol that is crushing it, and later discuss it as being very selective on asset listings and doing extremely well."
-    },
-    {
-     "episode_id": "__DYw4iUAQ0",
-     "episode_title": "\ud83d\udd34 LIVE: Don\u2019t Panic Sell the Quantum Scare | Do This Instead",
-     "start_seconds": 1093.0,
-     "timestamp": "18:13",
-     "deep_link": "https://www.youtube.com/watch?v=__DYw4iUAQ0&t=1093s",
-     "kind": "analysis",
-     "note": "Speakers discussed DRV being mentioned in a Centrini article about crypto holdings; one speaker noted it was called DRV 'literally at the lows' and discussed it appearing on leaderboards."
-    },
-    {
-     "episode_id": "__DYw4iUAQ0",
-     "episode_title": "\ud83d\udd34 LIVE: Don\u2019t Panic Sell the Quantum Scare | Do This Instead",
-     "start_seconds": 10638.0,
-     "timestamp": "2:57:18",
-     "deep_link": "https://www.youtube.com/watch?v=__DYw4iUAQ0&t=10638s",
-     "kind": "mention",
-     "note": "Mentioned as one of Centrini's main crypto tokens in their basket."
-    },
-    {
-     "episode_id": "bckrJLRN_l0",
-     "episode_title": "\ud83d\udd34 LIVE: Crypto Pulling Back...Buy the Dip? | Market Update + Interviews",
-     "start_seconds": 11168.0,
-     "timestamp": "3:06:08",
-     "deep_link": "https://www.youtube.com/watch?v=bckrJLRN_l0&t=11168s",
-     "kind": "analysis",
-     "note": "Speaker described DRV as a leading options platform with upticking revenue, citing it as evidence of the revenue meta trading thesis."
-    },
-    {
-     "episode_id": "bckrJLRN_l0",
-     "episode_title": "\ud83d\udd34 LIVE: Crypto Pulling Back...Buy the Dip? | Market Update + Interviews",
-     "start_seconds": 11221.0,
-     "timestamp": "3:07:01",
-     "deep_link": "https://www.youtube.com/watch?v=bckrJLRN_l0&t=11221s",
-     "kind": "mention",
-     "note": "Speaker mentions DRV as one of several tokens offering liquid trading opportunities similar to Backpack."
-    },
-    {
-     "episode_id": "c6xFYSGZ0Fo",
-     "episode_title": "\ud83d\udd34 LIVE: Has Onchain Summer Begun? | Market Update + Founder Interviews",
-     "start_seconds": 11498.0,
-     "timestamp": "3:11:38",
-     "deep_link": "https://www.youtube.com/watch?v=c6xFYSGZ0Fo&t=11498s",
-     "kind": "analysis",
-     "note": "DRV is described as a sleeper play, rising from $80 million four days ago to $125 million today; it crossed $30 billion notional volume for their options platform and is the leading institutional choice for options."
-    },
-    {
-     "episode_id": "eZhCU490_Pg",
-     "episode_title": "$SYN: Flood Capital's new lifestyle",
-     "start_seconds": 979.0,
-     "timestamp": "16:19",
-     "deep_link": "https://www.youtube.com/watch?v=eZhCU490_Pg&t=979s",
-     "kind": "analysis",
-     "note": "The speaker compares Derive's token performance and daily trading volume (around 200k per day) unfavorably to Hyperliquid's 100 million to 1 billion dollars per day, arguing Derive's token is uninvestable for size traders."
-    },
-    {
-     "episode_id": "f0DCCUEChfg",
-     "episode_title": "Derive: Options On-chain for Pro Traders",
-     "start_seconds": 2562.0,
-     "timestamp": "42:42",
-     "deep_link": "https://www.youtube.com/watch?v=f0DCCUEChfg&t=2562s",
-     "kind": "analysis",
-     "note": "DRV is described as the governance token of Derive; token holders own all intellectual property through Derive's foundation; stakers earn inflationary rewards (100,000 DRV paid weekly); protocol conducts weekly buybacks (allocation increased from 25% to 35% in recent governance proposal); best fee tiers reserved for DRV/stDRV holders."
-    },
-    {
-     "episode_id": "f0DCCUEChfg",
-     "episode_title": "Derive: Options On-chain for Pro Traders",
-     "start_seconds": 2904.0,
-     "timestamp": "48:24",
-     "deep_link": "https://www.youtube.com/watch?v=f0DCCUEChfg&t=2904s",
-     "kind": "analysis",
-     "note": "Market makers are incentivized with DRV tokens and get alignment benefits through tiered token incentives based on their participation."
-    },
-    {
-     "episode_id": "gTl0GwRHeAU",
-     "episode_title": "\ud83d\udd34 LIVE: Bears Are Cooked | $600M BTC Shorts Liquidated | Market Update + Interviews",
-     "start_seconds": 12128.0,
-     "timestamp": "3:22:08",
-     "deep_link": "https://www.youtube.com/watch?v=gTl0GwRHeAU&t=12128s",
-     "kind": "mention",
-     "note": "Speaker mentioned they called out DRV and noted it was ripping."
-    },
-    {
-     "episode_id": "gbKVGLAGcU8",
-     "episode_title": "\ud83d\udfe2 LIVE: Onchain Crypto Market Turning Bullish | How To Maximize Your Gains",
-     "start_seconds": 10457.0,
-     "timestamp": "2:54:17",
-     "deep_link": "https://www.youtube.com/watch?v=gbKVGLAGcU8&t=10457s",
-     "kind": "mention",
-     "note": "Speaker states DRV looks good."
-    },
-    {
-     "episode_id": "guQoLtbkoqI",
-     "episode_title": "\ud83d\udd34 LIVE: Crypto Racing to ZERO! | The MechFi revolution | Market Update + Watchlist",
-     "start_seconds": 8950.0,
-     "timestamp": "2:29:10",
-     "deep_link": "https://www.youtube.com/watch?v=guQoLtbkoqI&t=8950s",
-     "kind": "analysis",
-     "note": "Options platform with volume ramping up meaningfully; 35% of revenue goes back to token; described as leading options platform onchain and down from all-time highs."
-    },
-    {
-     "episode_id": "lE8izwY7wSA",
-     "episode_title": "\ud83d\udd34 LIVE: Did AI Labs Tell Staff to Exit Crypto? | State of Bitcoin & AI Stocks (Presented by @fomo)",
-     "start_seconds": 7933.0,
-     "timestamp": "2:12:13",
-     "deep_link": "https://www.youtube.com/watch?v=lE8izwY7wSA&t=7933s",
-     "kind": "mention",
-     "note": "Mentioned alongside Backpack and Lighter as competing perps platforms; has not received FTC clearance for US trading."
-    },
-    {
-     "episode_id": "lE8izwY7wSA",
-     "episode_title": "\ud83d\udd34 LIVE: Did AI Labs Tell Staff to Exit Crypto? | State of Bitcoin & AI Stocks (Presented by @fomo)",
-     "start_seconds": 8073.0,
-     "timestamp": "2:14:33",
-     "deep_link": "https://www.youtube.com/watch?v=lE8izwY7wSA&t=8073s",
-     "kind": "analysis",
-     "note": "Speaker discusses DRV's price-to-earnings as stretched despite only buying back 25% of revenues, notes options growing tremendously with RWA proliferation, and suggests building strong ideas around DRV despite valuation concerns."
-    },
-    {
-     "episode_id": "lE8izwY7wSA",
-     "episode_title": "\ud83d\udd34 LIVE: Did AI Labs Tell Staff to Exit Crypto? | State of Bitcoin & AI Stocks (Presented by @fomo)",
-     "start_seconds": 8387.0,
-     "timestamp": "2:19:47",
-     "deep_link": "https://www.youtube.com/watch?v=lE8izwY7wSA&t=8387s",
-     "kind": "analysis",
-     "note": "Discussed as having uncorrelated revenues and growth to crypto but correlated price action; noted as resilient against crypto market downturns."
-    },
-    {
-     "episode_id": "oqhVVvYHbpM",
-     "episode_title": "\ud83d\udd34 LIVE: Neobanks Are Back | Pumpcade Pumping | Time to Lock In? Market Updates",
-     "start_seconds": 713.0,
-     "timestamp": "11:53",
-     "deep_link": "https://www.youtube.com/watch?v=oqhVVvYHbpM&t=713s",
-     "kind": "analysis",
-     "note": "Options platform on Base blockchain doing strong volume with 35% buybacks; all IP owned by token holders."
-    },
-    {
-     "episode_id": "oyJMOrxUlLI",
-     "episode_title": "\ud83d\udd34 LIVE: Anthropic Below IPO Price | NVDA Dumping | Ansem Hacked? | Is the AI Trade Over?",
-     "start_seconds": 6453.0,
-     "timestamp": "1:47:33",
-     "deep_link": "https://www.youtube.com/watch?v=oyJMOrxUlLI&t=6453s",
-     "kind": "analysis",
-     "note": "The speaker states they like DRV a lot, mentions it's related to options trading, and suggests options could potentially become stronger with tokenized equities adoption."
-    },
-    {
-     "episode_id": "oyJMOrxUlLI",
-     "episode_title": "\ud83d\udd34 LIVE: Anthropic Below IPO Price | NVDA Dumping | Ansem Hacked? | Is the AI Trade Over?",
-     "start_seconds": 6982.0,
-     "timestamp": "1:56:22",
-     "deep_link": "https://www.youtube.com/watch?v=oyJMOrxUlLI&t=6982s",
-     "kind": "analysis",
-     "note": "An options trading platform at 300 million market cap competing with the biggest options platforms; speaker sees it as attractive even at current price, with potential downside to 150 million market cap where it becomes 'nearly undeniable', and notes good economics and community voting."
-    },
-    {
-     "episode_id": "oyJMOrxUlLI",
-     "episode_title": "\ud83d\udd34 LIVE: Anthropic Below IPO Price | NVDA Dumping | Ansem Hacked? | Is the AI Trade Over?",
-     "start_seconds": 7214.0,
-     "timestamp": "2:00:14",
-     "deep_link": "https://www.youtube.com/watch?v=oyJMOrxUlLI&t=7214s",
-     "kind": "analysis",
-     "note": "DRV is described as an on-chain options trading platform; speakers discussed its high price-to-earnings ratio, revenue growth, trading performance, and current valuation relative to Mori."
-    },
-    {
-     "episode_id": "qkYKDed4Apk",
-     "episode_title": "\ud83d\udd34 LIVE: $CASHCAT Robinhood Listing | Uniswap Launchpad | Market Update + Interviews",
-     "start_seconds": 2142.0,
-     "timestamp": "35:42",
-     "deep_link": "https://www.youtube.com/watch?v=qkYKDed4Apk&t=2142s",
-     "kind": "analysis",
-     "note": "Discussed as a DeFi derivatives platform seeking to scale liquidity and trading volume, with current volume at 2-3% of Deribit's and aspirations to expand beyond crypto options."
-    },
-    {
-     "episode_id": "qkYKDed4Apk",
-     "episode_title": "\ud83d\udd34 LIVE: $CASHCAT Robinhood Listing | Uniswap Launchpad | Market Update + Interviews",
-     "start_seconds": 2815.0,
-     "timestamp": "46:55",
-     "deep_link": "https://www.youtube.com/watch?v=qkYKDed4Apk&t=2815s",
-     "kind": "analysis",
-     "note": "Governance token of Derive protocol; stakeholders can earn inflationary rewards and access fee tier benefits; 35% of protocol fees go to weekly buybacks; recently increased from 25% to 35% buyback allocation."
-    },
-    {
-     "episode_id": "tB1LPiwE5Xc",
-     "episode_title": "\ud83d\udd34 LIVE: RWA's exploding and TCG's leading the race while on chain PE gains traction",
-     "start_seconds": 10103.0,
-     "timestamp": "2:48:23",
-     "deep_link": "https://www.youtube.com/watch?v=tB1LPiwE5Xc&t=10103s",
-     "kind": "mention",
-     "note": "Cited as an example of a pure crypto company where token holders own the IP."
-    },
-    {
-     "episode_id": "uzYSnEOqvt4",
-     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
-     "start_seconds": 4454.0,
-     "timestamp": "1:14:14",
-     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=4454s",
-     "kind": "analysis",
-     "note": "Speaker states they will hold DRV, describes the team as great and innovative, and plans to hold through Q1."
-    },
-    {
-     "episode_id": "uzYSnEOqvt4",
-     "episode_title": "\ud83d\udd34 LIVE: 2027 Outlook | Stocks Dump $500B, Cyberattacks & Crypto Quantum Defense (Presented by fomo)",
-     "start_seconds": 6602.0,
-     "timestamp": "1:50:02",
-     "deep_link": "https://www.youtube.com/watch?v=uzYSnEOqvt4&t=6602s",
-     "kind": "mention",
-     "note": "Mentioned as 'very interesting' in context of options proliferation narrative for 2027."
-    },
-    {
-     "episode_id": "xbQIfWj3OQs",
-     "episode_title": "\ud83d\udd34 LIVE: Markets Melting as Tariffs Return | AI Bubble Popped? | 2027 Outlook",
-     "start_seconds": 1243.0,
-     "timestamp": "20:43",
-     "deep_link": "https://www.youtube.com/watch?v=xbQIfWj3OQs&t=1243s",
-     "kind": "analysis",
-     "note": "Described as the only exposure to the leading options platform; just enabled RWA trading, which is considered a significant unlock."
-    },
-    {
-     "episode_id": "xbQIfWj3OQs",
-     "episode_title": "\ud83d\udd34 LIVE: Markets Melting as Tariffs Return | AI Bubble Popped? | 2027 Outlook",
-     "start_seconds": 1366.0,
-     "timestamp": "22:46",
-     "deep_link": "https://www.youtube.com/watch?v=xbQIfWj3OQs&t=1366s",
-     "kind": "analysis",
-     "note": "Discussed as an RWA-related options trading platform with $355 million market cap; speakers analyzed its chart performance, compared its valuation to Leiter (which has $580-600M cap), and predicted increased volume as RWAs proliferate and traders shift from perpetuals to options."
-    }
-   ],
-   "episode_count": 29,
    "single_reference": false
   },
   {
@@ -154719,6 +154773,197 @@
    "single_reference": false
   },
   {
+   "symbol": "BB",
+   "name": "BlackBerry",
+   "asset_class": "stock",
+   "mentions": 20,
+   "analysis": 12,
+   "moments": [
+    {
+     "episode_id": "B2cg6LWD60g",
+     "episode_title": "\ud83d\udd34 LIVE: BTC Erases Rally | $870M+ Longs Liquidated | Time to Exit?",
+     "start_seconds": 1994.0,
+     "timestamp": "33:14",
+     "deep_link": "https://www.youtube.com/watch?v=B2cg6LWD60g&t=1994s",
+     "kind": "mention",
+     "note": "BlackBerry was mentioned as an equity being looked at and displayed on the on-chain equities platform."
+    },
+    {
+     "episode_id": "IEthkGXrbtk",
+     "episode_title": "micro cap Fridays with @DLMMonSOL @Fash_AI @thedulearn, @degengain",
+     "start_seconds": 63.0,
+     "timestamp": "1:03",
+     "deep_link": "https://www.youtube.com/watch?v=IEthkGXrbtk&t=63s",
+     "kind": "mention",
+     "note": "Speaker mentions 'degening on B&B' and that 'people were having fun on B&B'."
+    },
+    {
+     "episode_id": "LEsJi2yT0aQ",
+     "episode_title": "\ud83d\udd34 LIVE: December Rally Watch | Warren Buffett\u2019s Passing & Market Outlook (Presented by@fomo )",
+     "start_seconds": 1992.0,
+     "timestamp": "33:12",
+     "deep_link": "https://www.youtube.com/watch?v=LEsJi2yT0aQ&t=1992s",
+     "kind": "analysis",
+     "note": "Speaker discusses BlackBerry breaking above a range with potential for new local highs, citing a close above resistance as catalyst for further upside."
+    },
+    {
+     "episode_id": "LW68UF8qOFc",
+     "episode_title": "\ud83d\udd34 LIVE: AI Quantum Fears Send Bitcoin to New Lows | Stocks Diverge (Present by @fomo)",
+     "start_seconds": 735.0,
+     "timestamp": "12:15",
+     "deep_link": "https://www.youtube.com/watch?v=LW68UF8qOFc&t=735s",
+     "kind": "analysis",
+     "note": "Speaker mentions recommending BlackBerry at $8 and notes it has gained 40%; discusses thesis around security and software for robotics, post-quantum security, and estimates current market cap of $5 billion with potential to reach $50 billion."
+    },
+    {
+     "episode_id": "LW68UF8qOFc",
+     "episode_title": "\ud83d\udd34 LIVE: AI Quantum Fears Send Bitcoin to New Lows | Stocks Diverge (Present by @fomo)",
+     "start_seconds": 7233.0,
+     "timestamp": "2:00:33",
+     "deep_link": "https://www.youtube.com/watch?v=LW68UF8qOFc&t=7233s",
+     "kind": "analysis",
+     "note": "Speaker discusses BlackBerry options and spot entry strategy; identifies it as a five billion dollar market cap company trading at nine dollars with potential for 10x upside as an AI, quantum-resistant, and robotics company; discusses QNX OS integration with automobiles globally and potential Chinese market expansion."
+    },
+    {
+     "episode_id": "LW68UF8qOFc",
+     "episode_title": "\ud83d\udd34 LIVE: AI Quantum Fears Send Bitcoin to New Lows | Stocks Diverge (Present by @fomo)",
+     "start_seconds": 7801.0,
+     "timestamp": "2:10:01",
+     "deep_link": "https://www.youtube.com/watch?v=LW68UF8qOFc&t=7801s",
+     "kind": "analysis",
+     "note": "Speaker states interest in BlackBerry being applied to AI with demand coming from physical robotics sector and not interested in chips anymore, expressing that BlackBerry is a holding and eyeing it."
+    },
+    {
+     "episode_id": "SuB8fg9Xg6g",
+     "episode_title": "\ud83d\udd34 LIVE: AI Threats Intensify + Elysium Chain Momentum | What It Means for Crypto & Markets",
+     "start_seconds": 1231.0,
+     "timestamp": "20:31",
+     "deep_link": "https://www.youtube.com/watch?v=SuB8fg9Xg6g&t=1231s",
+     "kind": "analysis",
+     "note": "BlackBerry was trading at $8 three days prior and is now at $9.50, showing a breakout from a trading range; has a $5 billion market cap with $1.25 billion revenue backlog, known for QNX software (kernel-level robotics OS) and security features; software is used in BMW and Mercedes vehicles; quarterly revenues growing fast."
+    },
+    {
+     "episode_id": "SuB8fg9Xg6g",
+     "episode_title": "\ud83d\udd34 LIVE: AI Threats Intensify + Elysium Chain Momentum | What It Means for Crypto & Markets",
+     "start_seconds": 11987.0,
+     "timestamp": "3:19:47",
+     "deep_link": "https://www.youtube.com/watch?v=SuB8fg9Xg6g&t=11987s",
+     "kind": "mention",
+     "note": "Speaker mentioned wanting to look at BlackBerry as well and add it to their chart analysis."
+    },
+    {
+     "episode_id": "TtKGrNY8Oa8",
+     "episode_title": "AGENT ECONOMY NARRATIVE FORMING w/@ryora_ai, @developer_token on @MCGlive X @AssetDash",
+     "start_seconds": 2106.0,
+     "timestamp": "35:06",
+     "deep_link": "https://www.youtube.com/watch?v=TtKGrNY8Oa8&t=2106s",
+     "kind": "mention",
+     "note": "Mentioned as launching with hundreds of millions of dollars in value."
+    },
+    {
+     "episode_id": "ZzAQtJ4j3hk",
+     "episode_title": "\ud83d\udd34 LIVE: Elon bullish hyperliquid? | The Onchain Bullcase, what comes next?",
+     "start_seconds": 13390.0,
+     "timestamp": "3:43:10",
+     "deep_link": "https://www.youtube.com/watch?v=ZzAQtJ4j3hk&t=13390s",
+     "kind": "analysis",
+     "note": "Owns QNX operating system used in critical infrastructure including Mercedes cars and robotics; NVIDIA has partnered with BlackBerry to use QNX as preferred operating system in robotics; speaker recommends adding to watchlist and considers buying."
+    },
+    {
+     "episode_id": "b43yjzjvw-c",
+     "episode_title": "\ud83d\udd34\ufe0f\ufe0f\ufe0f\ufe0f\ufe0f\ufe0f LIVE: Bitcoin Snaps Losing Streak | Crypto Post Quantum Push (Presented by @fomo)",
+     "start_seconds": 12072.0,
+     "timestamp": "3:21:12",
+     "deep_link": "https://www.youtube.com/watch?v=b43yjzjvw-c&t=12072s",
+     "kind": "analysis",
+     "note": "Speaker mentioned Blackberry as an outperformer and stated they like it as a trade."
+    },
+    {
+     "episode_id": "fTT9R0_vqAY",
+     "episode_title": "\ud83d\udd34 LIVE: Is the Market Bottom In? | Anthropic\u2019s $1.5T Debut | Cyberattacks Intensify",
+     "start_seconds": 5683.0,
+     "timestamp": "1:34:43",
+     "deep_link": "https://www.youtube.com/watch?v=fTT9R0_vqAY&t=5683s",
+     "kind": "analysis",
+     "note": "Speaker described BlackBerry as the best performing stock they have been tracking, holding an area well, with a big security play and robotics/AI play through QNX software."
+    },
+    {
+     "episode_id": "hqkgQKIHE0c",
+     "episode_title": "Why $HYPE Won't Die (Even in a Bear Market)",
+     "start_seconds": 594.0,
+     "timestamp": "9:54",
+     "deep_link": "https://www.youtube.com/watch?v=hqkgQKIHE0c&t=594s",
+     "kind": "mention",
+     "note": "BlackBerry mentioned as an example of an on-chain RWA asset that trades on Backpack and can be redeemed to traditional accounts like Fidelity."
+    },
+    {
+     "episode_id": "lE8izwY7wSA",
+     "episode_title": "\ud83d\udd34 LIVE: Did AI Labs Tell Staff to Exit Crypto? | State of Bitcoin & AI Stocks (Presented by @fomo)",
+     "start_seconds": 556.0,
+     "timestamp": "9:16",
+     "deep_link": "https://www.youtube.com/watch?v=lE8izwY7wSA&t=556s",
+     "kind": "mention",
+     "note": "Speaker references their thesis on BlackBerry trade looking good."
+    },
+    {
+     "episode_id": "lE8izwY7wSA",
+     "episode_title": "\ud83d\udd34 LIVE: Did AI Labs Tell Staff to Exit Crypto? | State of Bitcoin & AI Stocks (Presented by @fomo)",
+     "start_seconds": 8001.0,
+     "timestamp": "2:13:21",
+     "deep_link": "https://www.youtube.com/watch?v=lE8izwY7wSA&t=8001s",
+     "kind": "mention",
+     "note": "Used as an example of a traditional asset that can be traded on-chain and redeemed in-kind through Backpack to a Fidelity account."
+    },
+    {
+     "episode_id": "oqP-d3jYxfc",
+     "episode_title": "When will Crypto bounce? | Onchain Reality Check",
+     "start_seconds": 4806.0,
+     "timestamp": "1:20:06",
+     "deep_link": "https://www.youtube.com/watch?v=oqP-d3jYxfc&t=4806s",
+     "kind": "analysis",
+     "note": "Speaker discussed liking BlackBerry as a leverage/equity play, citing QNX software powering 250,000 cars and AI security aspects; noted a previous tight stop loss trade and mapping out a trading range above the 50-day moving average."
+    },
+    {
+     "episode_id": "oqP-d3jYxfc",
+     "episode_title": "When will Crypto bounce? | Onchain Reality Check",
+     "start_seconds": 8943.0,
+     "timestamp": "2:29:03",
+     "deep_link": "https://www.youtube.com/watch?v=oqP-d3jYxfc&t=8943s",
+     "kind": "analysis",
+     "note": "Speaker said BlackBerry is looking strong, decently strong, and is on the watch list."
+    },
+    {
+     "episode_id": "xbQIfWj3OQs",
+     "episode_title": "\ud83d\udd34 LIVE: Markets Melting as Tariffs Return | AI Bubble Popped? | 2027 Outlook",
+     "start_seconds": 9933.0,
+     "timestamp": "2:45:33",
+     "deep_link": "https://www.youtube.com/watch?v=xbQIfWj3OQs&t=9933s",
+     "kind": "analysis",
+     "note": "BlackBerry's QNX software is used in Mercedes vehicles and critical infrastructure; the company has a $1.3 billion royalty backlog for QNX software for robotics and critical hardware devices, with stock consolidating around $8.50."
+    },
+    {
+     "episode_id": "xbQIfWj3OQs",
+     "episode_title": "\ud83d\udd34 LIVE: Markets Melting as Tariffs Return | AI Bubble Popped? | 2027 Outlook",
+     "start_seconds": 10079.0,
+     "timestamp": "2:47:59",
+     "deep_link": "https://www.youtube.com/watch?v=xbQIfWj3OQs&t=10079s",
+     "kind": "analysis",
+     "note": "BlackBerry's QNX royalty backlog grew $250 million in six months to $1.2 billion driven by QNX and DP8 upgrades; company has less than $5 billion market cap with $1.25 billion royalty backlog; described as transitioning into an AI security company with hardware-level AI interaction focus."
+    },
+    {
+     "episode_id": "xbQIfWj3OQs",
+     "episode_title": "\ud83d\udd34 LIVE: Markets Melting as Tariffs Return | AI Bubble Popped? | 2027 Outlook",
+     "start_seconds": 11068.0,
+     "timestamp": "3:04:28",
+     "deep_link": "https://www.youtube.com/watch?v=xbQIfWj3OQs&t=11068s",
+     "kind": "mention",
+     "note": "Josh mentioned it as a potential trade idea."
+    }
+   ],
+   "episode_count": 13,
+   "single_reference": false
+  },
+  {
    "symbol": "ORO",
    "name": "Oro",
    "asset_class": "crypto",
@@ -154907,188 +155152,6 @@
     }
    ],
    "episode_count": 11,
-   "single_reference": false
-  },
-  {
-   "symbol": "BB",
-   "name": "BlackBerry",
-   "asset_class": "stock",
-   "mentions": 19,
-   "analysis": 12,
-   "moments": [
-    {
-     "episode_id": "B2cg6LWD60g",
-     "episode_title": "\ud83d\udd34 LIVE: BTC Erases Rally | $870M+ Longs Liquidated | Time to Exit?",
-     "start_seconds": 1994.0,
-     "timestamp": "33:14",
-     "deep_link": "https://www.youtube.com/watch?v=B2cg6LWD60g&t=1994s",
-     "kind": "mention",
-     "note": "BlackBerry was mentioned as an equity being looked at and displayed on the on-chain equities platform."
-    },
-    {
-     "episode_id": "IEthkGXrbtk",
-     "episode_title": "micro cap Fridays with @DLMMonSOL @Fash_AI @thedulearn, @degengain",
-     "start_seconds": 63.0,
-     "timestamp": "1:03",
-     "deep_link": "https://www.youtube.com/watch?v=IEthkGXrbtk&t=63s",
-     "kind": "mention",
-     "note": "Speaker mentions 'degening on B&B' and that 'people were having fun on B&B'."
-    },
-    {
-     "episode_id": "LEsJi2yT0aQ",
-     "episode_title": "\ud83d\udd34 LIVE: December Rally Watch | Warren Buffett\u2019s Passing & Market Outlook (Presented by@fomo )",
-     "start_seconds": 1992.0,
-     "timestamp": "33:12",
-     "deep_link": "https://www.youtube.com/watch?v=LEsJi2yT0aQ&t=1992s",
-     "kind": "analysis",
-     "note": "Speaker discusses BlackBerry breaking above a range with potential for new local highs, citing a close above resistance as catalyst for further upside."
-    },
-    {
-     "episode_id": "LW68UF8qOFc",
-     "episode_title": "\ud83d\udd34 LIVE: AI Quantum Fears Send Bitcoin to New Lows | Stocks Diverge (Present by @fomo)",
-     "start_seconds": 735.0,
-     "timestamp": "12:15",
-     "deep_link": "https://www.youtube.com/watch?v=LW68UF8qOFc&t=735s",
-     "kind": "analysis",
-     "note": "Speaker mentions recommending BlackBerry at $8 and notes it has gained 40%; discusses thesis around security and software for robotics, post-quantum security, and estimates current market cap of $5 billion with potential to reach $50 billion."
-    },
-    {
-     "episode_id": "LW68UF8qOFc",
-     "episode_title": "\ud83d\udd34 LIVE: AI Quantum Fears Send Bitcoin to New Lows | Stocks Diverge (Present by @fomo)",
-     "start_seconds": 7233.0,
-     "timestamp": "2:00:33",
-     "deep_link": "https://www.youtube.com/watch?v=LW68UF8qOFc&t=7233s",
-     "kind": "analysis",
-     "note": "Speaker discusses BlackBerry options and spot entry strategy; identifies it as a five billion dollar market cap company trading at nine dollars with potential for 10x upside as an AI, quantum-resistant, and robotics company; discusses QNX OS integration with automobiles globally and potential Chinese market expansion."
-    },
-    {
-     "episode_id": "LW68UF8qOFc",
-     "episode_title": "\ud83d\udd34 LIVE: AI Quantum Fears Send Bitcoin to New Lows | Stocks Diverge (Present by @fomo)",
-     "start_seconds": 7801.0,
-     "timestamp": "2:10:01",
-     "deep_link": "https://www.youtube.com/watch?v=LW68UF8qOFc&t=7801s",
-     "kind": "analysis",
-     "note": "Speaker states interest in BlackBerry being applied to AI with demand coming from physical robotics sector and not interested in chips anymore, expressing that BlackBerry is a holding and eyeing it."
-    },
-    {
-     "episode_id": "SuB8fg9Xg6g",
-     "episode_title": "\ud83d\udd34 LIVE: AI Threats Intensify + Elysium Chain Momentum | What It Means for Crypto & Markets",
-     "start_seconds": 1231.0,
-     "timestamp": "20:31",
-     "deep_link": "https://www.youtube.com/watch?v=SuB8fg9Xg6g&t=1231s",
-     "kind": "analysis",
-     "note": "BlackBerry was trading at $8 three days prior and is now at $9.50, showing a breakout from a trading range; has a $5 billion market cap with $1.25 billion revenue backlog, known for QNX software (kernel-level robotics OS) and security features; software is used in BMW and Mercedes vehicles; quarterly revenues growing fast."
-    },
-    {
-     "episode_id": "SuB8fg9Xg6g",
-     "episode_title": "\ud83d\udd34 LIVE: AI Threats Intensify + Elysium Chain Momentum | What It Means for Crypto & Markets",
-     "start_seconds": 11987.0,
-     "timestamp": "3:19:47",
-     "deep_link": "https://www.youtube.com/watch?v=SuB8fg9Xg6g&t=11987s",
-     "kind": "mention",
-     "note": "Speaker mentioned wanting to look at BlackBerry as well and add it to their chart analysis."
-    },
-    {
-     "episode_id": "TtKGrNY8Oa8",
-     "episode_title": "AGENT ECONOMY NARRATIVE FORMING w/@ryora_ai, @developer_token on @MCGlive X @AssetDash",
-     "start_seconds": 2106.0,
-     "timestamp": "35:06",
-     "deep_link": "https://www.youtube.com/watch?v=TtKGrNY8Oa8&t=2106s",
-     "kind": "mention",
-     "note": "Mentioned as launching with hundreds of millions of dollars in value."
-    },
-    {
-     "episode_id": "ZzAQtJ4j3hk",
-     "episode_title": "\ud83d\udd34 LIVE: Elon bullish hyperliquid? | The Onchain Bullcase, what comes next?",
-     "start_seconds": 13390.0,
-     "timestamp": "3:43:10",
-     "deep_link": "https://www.youtube.com/watch?v=ZzAQtJ4j3hk&t=13390s",
-     "kind": "analysis",
-     "note": "Owns QNX operating system used in critical infrastructure including Mercedes cars and robotics; NVIDIA has partnered with BlackBerry to use QNX as preferred operating system in robotics; speaker recommends adding to watchlist and considers buying."
-    },
-    {
-     "episode_id": "b43yjzjvw-c",
-     "episode_title": "\ud83d\udd34\ufe0f\ufe0f\ufe0f\ufe0f\ufe0f\ufe0f LIVE: Bitcoin Snaps Losing Streak | Crypto Post Quantum Push (Presented by @fomo)",
-     "start_seconds": 12072.0,
-     "timestamp": "3:21:12",
-     "deep_link": "https://www.youtube.com/watch?v=b43yjzjvw-c&t=12072s",
-     "kind": "analysis",
-     "note": "Speaker mentioned Blackberry as an outperformer and stated they like it as a trade."
-    },
-    {
-     "episode_id": "fTT9R0_vqAY",
-     "episode_title": "\ud83d\udd34 LIVE: Is the Market Bottom In? | Anthropic\u2019s $1.5T Debut | Cyberattacks Intensify",
-     "start_seconds": 5683.0,
-     "timestamp": "1:34:43",
-     "deep_link": "https://www.youtube.com/watch?v=fTT9R0_vqAY&t=5683s",
-     "kind": "analysis",
-     "note": "Speaker described BlackBerry as the best performing stock they have been tracking, holding an area well, with a big security play and robotics/AI play through QNX software."
-    },
-    {
-     "episode_id": "lE8izwY7wSA",
-     "episode_title": "\ud83d\udd34 LIVE: Did AI Labs Tell Staff to Exit Crypto? | State of Bitcoin & AI Stocks (Presented by @fomo)",
-     "start_seconds": 556.0,
-     "timestamp": "9:16",
-     "deep_link": "https://www.youtube.com/watch?v=lE8izwY7wSA&t=556s",
-     "kind": "mention",
-     "note": "Speaker references their thesis on BlackBerry trade looking good."
-    },
-    {
-     "episode_id": "lE8izwY7wSA",
-     "episode_title": "\ud83d\udd34 LIVE: Did AI Labs Tell Staff to Exit Crypto? | State of Bitcoin & AI Stocks (Presented by @fomo)",
-     "start_seconds": 8001.0,
-     "timestamp": "2:13:21",
-     "deep_link": "https://www.youtube.com/watch?v=lE8izwY7wSA&t=8001s",
-     "kind": "mention",
-     "note": "Used as an example of a traditional asset that can be traded on-chain and redeemed in-kind through Backpack to a Fidelity account."
-    },
-    {
-     "episode_id": "oqP-d3jYxfc",
-     "episode_title": "When will Crypto bounce? | Onchain Reality Check",
-     "start_seconds": 4806.0,
-     "timestamp": "1:20:06",
-     "deep_link": "https://www.youtube.com/watch?v=oqP-d3jYxfc&t=4806s",
-     "kind": "analysis",
-     "note": "Speaker discussed liking BlackBerry as a leverage/equity play, citing QNX software powering 250,000 cars and AI security aspects; noted a previous tight stop loss trade and mapping out a trading range above the 50-day moving average."
-    },
-    {
-     "episode_id": "oqP-d3jYxfc",
-     "episode_title": "When will Crypto bounce? | Onchain Reality Check",
-     "start_seconds": 8943.0,
-     "timestamp": "2:29:03",
-     "deep_link": "https://www.youtube.com/watch?v=oqP-d3jYxfc&t=8943s",
-     "kind": "analysis",
-     "note": "Speaker said BlackBerry is looking strong, decently strong, and is on the watch list."
-    },
-    {
-     "episode_id": "xbQIfWj3OQs",
-     "episode_title": "\ud83d\udd34 LIVE: Markets Melting as Tariffs Return | AI Bubble Popped? | 2027 Outlook",
-     "start_seconds": 9933.0,
-     "timestamp": "2:45:33",
-     "deep_link": "https://www.youtube.com/watch?v=xbQIfWj3OQs&t=9933s",
-     "kind": "analysis",
-     "note": "BlackBerry's QNX software is used in Mercedes vehicles and critical infrastructure; the company has a $1.3 billion royalty backlog for QNX software for robotics and critical hardware devices, with stock consolidating around $8.50."
-    },
-    {
-     "episode_id": "xbQIfWj3OQs",
-     "episode_title": "\ud83d\udd34 LIVE: Markets Melting as Tariffs Return | AI Bubble Popped? | 2027 Outlook",
-     "start_seconds": 10079.0,
-     "timestamp": "2:47:59",
-     "deep_link": "https://www.youtube.com/watch?v=xbQIfWj3OQs&t=10079s",
-     "kind": "analysis",
-     "note": "BlackBerry's QNX royalty backlog grew $250 million in six months to $1.2 billion driven by QNX and DP8 upgrades; company has less than $5 billion market cap with $1.25 billion royalty backlog; described as transitioning into an AI security company with hardware-level AI interaction focus."
-    },
-    {
-     "episode_id": "xbQIfWj3OQs",
-     "episode_title": "\ud83d\udd34 LIVE: Markets Melting as Tariffs Return | AI Bubble Popped? | 2027 Outlook",
-     "start_seconds": 11068.0,
-     "timestamp": "3:04:28",
-     "deep_link": "https://www.youtube.com/watch?v=xbQIfWj3OQs&t=11068s",
-     "kind": "mention",
-     "note": "Josh mentioned it as a potential trade idea."
-    }
-   ],
-   "episode_count": 12,
    "single_reference": false
   },
   {
@@ -237676,10 +237739,10 @@
    "single_reference": true
   }
  ],
- "total_hits": 23310,
- "dropped_low_confidence": 2712,
- "dropped_not_an_asset": 2565,
- "episodes_processed": 751,
+ "total_hits": 23317,
+ "dropped_low_confidence": 2713,
+ "dropped_not_an_asset": 2568,
+ "episodes_processed": 752,
  "episode_ids": [
   "-6Sccmoz7RQ",
   "-8z0M77EVZg",
@@ -238229,6 +238292,7 @@
   "hi6ZGK_bhT8",
   "hlWRXQuk2nA",
   "hnlQDdQzJew",
+  "hqkgQKIHE0c",
   "hrmDHyMerQw",
   "i1kV-7EHGjY",
   "iALVMVW4dok",
